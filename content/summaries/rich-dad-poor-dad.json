@@ -1,0 +1,648 @@
+{
+  "slug": "rich-dad-poor-dad",
+  "title": "Rich Dad Poor Dad",
+  "titleUz": "Boy ota, kambag‘al ota",
+  "author": "Robert Kiyosaki",
+  "topic": "practical",
+  "durationMin": 7,
+  "level": "upper-intermediate",
+  "languages": [
+    "en",
+    "uz"
+  ],
+  "isFree": false,
+  "isPublished": false,
+  "coverColor": "#6B4E16",
+  "coverImage": "/covers/rich-dad-poor-dad.webp",
+  "tagline": "Pul oqimini ko‘rishni o‘rganing va aktivlar, majburiyatlar hamda moliyaviy tavakkallarni baholang.",
+  "intro": "Nega daromad oshsa ham qo‘lda pul kamayadi? Bu darsda Robert Kiyosakining aktivlar, majburiyatlar va moliyaviy savodxonlik haqidagi g‘oyalarini yangi lavozimga ko‘tarilgan Jamshid misolida ko‘rib chiqasiz — va ularni ishonchli moliyaviy ma’lumotlar bilan tekshirishni o‘rganasiz.",
+  "learnPoints": [
+    "Xarid imkoniyat yaratadimi yoki majburiyat qo‘shadimi",
+    "Daromad keltiruvchi aktivlar va ularning tavakkallari",
+    "Turmush tarzi inflyatsiyasidan qanday saqlanish",
+    "Biznes hikoyasini moliyaviy raqamlar bilan tekshirish"
+  ],
+  "attribution": "Independent Bookly summary and commentary on “Rich Dad Poor Dad” by Robert Kiyosaki. Original examples by Bookly. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
+  "sortOrder": 5,
+  "content": {
+    "sections": [
+      {
+        "id": "s1",
+        "heading": {
+          "en": "More income, less money",
+          "uz": "Daromad oshdi, pul kamaydi"
+        },
+        "sentences": [
+          {
+            "id": "s1-1",
+            "en": "At the end of the month, Jamshid is proud of his new salary.",
+            "uz": "Oy oxirida Jamshid yangi maoshidan faxrlanadi."
+          },
+          {
+            "id": "s1-2",
+            "en": "He has worked hard, earned a promotion, and celebrated by upgrading his car.",
+            "uz": "U qattiq mehnat qildi, lavozimi oshdi va buni nishonlab, mashinasini yangisiga almashtirdi."
+          },
+          {
+            "id": "s1-3",
+            "en": "But as he studies his bank statement, he notices something strange.",
+            "uz": "Ammo bank ko‘chirmasini ko‘zdan kechirar ekan, g‘alati narsani payqaydi."
+          },
+          {
+            "id": "s1-4",
+            "en": "His income has increased, yet he has less money left over than before.",
+            "uz": "Daromadi oshgan, biroq qo‘lida avvalgidan kamroq pul qolmoqda."
+          },
+          {
+            "id": "s1-5",
+            "en": "Every raise seems to create a new monthly payment.",
+            "uz": "Har bir maosh oshishi go‘yo yangi oylik to‘lovni keltirib chiqaradi."
+          },
+          {
+            "id": "s1-6",
+            "en": "Welcome to Bookly.",
+            "uz": "Bookly’ga xush kelibsiz."
+          },
+          {
+            "id": "s1-7",
+            "en": "Today we're exploring Rich Dad Poor Dad by Robert Kiyosaki, a book that encourages readers to question familiar assumptions about income, assets, liabilities, and financial education.",
+            "uz": "Bugun Robert Kiyosakining «Rich Dad Poor Dad» («Boy ota, kambag‘al ota») kitobini o‘rganamiz — u o‘quvchilarni daromad, aktivlar, majburiyatlar va moliyaviy ta’lim haqidagi odatiy tasavvurlarni shubha ostiga olishga undaydi."
+          },
+          {
+            "id": "s1-8",
+            "en": "Some of its claims and examples are simplified or disputed, so the practical ideas should be checked against sound financial information rather than treated as a complete investment plan.",
+            "uz": "Kitobdagi ayrim da’vo va misollar soddalashtirilgan yoki bahsli, shuning uchun amaliy g‘oyalarni to‘liq investitsiya rejasi deb qabul qilish emas, balki ishonchli moliyaviy ma’lumotlar bilan tekshirish kerak."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": {
+          "en": "Assets and obligations",
+          "uz": "Aktivlar va majburiyatlar"
+        },
+        "sentences": [
+          {
+            "id": "s2-1",
+            "en": "Jamshid grew up believing that earning a high salary was the main path to financial security.",
+            "uz": "Jamshid yuqori maosh olish moliyaviy xavfsizlikka eltuvchi asosiy yo‘l, degan ishonch bilan ulg‘aygan."
+          },
+          {
+            "id": "s2-2",
+            "en": "The new job seems to prove he's moving forward.",
+            "uz": "Yangi ish go‘yo uning oldinga borayotganini isbotlaydi."
+          },
+          {
+            "id": "s2-3",
+            "en": "But he hasn't paid much attention to what happens after money arrives.",
+            "uz": "Ammo u pul kelganidan keyin nima bo‘lishiga unchalik e’tibor bermagan."
+          },
+          {
+            "id": "s2-4",
+            "en": "Kiyosaki's framework asks readers to distinguish between things that put money into their pockets and things that require ongoing payments.",
+            "uz": "Kiyosakining yondashuvi o‘quvchilardan cho‘ntagiga pul olib keladigan narsalarni doimiy to‘lov talab qiladigan narsalardan ajratishni so‘raydi."
+          },
+          {
+            "id": "s2-5",
+            "en": "In formal accounting, assets and liabilities have more precise definitions than the book's simplified language.",
+            "uz": "Rasmiy buxgalteriyada aktiv va majburiyatlar kitobdagi soddalashtirilgan tilga qaraganda aniqroq ta’riflarga ega."
+          },
+          {
+            "id": "s2-6",
+            "en": "Jamshid learns to use the distinction as a cash-flow question: is this purchase creating financial capacity, or adding a recurring obligation?",
+            "uz": "Jamshid bu farqni pul oqimi savoli sifatida qo‘llashni o‘rganadi: bu xarid moliyaviy imkoniyat yaratyaptimi yoki takrorlanuvchi majburiyat qo‘shyaptimi?"
+          },
+          {
+            "id": "s2-7",
+            "en": "His car gives him transportation and pleasure.",
+            "uz": "Mashinasi unga yurish imkoniyati va zavq beradi."
+          },
+          {
+            "id": "s2-8",
+            "en": "Those are real benefits.",
+            "uz": "Bular haqiqiy foydalar."
+          },
+          {
+            "id": "s2-9",
+            "en": "But it also creates loan payments, insurance, maintenance, and fuel costs.",
+            "uz": "Ammo u kredit to‘lovlari, sug‘urta, texnik xizmat va yoqilg‘i xarajatlarini ham keltirib chiqaradi."
+          },
+          {
+            "id": "s2-10",
+            "en": "He begins to measure the full cost rather than only the monthly installment advertised at the dealership.",
+            "uz": "U salonda reklama qilingan oylik to‘lovgina emas, balki to‘liq xarajatni hisoblay boshlaydi."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": {
+          "en": "Income-producing assets",
+          "uz": "Daromad keltiruvchi aktivlar"
+        },
+        "sentences": [
+          {
+            "id": "s3-1",
+            "en": "He also starts learning about income-producing assets.",
+            "uz": "U daromad keltiruvchi aktivlar haqida ham o‘rgana boshlaydi."
+          },
+          {
+            "id": "s3-2",
+            "en": "These might include ownership in a diversified business investment or carefully evaluated rental property.",
+            "uz": "Ular diversifikatsiyalangan biznes investitsiyasidagi ulush yoki puxta baholangan ijaraga beriladigan mulk bo‘lishi mumkin."
+          },
+          {
+            "id": "s3-3",
+            "en": "But nothing generates cash without risk, and an asset can lose value.",
+            "uz": "Ammo hech narsa tavakkalsiz pul keltirmaydi va aktiv qadrini yo‘qotishi mumkin."
+          },
+          {
+            "id": "s3-4",
+            "en": "A rental apartment may remain empty or require expensive repairs.",
+            "uz": "Ijaraga beriladigan kvartira bo‘sh turib qolishi yoki qimmat ta’mir talab qilishi mumkin."
+          },
+          {
+            "id": "s3-5",
+            "en": "Shares can fall.",
+            "uz": "Aksiyalar tushishi mumkin."
+          },
+          {
+            "id": "s3-6",
+            "en": "A business can fail.",
+            "uz": "Biznes inqirozga uchrashi mumkin."
+          },
+          {
+            "id": "s3-7",
+            "en": "Jamshid realizes that the useful lesson isn't 'buy anything called an asset.'",
+            "uz": "Jamshid foydali saboq «aktiv deb atalgan har qanday narsani sotib ol» emasligini tushunadi."
+          },
+          {
+            "id": "s3-8",
+            "en": "It's 'understand what you own, what it costs, and what can go wrong.'",
+            "uz": "Saboq shunday: «Nimaga egalik qilayotganingizni, u qanchaga tushishini va nima noto‘g‘ri ketishi mumkinligini tushuning»."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "heading": {
+          "en": "Financial literacy",
+          "uz": "Moliyaviy savodxonlik"
+        },
+        "sentences": [
+          {
+            "id": "s4-1",
+            "en": "Another theme is financial literacy.",
+            "uz": "Yana bir mavzu — moliyaviy savodxonlik."
+          },
+          {
+            "id": "s4-2",
+            "en": "Jamshid has spent years learning professional skills but very little time understanding taxes, interest, inflation, and financial statements.",
+            "uz": "Jamshid yillar davomida kasbiy ko‘nikmalarni o‘rgangan, ammo soliqlar, foizlar, inflyatsiya va moliyaviy hisobotlarni tushunishga juda kam vaqt sarflagan."
+          },
+          {
+            "id": "s4-3",
+            "en": "He decides to close the gap.",
+            "uz": "U bu bo‘shliqni to‘ldirishga qaror qiladi."
+          },
+          {
+            "id": "s4-4",
+            "en": "He studies how compound interest works, how debt can become expensive, and how fees reduce returns.",
+            "uz": "Murakkab foiz qanday ishlashini, qarz qanday qilib qimmatga tushishini va komissiyalar daromadni qanday kamaytirishini o‘rganadi."
+          },
+          {
+            "id": "s4-5",
+            "en": "When he considers an investment, he asks what creates its value and why he should expect that value to continue.",
+            "uz": "Investitsiyani ko‘rib chiqayotganda, uning qiymatini nima yaratishini va bu qiymat nega saqlanib qolishini kutish kerakligini so‘raydi."
+          },
+          {
+            "id": "s4-6",
+            "en": "He doesn't accept confident promises as proof.",
+            "uz": "U ishonch bilan berilgan va’dalarni dalil sifatida qabul qilmaydi."
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "heading": {
+          "en": "More than one salary",
+          "uz": "Bitta maoshdan tashqari"
+        },
+        "sentences": [
+          {
+            "id": "s5-1",
+            "en": "Kiyosaki also challenges the assumption that an employee's salary is the only possible source of income.",
+            "uz": "Kiyosaki xodimning maoshi yagona mumkin bo‘lgan daromad manbai, degan tasavvurga ham qarshi chiqadi."
+          },
+          {
+            "id": "s5-2",
+            "en": "Jamshid begins exploring a small weekend service using skills he already possesses.",
+            "uz": "Jamshid o‘zida bor ko‘nikmalardan foydalanib, dam olish kunlari kichik xizmat ko‘rsatish g‘oyasini o‘rgana boshlaydi."
+          },
+          {
+            "id": "s5-3",
+            "en": "He estimates startup costs, talks to potential customers, and tests demand before spending heavily.",
+            "uz": "Katta pul sarflashdan oldin u boshlang‘ich xarajatlarni hisoblaydi, potentsial mijozlar bilan gaplashadi va talabni sinab ko‘radi."
+          },
+          {
+            "id": "s5-4",
+            "en": "The side project doesn't make him wealthy overnight.",
+            "uz": "Qo‘shimcha loyiha uni bir kechada boy qilib qo‘ymaydi."
+          },
+          {
+            "id": "s5-5",
+            "en": "It teaches him about pricing, customers, and responsibility.",
+            "uz": "U unga narx belgilash, mijozlar va mas’uliyat haqida saboq beradi."
+          },
+          {
+            "id": "s5-6",
+            "en": "More importantly, he learns that ownership and entrepreneurship involve risks as well as opportunities.",
+            "uz": "Eng muhimi, u egalik va tadbirkorlik imkoniyatlar bilan birga tavakkalni ham o‘z ichiga olishini anglaydi."
+          },
+          {
+            "id": "s5-7",
+            "en": "He still values his job and the stability it provides.",
+            "uz": "U hamon o‘z ishini va u beradigan barqarorlikni qadrlaydi."
+          },
+          {
+            "id": "s5-8",
+            "en": "The question isn't whether employment is inferior.",
+            "uz": "Savol yollanib ishlash pastroq narsami-yo‘qmi, degani emas."
+          },
+          {
+            "id": "s5-9",
+            "en": "It's whether he can create a financial plan that fits his skills, needs, and tolerance for uncertainty.",
+            "uz": "Savol — u o‘z ko‘nikmalari, ehtiyojlari va noaniqlikka chidamiga mos moliyaviy reja tuza oladimi, yo‘qmi."
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "heading": {
+          "en": "Saying no to a bad deal",
+          "uz": "Yomon bitimga «yo‘q» deyish"
+        },
+        "sentences": [
+          {
+            "id": "s6-1",
+            "en": "One evening, Jamshid's friend urges him to borrow heavily to buy a property because 'real estate always goes up.'",
+            "uz": "Bir oqshom Jamshidning do‘sti uni «ko‘chmas mulk doim qimmatlashadi» deb, katta qarz olib uy sotib olishga undaydi."
+          },
+          {
+            "id": "s6-2",
+            "en": "Jamshid now knows that no asset is guaranteed to rise.",
+            "uz": "Jamshid endi hech bir aktivning qimmatlashishi kafolatlanmaganini biladi."
+          },
+          {
+            "id": "s6-3",
+            "en": "He checks interest rates, ownership costs, local demand, and the possibility of a long vacancy.",
+            "uz": "U foiz stavkalarini, egalik xarajatlarini, mahalliy talabni va mulk uzoq vaqt bo‘sh turib qolish ehtimolini tekshiradi."
+          },
+          {
+            "id": "s6-4",
+            "en": "The numbers don't work for him, so he declines.",
+            "uz": "Raqamlar unga mos kelmaydi, shuning uchun u rad etadi."
+          },
+          {
+            "id": "s6-5",
+            "en": "That's not a failure of ambition.",
+            "uz": "Bu intilishning yo‘qligi emas."
+          },
+          {
+            "id": "s6-6",
+            "en": "It's financial judgment.",
+            "uz": "Bu moliyaviy aql-idrok."
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "heading": {
+          "en": "Lifestyle inflation",
+          "uz": "Turmush tarzi inflyatsiyasi"
+        },
+        "sentences": [
+          {
+            "id": "s7-1",
+            "en": "The book also invites readers to rethink lifestyle inflation.",
+            "uz": "Kitob o‘quvchilarni turmush tarzi inflyatsiyasi haqida qayta o‘ylashga ham chorlaydi."
+          },
+          {
+            "id": "s7-2",
+            "en": "Each raise can become an opportunity to strengthen savings and investments, or an invitation to increase spending automatically.",
+            "uz": "Har bir maosh oshishi jamg‘arma va investitsiyalarni mustahkamlash imkoniyatiga yoki xarajatlarni avtomatik ravishda oshirishga taklifnomaga aylanishi mumkin."
+          },
+          {
+            "id": "s7-3",
+            "en": "Jamshid chooses to enjoy part of his promotion while directing another part toward reducing expensive debt and building reserves.",
+            "uz": "Jamshid lavozim oshishining bir qismidan zavqlanishni, boshqa qismini esa qimmat qarzni kamaytirish va zaxira yaratishga yo‘naltirishni tanlaydi."
+          },
+          {
+            "id": "s7-4",
+            "en": "The balance reflects his circumstances rather than a rigid rule.",
+            "uz": "Bu muvozanat qat’iy qoidani emas, balki uning sharoitini aks ettiradi."
+          },
+          {
+            "id": "s7-5",
+            "en": "A year later, he isn't rich.",
+            "uz": "Bir yildan keyin u boy emas."
+          },
+          {
+            "id": "s7-6",
+            "en": "But he can explain where his money goes.",
+            "uz": "Ammo u pulining qayerga ketayotganini tushuntira oladi."
+          },
+          {
+            "id": "s7-7",
+            "en": "He understands the difference between earning income and keeping financial flexibility.",
+            "uz": "U daromad topish va moliyaviy moslashuvchanlikni saqlash o‘rtasidagi farqni tushunadi."
+          },
+          {
+            "id": "s7-8",
+            "en": "He has fewer decisions based solely on appearances and more decisions based on costs and risks.",
+            "uz": "Endi uning faqat tashqi ko‘rinishga asoslangan qarorlari kamroq, xarajat va tavakkalga asoslangan qarorlari esa ko‘proq."
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "heading": {
+          "en": "Your money habits",
+          "uz": "Sizning pul odatlaringiz"
+        },
+        "sentences": [
+          {
+            "id": "s8-1",
+            "en": "Think about your own money habits.",
+            "uz": "O‘zingizning pul odatlaringiz haqida o‘ylab ko‘ring."
+          },
+          {
+            "id": "s8-2",
+            "en": "When your income changes, do your obligations change just as quickly?",
+            "uz": "Daromadingiz o‘zgarganda, majburiyatlaringiz ham xuddi shunday tez o‘zgaradimi?"
+          },
+          {
+            "id": "s8-3",
+            "en": "Have you evaluated the total cost of a purchase or the risks behind an investment?",
+            "uz": "Biror xaridning umumiy narxini yoki investitsiya ortidagi tavakkallarni baholaganmisiz?"
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "heading": {
+          "en": "Story versus statement",
+          "uz": "Hikoya va moliyaviy hisobot"
+        },
+        "sentences": [
+          {
+            "id": "s9-1",
+            "en": "Jamshid also learns to examine the difference between a business story and a financial statement.",
+            "uz": "Jamshid biznes hikoyasi va moliyaviy hisobot o‘rtasidagi farqni tahlil qilishni ham o‘rganadi."
+          },
+          {
+            "id": "s9-2",
+            "en": "Someone at a networking event describes a property deal with impressive revenue.",
+            "uz": "Tanishuv tadbirida kimdir ta’sirli tushumga ega ko‘chmas mulk bitimi haqida gapirib beradi."
+          },
+          {
+            "id": "s9-3",
+            "en": "The speaker mentions the rent collected but skips loan payments, vacancy periods, repairs, taxes, and management costs.",
+            "uz": "Ma’ruzachi yig‘ilgan ijara haqini tilga oladi-yu, kredit to‘lovlari, bo‘sh turgan davrlar, ta’mir, soliqlar va boshqaruv xarajatlarini tashlab ketadi."
+          },
+          {
+            "id": "s9-4",
+            "en": "Jamshid asks about those expenses.",
+            "uz": "Jamshid aynan shu xarajatlar haqida so‘raydi."
+          },
+          {
+            "id": "s9-5",
+            "en": "The expected profit becomes much smaller.",
+            "uz": "Kutilgan foyda ancha kichrayadi."
+          },
+          {
+            "id": "s9-6",
+            "en": "That doesn't automatically make the project bad, but it changes how it should be evaluated.",
+            "uz": "Bu loyihani avtomatik ravishda yomon qilib qo‘ymaydi, lekin uni qanday baholash kerakligini o‘zgartiradi."
+          },
+          {
+            "id": "s9-7",
+            "en": "He realizes that money entering an account isn't the same as money remaining after obligations.",
+            "uz": "U hisobga tushayotgan pul majburiyatlardan keyin qoladigan pul bilan bir xil emasligini anglaydi."
+          }
+        ]
+      },
+      {
+        "id": "s10",
+        "heading": {
+          "en": "Seeing the whole system",
+          "uz": "Butun tizimni ko‘rish"
+        },
+        "sentences": [
+          {
+            "id": "s10-1",
+            "en": "The same lesson applies to his weekend service.",
+            "uz": "Xuddi shu saboq uning dam olish kunlaridagi xizmatiga ham tegishli."
+          },
+          {
+            "id": "s10-2",
+            "en": "He earns from a few customers and feels successful until he counts the hours spent on travel and revisions.",
+            "uz": "U bir nechta mijozdan pul topib, o‘zini muvaffaqiyatli his qiladi — yo‘lga va qayta ishlashlarga ketgan soatlarni hisoblamaguncha."
+          },
+          {
+            "id": "s10-3",
+            "en": "He raises his prices cautiously, improves his process, and tests whether customers still value the service.",
+            "uz": "U narxlarini ehtiyotkorlik bilan oshiradi, ish jarayonini yaxshilaydi va mijozlar xizmatni hamon qadrlayaptimi, yo‘qmi, sinab ko‘radi."
+          },
+          {
+            "id": "s10-4",
+            "en": "Through that experience, he understands that financial literacy is a way of seeing the entire system rather than only the exciting part.",
+            "uz": "Shu tajriba orqali u moliyaviy savodxonlik faqat qiziqarli qismni emas, butun tizimni ko‘rish usuli ekanini tushunadi."
+          },
+          {
+            "id": "s10-5",
+            "en": "He also stops treating a salary as something to be ashamed of.",
+            "uz": "U maoshga uyaladigan narsa sifatida qarashni ham to‘xtatadi."
+          },
+          {
+            "id": "s10-6",
+            "en": "Stable employment can fund learning, savings, and careful experiments.",
+            "uz": "Barqaror ish o‘qish, jamg‘arma va ehtiyotkor tajribalarni moliyalashtirishi mumkin."
+          },
+          {
+            "id": "s10-7",
+            "en": "Ownership may create opportunities but also exposes the owner to risk.",
+            "uz": "Egalik imkoniyatlar yaratishi mumkin, ammo egasini tavakkalga ham duchor qiladi."
+          },
+          {
+            "id": "s10-8",
+            "en": "What matters is building a sustainable financial position, not choosing a label that sounds impressive at a conference.",
+            "uz": "Muhimi — konferensiyada ta’sirli eshitiladigan yorliqni tanlash emas, balki barqaror moliyaviy holatni qurish."
+          }
+        ]
+      },
+      {
+        "id": "s11",
+        "heading": {
+          "en": "Your Bookly challenge",
+          "uz": "Bookly topshirig‘i"
+        },
+        "sentences": [
+          {
+            "id": "s11-1",
+            "en": "Here's your Bookly challenge.",
+            "uz": "Mana sizga Bookly topshirig‘i."
+          },
+          {
+            "id": "s11-2",
+            "en": "Choose one significant financial commitment.",
+            "uz": "Bitta muhim moliyaviy majburiyatingizni tanlang."
+          },
+          {
+            "id": "s11-3",
+            "en": "List the money it brings in, the money it costs, and the possible downside.",
+            "uz": "U keltiradigan pulni, u talab qiladigan xarajatni va mumkin bo‘lgan salbiy oqibatlarni yozib chiqing."
+          },
+          {
+            "id": "s11-4",
+            "en": "Check the numbers using reliable local information before making a decision.",
+            "uz": "Qaror qabul qilishdan oldin raqamlarni ishonchli mahalliy ma’lumotlar asosida tekshiring."
+          },
+          {
+            "id": "s11-5",
+            "en": "Financial freedom begins not with a slogan about wealth, but with learning how money actually moves.",
+            "uz": "Moliyaviy erkinlik boylik haqidagi shiordan emas, balki pul aslida qanday harakatlanishini o‘rganishdan boshlanadi."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "term": "asset",
+        "forms": [
+          "assets"
+        ],
+        "uz": "aktiv",
+        "definition": "something you own that has value",
+        "example": "An asset can lose value too.",
+        "exampleUz": "Aktiv ham qadrini yo‘qotishi mumkin."
+      },
+      {
+        "term": "liability",
+        "forms": [
+          "liabilities"
+        ],
+        "uz": "majburiyat, passiv",
+        "definition": "something you owe or must keep paying for",
+        "example": "A car loan is a liability.",
+        "exampleUz": "Avtomobil krediti — majburiyat."
+      },
+      {
+        "term": "cash-flow",
+        "forms": [
+          "cash flow"
+        ],
+        "uz": "pul oqimi",
+        "definition": "the money moving in and out over time",
+        "example": "Track your cash-flow every month.",
+        "exampleUz": "Pul oqimingizni har oy kuzatib boring."
+      },
+      {
+        "term": "installment",
+        "uz": "bo‘lib to‘lash, muntazam to‘lov",
+        "definition": "one of many regular payments for something you bought",
+        "example": "The monthly installment looked small.",
+        "exampleUz": "Oylik to‘lov kichik ko‘rindi."
+      },
+      {
+        "term": "compound interest",
+        "uz": "murakkab foiz",
+        "definition": "interest earned on both money and earlier interest",
+        "example": "Compound interest works over many years.",
+        "exampleUz": "Murakkab foiz ko‘p yillar davomida ishlaydi."
+      },
+      {
+        "term": "obligation",
+        "forms": [
+          "obligations"
+        ],
+        "uz": "majburiyat",
+        "definition": "something you must do or pay",
+        "example": "Every new obligation reduces your freedom.",
+        "exampleUz": "Har bir yangi majburiyat erkinligingizni kamaytiradi."
+      },
+      {
+        "term": "lifestyle inflation",
+        "uz": "turmush tarzi inflyatsiyasi",
+        "definition": "spending more every time you earn more",
+        "example": "Lifestyle inflation can eat every raise.",
+        "exampleUz": "Turmush tarzi inflyatsiyasi har bir maosh oshishini yeb qo‘yishi mumkin."
+      },
+      {
+        "term": "vacancy",
+        "uz": "bo‘sh turish (ijarachisiz)",
+        "definition": "a period when a rented place has no tenant",
+        "example": "A long vacancy means no rent income.",
+        "exampleUz": "Uzoq bo‘sh turish ijara daromadi yo‘qligini anglatadi."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What question does Jamshid ask about each purchase?",
+        "promptUz": "Jamshid har bir xarid haqida qanday savol beradi?",
+        "options": [
+          "Is it more expensive than my friend's?",
+          "Is it creating financial capacity or adding a recurring obligation?",
+          "Can I pay for it in installments?"
+        ],
+        "optionsUz": [
+          "Bu do‘stimnikidan qimmatroqmi?",
+          "Bu moliyaviy imkoniyat yaratyaptimi yoki takrorlanuvchi majburiyat qo‘shyaptimi?",
+          "Buni bo‘lib to‘lay olamanmi?"
+        ],
+        "answer": 1,
+        "explanationUz": "Kiyosaki g‘oyasining amaliy mazmuni — pul oqimini ko‘rish: xarid cho‘ntakka pul olib keladimi yoki doimiy to‘lov talab qiladimi."
+      },
+      {
+        "id": "q2",
+        "prompt": "Why does Jamshid decline the property his friend recommends?",
+        "promptUz": "Nega Jamshid do‘sti tavsiya qilgan mulkdan voz kechadi?",
+        "options": [
+          "Real estate always goes down",
+          "He doesn't like his friend",
+          "He checked rates, costs, demand and vacancy, and the numbers didn't work"
+        ],
+        "optionsUz": [
+          "Ko‘chmas mulk doim arzonlashadi",
+          "U do‘stini yoqtirmaydi",
+          "U stavkalar, xarajatlar, talab va bo‘sh turishni tekshirdi — raqamlar mos kelmadi"
+        ],
+        "answer": 2,
+        "explanationUz": "Hech bir aktivning qimmatlashishi kafolatlanmagan. Rad etish — intilish yo‘qligi emas, moliyaviy aql-idrok."
+      },
+      {
+        "id": "q3",
+        "prompt": "What is the main lesson about the property deal at the networking event?",
+        "promptUz": "Tanishuv tadbiridagi mulk bitimidan asosiy saboq nima?",
+        "options": [
+          "Money entering an account isn't the same as money left after obligations",
+          "Impressive revenue always means profit",
+          "Never invest in property"
+        ],
+        "optionsUz": [
+          "Hisobga tushgan pul majburiyatlardan keyin qolgan pul bilan bir xil emas",
+          "Katta tushum har doim foyda degani",
+          "Hech qachon mulkka sarmoya kiritmang"
+        ],
+        "answer": 0,
+        "explanationUz": "Ijara tushumi ta’sirli ko‘rinadi, ammo kredit, ta’mir, soliq va bo‘sh davrlarni hisoblaganda foyda ancha kichrayadi."
+      }
+    ],
+    "takeaway": {
+      "en": "Choose one financial commitment and list what it brings in, what it costs and what could go wrong.",
+      "uz": "Bitta moliyaviy majburiyatingizni tanlang va u nima keltirishini, qanchaga tushishini va nima noto‘g‘ri ketishi mumkinligini yozib chiqing."
+    },
+    "audio": null
+  }
+}

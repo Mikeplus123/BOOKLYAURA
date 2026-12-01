@@ -1,0 +1,655 @@
+{
+  "slug": "the-48-laws-of-power",
+  "title": "The 48 Laws of Power",
+  "titleUz": "Hokimiyatning 48 qonuni",
+  "author": "Robert Greene",
+  "topic": "business",
+  "durationMin": 7,
+  "level": "upper-intermediate",
+  "languages": [
+    "en",
+    "uz"
+  ],
+  "isFree": false,
+  "isPublished": false,
+  "coverColor": "#3B2A4D",
+  "coverImage": "/covers/the-48-laws-of-power.webp",
+  "tagline": "Ta’sir, maqom va manipulyatsiyani qadriyatlaringizdan voz kechmasdan taniy oling.",
+  "intro": "Nega yaxshi g‘oya ba’zan qanday taqdim etilgani sabab o‘tmay qoladi? Bu darsda Robert Grinning hokimiyat, obro‘ va ta’sir haqidagi munozarali g‘oyalarini yosh mutaxassis Rustam misolida ko‘rib chiqasiz — taktikalarni qo‘llash uchun emas, ularni tanib, o‘zingizni himoya qilish uchun.",
+  "learnPoints": [
+    "Yaxshi ishni qanday qilib ko‘rinadigan qilish mumkin",
+    "Nega vaqt va tinglovchilar g‘oya taqdirini hal qiladi",
+    "Muzokaralardagi manipulyatsiya va bosimni payqash",
+    "Ishonchni saqlagan holda chegaralarni himoya qilish"
+  ],
+  "attribution": "Independent Bookly summary and commentary on “The 48 Laws of Power” by Robert Greene. Original examples by Bookly. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
+  "sortOrder": 4,
+  "content": {
+    "sections": [
+      {
+        "id": "s1",
+        "heading": {
+          "en": "Hard work is not enough",
+          "uz": "Faqat mehnat yetarli emas"
+        },
+        "sentences": [
+          {
+            "id": "s1-1",
+            "en": "At the beginning of the year, Rustam joins a company with a simple belief: if he works hard and tells the truth, everybody will eventually recognize his value.",
+            "uz": "Yil boshida Rustam bir kompaniyaga oddiy ishonch bilan ishga kiradi: agar u qattiq mehnat qilsa va rostini gapirsa, oxir-oqibat hamma uning qadrini tan oladi."
+          },
+          {
+            "id": "s1-2",
+            "en": "For a while, that seems reasonable.",
+            "uz": "Bir muddat bu o‘rinli tuyuladi."
+          },
+          {
+            "id": "s1-3",
+            "en": "Then a colleague receives credit for a presentation Rustam helped create, and his manager reacts badly to a suggestion made in public.",
+            "uz": "Keyin Rustam tayyorlashda yordam bergan taqdimot uchun maqtovni bir hamkasbi oladi, rahbari esa yig‘ilishda hammaning oldida aytilgan taklifga yomon munosabat bildiradi."
+          },
+          {
+            "id": "s1-4",
+            "en": "Rustam is confused.",
+            "uz": "Rustam sarosimaga tushadi."
+          },
+          {
+            "id": "s1-5",
+            "en": "Why does a good idea sometimes fail because of how it is presented?",
+            "uz": "Nega yaxshi g‘oya ba’zan qanday taqdim etilgani sabab muvaffaqiyatsizlikka uchraydi?"
+          },
+          {
+            "id": "s1-6",
+            "en": "Welcome to Bookly.",
+            "uz": "Bookly’ga xush kelibsiz."
+          },
+          {
+            "id": "s1-7",
+            "en": "Today we're exploring The 48 Laws of Power by Robert Greene, a controversial book about status, influence, reputation, conflict, and the often uncomfortable realities of social power.",
+            "uz": "Bugun Robert Grinning «The 48 Laws of Power» («Hokimiyatning 48 qonuni») kitobini o‘rganamiz — bu maqom, ta’sir, obro‘, ziddiyat va ijtimoiy hokimiyatning ko‘pincha noqulay haqiqatlari haqidagi munozarali kitob."
+          },
+          {
+            "id": "s1-8",
+            "en": "Greene's laws describe strategies people have used to gain or protect power.",
+            "uz": "Grinning qonunlari odamlar hokimiyatga erishish yoki uni himoya qilish uchun qo‘llagan strategiyalarni tasvirlaydi."
+          },
+          {
+            "id": "s1-9",
+            "en": "They are not universally ethical rules to follow.",
+            "uz": "Ular hamma uchun axloqiy, amal qilinadigan qoidalar emas."
+          },
+          {
+            "id": "s1-10",
+            "en": "Some are manipulative, and applying them without conscience can damage relationships.",
+            "uz": "Ba’zilari manipulyatsiyaga asoslangan va ularni vijdonsiz qo‘llash munosabatlarga zarar yetkazishi mumkin."
+          },
+          {
+            "id": "s1-11",
+            "en": "A constructive way to read the book is to become more aware of power dynamics while deciding carefully what kind of person you want to be.",
+            "uz": "Kitobni foydali o‘qish usuli — hokimiyat dinamikasini yaxshiroq anglash va shu bilan birga qanday inson bo‘lishni xohlayotganingizni puxta o‘ylab hal qilish."
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": {
+          "en": "Make good work visible",
+          "uz": "Yaxshi ishni ko‘rinadigan qiling"
+        },
+        "sentences": [
+          {
+            "id": "s2-1",
+            "en": "Rustam begins by noticing that good work and visible work are not always the same.",
+            "uz": "Rustam avvalo yaxshi ish va ko‘rinadigan ish har doim bir xil emasligini payqaydi."
+          },
+          {
+            "id": "s2-2",
+            "en": "When he contributes an important analysis, he assumes everyone knows who created it.",
+            "uz": "U muhim tahlil tayyorlaganda, uni kim yaratganini hamma biladi, deb o‘ylaydi."
+          },
+          {
+            "id": "s2-3",
+            "en": "Later, he discovers that the result reached the manager without his name.",
+            "uz": "Keyinroq natija rahbarga uning ismisiz yetib borganini bilib qoladi."
+          },
+          {
+            "id": "s2-4",
+            "en": "Instead of starting a public fight, he learns to document his work clearly and communicate contributions professionally.",
+            "uz": "Ochiq janjal boshlash o‘rniga, u o‘z ishini aniq hujjatlashtirishni va qo‘shgan hissasini professional tarzda yetkazishni o‘rganadi."
+          },
+          {
+            "id": "s2-5",
+            "en": "This protects his reputation without taking credit from others.",
+            "uz": "Bu boshqalarning xizmatini o‘zlashtirmasdan uning obro‘sini himoya qiladi."
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": {
+          "en": "Timing and audience",
+          "uz": "Vaqt va tinglovchilar"
+        },
+        "sentences": [
+          {
+            "id": "s3-1",
+            "en": "Another pattern appears when his manager dismisses a suggestion during a crowded meeting.",
+            "uz": "Yana bir holat rahbari gavjum yig‘ilishda uning taklifini rad etganida yuz beradi."
+          },
+          {
+            "id": "s3-2",
+            "en": "Rustam feels humiliated.",
+            "uz": "Rustam o‘zini kamsitilgandek his qiladi."
+          },
+          {
+            "id": "s3-3",
+            "en": "He wants to prove the manager wrong immediately.",
+            "uz": "U rahbarning noto‘g‘ri ekanini darhol isbotlamoqchi bo‘ladi."
+          },
+          {
+            "id": "s3-4",
+            "en": "But he pauses to consider the setting.",
+            "uz": "Ammo u to‘xtab, vaziyatni o‘ylab ko‘radi."
+          },
+          {
+            "id": "s3-5",
+            "en": "Perhaps a private conversation would allow the idea to be discussed without turning it into a public contest over authority.",
+            "uz": "Balki shaxsiy suhbat g‘oyani hammaning oldida hokimiyat uchun bahsga aylantirmasdan muhokama qilishga imkon berar."
+          },
+          {
+            "id": "s3-6",
+            "en": "He asks for a short meeting, explains the evidence, and listens to the concerns.",
+            "uz": "U qisqa uchrashuv so‘raydi, dalillarni tushuntiradi va e’tirozlarni tinglaydi."
+          },
+          {
+            "id": "s3-7",
+            "en": "The proposal is revised and eventually accepted.",
+            "uz": "Taklif qayta ishlanadi va oxir-oqibat qabul qilinadi."
+          },
+          {
+            "id": "s3-8",
+            "en": "The point isn't that a manager's ego should control every conversation.",
+            "uz": "Gap rahbarning manmanligi har bir suhbatni boshqarishi kerakligida emas."
+          },
+          {
+            "id": "s3-9",
+            "en": "It's that timing, audience, and emotion can influence whether a useful idea is heard.",
+            "uz": "Gap shundaki, vaqt, tinglovchilar va hissiyotlar foydali g‘oya eshitilishi yoki eshitilmasligiga ta’sir qilishi mumkin."
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "heading": {
+          "en": "Appearance and substance",
+          "uz": "Tashqi ko‘rinish va mazmun"
+        },
+        "sentences": [
+          {
+            "id": "s4-1",
+            "en": "Greene also emphasizes how people interpret appearances.",
+            "uz": "Grin odamlar tashqi ko‘rinishni qanday talqin qilishini ham alohida ta’kidlaydi."
+          },
+          {
+            "id": "s4-2",
+            "en": "Rustam notices colleagues making confident claims without much evidence and others doing careful work while remaining invisible.",
+            "uz": "Rustam ba’zi hamkasblar ko‘p dalilsiz ishonch bilan gapirishini, boshqalar esa puxta ishlab, ko‘rinmay qolishini payqaydi."
+          },
+          {
+            "id": "s4-3",
+            "en": "He learns to be deliberate about how he communicates competence.",
+            "uz": "U o‘z malakasini qanday ko‘rsatishiga ongli yondashishni o‘rganadi."
+          },
+          {
+            "id": "s4-4",
+            "en": "A concise update, a well-prepared meeting, and consistent follow-through can make his work easier to recognize.",
+            "uz": "Qisqa hisobot, yaxshi tayyorlangan uchrashuv va va’dalarni izchil bajarish uning ishini sezilarliroq qilishi mumkin."
+          },
+          {
+            "id": "s4-5",
+            "en": "But reputation built only on performance can collapse when reality catches up.",
+            "uz": "Ammo faqat taassurot qoldirishga qurilgan obro‘ haqiqat yuzaga chiqqanda qulashi mumkin."
+          },
+          {
+            "id": "s4-6",
+            "en": "Rustam decides he would rather be reliably useful than merely look impressive.",
+            "uz": "Rustam shunchaki ta’sirli ko‘rinishdan ko‘ra ishonchli tarzda foydali bo‘lishni afzal ko‘radi."
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "heading": {
+          "en": "Trust is worth more",
+          "uz": "Ishonch qimmatroq"
+        },
+        "sentences": [
+          {
+            "id": "s5-1",
+            "en": "One day, someone shares confidential information about a coworker and invites him to use it for advantage.",
+            "uz": "Bir kuni kimdir unga hamkasbi haqidagi maxfiy ma’lumotni aytib, undan o‘z manfaati uchun foydalanishni taklif qiladi."
+          },
+          {
+            "id": "s5-2",
+            "en": "He feels the temptation.",
+            "uz": "U vasvasani his qiladi."
+          },
+          {
+            "id": "s5-3",
+            "en": "Knowing something others don't could give him leverage.",
+            "uz": "Boshqalar bilmagan narsani bilish unga ustunlik berishi mumkin edi."
+          },
+          {
+            "id": "s5-4",
+            "en": "But he also sees the cost.",
+            "uz": "Ammo u buning bahosini ham ko‘radi."
+          },
+          {
+            "id": "s5-5",
+            "en": "Betraying trust may win a small contest and destroy the possibility of healthy collaboration.",
+            "uz": "Ishonchga xiyonat qilish kichik bir bahsda g‘alaba keltirishi, lekin sog‘lom hamkorlik imkoniyatini yo‘q qilishi mumkin."
+          },
+          {
+            "id": "s5-6",
+            "en": "He chooses not to spread the information.",
+            "uz": "U bu ma’lumotni tarqatmaslikni tanlaydi."
+          },
+          {
+            "id": "s5-7",
+            "en": "This is an important distinction between observing a power tactic and adopting it.",
+            "uz": "Bu hokimiyat taktikasini kuzatish va uni o‘zlashtirish o‘rtasidagi muhim farqdir."
+          },
+          {
+            "id": "s5-8",
+            "en": "Greene's book can sharpen awareness of manipulation, but awareness should make you less vulnerable to it, not automatically more willing to practice it.",
+            "uz": "Grinning kitobi manipulyatsiyani sezish qobiliyatini o‘tkirlashi mumkin, ammo bu xabardorlik sizni unga kamroq zaif qilishi kerak — avtomatik ravishda uni qo‘llashga tayyorroq qilishi emas."
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "heading": {
+          "en": "Seeing the pressure",
+          "uz": "Bosimni payqash"
+        },
+        "sentences": [
+          {
+            "id": "s6-1",
+            "en": "Rustam starts noticing subtle pressure in negotiations.",
+            "uz": "Rustam muzokaralardagi yashirin bosimni payqay boshlaydi."
+          },
+          {
+            "id": "s6-2",
+            "en": "A supplier creates an artificial deadline.",
+            "uz": "Yetkazib beruvchi sun’iy muddat belgilaydi."
+          },
+          {
+            "id": "s6-3",
+            "en": "A colleague offers praise immediately before asking for a favor.",
+            "uz": "Hamkasb iltimos qilishidan oldinroq darhol maqtov yog‘diradi."
+          },
+          {
+            "id": "s6-4",
+            "en": "A competitor tries to provoke an angry public response.",
+            "uz": "Raqib hammaning oldida jahl bilan javob qaytarishga undamoqchi bo‘ladi."
+          },
+          {
+            "id": "s6-5",
+            "en": "Once Rustam sees the pattern, he can pause, verify the facts, and choose a response based on his actual interests.",
+            "uz": "Rustam bu qolipni ko‘rgach, to‘xtab, faktlarni tekshirib, o‘zining haqiqiy manfaatlariga asoslangan javobni tanlay oladi."
+          },
+          {
+            "id": "s6-6",
+            "en": "He doesn't need to match every manipulation with another manipulation.",
+            "uz": "U har bir manipulyatsiyaga boshqa manipulyatsiya bilan javob berishi shart emas."
+          },
+          {
+            "id": "s6-7",
+            "en": "Sometimes a firm boundary is stronger.",
+            "uz": "Ba’zan qat’iy chegara kuchliroq bo‘ladi."
+          },
+          {
+            "id": "s6-8",
+            "en": "Sometimes transparency is stronger.",
+            "uz": "Ba’zan ochiqlik kuchliroq bo‘ladi."
+          },
+          {
+            "id": "s6-9",
+            "en": "Sometimes refusing the game is the wisest move.",
+            "uz": "Ba’zan esa o‘yinda qatnashishdan bosh tortish eng oqilona yo‘ldir."
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "heading": {
+          "en": "Don’t depend on one person",
+          "uz": "Bir kishiga bog‘lanib qolmang"
+        },
+        "sentences": [
+          {
+            "id": "s7-1",
+            "en": "The book also prompts a question about dependence.",
+            "uz": "Kitob qaramlik haqida ham savol tug‘diradi."
+          },
+          {
+            "id": "s7-2",
+            "en": "If Rustam relies entirely on one person's approval for his career, a disagreement may feel catastrophic.",
+            "uz": "Agar Rustam martabasida butunlay bir kishining roziligiga tayansa, bitta kelishmovchilik halokatdek tuyulishi mumkin."
+          },
+          {
+            "id": "s7-3",
+            "en": "He begins developing useful skills and relationships across the organization, not to collect followers but to build professional resilience.",
+            "uz": "U tashkilot bo‘ylab foydali ko‘nikmalar va munosabatlarni rivojlantira boshlaydi — muxlislar to‘plash uchun emas, balki professional bardoshlilikni shakllantirish uchun."
+          },
+          {
+            "id": "s7-4",
+            "en": "His options expand because his value is not attached to a single patron.",
+            "uz": "Uning imkoniyatlari kengayadi, chunki uning qadri yagona homiyga bog‘liq emas."
+          },
+          {
+            "id": "s7-5",
+            "en": "Over time, Rustam becomes less naive about status and more thoughtful about how he uses influence.",
+            "uz": "Vaqt o‘tishi bilan Rustam maqom borasida kamroq sodda va ta’sirdan qanday foydalanishi haqida ko‘proq o‘ylaydigan bo‘ladi."
+          },
+          {
+            "id": "s7-6",
+            "en": "He understands that workplaces contain competing interests, insecurity, and ambition.",
+            "uz": "U ish joylarida raqobatdosh manfaatlar, ishonchsizlik va shuhratparastlik borligini tushunadi."
+          },
+          {
+            "id": "s7-7",
+            "en": "He also understands that trust is a strategic asset with moral value.",
+            "uz": "Shuningdek, ishonch ma’naviy qadrga ega strategik boylik ekanini anglaydi."
+          },
+          {
+            "id": "s7-8",
+            "en": "The decisions he makes today shape the kind of professional others believe he is tomorrow.",
+            "uz": "Bugun qabul qilgan qarorlari ertaga boshqalar uni qanday mutaxassis deb bilishini belgilaydi."
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "heading": {
+          "en": "Your situation",
+          "uz": "Sizning vaziyatingiz"
+        },
+        "sentences": [
+          {
+            "id": "s8-1",
+            "en": "Now think about a situation where power affects your choices.",
+            "uz": "Endi hokimiyat tanlovlaringizga ta’sir qiladigan bir vaziyatni o‘ylab ko‘ring."
+          },
+          {
+            "id": "s8-2",
+            "en": "Perhaps you're afraid to disagree with someone important, or you feel your contributions are invisible.",
+            "uz": "Balki siz muhim bir kishi bilan kelishmaslikdan qo‘rqarsiz yoki qo‘shgan hissangiz ko‘rinmayotgandek tuyular."
+          },
+          {
+            "id": "s8-3",
+            "en": "What are the actual incentives?",
+            "uz": "Haqiqiy rag‘batlar nimada?"
+          },
+          {
+            "id": "s8-4",
+            "en": "What evidence do you have?",
+            "uz": "Qanday dalillaringiz bor?"
+          },
+          {
+            "id": "s8-5",
+            "en": "What response would protect your interests without sacrificing your values?",
+            "uz": "Qaysi javob qadriyatlaringizni qurbon qilmasdan manfaatlaringizni himoya qiladi?"
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "heading": {
+          "en": "Credit without gossip",
+          "uz": "G‘iybatsiz e’tirof"
+        },
+        "sentences": [
+          {
+            "id": "s9-1",
+            "en": "Rustam faces another situation that tests his judgment.",
+            "uz": "Rustam uning mulohazasini sinovdan o‘tkazadigan yana bir vaziyatga duch keladi."
+          },
+          {
+            "id": "s9-2",
+            "en": "A senior employee repeatedly asks him to prepare research and then presents the findings without attribution.",
+            "uz": "Katta lavozimdagi xodim undan qayta-qayta tadqiqot tayyorlashni so‘raydi, keyin natijalarni muallifini aytmasdan taqdim etadi."
+          },
+          {
+            "id": "s9-3",
+            "en": "Rather than retaliating through gossip, Rustam begins documenting contributions in shared project notes and arranging brief updates where the relevant people can see the work.",
+            "uz": "G‘iybat orqali o‘ch olish o‘rniga, Rustam hissalarni umumiy loyiha qaydlarida hujjatlashtira boshlaydi va tegishli odamlar ishni ko‘ra oladigan qisqa hisobotlar uyushtiradi."
+          },
+          {
+            "id": "s9-4",
+            "en": "He also speaks privately with the colleague.",
+            "uz": "U hamkasbi bilan yuzma-yuz ham gaplashadi."
+          },
+          {
+            "id": "s9-5",
+            "en": "The first conversation is uncomfortable.",
+            "uz": "Birinchi suhbat noqulay o‘tadi."
+          },
+          {
+            "id": "s9-6",
+            "en": "The colleague explains that he assumed the work belonged to the team, while Rustam explains why accurate credit matters for accountability and career development.",
+            "uz": "Hamkasbi ishni jamoaniki deb hisoblaganini tushuntiradi, Rustam esa hissani to‘g‘ri ko‘rsatish mas’uliyat va martaba rivoji uchun nega muhimligini tushuntiradi."
+          },
+          {
+            "id": "s9-7",
+            "en": "They agree on a clearer way to present joint projects.",
+            "uz": "Ular qo‘shma loyihalarni aniqroq taqdim etish usuliga kelishadi."
+          },
+          {
+            "id": "s9-8",
+            "en": "The resolution isn't perfect, but it works better than an escalating contest of humiliation.",
+            "uz": "Yechim mukammal emas, lekin u tobora kuchayib boradigan o‘zaro kamsitish bahsidan yaxshiroq ishlaydi."
+          }
+        ]
+      },
+      {
+        "id": "s10",
+        "heading": {
+          "en": "Influence without a title",
+          "uz": "Lavozimsiz ta’sir"
+        },
+        "sentences": [
+          {
+            "id": "s10-1",
+            "en": "Rustam also notices that power is not only held by people with impressive job titles.",
+            "uz": "Rustam hokimiyat faqat baland lavozimdagi odamlar qo‘lida emasligini ham payqaydi."
+          },
+          {
+            "id": "s10-2",
+            "en": "A person who understands a critical process, earns trust, or connects teams may influence decisions without formal authority.",
+            "uz": "Muhim jarayonni tushunadigan, ishonch qozongan yoki jamoalarni bog‘laydigan odam rasmiy vakolatisiz ham qarorlarga ta’sir qilishi mumkin."
+          },
+          {
+            "id": "s10-3",
+            "en": "He invests in useful skills and dependable relationships instead of trying to appear mysterious or intimidating.",
+            "uz": "U sirli yoki qo‘rqinchli ko‘rinishga urinish o‘rniga foydali ko‘nikmalar va ishonchli munosabatlarga sarmoya kiritadi."
+          },
+          {
+            "id": "s10-4",
+            "en": "In a conflict he asks three questions: what does each person want, what evidence supports my interpretation, and which response protects the long-term relationship or necessary boundary?",
+            "uz": "Ziddiyatda u o‘ziga uchta savol beradi: har bir kishi nimani xohlaydi, mening talqinimni qanday dalillar tasdiqlaydi va qaysi javob uzoq muddatli munosabatni yoki zarur chegarani himoya qiladi?"
+          },
+          {
+            "id": "s10-5",
+            "en": "The more he understands the dynamics, the less he feels compelled to treat every disagreement as a battle he must win.",
+            "uz": "U dinamikani qanchalik yaxshi tushunsa, har bir kelishmovchilikni albatta yutishi kerak bo‘lgan jangdek ko‘rishga shunchalik kam majbur bo‘ladi."
+          }
+        ]
+      },
+      {
+        "id": "s11",
+        "heading": {
+          "en": "Your Bookly challenge",
+          "uz": "Bookly topshirig‘i"
+        },
+        "sentences": [
+          {
+            "id": "s11-1",
+            "en": "Here's your Bookly challenge.",
+            "uz": "Mana sizga Bookly topshirig‘i."
+          },
+          {
+            "id": "s11-2",
+            "en": "Identify one power dynamic in your environment.",
+            "uz": "Atrofingizdagi bitta hokimiyat dinamikasini aniqlang."
+          },
+          {
+            "id": "s11-3",
+            "en": "Write down who makes decisions, what they may care about, and which boundaries you need to maintain.",
+            "uz": "Qarorlarni kim qabul qilishini, ular nimaga e’tibor berishi mumkinligini va qaysi chegaralarni saqlashingiz kerakligini yozib qo‘ying."
+          },
+          {
+            "id": "s11-4",
+            "en": "Choose one respectful action that improves clarity or protects your work.",
+            "uz": "Aniqlikni oshiradigan yoki ishingizni himoya qiladigan bitta hurmatli harakatni tanlang."
+          },
+          {
+            "id": "s11-5",
+            "en": "Understanding power can help you navigate reality.",
+            "uz": "Hokimiyatni tushunish haqiqatda yo‘l topishga yordam beradi."
+          },
+          {
+            "id": "s11-6",
+            "en": "How you use that understanding is still a choice.",
+            "uz": "Bu tushunchadan qanday foydalanish esa baribir sizning tanlovingiz."
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "term": "reputation",
+        "uz": "obro‘, nom",
+        "definition": "what people generally think about someone",
+        "example": "Good work protects your reputation.",
+        "exampleUz": "Yaxshi ish obro‘ingizni himoya qiladi."
+      },
+      {
+        "term": "manipulation",
+        "forms": [
+          "manipulative"
+        ],
+        "uz": "manipulyatsiya, aldab boshqarish",
+        "definition": "controlling people in a dishonest way",
+        "example": "Learn to recognize manipulation in negotiations.",
+        "exampleUz": "Muzokaralarda manipulyatsiyani tanib olishni o‘rganing."
+      },
+      {
+        "term": "leverage",
+        "uz": "ustunlik, ta’sir vositasi",
+        "definition": "an advantage that gives you power over a situation",
+        "example": "Secret information can feel like leverage.",
+        "exampleUz": "Maxfiy ma’lumot ustunlikdek tuyulishi mumkin."
+      },
+      {
+        "term": "boundary",
+        "forms": [
+          "boundaries"
+        ],
+        "uz": "chegara",
+        "definition": "a limit that shows what you will and will not accept",
+        "example": "Sometimes a firm boundary is the strongest answer.",
+        "exampleUz": "Ba’zan qat’iy chegara eng kuchli javobdir."
+      },
+      {
+        "term": "transparency",
+        "uz": "ochiqlik, shaffoflik",
+        "definition": "being open and honest about what you do",
+        "example": "Transparency builds trust in a team.",
+        "exampleUz": "Ochiqlik jamoada ishonch uyg‘otadi."
+      },
+      {
+        "term": "humiliated",
+        "forms": [
+          "humiliation"
+        ],
+        "uz": "kamsitilgan, xo‘rlangan",
+        "definition": "made to feel ashamed in front of others",
+        "example": "He felt humiliated when his idea was rejected in public.",
+        "exampleUz": "G‘oyasi hammaning oldida rad etilganda u o‘zini kamsitilgandek his qildi."
+      },
+      {
+        "term": "attribution",
+        "uz": "muallifni ko‘rsatish, e’tirof",
+        "definition": "saying who created a piece of work",
+        "example": "Always give attribution for shared research.",
+        "exampleUz": "Umumiy tadqiqotda doim muallifni ko‘rsating."
+      },
+      {
+        "term": "resilience",
+        "uz": "bardoshlilik",
+        "definition": "the ability to recover from difficulties",
+        "example": "Many good relationships build professional resilience.",
+        "exampleUz": "Ko‘plab yaxshi munosabatlar professional bardoshlilikni shakllantiradi."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "How does Rustam react when his analysis reaches the manager without his name?",
+        "promptUz": "Tahlili rahbarga uning ismisiz yetib borganda Rustam qanday yo‘l tutadi?",
+        "options": [
+          "He starts a public argument",
+          "He documents his work clearly and communicates his contribution professionally",
+          "He stops sharing his work with anyone"
+        ],
+        "optionsUz": [
+          "Hammaning oldida janjal boshlaydi",
+          "Ishini aniq hujjatlashtiradi va hissasini professional tarzda yetkazadi",
+          "Ishini hech kim bilan bo‘lishmay qo‘yadi"
+        ],
+        "answer": 1,
+        "explanationUz": "Ochiq janjal o‘rniga ishni hujjatlashtirish obro‘ni himoya qiladi va boshqalarning xizmatini o‘zlashtirmaydi."
+      },
+      {
+        "id": "q2",
+        "prompt": "What is the constructive way to read The 48 Laws of Power?",
+        "promptUz": "«Hokimiyatning 48 qonuni»ni o‘qishning foydali usuli qaysi?",
+        "options": [
+          "Follow every law exactly",
+          "Use the laws to win every conflict",
+          "Become aware of power dynamics while choosing your own values"
+        ],
+        "optionsUz": [
+          "Har bir qonunga aynan amal qilish",
+          "Qonunlardan har bir ziddiyatda g‘alaba qozonish uchun foydalanish",
+          "Hokimiyat dinamikasini anglash, lekin qadriyatlaringizni o‘zingiz tanlash"
+        ],
+        "answer": 2,
+        "explanationUz": "Taktikani kuzatish va uni qo‘llash — boshqa-boshqa narsa. Xabardorlik sizni manipulyatsiyaga kamroq zaif qiladi."
+      },
+      {
+        "id": "q3",
+        "prompt": "Why does Rustam build skills and relationships across the organization?",
+        "promptUz": "Nega Rustam tashkilot bo‘ylab ko‘nikma va munosabatlarni rivojlantiradi?",
+        "options": [
+          "So his career doesn't depend on a single person's approval",
+          "To collect followers",
+          "To appear mysterious and intimidating"
+        ],
+        "optionsUz": [
+          "Martabasi bitta kishining roziligiga bog‘liq bo‘lib qolmasligi uchun",
+          "Muxlislar to‘plash uchun",
+          "Sirli va qo‘rqinchli ko‘rinish uchun"
+        ],
+        "answer": 0,
+        "explanationUz": "Qadringiz yagona homiyga bog‘liq bo‘lmasa, imkoniyatlaringiz kengayadi va kelishmovchilik halokatga aylanmaydi."
+      }
+    ],
+    "takeaway": {
+      "en": "Identify one power dynamic around you and choose one respectful action that improves clarity or protects your work.",
+      "uz": "Atrofingizdagi bitta hokimiyat dinamikasini aniqlang va aniqlikni oshiradigan yoki ishingizni himoya qiladigan bitta hurmatli harakatni tanlang."
+    },
+    "audio": null
+  }
+}

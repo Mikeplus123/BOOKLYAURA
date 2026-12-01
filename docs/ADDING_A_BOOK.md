@@ -4,7 +4,7 @@ There are two ways to add a lesson. Both end up in Supabase and on the live site
 
 | | **A. Admin page** (no coding) | **B. Repository** (version-controlled, recommended for final lessons) |
 |---|---|---|
-| Where | `your-site/admin` | `content/summaries/<slug>.json` + `public/audio/<slug>.mp3` |
+| Where | `your-site/admin` | `content/summaries/<slug>.json` + `<slug>.mp3` in the R2 bucket |
 | Goes live | immediately on **Saqlash** | on the next push to `main` (Vercel build syncs it to Supabase) |
 | Good for | drafting, quick fixes | the official version of each lesson |
 
@@ -44,13 +44,14 @@ To keep a permanent copy in GitHub, press **JSON eksport** and follow B below.
 ## B. Adding it to the repository
 
 1. Save the lesson as `content/summaries/<slug>.json`. **JSON eksport** from the admin page gives you this file.
-2. Put the audio in `public/audio/<slug>.mp3` and set `"audio": { "url": "/audio/<slug>.mp3" }` in the JSON.
+2. Upload the audio to the Cloudflare R2 bucket **bookly-audio** as `<slug>.mp3` (top level, no folder) and set `"audio": { "url": "/audio/<slug>.mp3", "durationSec": … }` in the JSON.
+   The site serves `/audio/<slug>.mp3` through `app/audio/[file]/route.ts`: it checks the listener may hear the lesson (free, or Premium) and redirects to a signed R2 link that expires within an hour. Audio files are not kept in the repository.
 3. Add one import line to `content/summaries/index.ts`.
 4. Run the checks:
    ```bash
    npm test
    ```
-   They check that every sentence pairs up, that every vocabulary word appears in the text, that the timings fit the audio, that the file is registered and that the audio exists.
+   They check that every sentence pairs up, that every vocabulary word appears in the text, that the timings fit the audio, that the file is registered and that the audio address matches the slug.
 5. Commit and push to `main`. Vercel builds the site, and `scripts/sync-content.mts` copies the lesson into Supabase automatically.
 
 ### Cover artwork (optional)
@@ -62,7 +63,7 @@ Put the image in `public/covers/<slug>.webp` (3:4 portrait, e.g. 1086×1448) and
 A lesson can carry extra narrations of the same text. Learners switch between them with the **EN · UZ · RU** buttons in the player, and the highlighted sentence stays in sync.
 
 1. Add the Russian text to each sentence as `"ru": "…"` (and `"ru"` to each section heading). The Uzbek audio uses the existing `"uz"` text, so make it match the narration word for word.
-2. Put the audio in `public/audio/<slug>.uz.mp3` / `<slug>.ru.mp3`.
+2. Upload the audio to the R2 bucket as `<slug>.uz.mp3` / `<slug>.ru.mp3`.
 3. Add the tracks under `content.audioAlt`, with one `[start, end]` per sentence id:
    ```json
    "audioAlt": {
@@ -70,7 +71,7 @@ A lesson can carry extra narrations of the same text. Learners switch between th
    }
    ```
    The timings come from the same pause detection as the admin **Avtomatik sinxronlash** (`autoSync` in `lib/autosync.ts`).
-4. Add `"ru"` to `languages` so the RU badge shows. `npm test` checks that every sentence has a timing and that the files exist.
+4. Add `"ru"` to `languages` so the RU badge shows. `npm test` checks that every sentence has a timing and that the addresses match the slug.
 
 ### How the sync behaves
 
