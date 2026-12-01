@@ -16,7 +16,6 @@ export default async function HomePage() {
   const free = catalog.filter((s) => s.isFree);
   const firstFree = free[0];
   const startHref = firstFree ? `/s/${firstFree.slug}/learn` : "/library";
-  const avgMin = catalog.length ? Math.round(catalog.reduce((a, s) => a + s.durationMin, 0) / catalog.length) : 5;
   const price = PAYMENTS_ENABLED && PREMIUM_PRICE_UZS ? PREMIUM_PRICE_UZS : null;
 
   const FAQ = [
@@ -40,7 +39,7 @@ export default async function HomePage() {
         <div className="container hero-inner">
           <div className="hero-copy">
             <h1 className="hero-title">
-              Dunyo bestsellerlari. <span className="hl">{avgMin} daqiqada.</span>
+              Dunyo bestsellerlari. <span className="hl">7&nbsp;daqiqada.</span>
             </h1>
             <p className="hero-sub">Mashhur kitoblarning asosiy g‘oyalarini inglizcha tinglang — har jumla ostida o‘zbekcha tarjima. Bilim ham, ingliz tili ham bir vaqtda o‘sadi.</p>
             <div className="hero-ctas">
@@ -151,7 +150,7 @@ export default async function HomePage() {
       <section className="final-cta">
         <div className="container">
           <h2>Birinchi kitobni bugun tugating</h2>
-          <p>{avgMin} daqiqa. Bepul. Google bilan bir bosishda kirasiz.</p>
+          <p>7 daqiqa. Bepul. Google bilan bir bosishda kirasiz.</p>
           <Link href={startHref} className="btn btn-primary btn-lg">
             <Icon name="play" /> Bepul boshlash
           </Link>

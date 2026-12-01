@@ -24,13 +24,13 @@ Graphics are in `store/` (regenerate with `node scripts/store-assets.cjs`).
 **App name** (max 30 characters): `Bookly: kitob g‘oyalari`
 
 **Short description** (80):
-- uz: `Kitoblarning asosiy g‘oyalari 5 daqiqada: o‘qing, tinglang, ingliz tilini o‘rganing`
-- en: `Big book ideas in 5 minutes. Read, listen and practise English in Uzbek.`
+- uz: `Kitoblarning asosiy g‘oyalari 7 daqiqada: o‘qing, tinglang, ingliz tilini o‘rganing`
+- en: `Big book ideas in 7 minutes. Read, listen and practise English in Uzbek.`
 - ru: `Главные идеи книг за 5 минут: читайте, слушайте и учите английский`
 
 **Full description** (uz):
 ```
-Bookly — mashhur nonfiction kitoblarning eng muhim g‘oyalarini 5 daqiqada o‘rganing.
+Bookly — mashhur nonfiction kitoblarning eng muhim g‘oyalarini 7 daqiqada o‘rganing.
 
 📚 Qisqa darslar — har bir dars asosiy g‘oyalar, hayotiy misol va bitta amaliy qadam.
 🎧 Tinglang — diktor ovozi, matn jumlama-jumla belgilanadi. Ekran o‘chiq bo‘lsa ham ijro davom etadi.
@@ -47,7 +47,7 @@ Supernova’s jamoasi loyihasi.
 ```
 **Full description** (en):
 ```
-Learn the most important ideas of popular nonfiction books in 5 minutes — made for Uzbek speakers.
+Learn the most important ideas of popular nonfiction books in 7 minutes — made for Uzbek speakers.
 
 📚 Short lessons — key ideas, a real-life example and one practical step.
 🎧 Listen — narrated audio with sentence-by-sentence highlighting. Keeps playing with the screen off.

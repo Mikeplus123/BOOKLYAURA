@@ -11,7 +11,7 @@ export function ShareButton({ slug, title }: { slug: string; title: string }) {
   const share = async () => {
     haptic("tap");
     const url = `${window.location.origin}/s/${slug}`;
-    const text = `“${title}” — 5 daqiqada asosiy g‘oyalar. Bookly’da o‘qing va tinglang:`;
+    const text = `“${title}” — 7 daqiqada asosiy g‘oyalar. Bookly’da o‘qing va tinglang:`;
     try {
       if (isNativeApp()) {
         const { Share } = await import("@capacitor/share");

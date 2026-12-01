@@ -2,12 +2,12 @@
 // "Kitoblarim": the learner's own shelf, in three tabs that each say what they hold.
 import Link from "next/link";
 import { useMemo, useState } from "react";
-import { getState, useBookly } from "@/lib/store";
-import { currentStreak } from "@/lib/streak";
+import { useBookly } from "@/lib/store";
 import type { SummaryMeta } from "@/lib/types";
 import { useAuth } from "./AuthProvider";
 import { Icon } from "./Icon";
 import { SummaryCard } from "./SummaryCard";
+import { TodayPlanner } from "./TodayPlanner";
 
 type Tab = "reading" | "later" | "done";
 
@@ -18,10 +18,9 @@ const TABS: { id: Tab; label: string; hint: string; empty: string }[] = [
 ];
 
 export function MyLibrary({ catalog }: { catalog: SummaryMeta[] }) {
-  const { enabled, user, isPremium, loading, signInWithGoogle } = useAuth();
+  const { enabled, user, loading, signInWithGoogle } = useAuth();
   const progress = useBookly((s) => s.progress);
   const library = useBookly((s) => s.library);
-  const practice = useBookly((s) => s.practice);
 
   const bySlug = useMemo(() => new Map(catalog.map((s) => [s.slug, s])), [catalog]);
 
@@ -45,10 +44,6 @@ export function MyLibrary({ catalog }: { catalog: SummaryMeta[] }) {
   const [picked, setPicked] = useState<Tab | null>(null);
   const tab = picked ?? firstNonEmpty;
 
-  const minutes = lists.done.reduce((acc, s) => acc + s.durationMin, 0);
-  // eslint-disable-next-line react-hooks/exhaustive-deps
-  const streak = useMemo(() => currentStreak(getState()), [progress, practice]);
-  const suggestion = catalog.find((s) => !progress[s.slug] && (s.isFree || isPremium));
   const total = lists.reading.length + lists.later.length + lists.done.length;
   const active = TABS.find((t) => t.id === tab)!;
 
@@ -65,38 +60,11 @@ export function MyLibrary({ catalog }: { catalog: SummaryMeta[] }) {
         </div>
       )}
 
-      {total === 0 ? (
-        <div className="empty">
-          <span className="empty-emoji" aria-hidden>
-            📚
-          </span>
-          <h2 className="h3">Hali kitob boshlanmagan</h2>
-          <p>Birinchi kitobni boshlang — u shu yerda paydo bo‘ladi.</p>
-          {suggestion && (
-            <Link href={`/s/${suggestion.slug}`} className="btn btn-primary">
-              <Icon name="play" /> {suggestion.titleUz || suggestion.title}
-            </Link>
-          )}
-        </div>
-      ) : (
-        <>
-          <section className="stats stats-3" aria-label="Natijalar">
-            <div className={`stat stat-streak${streak.days > 0 ? " is-on" : ""}`}>
-              <strong>
-                <Icon name="flame" size={22} /> {streak.days}
-              </strong>
-              <span>{streak.today ? "kun ketma-ket · bugun bajarildi" : "kun ketma-ket"}</span>
-            </div>
-            <div className="stat">
-              <strong>{lists.done.length}</strong>
-              <span>kitob tugatildi</span>
-            </div>
-            <div className="stat">
-              <strong>{minutes}</strong>
-              <span>daqiqa o‘rganildi</span>
-            </div>
-          </section>
+      <TodayPlanner catalog={catalog} />
 
+      {total > 0 && (
+        <>
+          <h2 className="h3 shelf-title">Javonim</h2>
           <div className="shelf-tabs" role="tablist" aria-label="Kitoblarim">
             {TABS.map((t) => (
               <button key={t.id} type="button" role="tab" aria-selected={tab === t.id} className={`shelf-tab${tab === t.id ? " is-on" : ""}`} onClick={() => setPicked(t.id)}>
