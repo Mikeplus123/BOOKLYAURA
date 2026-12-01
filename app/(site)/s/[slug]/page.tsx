@@ -35,7 +35,7 @@ export default async function SummaryPage({ params }: Params) {
         <Link href={`/library?topic=${summary.topic}`}>{topicLabel(summary.topic)}</Link>
       </nav>
 
-      <div className="summary-hero">
+      <div className="summary-hero" style={{ ["--aura" as string]: summary.coverColor }}>
         <div className="summary-cover">
           <BookCover meta={summary} size="lg" />
         </div>

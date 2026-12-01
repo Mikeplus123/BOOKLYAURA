@@ -2,6 +2,7 @@
 // First sign-in: three short questions, then a first book picked for the learner.
 // Name + birthday → English level → interests (optional). Saved on the learner's own profile.
 import Link from "next/link";
+import { Bukla } from "@/components/Bukla";
 import { useRouter } from "next/navigation";
 import { useEffect, useMemo, useState } from "react";
 import { useAuth } from "@/components/AuthProvider";
@@ -130,6 +131,9 @@ export function Welcome({ catalog, next, variant = "page", onClose }: { catalog:
         <div className="welcome-step" key={step}>
           {step === 0 && (
             <>
+              <div className="welcome-bukla">
+                <Bukla pose="waving" size={96} />
+              </div>
               <h1>{modal ? "Profilingizni to‘ldiring" : "Tanishib olaylik"}</h1>
               <p className="welcome-sub">{modal ? "Bookly yangilandi: darslarni sizga moslashtirish uchun 3 ta qisqa savol." : "Darslarni sizga moslashtiramiz. Bir daqiqa ham olmaydi."}</p>
               <label className="field">
@@ -227,6 +231,9 @@ export function Welcome({ catalog, next, variant = "page", onClose }: { catalog:
 
           {step === 3 && (
             <div className="welcome-done">
+              <div className="welcome-bukla">
+                <Bukla pose="cheering" size={110} />
+              </div>
               <h1>Tayyor{firstName ? `, ${firstName}` : ""}!</h1>
               <p className="welcome-sub">Sizga mos birinchi kitob:</p>
               {pick && (

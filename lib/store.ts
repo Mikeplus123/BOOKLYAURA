@@ -44,6 +44,10 @@ export interface Prefs {
   haptics: boolean;
   /** Reading plan: local day ("YYYY-MM-DD") → summary slug. Synced with the other prefs. */
   plan?: Record<string, string>;
+  /** "Navbatda": books to read next, in order. Fills the days that have no explicit plan. */
+  queue?: string[];
+  /** Words reviewed in practice flashcards, per local day. Drives the "So‘zlar" ring. */
+  words?: Record<string, number>;
   updatedAt: string;
 }
 
@@ -155,6 +159,7 @@ export function saveProgress(slug: string, patch: Partial<Omit<ProgressEntry, "u
   entry.percent = Math.max(0, Math.min(100, Math.round(entry.percent * 10) / 10));
   setState({ ...state, progress: { ...state.progress, [slug]: entry } });
   queuePush("progress", slug);
+  if (entry.completedAt || entry.percent >= 50) void logActivity();
 }
 
 export function setSaved(slug: string, saved: boolean) {
@@ -175,6 +180,7 @@ export function savePractice(slug: string, score: number, total: number, answers
   };
   setState({ ...state, practice: { ...state.practice, [slug]: entry } });
   queuePush("practice", slug);
+  void logActivity();
 }
 
 export function setPrefs(patch: Partial<Omit<Prefs, "updatedAt">>) {
@@ -191,6 +197,84 @@ export function setPlanDay(day: string, slug: string | null) {
   const cutoff = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
   for (const d of Object.keys(plan)) if (d < cutoff) delete plan[d];
   setPrefs({ plan });
+}
+
+const dayKey = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+
+/** Count flashcard words reviewed today (So‘zlar ring). */
+export function addWordsReviewed(n: number) {
+  const words = { ...(state.prefs.words ?? {}) };
+  const k = dayKey();
+  words[k] = (words[k] ?? 0) + n;
+  const cutoff = dayKey(new Date(Date.now() - 60 * 864e5));
+  for (const d of Object.keys(words)) if (d < cutoff) delete words[d];
+  setPrefs({ words });
+  void logActivity();
+}
+
+export function setQueue(queue: string[]) {
+  setPrefs({ queue: [...new Set(queue)].slice(0, 30) });
+}
+
+// ─── streak reward (server-checked) ──────────────────────────────────────────
+export interface ActivityResult {
+  streak: number;
+  rewarded: boolean;
+  premium_until?: string | null;
+}
+const REWARD_KEY = "bookly:reward";
+let lastActivityDay: string | null = null;
+
+/**
+ * Tell the server "I studied today". The server keeps its own calendar of active days
+ * (it can't be back-dated from the browser) and grants +1 Premium day on every 7-day streak.
+ */
+export async function logActivity(): Promise<ActivityResult | null> {
+  if (!sync) return null;
+  const today = dayKey();
+  if (lastActivityDay === today) return null;
+  lastActivityDay = today;
+  const { data, error } = await sync.supabase.rpc("log_activity");
+  if (error || !data) {
+    lastActivityDay = null;
+    return null;
+  }
+  const res = data as ActivityResult;
+  if (res.rewarded) {
+    try {
+      window.localStorage.setItem(REWARD_KEY, JSON.stringify({ day: today, until: res.premium_until ?? null }));
+    } catch {
+      /* ignore */
+    }
+    for (const l of rewardListeners) l();
+  }
+  return res;
+}
+
+const rewardListeners = new Set<() => void>();
+/** The reward granted today, if any (for the celebration banner). */
+export function useTodayReward(): { day: string; until: string | null } | null {
+  const raw = useSyncExternalStore(
+    (l) => {
+      rewardListeners.add(l);
+      return () => rewardListeners.delete(l);
+    },
+    () => {
+      try {
+        return window.localStorage.getItem(REWARD_KEY);
+      } catch {
+        return null;
+      }
+    },
+    () => null,
+  );
+  if (!raw) return null;
+  try {
+    const r = JSON.parse(raw) as { day: string; until: string | null };
+    return r.day === dayKey() ? r : null;
+  } catch {
+    return null;
+  }
 }
 
 // ─── server sync ─────────────────────────────────────────────────────────────

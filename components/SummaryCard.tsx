@@ -16,7 +16,7 @@ export function SummaryCard({ meta }: { meta: SummaryMeta }) {
   const level = LEVELS.find((l) => l.id === meta.level);
 
   return (
-    <Link href={`/s/${meta.slug}`} className="card" aria-label={`${meta.titleUz || meta.title} — ${meta.author}`}>
+    <Link href={`/s/${meta.slug}`} className="card" style={{ ["--aura" as string]: meta.coverColor }} aria-label={`${meta.titleUz || meta.title} — ${meta.author}`}>
       <div className="card-cover">
         <BookCover meta={meta} size="md" />
         {/* Premium books carry a gold star (an invitation, not a lock). Members don't need the "free" label. */}

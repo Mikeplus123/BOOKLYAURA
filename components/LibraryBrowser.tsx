@@ -6,6 +6,7 @@ import { LEVELS, TOPICS } from "@/lib/types";
 import { Icon } from "./Icon";
 import { SummaryCard } from "./SummaryCard";
 import { Dropdown } from "./ui/Dropdown";
+import { Bukla } from "./Bukla";
 
 const normalize = (s: string) => s.toLowerCase().replace(/[‘’ʻʼ']/g, "").normalize("NFKD");
 
@@ -141,9 +142,9 @@ export function LibraryBrowser({ catalog, initialTopic }: { catalog: SummaryMeta
         </div>
       ) : (
         <div className="empty">
-          <span className="empty-emoji" aria-hidden>
-            🔎
-          </span>
+          <div className="empty-bukla">
+            <Bukla pose={catalog.length === 0 ? "sleeping" : "confused"} size={110} />
+          </div>
           <h3>{catalog.length === 0 ? "Kutubxona tez orada to‘ladi" : "Hech narsa topilmadi"}</h3>
           <p>{catalog.length === 0 ? "Birinchi darslar tayyorlanmoqda. Yangiliklarni kuzatib boring!" : "Boshqa so‘z bilan qidirib ko‘ring yoki filtrlarni tozalang."}</p>
         </div>
