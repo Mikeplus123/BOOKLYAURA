@@ -56,6 +56,9 @@ export default async function PremiumPage({ searchParams }: { searchParams: Prom
     ["Mashq va yangi so‘zlar", "Bepul kitoblarda", "Har kitobda"],
     ["Internetsiz tinglash", "Bepul kitoblarda", "Har kitobda"],
     ["Yangi kitoblar", "—", "Har oy"],
+    ["Bugun: halqalar va reja", "✓", "✓"],
+    ["Navbatdagi kitoblar", "3 ta", "Cheksiz"],
+    ["Hafta yakuni rasmi", "Suv belgisi bilan", "Suv belgisiz"],
   ];
 
   const checkout = inApp ? (

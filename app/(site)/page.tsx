@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Icon } from "@/components/Icon";
 import { SummaryCard } from "@/components/SummaryCard";
-import { BilingualDemo } from "@/components/landing/BilingualDemo";
+import { CoverFan } from "@/components/landing/CoverFan";
 import { getCatalog } from "@/lib/content";
 import { PAYMENTS_ENABLED, PREMIUM_PRICE_UZS, formatUzs } from "@/lib/pricing";
 
@@ -15,6 +15,8 @@ export default async function HomePage() {
   const catalog = await getCatalog();
   const free = catalog.filter((s) => s.isFree);
   const firstFree = free[0];
+  // Hero: covers with artwork first, free ones before premium.
+  const heroBooks = [...catalog].sort((a, b) => Number(Boolean(b.coverImage)) - Number(Boolean(a.coverImage)) || Number(b.isFree) - Number(a.isFree)).slice(0, 3);
   const startHref = firstFree ? `/s/${firstFree.slug}/learn` : "/library";
   const price = PAYMENTS_ENABLED && PREMIUM_PRICE_UZS ? PREMIUM_PRICE_UZS : null;
 
@@ -62,8 +64,8 @@ export default async function HomePage() {
               </li>
             </ul>
           </div>
-          <div className="hero-demo">
-            <BilingualDemo />
+          <div className="hero-art">
+            <CoverFan books={heroBooks} />
           </div>
         </div>
       </section>

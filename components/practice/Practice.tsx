@@ -3,7 +3,7 @@ import Link from "next/link";
 import { useMemo, useState } from "react";
 import { Icon } from "@/components/Icon";
 import { haptic } from "@/lib/native/haptics";
-import { savePractice, useBookly } from "@/lib/store";
+import { addWordsReviewed, savePractice, useBookly } from "@/lib/store";
 import { useSwipe } from "@/lib/useSwipe";
 import { track } from "@/lib/track";
 import type { Question, SummaryContent, VocabItem } from "@/lib/types";
@@ -74,7 +74,16 @@ export default function Practice({ slug, title, content }: { slug: string; title
         />
       )}
 
-      {step === "vocab" && <VocabReview vocab={vocab} showUz={showUz} onDone={() => setStep("done")} />}
+      {step === "vocab" && (
+        <VocabReview
+          vocab={vocab}
+          showUz={showUz}
+          onDone={(reviewed) => {
+            if (reviewed) addWordsReviewed(vocab.length);
+            setStep("done");
+          }}
+        />
+      )}
 
       {step === "done" && (
         <section className="practice-done">
@@ -206,7 +215,7 @@ function QuestionCard({
   );
 }
 
-function VocabReview({ vocab, showUz, onDone }: { vocab: VocabItem[]; showUz: boolean; onDone: () => void }) {
+function VocabReview({ vocab, showUz, onDone }: { vocab: VocabItem[]; showUz: boolean; onDone: (reviewed: boolean) => void }) {
   const [i, setI] = useState(0);
   const [flipped, setFlipped] = useState(false);
   const [known, setKnown] = useState(0);
@@ -221,7 +230,7 @@ function VocabReview({ vocab, showUz, onDone }: { vocab: VocabItem[]; showUz: bo
       setFly(null);
       setFlipped(false);
       if (i + 1 < vocab.length) setI(i + 1);
-      else onDone();
+      else onDone(true);
     }, 220);
   };
   // Swipe right = "Bilaman", left = "Yana takrorlayman" (works on either side of the card).
@@ -295,7 +304,7 @@ function VocabReview({ vocab, showUz, onDone }: { vocab: VocabItem[]; showUz: bo
           </button>
         )}
       </div>
-      <button type="button" className="link-btn" onClick={onDone}>
+      <button type="button" className="link-btn" onClick={() => onDone(false)}>
         O‘tkazib yuborish
       </button>
     </section>
