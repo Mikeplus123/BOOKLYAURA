@@ -7,18 +7,19 @@ import { AuthProvider } from "@/components/AuthProvider";
 import { PrefsEffect } from "@/components/PrefsEffect";
 import { NativeBridge } from "@/components/native/NativeBridge";
 import { OfflineBanner } from "@/components/native/OfflineBanner";
+import { OnboardingGate } from "@/components/onboarding/OnboardingGate";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: { default: "Bookly — 5 daqiqada katta g‘oyalar", template: "%s · Bookly" },
+  title: { default: "Bookly — dunyo bestsellerlari qisqa darslarda", template: "%s · Bookly" },
   description:
-    "Kitoblarning asosiy g‘oyalarini o‘qing, tinglang va ingliz tilini mashq qiling. O‘zbek tilidagi qisqa nonfiction darslar: inglizcha audio, o‘zbekcha tarjima va mashqlar.",
+    "Mashhur kitoblarning asosiy g‘oyalari qisqa darslarda: inglizcha audio, har jumla ostida o‘zbekcha tarjima va mashqlar.",
   applicationName: "Bookly",
   openGraph: {
-    title: "Bookly — 5 daqiqada katta g‘oyalar",
-    description: "Kitoblarning asosiy g‘oyalarini o‘qing, tinglang va ingliz tilini mashq qiling.",
+    title: "Bookly — dunyo bestsellerlari qisqa darslarda",
+    description: "Mashhur kitoblarning asosiy g‘oyalari: inglizcha audio va o‘zbekcha tarjima.",
     images: [{ url: "/brand/bookly-wordmark.png", width: 1280, height: 640 }],
     locale: "uz_UZ",
     type: "website",
@@ -51,6 +52,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <PrefsEffect />
           <NativeBridge />
           <OfflineBanner />
+          <OnboardingGate />
           {children}
         </AuthProvider>
       </body>

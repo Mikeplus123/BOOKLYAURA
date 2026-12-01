@@ -1,150 +1,189 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { Icon } from "@/components/Icon";
 import { PlayPremium } from "@/components/PlayPremium";
 import { PremiumActions } from "@/components/PremiumActions";
-import { WaitlistForm } from "@/components/WaitlistForm";
 import { RedeemVoucher } from "@/components/premium/RedeemVoucher";
 import { VoucherCheckout } from "@/components/premium/VoucherCheckout";
-import { PAYMENTS_ENABLED, PREMIUM_PRICE_UZS, SUPPORT_TELEGRAM, formatUzs } from "@/lib/pricing";
-import { isAppRequest } from "@/lib/platform-server";
 import { isAIConfigured } from "@/lib/ai";
+import { getCatalog } from "@/lib/content";
+import { isAppRequest } from "@/lib/platform-server";
+import { PAYMENTS_ENABLED, PREMIUM_PRICE_UZS, SUPPORT_TELEGRAM, formatUzs } from "@/lib/pricing";
+import { getSupabaseServer, getViewer } from "@/lib/supabase/server";
+import { formatDateUz } from "@/lib/voucher";
 
 export const metadata: Metadata = {
   title: "Premium",
-  description: "Bookly Premium: kengroq kutubxona, barcha mashqlar va ko‘proq AI tushuntirishlar. Shaffof narx va istalgan vaqtda bekor qilish.",
+  description: "Bookly Premium: barcha kitoblar, har darsda mashq, internetsiz tinglash va har oy yangi kitoblar. Bir martalik to‘lov, avtomatik yechib olinmaydi.",
 };
-
-const ALL_FREE = ["Bir nechta to‘liq bepul dars", "O‘qish, tinglash va ikki tilli rejim", "Mashqlar (bepul darslarda)", "Kuniga 15 ta AI tushuntirish", "Progressni qurilmalararo saqlash"];
-const ALL_PREMIUM = ["Butun kutubxona — har oy yangi darslar", "Barcha darslarda mashq va lug‘at", "Kuniga 100 ta AI tushuntirish", "Yangi darslarga birinchilardan kirish", "Mavzuli o‘quv to‘plamlari (tez orada)"];
 
 const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) ?? "";
 
+async function premiumUntil(userId: string | null): Promise<string | null> {
+  if (!userId) return null;
+  const supabase = await getSupabaseServer();
+  if (!supabase) return null;
+  const { data } = await supabase
+    .from("subscriptions")
+    .select("current_period_end")
+    .eq("user_id", userId)
+    .in("status", ["active", "trialing"])
+    .order("current_period_end", { ascending: false, nullsFirst: true })
+    .limit(1)
+    .maybeSingle();
+  return (data?.current_period_end as string | null) ?? null;
+}
+
 export default async function PremiumPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   // In the Android app, Premium is sold through Google Play Billing only (Play payments policy):
-  // no local-payment prices or wording, and the price comes from the Play Store. Vouchers bought on
-  // the website can still be redeemed in the app.
-  const inApp = await isAppRequest();
-  const params = await searchParams;
+  // no local-payment prices or wording. Vouchers bought on the website can still be redeemed in the app.
+  const [inApp, params, catalog, viewer] = await Promise.all([isAppRequest(), searchParams, getCatalog(), getViewer()]);
+  const until = viewer.isPremium ? await premiumUntil(viewer.userId) : null;
   const voucherCheckout = !inApp && PAYMENTS_ENABLED;
-  // Only promise AI explanations once they are switched on.
-  const FREE = ALL_FREE.filter((f) => isAIConfigured || !f.includes("AI"));
-  const PREMIUM = ALL_PREMIUM.filter((f) => isAIConfigured || !f.includes("AI"));
-  return (
-    <main id="main" className="container page">
-      <header className="page-head center">
-        <p className="eyebrow eyebrow-gold">Premium</p>
-        <h1 className="page-title">Ko‘proq g‘oyalar. Ko‘proq amaliyot.</h1>
-        <p className="page-lead">Bookly’ni avval bepul sinab ko‘ring. Foydali bo‘lsa — Premium bilan butun kutubxonani oching.</p>
-      </header>
+  const total = catalog.length;
+  const free = catalog.filter((s) => s.isFree).length;
 
-      <div className="plans">
-        <article className="plan">
-          <h2>Bepul</h2>
-          <p className="plan-price">
-            0 so‘m <small>doim</small>
+  const BENEFITS = [
+    { icon: "library", title: `Barcha ${total} ta kitob`, text: `Bepul ${free} ta o‘rniga — butun kutubxona va har oy yangi kitoblar.` },
+    { icon: "target", title: "Har darsda mashq", text: "Savollar, yangi so‘zlar va bugun qo‘llasa bo‘ladigan topshiriq." },
+    { icon: "download", title: "Internetsiz tinglash", text: "Kitobni yuklab oling — yo‘lda, metroda, internetsiz tinglang." },
+    ...(isAIConfigured ? [{ icon: "sparkle", title: "AI tushuntirish", text: "Qiyin jumlani o‘zbekcha tushuntirib beradi — kuniga 100 tagacha." }] : []),
+  ];
+
+  const COMPARE: [string, string, string][] = [
+    ["Kitoblar", `${free} ta`, `Hammasi · ${total} ta`],
+    ["Inglizcha audio + o‘zbekcha tarjima", "✓", "✓"],
+    ["Mashq va yangi so‘zlar", "Bepul kitoblarda", "Har kitobda"],
+    ["Internetsiz tinglash", "Bepul kitoblarda", "Har kitobda"],
+    ["Yangi kitoblar", "—", "Har oy"],
+  ];
+
+  const checkout = inApp ? (
+    <PlayPremium />
+  ) : voucherCheckout ? (
+    <VoucherCheckout initialPlan={one(params.plan)} autoStart={one(params.go) === "1"} />
+  ) : (
+    <PremiumActions />
+  );
+
+  return (
+    <main id="main" className="container page premium-page">
+      {viewer.isPremium ? (
+        <section className="premium-active" aria-labelledby="pa-title">
+          <span className="pa-medal" aria-hidden>
+            <Icon name="star" size={30} />
+          </span>
+          <div className="pa-copy">
+            <p className="pa-kicker">Premium faol</p>
+            <h1 className="pa-title" id="pa-title">
+              Butun kutubxona sizniki
+            </h1>
+            <p className="pa-sub">
+              {until ? <>{formatDateUz(until)} gacha · </> : null}
+              {total} ta kitob ochiq
+            </p>
+          </div>
+          <Link href="/library" className="btn btn-gold btn-lg">
+            Kutubxonaga o‘tish <Icon name="arrow" />
+          </Link>
+        </section>
+      ) : (
+        <header className="premium-head">
+          <p className="pa-kicker">
+            <Icon name="star" size={16} /> Bookly Premium
           </p>
-          <ul>
-            {FREE.map((f) => (
-              <li key={f}>
-                <Icon name="check" size={18} /> {f}
-              </li>
-            ))}
-          </ul>
-        </article>
-        <article className="plan plan-premium">
-          <span className="plan-ribbon" aria-hidden />
-          <h2>
-            Premium {!voucherCheckout && <span className="badge badge-premium">Oylik</span>}
+          <h1 className="page-title">Butun kutubxona. Bitta to‘lov.</h1>
+          <p className="page-lead">
+            Barcha kitoblar, har darsda mashq va har oy yangi kitoblar.
+            {voucherCheckout && PREMIUM_PRICE_UZS ? <> Oyiga {formatUzs(PREMIUM_PRICE_UZS)}dan.</> : null}
+          </p>
+        </header>
+      )}
+
+      <div className="premium-grid">
+        <section className="premium-benefits" aria-labelledby="pb-title">
+          <h2 className="h3" id="pb-title">
+            {viewer.isPremium ? "Sizda bor" : "Premium bilan"}
           </h2>
-          <p className="plan-price">
-            {inApp ? (
-              <>
-                Google Play orqali <small>oylik obuna</small>
-              </>
-            ) : PREMIUM_PRICE_UZS ? (
-              <>
-                {voucherCheckout && <small>oyiga </small>}
-                {formatUzs(PREMIUM_PRICE_UZS)} <small>{voucherCheckout ? "dan" : "/ oy"}</small>
-              </>
-            ) : (
-              <>
-                Sinov narxi <small>tez orada e’lon qilinadi</small>
-              </>
-            )}
-          </p>
           <ul>
-            {PREMIUM.map((f) => (
-              <li key={f}>
-                <Icon name="check" size={18} /> {f}
+            {BENEFITS.map((b) => (
+              <li key={b.title}>
+                <span className="pb-icon" aria-hidden>
+                  <Icon name={b.icon} size={20} />
+                </span>
+                <div>
+                  <strong>{b.title}</strong>
+                  <p>{b.text}</p>
+                </div>
               </li>
             ))}
           </ul>
-          {inApp ? <PlayPremium /> : voucherCheckout ? <VoucherCheckout initialPlan={one(params.plan)} autoStart={one(params.go) === "1"} /> : <PremiumActions />}
+        </section>
+
+        <article className="plan-card" id="pay" aria-label={viewer.isPremium ? "Muddatni uzaytirish" : "Rejani tanlang"}>
+          <h2 className="h3">{viewer.isPremium ? "Muddatni uzaytirish" : "Rejani tanlang"}</h2>
+          {checkout}
         </article>
       </div>
+
+      {!viewer.isPremium && (
+        <section className="compare" aria-labelledby="cmp-title">
+          <h2 className="h3" id="cmp-title">
+            Bepul va Premium
+          </h2>
+          <div className="compare-table" role="table">
+            <div className="compare-row compare-headrow" role="row">
+              <span role="columnheader" />
+              <span role="columnheader">Bepul</span>
+              <span role="columnheader" className="is-premium">
+                <Icon name="star" size={14} /> Premium
+              </span>
+            </div>
+            {COMPARE.map(([label, a, b]) => (
+              <div className="compare-row" role="row" key={label}>
+                <span role="rowheader">{label}</span>
+                <span role="cell">{a}</span>
+                <span role="cell" className="is-premium">
+                  {b}
+                </span>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
 
       <section className="redeem-section" id="kod" aria-label="Kodni faollashtirish">
         <RedeemVoucher initialCode={one(params.code)} />
       </section>
 
-      {!inApp && !voucherCheckout && (
-      <section className="premium-waitlist" aria-labelledby="pw-title">
-        <h2 className="h3" id="pw-title">
-          Rasmiy ishga tushishni kutyapsizmi?
-        </h2>
-        <p className="muted">Bookly hozir beta. Email qoldiring — Premium va to‘liq kutubxona ochilganda xabar beramiz.</p>
-        <WaitlistForm source="premium" compact />
-      </section>
-      )}
-
       <section className="terms" aria-labelledby="terms-title">
         <h2 className="h3" id="terms-title">
-          Shaffof shartlar
+          Shartlar
         </h2>
-        <div className="terms-grid">
+        <div className="terms-grid terms-3">
           <div>
             <Icon name="sync" />
-            <h3>Yangilanish</h3>
+            <h3>{inApp ? "Obuna" : "Avtomatik to‘lov yo‘q"}</h3>
             <p>
               {inApp
-                ? "Obuna har oy Google Play orqali avtomatik yangilanadi."
-                : voucherCheckout
-                  ? "Kartangizdan avtomatik pul yechilmaydi. Muddat tugagach, xohlasangiz bir bosishda uzaytirasiz."
-                  : "Obuna har oy avtomatik yangilanadi. Yangilanishdan oldin eslatma yuboramiz."}
-            </p>
-          </div>
-          <div>
-            <Icon name="close" />
-            <h3>Bekor qilish</h3>
-            <p>
-              {inApp
-                ? "Google Play → Obunalar bo‘limida istalgan vaqtda bekor qiling — to‘langan davr oxirigacha Premium ishlayveradi."
-                : voucherCheckout
-                  ? "Bekor qiladigan obuna yo‘q: to‘langan muddat tugagach, Premium o‘zi to‘xtaydi."
-                  : "Istalgan vaqtda bekor qiling — to‘langan davr oxirigacha Premium ishlayveradi."}
+                ? "Google Play orqali oylik obuna. Google Play → Obunalar bo‘limida istalgan vaqt bekor qilasiz."
+                : "Bir martalik to‘lov. Muddat tugagach Premium o‘zi to‘xtaydi — xohlasangiz uzaytirasiz."}
             </p>
           </div>
           <div>
             <Icon name="lock" />
-            <h3>Xavfsiz to‘lov</h3>
-            <p>
-              {inApp
-                ? "To‘lovni Google Play xavfsiz amalga oshiradi."
-                : voucherCheckout
-                  ? "Har bir to‘lov alohida chek kodi bilan qo‘lda tekshiriladi."
-                  : "To‘lov mahalliy to‘lov tizimlari orqali amalga oshiriladi."}{" "}
-              Karta ma’lumotlaringiz Bookly’da saqlanmaydi.
-            </p>
+            <h3>Xavfsiz</h3>
+            <p>{inApp ? "To‘lovni Google Play amalga oshiradi." : "Har bir to‘lov alohida chek kodi bilan tekshiriladi."} Karta ma’lumotlaringiz Bookly’da saqlanmaydi.</p>
           </div>
           <div>
-            <Icon name="info" />
+            <Icon name="telegram" />
             <h3>Yordam</h3>
             <p>
-              Savollar bo‘lsa,{" "}
+              Savol bo‘lsa,{" "}
               <a href={SUPPORT_TELEGRAM} target="_blank" rel="noreferrer">
-                Telegram orqali
-              </a>{" "}
-              yozing — odatda bir kun ichida javob beramiz.
+                Telegram’da yozing
+              </a>
+              . Odatda bir kun ichida javob beramiz.
             </p>
           </div>
         </div>

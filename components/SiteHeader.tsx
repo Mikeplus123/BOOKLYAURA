@@ -12,13 +12,14 @@ import { haptic } from "@/lib/native/haptics";
 const NAV = [
   { href: "/", label: "Bosh sahifa", icon: "home" },
   { href: "/library", label: "Kutubxona", icon: "library" },
-  { href: "/me", label: "Mening darslarim", icon: "bookmark" },
+  { href: "/me", label: "Kitoblarim", icon: "bookmark" },
   { href: "/premium", label: "Premium", icon: "star" },
   { href: "/account", label: "Hisob", icon: "user" },
 ] as const;
 
 export function SiteHeader() {
   const pathname = usePathname();
+  const { isPremium } = useAuth();
   const isActive = (href: string) => (href === "/" ? pathname === "/" : pathname.startsWith(href));
 
   return (
@@ -30,11 +31,16 @@ export function SiteHeader() {
         <div className="container header-inner">
           <Link href="/" aria-label="Bookly — bosh sahifa" className="logo-link">
             <Logo />
-            <span className="beta-chip beta-chip-sm">BETA</span>
           </Link>
           <nav className="top-nav" aria-label="Asosiy menyu">
             {NAV.slice(1).map((n) => (
-              <Link key={n.href} href={n.href} className={isActive(n.href) ? "is-active" : ""} aria-current={isActive(n.href) ? "page" : undefined}>
+              <Link
+                key={n.href}
+                href={n.href}
+                className={`${isActive(n.href) ? "is-active" : ""}${n.href === "/premium" && isPremium ? " nav-premium" : ""}`}
+                aria-current={isActive(n.href) ? "page" : undefined}
+              >
+                {n.href === "/premium" && isPremium && <Icon name="star" size={15} />}
                 {n.label}
               </Link>
             ))}
@@ -52,7 +58,7 @@ export function SiteHeader() {
             onClick={() => !isActive(n.href) && haptic("select")}
           >
             <Icon name={n.icon} size={22} />
-            <span>{n.label === "Mening darslarim" ? "Darslarim" : n.label}</span>
+            <span>{n.label}</span>
           </Link>
         ))}
       </nav>
@@ -102,12 +108,17 @@ function AccountButton() {
           <div className="menu-head">
             <strong>{name}</strong>
             <small>{user.email}</small>
+            {isPremium && (
+              <span className="badge badge-premium menu-badge">
+                <Icon name="star" size={12} /> Premium
+              </span>
+            )}
           </div>
           <Link href="/me" role="menuitem" onClick={() => setOpen(false)}>
-            <Icon name="bookmark" /> Mening darslarim
+            <Icon name="bookmark" /> Kitoblarim
           </Link>
-          <Link href="/premium" role="menuitem" onClick={() => setOpen(false)}>
-            <Icon name="star" /> {isPremium ? "Premium a’zolik" : "Premium"}
+          <Link href="/premium" role="menuitem" onClick={() => setOpen(false)} className={isPremium ? "menu-premium" : undefined}>
+            <Icon name="star" /> {isPremium ? "Premium faol" : "Premium olish"}
           </Link>
           <Link href="/account" role="menuitem" onClick={() => setOpen(false)}>
             <Icon name="settings" /> Hisob va sozlamalar

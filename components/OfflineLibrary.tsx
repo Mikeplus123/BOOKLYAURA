@@ -105,7 +105,7 @@ export function OfflineLibrary() {
       {online && (
         <p className="center">
           <Link href="/me" className="link-btn">
-            ← Mening darslarim
+            ← Kitoblarim
           </Link>
         </p>
       )}

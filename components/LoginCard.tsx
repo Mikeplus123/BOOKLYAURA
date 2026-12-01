@@ -18,8 +18,8 @@ export function LoginCard({ next, error, aiEnabled = false }: { next: string; er
   return (
     <div className="login-card">
       <LogoMark size={56} />
-      <h1>Bookly’ga xush kelibsiz</h1>
-      <p className="muted">Hisob shart emas — lekin u bilan progressingiz hamma qurilmada saqlanadi.</p>
+      <h1>Bookly’ga kiring</h1>
+      <p className="muted">Bir bosishda — parol kerak emas.</p>
 
       {error && (
         <p className="alert" role="alert">
@@ -53,22 +53,22 @@ export function LoginCard({ next, error, aiEnabled = false }: { next: string; er
 
       <ul className="login-benefits">
         <li>
-          <Icon name="sync" size={18} /> Telefon va kompyuterda bir xil progress
+          <Icon name="sync" size={18} /> Kitoblaringiz telefon va kompyuterda bir xil
         </li>
         <li>
-          <Icon name="bookmark" size={18} /> Saqlangan darslar va natijalar
+          <Icon name="star" size={18} /> Premium hisobingizga biriktiriladi
         </li>
         {aiEnabled && (
           <li>
-            <Icon name="sparkle" size={18} /> AI yordamchi: jumlalarni o‘zbekcha tushuntirish
+            <Icon name="sparkle" size={18} /> AI tushuntirishlar
           </li>
         )}
       </ul>
       <p className="tiny muted">
-        Davom etish orqali siz <Link href="/terms">Foydalanish shartlari</Link> va <Link href="/privacy">Maxfiylik siyosati</Link>ga rozilik bildirasiz. Bookly bilan faqat ism, email va profil rasmingiz ulashiladi — parolingizni hech qachon so‘ramaymiz.
+        Davom etib, <Link href="/terms">Foydalanish shartlari</Link> va <Link href="/privacy">Maxfiylik siyosati</Link>ga rozilik bildirasiz.
       </p>
       <Link href="/library" className="link-btn">
-        Hisobsiz davom etish →
+        Hisobsiz davom etish
       </Link>
     </div>
   );

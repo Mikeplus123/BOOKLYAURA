@@ -7,12 +7,12 @@ export function SiteFooter() {
       <div className="container footer-inner">
         <div className="footer-brand">
           <Logo size={26} />
-          <p>5 daqiqada katta g‘oyalar. Kitoblarning asosiy g‘oyalarini o‘qing, tinglang va ingliz tilini mashq qiling.</p>
+          <p>Dunyo bestsellerlari — qisqa darslarda, inglizcha audio va o‘zbekcha tarjima bilan.</p>
         </div>
         <nav className="footer-links" aria-label="Pastki havolalar">
           <Link href="/library">Kutubxona</Link>
-          <Link href="/premium">Premium va narxlar</Link>
-          <Link href="/me">Mening darslarim</Link>
+          <Link href="/premium">Premium</Link>
+          <Link href="/me">Kitoblarim</Link>
           <Link href="/login">Kirish</Link>
         </nav>
         <nav className="footer-links footer-legal" aria-label="Huquqiy hujjatlar">

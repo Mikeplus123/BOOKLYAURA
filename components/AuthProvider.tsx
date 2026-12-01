@@ -7,10 +7,15 @@ import { attachSync, detachSync } from "@/lib/store";
 import { setTrackingUser, track } from "@/lib/track";
 import { isNativeApp } from "@/lib/platform";
 
-interface Profile {
+export interface Profile {
   display_name: string | null;
   avatar_url: string | null;
   role: "user" | "admin";
+  /** Onboarding (migration 0006). Undefined when the columns don't exist yet. */
+  birth_date?: string | null;
+  english_level?: string | null;
+  interests?: string[];
+  onboarded_at?: string | null;
 }
 
 interface AuthValue {
@@ -26,6 +31,8 @@ interface AuthValue {
   signInError: string | null;
   signOut: (redirectTo?: string) => Promise<void>;
   refreshEntitlements: () => Promise<void>;
+  /** Signed in, profile loaded, and the welcome questions haven't been answered yet. */
+  needsOnboarding: boolean;
 }
 
 const AuthContext = createContext<AuthValue | null>(null);
@@ -46,10 +53,13 @@ export function AuthProvider({ children }: { children: ReactNode }) {
         return;
       }
       const [p, prem] = await Promise.all([
-        supabase.from("profiles").select("display_name, avatar_url, role").eq("id", u.id).maybeSingle(),
+        supabase.from("profiles").select("display_name, avatar_url, role, birth_date, english_level, interests, onboarded_at").eq("id", u.id).maybeSingle(),
         supabase.rpc("is_premium"),
       ]);
-      setProfile((p.data as Profile | null) ?? null);
+      let row = p.data as Profile | null;
+      // Before migration 0006 the onboarding columns don't exist: load the basics and skip onboarding.
+      if (p.error) row = ((await supabase.from("profiles").select("display_name, avatar_url, role").eq("id", u.id).maybeSingle()).data as Profile | null) ?? null;
+      setProfile(row ?? null);
       setIsPremium(prem.data === true);
     },
     [supabase],
@@ -144,6 +154,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       profile,
       isPremium,
       isAdmin: profile?.role === "admin",
+      needsOnboarding: Boolean(user && profile && profile.onboarded_at === null),
       signInWithGoogle,
       signInError,
       signOut,

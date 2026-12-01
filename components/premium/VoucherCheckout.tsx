@@ -264,12 +264,12 @@ export function VoucherCheckout({ initialPlan, autoStart = false }: { initialPla
   if (isPremium && !extending)
     return (
       <div className="premium-owned">
-        <div className="premium-status">
-          <Icon name="star" />
-          <span>{premiumUntil ? <>Premium {formatDateUz(premiumUntil)} gacha faol. Rahmat!</> : "Siz Premium a’zosiz. Rahmat!"}</span>
-        </div>
+        <p className="muted">
+          {premiumUntil ? <>Premium {formatDateUz(premiumUntil)} gacha faol. </> : null}
+          Yangi muddat shu kundan keyin qo‘shiladi.
+        </p>
         <button type="button" className="btn btn-soft btn-block" onClick={() => setExtending(true)}>
-          Muddatni uzaytirish
+          Rejani tanlash
         </button>
       </div>
     );
@@ -283,7 +283,6 @@ export function VoucherCheckout({ initialPlan, autoStart = false }: { initialPla
           {order.code} buyurtmasi tasdiqlanmadi{order.admin_note ? `: ${order.admin_note}` : "."} Savol bo‘lsa, Telegram’da yozing.
         </p>
       )}
-      {isPremium && <p className="tiny muted">Yangi muddat hozirgi Premium tugaydigan kundan boshlab qo‘shiladi.</p>}
 
       <div className="plan-picker" role="radiogroup" aria-label="Rejani tanlang">
         {PLANS.map((p) => {
