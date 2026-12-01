@@ -42,9 +42,10 @@ export interface Viewer {
 export async function getViewer(): Promise<Viewer> {
   const supabase = await getSupabaseServer();
   if (!supabase) return { userId: null, email: null, isPremium: false, isAdmin: false };
-  const { data } = await supabase.auth.getUser();
-  const user = data.user;
-  if (!user) return { userId: null, email: null, isPremium: false, isAdmin: false };
+  // getClaims() verifies the JWT locally when the project uses signing keys (no Auth round trip).
+  const { data } = await supabase.auth.getClaims();
+  const claims = data?.claims;
+  if (!claims?.sub) return { userId: null, email: null, isPremium: false, isAdmin: false };
   const [premium, admin] = await Promise.all([supabase.rpc("is_premium"), supabase.rpc("is_admin")]);
-  return { userId: user.id, email: user.email ?? null, isPremium: premium.data === true, isAdmin: admin.data === true };
+  return { userId: claims.sub, email: (claims.email as string | undefined) ?? null, isPremium: premium.data === true, isAdmin: admin.data === true };
 }

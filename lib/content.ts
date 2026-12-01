@@ -96,15 +96,12 @@ const bySort = (a: SummaryMeta, b: SummaryMeta) => a.sortOrder - b.sortOrder || 
 export const getCatalog = cache(async (): Promise<SummaryMeta[]> => {
   const supabase = await getSupabaseServer();
   if (supabase) {
-    const { data, error } = await supabase
-      .from("summaries")
-      .select("*")
-      .eq("is_published", true)
-      .order("sort_order", { ascending: true });
-    if (!error && data) {
-      const ratings = await getRatings();
-      return data.map((row) => withRating(rowToMeta(row), ratings));
-    }
+    // Lessons and ratings in parallel: one round trip instead of two.
+    const [{ data, error }, ratings] = await Promise.all([
+      supabase.from("summaries").select("*").eq("is_published", true).order("sort_order", { ascending: true }),
+      getRatings(),
+    ]);
+    if (!error && data) return data.map((row) => withRating(rowToMeta(row), ratings));
     console.warn("[bookly] Could not load catalogue from Supabase, using local demo content:", error?.message);
   }
   return LOCAL_SUMMARIES.filter((d) => d.isPublished).map(docToMeta).sort(bySort);
@@ -115,21 +112,27 @@ export const getCatalog = cache(async (): Promise<SummaryMeta[]> => {
  * Premium gating is enforced by Supabase RLS; demo mode mirrors the same rule.
  */
 export const getSummary = cache(async (slug: string): Promise<{ summary: Summary | null; viewer: Viewer }> => {
-  const viewer = await getViewer();
   const supabase = await getSupabaseServer();
 
   if (supabase) {
-    const { data: row, error } = await supabase.from("summaries").select("*").eq("slug", slug).maybeSingle();
+    // Viewer, lesson and its content in parallel. The content is embedded in the same request;
+    // RLS still hides it from visitors who may not see a Premium lesson.
+    const [viewer, { data: row, error }] = await Promise.all([
+      getViewer(),
+      supabase.from("summaries").select("*, summary_content(content)").eq("slug", slug).maybeSingle(),
+    ]);
     if (!error) {
       if (!row) return { summary: null, viewer };
-      const meta = rowToMeta(row);
-      const { data: c } = await supabase.from("summary_content").select("content").eq("summary_id", meta.id).maybeSingle();
+      const { summary_content: embedded, ...rest } = row as Record<string, unknown> & { summary_content?: { content: unknown } | { content: unknown }[] | null };
+      const meta = rowToMeta(rest);
+      const c = Array.isArray(embedded) ? embedded[0] : embedded;
       const content = (c?.content as SummaryContent | undefined) ?? null;
       return { summary: { ...meta, content, locked: content === null && !meta.isFree }, viewer };
     }
     console.warn("[bookly] Could not load summary from Supabase, using local demo content:", error.message);
   }
 
+  const viewer = await getViewer();
   const doc = LOCAL_SUMMARIES.find((d) => d.slug === slug && d.isPublished);
   if (!doc) return { summary: null, viewer };
   const allowed = doc.isFree || viewer.isPremium || viewer.isAdmin;

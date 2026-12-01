@@ -28,8 +28,9 @@ export async function proxy(request: NextRequest) {
     },
   });
 
-  // Do not put code between createServerClient and getUser(): it revalidates the token.
-  await supabase.auth.getUser();
+  // Do not put code between createServerClient and getClaims(): it refreshes an expiring session and
+  // verifies the token locally (signing keys), so most navigations need no round trip to Supabase Auth.
+  await supabase.auth.getClaims();
   return response;
 }
 
