@@ -17,11 +17,14 @@ for (const file of lessonFiles) {
     assert.deepEqual(errors, []);
     for (const q of doc.content.questions) assert.ok(q.answer >= 0 && q.answer < q.options.length);
     assert.ok(index.includes(`./${file}"`), `${file} is not imported in content/summaries/index.ts`);
+    // Narration lives in the private R2 bucket and is served through /audio/<file> (app/audio/[file]/route.ts),
+    // so a repository lesson must point at /audio/<slug>.mp3 (and /audio/<slug>.<lang>.mp3 for extra narrations).
     const audio = doc.content.audio?.url;
-    if (audio?.startsWith("/")) assert.ok(existsSync(new URL(`../public${audio}`, import.meta.url)), `missing audio file public${audio}`);
+    if (audio?.startsWith("/")) assert.equal(audio, `/audio/${doc.slug}.mp3`);
     for (const [lang, track] of Object.entries(doc.content.audioAlt ?? {})) {
-      if (track?.url.startsWith("/")) assert.ok(existsSync(new URL(`../public${track.url}`, import.meta.url)), `missing ${lang} audio file public${track.url}`);
+      if (track?.url.startsWith("/")) assert.equal(track.url, `/audio/${doc.slug}.${lang}.mp3`);
     }
+    if (doc.isPublished && doc.content.audio) assert.ok(doc.content.audio.durationSec, "published lesson with audio needs durationSec");
     if (doc.coverImage?.startsWith("/")) assert.ok(existsSync(new URL(`../public${doc.coverImage}`, import.meta.url)), `missing cover public${doc.coverImage}`);
   });
 }

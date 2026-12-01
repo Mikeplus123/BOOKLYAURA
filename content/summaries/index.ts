@@ -1,7 +1,7 @@
 // Lessons that live in the repository. They are the source of truth for these slugs:
 // on every Vercel build `scripts/sync-content.ts` pushes them into Supabase automatically.
-// Add a lesson: put `<slug>.json` here (export it from /admin → "JSON eksport"), put its audio in
-// `public/audio/<slug>.mp3`, and add one import line below.
+// Add a lesson: put `<slug>.json` here (export it from /admin → "JSON eksport"), upload its audio to the R2 bucket
+// as `<slug>.mp3` (served at /audio/<slug>.mp3), and add one import line below.
 import type { SummaryDocument } from "@/lib/types";
 import atomicHabits from "./atomic-habits.json";
 import sevenHabits from "./7-habits-of-highly-effective-people.json";
