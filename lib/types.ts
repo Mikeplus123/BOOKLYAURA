@@ -2,12 +2,12 @@
 // the Supabase tables, the admin editor and the AI content builder.
 
 export const TOPICS = [
-  { id: "self-development", uz: "Shaxsiy rivojlanish", en: "Self-development", emoji: "🌱" },
-  { id: "study-habits", uz: "O‘qish odatlari", en: "Study habits", emoji: "📚" },
-  { id: "productivity", uz: "Samaradorlik", en: "Productivity", emoji: "⏱️" },
-  { id: "communication", uz: "Muloqot", en: "Communication", emoji: "💬" },
-  { id: "business", uz: "Biznes", en: "Business", emoji: "📈" },
-  { id: "practical", uz: "Amaliy bilimlar", en: "Practical knowledge", emoji: "🧭" },
+  { id: "self-development", uz: "Shaxsiy rivojlanish", en: "Self-development", emoji: "🌱", icon: "sprout" },
+  { id: "study-habits", uz: "O‘qish odatlari", en: "Study habits", emoji: "📚", icon: "book-open" },
+  { id: "productivity", uz: "Samaradorlik", en: "Productivity", emoji: "⏱️", icon: "timer" },
+  { id: "communication", uz: "Muloqot", en: "Communication", emoji: "💬", icon: "chat" },
+  { id: "business", uz: "Biznes", en: "Business", emoji: "📈", icon: "trend" },
+  { id: "practical", uz: "Amaliy bilimlar", en: "Practical knowledge", emoji: "🧭", icon: "compass" },
 ] as const;
 
 export type TopicId = (typeof TOPICS)[number]["id"];

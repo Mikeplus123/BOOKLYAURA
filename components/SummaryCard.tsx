@@ -30,7 +30,7 @@ export function SummaryCard({ meta }: { meta: SummaryMeta }) {
       </div>
       <div className="card-body">
         <p className="card-topic">
-          <span aria-hidden>{topic?.emoji}</span> {topicLabel(meta.topic)}
+          {topic && <Icon name={topic.icon} size={13} />} {topicLabel(meta.topic)}
         </p>
         <h3 className="card-title">{meta.titleUz || meta.title}</h3>
         <p className="card-author">{meta.author}</p>

@@ -1,10 +1,11 @@
 "use client";
-import { useMemo, useState } from "react";
+import { useCallback, useEffect, useMemo, useRef, useState } from "react";
 import { usePathname, useRouter } from "next/navigation";
 import type { SummaryMeta } from "@/lib/types";
 import { LEVELS, TOPICS } from "@/lib/types";
 import { Icon } from "./Icon";
 import { SummaryCard } from "./SummaryCard";
+import { Dropdown } from "./ui/Dropdown";
 
 const normalize = (s: string) => s.toLowerCase().replace(/[‘’ʻʼ']/g, "").normalize("NFKD");
 
@@ -40,6 +41,21 @@ export function LibraryBrowser({ catalog, initialTopic }: { catalog: SummaryMeta
 
   const hasFilters = Boolean(query || topic || level || freeOnly);
 
+  // Topic row scrolls sideways; fade + arrows show only where there is more to see.
+  const scroller = useRef<HTMLDivElement>(null);
+  const [edges, setEdges] = useState({ start: false, end: false });
+  const updateEdges = useCallback(() => {
+    const el = scroller.current;
+    if (!el) return;
+    setEdges({ start: el.scrollLeft > 4, end: el.scrollLeft + el.clientWidth < el.scrollWidth - 4 });
+  }, []);
+  useEffect(() => {
+    updateEdges();
+    window.addEventListener("resize", updateEdges);
+    return () => window.removeEventListener("resize", updateEdges);
+  }, [updateEdges]);
+  const nudge = (dir: number) => scroller.current?.scrollBy({ left: dir * 240, behavior: "smooth" });
+
   return (
     <div className="library">
       <div className="search">
@@ -58,35 +74,49 @@ export function LibraryBrowser({ catalog, initialTopic }: { catalog: SummaryMeta
         )}
       </div>
 
-      <div className="filters" role="group" aria-label="Mavzu bo‘yicha saralash">
-        <button type="button" className={`chip${topic === null ? " is-on" : ""}`} aria-pressed={topic === null} onClick={() => chooseTopic(null)}>
-          Barchasi <span className="chip-count">{catalog.length}</span>
-        </button>
-        {TOPICS.map((t) => (
-          <button key={t.id} type="button" className={`chip${topic === t.id ? " is-on" : ""}`} aria-pressed={topic === t.id} onClick={() => chooseTopic(topic === t.id ? null : t.id)}>
-            <span aria-hidden>{t.emoji}</span> {t.uz}
-            {counts.get(t.id) ? <span className="chip-count">{counts.get(t.id)}</span> : null}
+      <div className="filter-bar">
+        <div className="filter-fixed">
+          <Dropdown
+            label="Daraja"
+            icon={<Icon name="level" size={16} />}
+            value={level ?? ""}
+            onChange={(v) => setLevel(v || null)}
+            options={[{ value: "", label: "Daraja" }, ...LEVELS.map((l) => ({ value: l.id, label: `${l.cefr} · ${l.uz}`, hint: l.en }))]}
+          />
+          <button type="button" className={`fchip${freeOnly ? " is-on" : ""}`} aria-pressed={freeOnly} onClick={() => setFreeOnly((v) => !v)}>
+            {freeOnly && <Icon name="check" size={15} />}
+            Bepul
           </button>
-        ))}
+          <span className="filter-sep" aria-hidden />
+        </div>
+        <div className={`topic-scroll${edges.start ? " fade-start" : ""}${edges.end ? " fade-end" : ""}`}>
+          <div className="topic-row" role="group" aria-label="Mavzu bo‘yicha saralash" ref={scroller} onScroll={updateEdges}>
+            <button type="button" className={`fchip${topic === null ? " is-on" : ""}`} aria-pressed={topic === null} onClick={() => chooseTopic(null)}>
+              <Icon name="grid" size={16} /> Barchasi
+            </button>
+            {TOPICS.filter((t) => counts.get(t.id)).map((t) => (
+              <button key={t.id} type="button" className={`fchip${topic === t.id ? " is-on" : ""}`} aria-pressed={topic === t.id} onClick={() => chooseTopic(topic === t.id ? null : t.id)}>
+                <Icon name={t.icon} size={16} /> {t.uz}
+              </button>
+            ))}
+          </div>
+          {edges.start && (
+            <button type="button" className="topic-arrow is-start" aria-label="Orqaga" onClick={() => nudge(-1)}>
+              <Icon name="back" size={16} />
+            </button>
+          )}
+          {edges.end && (
+            <button type="button" className="topic-arrow is-end" aria-label="Oldinga" onClick={() => nudge(1)}>
+              <Icon name="chevron" size={16} />
+            </button>
+          )}
+        </div>
       </div>
 
-      <div className="filters filters-secondary">
-        <label className="select">
-          <span>Daraja</span>
-          <select value={level ?? ""} onChange={(e) => setLevel(e.target.value || null)}>
-            <option value="">Har qanday</option>
-            {LEVELS.map((l) => (
-              <option key={l.id} value={l.id}>
-                {l.uz} ({l.cefr})
-              </option>
-            ))}
-          </select>
-        </label>
-        <label className="toggle">
-          <input type="checkbox" checked={freeOnly} onChange={(e) => setFreeOnly(e.target.checked)} />
-          <span className="toggle-ui" aria-hidden />
-          Faqat bepul
-        </label>
+      <div className="result-line">
+        <span className="result-count" aria-live="polite">
+          {results.length} ta kitob
+        </span>
         {hasFilters && (
           <button
             type="button"
@@ -98,12 +128,9 @@ export function LibraryBrowser({ catalog, initialTopic }: { catalog: SummaryMeta
               setFreeOnly(false);
             }}
           >
-            Filtrlarni tozalash
+            Tozalash
           </button>
         )}
-        <span className="result-count" aria-live="polite">
-          {results.length} ta dars
-        </span>
       </div>
 
       {results.length > 0 ? (
