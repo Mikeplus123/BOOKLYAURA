@@ -3,8 +3,8 @@
 Exact sentence timing with speech recognition (word-level forced alignment).
 
 The admin page's "Avtomatik sinxronlash" button is usually enough. Use this script when you want
-word-accurate timings, e.g. for audio with music or very short pauses. It writes start/end times
-straight into the lesson JSON.
+word-accurate timings, e.g. for audio with music or very short pauses. It writes sentence start/end
+times and per-word start times ("words", used by the karaoke highlight) straight into the lesson JSON.
 
 Setup (once):   pip install pocketsphinx        (bundles an English model; needs ffmpeg on PATH)
 Usage:          python scripts/align-audio.py content/summaries/atomic-habits.json public/audio/atomic-habits.mp3
@@ -21,7 +21,10 @@ NUMBERS = {"0": "zero", "1": "one", "2": "two", "3": "three", "4": "four", "5": 
 EXTRA = {"bookly": "B UH K L IY", "bookly's": "B UH K L IY Z", "aziz": "AH Z IY Z", "covey": "K AH V IY",
          "covey's": "K AH V IY Z", "synergize": "S IH N ER JH AY Z", "proactivity": "P R OW AE K T IH V IH T IY",
          "onstage": "AA N S T EY JH", "clear's": "K L IH R Z", "carnegie's": "K AA R N AH G IY Z",
-         "teammate": "T IY M M EY T", "textbook": "T EH K S T B UH K", "timetable": "T AY M T EY B AH L"}
+         "teammate": "T IY M M EY T", "textbook": "T EH K S T B UH K", "timetable": "T AY M T EY B AH L",
+         "48": "F AO R T IY EY T", "rustam": "R UW S T AA M", "jamshid": "JH AA M SH IY D", "jamshid's": "JH AA M SH IY D Z",
+         "kiyosaki": "K IY Y OW S AA K IY", "kiyosaki's": "K IY Y OW S AA K IY Z", "bakhtiyor": "B AA K T IY Y AO R",
+         "housel's": "HH AW Z AH L Z"}
 
 
 def words_of(sentence):
@@ -86,6 +89,19 @@ def main():
         nxt = spans[i + 1][0] if i + 1 < len(spans) else duration
         s["start"] = round(start, 2)
         s["end"] = round(min(spans[i][1] + 0.2, max(nxt - 0.05, spans[i][1]), duration), 2)
+
+    # Word-level timings for the karaoke highlight: one start time per whitespace-separated word of
+    # the English sentence (the reader splits the sentence the same way).
+    k = 0
+    for i, s in enumerate(sentences):
+        starts, last = [], s["start"]
+        for tok in s["en"].split():
+            n = len(words_of(tok))
+            if n:
+                last = segs[k][1]
+                k += n
+            starts.append(round(max(last, s["start"]), 2))
+        s["words"] = starts
 
     doc["content"].setdefault("audio", {})
     if doc["content"]["audio"]:

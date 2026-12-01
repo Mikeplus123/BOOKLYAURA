@@ -24,7 +24,7 @@ export default async function HomePage() {
     { q: "Ingliz tilim kuchsiz. Mos keladimi?", a: "Ha. Har jumla ostida o‘zbekcha tarjima bor. Audioni sekinlashtirish, jumlani qayta tinglash va faqat o‘zbekcha o‘qish mumkin." },
     {
       q: "Nima bepul?",
-      a: `${free.length} ta kitob to‘liq bepul — ro‘yxatdan o‘tmasdan boshlaysiz. Premium butun kutubxonani ochadi.`,
+      a: `${free.length} ta kitob to‘liq bepul — Google bilan bir bosishda kirasiz va boshlaysiz. Premium butun kutubxonani ochadi.`,
     },
     {
       q: "Premium qanday to‘lanadi?",
@@ -59,7 +59,7 @@ export default async function HomePage() {
                 <Icon name="check" size={16} /> {free.length} tasi bepul
               </li>
               <li>
-                <Icon name="clock" size={16} /> Ro‘yxatdan o‘tmasdan
+                <Icon name="google" size={16} /> Google bilan 1 bosishda
               </li>
             </ul>
           </div>
@@ -151,7 +151,7 @@ export default async function HomePage() {
       <section className="final-cta">
         <div className="container">
           <h2>Birinchi kitobni bugun tugating</h2>
-          <p>{avgMin} daqiqa. Bepul. Ro‘yxatdan o‘tmasdan.</p>
+          <p>{avgMin} daqiqa. Bepul. Google bilan bir bosishda kirasiz.</p>
           <Link href={startHref} className="btn btn-primary btn-lg">
             <Icon name="play" /> Bepul boshlash
           </Link>

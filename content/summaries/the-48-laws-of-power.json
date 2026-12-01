@@ -38,77 +38,416 @@
             "en": "At the beginning of the year, Rustam joins a company with a simple belief: if he works hard and tells the truth, everybody will eventually recognize his value.",
             "uz": "Yil boshida Rustam bir kompaniyaga oddiy ishonch bilan ishga kiradi: agar u qattiq mehnat qilsa va rostini gapirsa, oxir-oqibat hamma uning qadrini tan oladi.",
             "start": 0.0,
-            "end": 9.32
+            "end": 9.32,
+            "words": [
+              0.1,
+              0.21,
+              0.29,
+              0.69,
+              0.79,
+              0.92,
+              1.51,
+              1.94,
+              2.22,
+              2.26,
+              2.69,
+              2.89,
+              2.92,
+              3.36,
+              4.3,
+              4.43,
+              4.55,
+              4.86,
+              5.3,
+              5.46,
+              5.73,
+              5.81,
+              6.57,
+              7.09,
+              7.33,
+              7.85,
+              8.49,
+              8.66
+            ],
+            "links": [
+              [
+                "beginning of the year",
+                "Yil boshida"
+              ],
+              [
+                "company",
+                "kompaniyaga"
+              ],
+              [
+                "works hard",
+                "qattiq mehnat"
+              ],
+              [
+                "truth",
+                "rostini"
+              ],
+              [
+                "value",
+                "qadrini"
+              ]
+            ]
           },
           {
             "id": "s1-2",
             "en": "For a while, that seems reasonable.",
             "uz": "Bir muddat bu o‘rinli tuyuladi.",
             "start": 9.44,
-            "end": 11.7
+            "end": 11.7,
+            "words": [
+              9.56,
+              9.77,
+              9.8,
+              10.41,
+              10.58,
+              10.89
+            ],
+            "links": [
+              [
+                "reasonable",
+                "o‘rinli"
+              ]
+            ]
           },
           {
             "id": "s1-3",
             "en": "Then a colleague receives credit for a presentation Rustam helped create, and his manager reacts badly to a suggestion made in public.",
             "uz": "Keyin Rustam tayyorlashga yordam bergan taqdimot uchun hamkasbi maqtov oladi, rahbari esa hammaning oldida aytilgan taklifga keskin munosabat bildiradi.",
             "start": 11.72,
-            "end": 19.56
+            "end": 19.56,
+            "words": [
+              11.84,
+              12.37,
+              12.43,
+              12.86,
+              13.25,
+              13.65,
+              13.82,
+              13.85,
+              14.64,
+              15.02,
+              15.3,
+              16.05,
+              16.17,
+              16.32,
+              16.81,
+              17.19,
+              17.71,
+              17.87,
+              17.91,
+              18.54,
+              18.72,
+              18.83
+            ],
+            "links": [
+              [
+                "colleague",
+                "hamkasbi"
+              ],
+              [
+                "credit",
+                "maqtov"
+              ],
+              [
+                "presentation",
+                "taqdimot"
+              ],
+              [
+                "manager",
+                "rahbari"
+              ],
+              [
+                "suggestion",
+                "taklifga"
+              ],
+              [
+                "in public",
+                "hammaning oldida"
+              ]
+            ]
           },
           {
             "id": "s1-4",
             "en": "Rustam is confused.",
             "uz": "Rustam sarosimaga tushadi.",
             "start": 19.7,
-            "end": 21.36
+            "end": 21.36,
+            "words": [
+              19.82,
+              20.18,
+              20.31
+            ],
+            "links": [
+              [
+                "confused",
+                "sarosimaga"
+              ]
+            ]
           },
           {
             "id": "s1-5",
             "en": "Why does a good idea sometimes fail because of how it is presented?",
             "uz": "Nega yaxshi g‘oya ba’zan qanday taqdim etilgani sababli o‘tmay qoladi?",
             "start": 21.37,
-            "end": 25.22
+            "end": 25.22,
+            "words": [
+              21.49,
+              21.68,
+              21.87,
+              21.91,
+              22.18,
+              22.62,
+              23.17,
+              23.6,
+              23.89,
+              23.97,
+              24.22,
+              24.28,
+              24.4
+            ],
+            "links": [
+              [
+                "good idea",
+                "yaxshi g‘oya"
+              ],
+              [
+                "presented",
+                "taqdim etilgani"
+              ],
+              [
+                "fail",
+                "o‘tmay qoladi"
+              ]
+            ]
           },
           {
             "id": "s1-6",
             "en": "Welcome to Bookly.",
             "uz": "Bookly’ga xush kelibsiz.",
             "start": 25.61,
-            "end": 27.02
+            "end": 27.02,
+            "words": [
+              25.73,
+              26.14,
+              26.31
+            ],
+            "links": [
+              [
+                "Welcome",
+                "xush kelibsiz"
+              ]
+            ]
           },
           {
             "id": "s1-7",
             "en": "Today we're exploring The 48 Laws of Power by Robert Greene, a controversial book about status, influence, reputation, conflict, and the often uncomfortable realities of social power.",
             "uz": "Bugun Robert Grinning «The 48 Laws of Power» («Hokimiyatning 48 qonuni») kitobini o‘rganamiz — bu maqom, ta’sir, obro‘, ziddiyat va ijtimoiy hokimiyatning ko‘pincha noqulay haqiqatlari haqidagi munozarali kitob.",
             "start": 26.99,
-            "end": 38.83
+            "end": 38.83,
+            "words": [
+              27.11,
+              27.43,
+              27.67,
+              28.25,
+              28.33,
+              28.93,
+              29.25,
+              29.35,
+              29.89,
+              30.01,
+              30.44,
+              31.1,
+              31.16,
+              31.85,
+              32.1,
+              32.37,
+              33.15,
+              33.87,
+              34.87,
+              35.72,
+              35.83,
+              35.93,
+              36.29,
+              37.05,
+              37.7,
+              37.77,
+              38.15
+            ],
+            "links": [
+              [
+                "status",
+                "maqom"
+              ],
+              [
+                "influence",
+                "ta’sir"
+              ],
+              [
+                "reputation",
+                "obro‘"
+              ],
+              [
+                "conflict",
+                "ziddiyat"
+              ],
+              [
+                "controversial",
+                "munozarali"
+              ]
+            ]
           },
           {
             "id": "s1-8",
             "en": "Greene's laws describe strategies people have used to gain or protect power.",
             "uz": "Grinning qonunlari odamlar hokimiyatga erishish yoki uni himoya qilish uchun qo‘llagan strategiyalarni tasvirlaydi.",
             "start": 38.96,
-            "end": 43.45
+            "end": 43.45,
+            "words": [
+              39.08,
+              39.42,
+              39.78,
+              40.18,
+              40.84,
+              41.14,
+              41.26,
+              41.58,
+              41.67,
+              42.09,
+              42.23,
+              42.78
+            ],
+            "links": [
+              [
+                "laws",
+                "qonunlari"
+              ],
+              [
+                "strategies",
+                "strategiyalarni"
+              ],
+              [
+                "protect",
+                "himoya qilish"
+              ],
+              [
+                "power",
+                "hokimiyatga"
+              ]
+            ]
           },
           {
             "id": "s1-9",
             "en": "They are not universally ethical rules to follow.",
             "uz": "Bu qonunlar hamma uchun to‘g‘ri bo‘lgan axloqiy qoidalar emas.",
             "start": 43.43,
-            "end": 46.39
+            "end": 46.39,
+            "words": [
+              43.55,
+              43.66,
+              43.73,
+              44.01,
+              44.79,
+              45.21,
+              45.58,
+              45.67
+            ],
+            "links": [
+              [
+                "ethical rules",
+                "axloqiy qoidalar"
+              ]
+            ]
           },
           {
             "id": "s1-10",
             "en": "Some are manipulative, and applying them without conscience can damage relationships.",
             "uz": "Ba’zilari manipulyatsiyaga asoslangan va ularni vijdonsiz qo‘llash munosabatlarga zarar yetkazishi mumkin.",
             "start": 46.36,
-            "end": 51.06
+            "end": 51.06,
+            "words": [
+              46.48,
+              46.85,
+              46.96,
+              47.89,
+              48.0,
+              48.41,
+              48.51,
+              48.84,
+              49.42,
+              49.62,
+              50.01
+            ],
+            "links": [
+              [
+                "manipulative",
+                "manipulyatsiyaga"
+              ],
+              [
+                "without conscience",
+                "vijdonsiz"
+              ],
+              [
+                "damage",
+                "zarar"
+              ],
+              [
+                "relationships",
+                "munosabatlarga"
+              ]
+            ]
           },
           {
             "id": "s1-11",
             "en": "A constructive way to read the book is to become more aware of power dynamics while deciding carefully what kind of person you want to be.",
             "uz": "Kitobni foydali o‘qishning yo‘li — hokimiyat qanday ishlashini yaxshiroq anglash va shu bilan birga o‘zingiz qanday inson bo‘lishni xohlashingizni puxta o‘ylab olish.",
             "start": 51.14,
-            "end": 58.48
+            "end": 58.48,
+            "words": [
+              51.26,
+              51.31,
+              51.91,
+              52.06,
+              52.12,
+              52.36,
+              52.42,
+              52.75,
+              52.89,
+              52.99,
+              53.31,
+              53.64,
+              54.07,
+              54.16,
+              54.52,
+              55.16,
+              55.37,
+              55.85,
+              56.41,
+              56.67,
+              56.93,
+              57.01,
+              57.46,
+              57.67,
+              57.9,
+              58.0
+            ],
+            "links": [
+              [
+                "constructive",
+                "foydali"
+              ],
+              [
+                "power dynamics",
+                "hokimiyat qanday ishlashini"
+              ],
+              [
+                "person",
+                "inson"
+              ]
+            ]
           }
         ]
       },
@@ -124,35 +463,173 @@
             "en": "Rustam begins by noticing that good work and visible work are not always the same.",
             "uz": "Rustam avvalo yaxshi ish va ko‘rinadigan ish har doim bir xil emasligini payqaydi.",
             "start": 58.97,
-            "end": 64.14
+            "end": 64.14,
+            "words": [
+              59.09,
+              59.44,
+              59.87,
+              60.01,
+              60.56,
+              60.68,
+              60.99,
+              61.44,
+              61.67,
+              62.16,
+              62.52,
+              62.69,
+              62.99,
+              63.38,
+              63.47
+            ],
+            "links": [
+              [
+                "good work",
+                "yaxshi ish"
+              ],
+              [
+                "visible work",
+                "ko‘rinadigan ish"
+              ],
+              [
+                "noticing",
+                "payqaydi"
+              ]
+            ]
           },
           {
             "id": "s2-2",
             "en": "When he contributes an important analysis, he assumes everyone knows who created it.",
             "uz": "U muhim tahlil tayyorlaganda, uni kim yaratganini hamma biladi, deb o‘ylaydi.",
             "start": 64.15,
-            "end": 68.84
+            "end": 68.84,
+            "words": [
+              64.27,
+              64.38,
+              64.47,
+              65.03,
+              65.1,
+              65.55,
+              66.48,
+              66.6,
+              67.11,
+              67.6,
+              67.9,
+              68.0,
+              68.48
+            ],
+            "links": [
+              [
+                "important analysis",
+                "muhim tahlil"
+              ],
+              [
+                "created",
+                "yaratganini"
+              ]
+            ]
           },
           {
             "id": "s2-3",
             "en": "Later, he discovers that the result reached the manager without his name.",
             "uz": "Keyinroq natija rahbarga uning ismisiz yetib borganini bilib qoladi.",
             "start": 68.87,
-            "end": 72.92
+            "end": 72.92,
+            "words": [
+              68.99,
+              69.58,
+              69.69,
+              70.22,
+              70.37,
+              70.45,
+              70.87,
+              71.17,
+              71.24,
+              71.73,
+              72.17,
+              72.34
+            ],
+            "links": [
+              [
+                "result",
+                "natija"
+              ],
+              [
+                "manager",
+                "rahbarga"
+              ],
+              [
+                "without his name",
+                "ismisiz"
+              ]
+            ]
           },
           {
             "id": "s2-4",
             "en": "Instead of starting a public fight, he learns to document his work clearly and communicate contributions professionally.",
             "uz": "Ochiq janjal boshlash o‘rniga, u o‘z ishini aniq hujjatlashtirishni va qo‘shgan hissasini professional tarzda yetkazishni o‘rganadi.",
             "start": 72.94,
-            "end": 79.44
+            "end": 79.44,
+            "words": [
+              73.06,
+              73.39,
+              73.47,
+              73.84,
+              73.89,
+              74.28,
+              74.86,
+              74.99,
+              75.31,
+              75.42,
+              75.98,
+              76.15,
+              76.4,
+              77.01,
+              77.17,
+              77.78,
+              78.49
+            ],
+            "links": [
+              [
+                "public fight",
+                "Ochiq janjal"
+              ],
+              [
+                "document",
+                "hujjatlashtirishni"
+              ],
+              [
+                "professionally",
+                "professional"
+              ]
+            ]
           },
           {
             "id": "s2-5",
             "en": "This protects his reputation without taking credit from others.",
             "uz": "Bu boshqalarning xizmatini o‘zlashtirmasdan uning obro‘sini himoya qiladi.",
             "start": 79.5,
-            "end": 83.09
+            "end": 83.09,
+            "words": [
+              79.62,
+              79.78,
+              80.26,
+              80.39,
+              81.11,
+              81.6,
+              81.93,
+              82.26,
+              82.43
+            ],
+            "links": [
+              [
+                "reputation",
+                "obro‘sini"
+              ],
+              [
+                "protects",
+                "himoya qiladi"
+              ]
+            ]
           }
         ]
       },
@@ -168,63 +645,304 @@
             "en": "Another pattern appears when his manager dismisses a suggestion during a crowded meeting.",
             "uz": "Yana bir holat rahbar odam gavjum yig‘ilishda uning taklifini rad etganda yuz beradi.",
             "start": 83.4,
-            "end": 88.12
+            "end": 88.12,
+            "words": [
+              83.52,
+              83.84,
+              84.19,
+              84.65,
+              84.78,
+              84.93,
+              85.36,
+              86.0,
+              86.05,
+              86.73,
+              86.99,
+              87.04,
+              87.51
+            ],
+            "links": [
+              [
+                "manager",
+                "rahbar"
+              ],
+              [
+                "crowded meeting",
+                "gavjum yig‘ilishda"
+              ],
+              [
+                "suggestion",
+                "taklifini"
+              ],
+              [
+                "dismisses",
+                "rad etganda"
+              ]
+            ]
           },
           {
             "id": "s3-2",
             "en": "Rustam feels humiliated.",
             "uz": "Rustam o‘zini kamsitilgandek his qiladi.",
             "start": 88.15,
-            "end": 90.07
+            "end": 90.07,
+            "words": [
+              88.27,
+              88.67,
+              89.01
+            ],
+            "links": [
+              [
+                "humiliated",
+                "kamsitilgandek"
+              ]
+            ]
           },
           {
             "id": "s3-3",
             "en": "He wants to prove the manager wrong immediately.",
             "uz": "U rahbarning noto‘g‘ri ekanini darhol isbotlamoqchi bo‘ladi.",
             "start": 90.07,
-            "end": 92.93
+            "end": 92.93,
+            "words": [
+              90.19,
+              90.28,
+              90.55,
+              90.64,
+              91.0,
+              91.08,
+              91.52,
+              91.92
+            ],
+            "links": [
+              [
+                "wrong",
+                "noto‘g‘ri"
+              ],
+              [
+                "immediately",
+                "darhol"
+              ],
+              [
+                "prove",
+                "isbotlamoqchi"
+              ]
+            ]
           },
           {
             "id": "s3-4",
             "en": "But he pauses to consider the setting.",
             "uz": "Ammo u bir lahza to‘xtab, vaziyatni o‘ylab ko‘radi.",
             "start": 92.95,
-            "end": 95.1
+            "end": 95.1,
+            "words": [
+              93.07,
+              93.17,
+              93.26,
+              93.78,
+              93.89,
+              94.32,
+              94.42
+            ],
+            "links": [
+              [
+                "pauses",
+                "to‘xtab"
+              ],
+              [
+                "setting",
+                "vaziyatni"
+              ]
+            ]
           },
           {
             "id": "s3-5",
             "en": "Perhaps a private conversation would allow the idea to be discussed without turning it into a public contest over authority.",
             "uz": "Balki yuzma-yuz suhbatda g‘oyani hammaning oldida kim haqligi haqidagi bahsga aylantirmasdan muhokama qilish mumkindir.",
             "start": 95.11,
-            "end": 101.86
+            "end": 101.86,
+            "words": [
+              95.23,
+              95.62,
+              95.66,
+              96.11,
+              96.84,
+              97.0,
+              97.3,
+              97.46,
+              97.77,
+              97.89,
+              98.01,
+              98.63,
+              99.07,
+              99.4,
+              99.5,
+              99.77,
+              99.81,
+              100.25,
+              100.85,
+              101.08
+            ],
+            "links": [
+              [
+                "private conversation",
+                "yuzma-yuz suhbatda"
+              ],
+              [
+                "idea",
+                "g‘oyani"
+              ],
+              [
+                "discussed",
+                "muhokama"
+              ]
+            ]
           },
           {
             "id": "s3-6",
             "en": "He asks for a short meeting, explains the evidence, and listens to the concerns.",
             "uz": "U qisqa uchrashuv so‘raydi, dalillarni tushuntiradi va e’tirozlarni tinglaydi.",
             "start": 101.89,
-            "end": 106.62
+            "end": 106.62,
+            "words": [
+              102.01,
+              102.15,
+              102.5,
+              102.67,
+              102.7,
+              103.02,
+              103.66,
+              104.17,
+              104.3,
+              104.96,
+              105.07,
+              105.5,
+              105.6,
+              105.69
+            ],
+            "links": [
+              [
+                "short meeting",
+                "qisqa uchrashuv"
+              ],
+              [
+                "evidence",
+                "dalillarni"
+              ],
+              [
+                "concerns",
+                "e’tirozlarni"
+              ],
+              [
+                "listens",
+                "tinglaydi"
+              ]
+            ]
           },
           {
             "id": "s3-7",
             "en": "The proposal is revised and eventually accepted.",
             "uz": "Taklif qayta ishlanadi va oxir-oqibat qabul qilinadi.",
             "start": 106.64,
-            "end": 109.67
+            "end": 109.67,
+            "words": [
+              106.76,
+              106.84,
+              107.39,
+              107.48,
+              108.11,
+              108.3,
+              108.86
+            ],
+            "links": [
+              [
+                "proposal",
+                "Taklif"
+              ],
+              [
+                "revised",
+                "qayta ishlanadi"
+              ],
+              [
+                "accepted",
+                "qabul qilinadi"
+              ]
+            ]
           },
           {
             "id": "s3-8",
             "en": "The point isn't that a manager's ego should control every conversation.",
             "uz": "Gap rahbarning g‘ururi har bir suhbatni boshqarishi kerakligida emas.",
             "start": 109.72,
-            "end": 113.66
+            "end": 113.66,
+            "words": [
+              109.84,
+              109.91,
+              110.24,
+              110.52,
+              110.64,
+              110.69,
+              111.22,
+              111.63,
+              111.83,
+              112.28,
+              112.6
+            ],
+            "links": [
+              [
+                "ego",
+                "g‘ururi"
+              ],
+              [
+                "conversation",
+                "suhbatni"
+              ],
+              [
+                "control",
+                "boshqarishi"
+              ]
+            ]
           },
           {
             "id": "s3-9",
             "en": "It's that timing, audience, and emotion can influence whether a useful idea is heard.",
             "uz": "Gap shundaki, vaqt, tinglovchilar va hissiyotlar foydali g‘oya eshitilishi yoki eshitilmasligiga ta’sir qilishi mumkin.",
             "start": 113.64,
-            "end": 118.96
+            "end": 118.96,
+            "words": [
+              113.76,
+              113.94,
+              114.12,
+              114.93,
+              115.44,
+              115.6,
+              116.2,
+              116.37,
+              116.98,
+              117.28,
+              117.31,
+              117.77,
+              118.2,
+              118.37
+            ],
+            "links": [
+              [
+                "timing",
+                "vaqt"
+              ],
+              [
+                "audience",
+                "tinglovchilar"
+              ],
+              [
+                "emotion",
+                "hissiyotlar"
+              ],
+              [
+                "useful idea",
+                "foydali g‘oya"
+              ]
+            ]
           }
         ]
       },
@@ -240,42 +958,204 @@
             "en": "Greene also emphasizes how people interpret appearances.",
             "uz": "Grin odamlar tashqi ko‘rinishni qanday talqin qilishini ham alohida ta’kidlaydi.",
             "start": 119.32,
-            "end": 122.86
+            "end": 122.86,
+            "words": [
+              119.44,
+              119.7,
+              120.1,
+              120.76,
+              120.9,
+              121.28,
+              121.84
+            ],
+            "links": [
+              [
+                "appearances",
+                "tashqi ko‘rinishni"
+              ],
+              [
+                "interpret",
+                "talqin qilishini"
+              ]
+            ]
           },
           {
             "id": "s4-2",
             "en": "Rustam notices colleagues making confident claims without much evidence and others doing careful work while remaining invisible.",
             "uz": "Rustam ba’zi hamkasblar dalilsiz, lekin ishonch bilan gapirishini, boshqalar esa puxta ishlasa ham ko‘zga tashlanmay qolishini payqaydi.",
             "start": 122.88,
-            "end": 129.97
+            "end": 129.97,
+            "words": [
+              123.0,
+              123.36,
+              123.83,
+              124.36,
+              124.67,
+              125.24,
+              125.72,
+              126.05,
+              126.27,
+              127.01,
+              127.17,
+              127.51,
+              127.76,
+              128.2,
+              128.57,
+              128.71,
+              129.14
+            ],
+            "links": [
+              [
+                "colleagues",
+                "hamkasblar"
+              ],
+              [
+                "evidence",
+                "dalilsiz"
+              ],
+              [
+                "careful work",
+                "puxta ishlasa"
+              ],
+              [
+                "invisible",
+                "ko‘zga tashlanmay"
+              ]
+            ]
           },
           {
             "id": "s4-3",
             "en": "He learns to be deliberate about how he communicates competence.",
             "uz": "U o‘z mahoratini qanday ko‘rsatishini ongli ravishda o‘ylashni o‘rganadi.",
             "start": 129.95,
-            "end": 133.58
+            "end": 133.58,
+            "words": [
+              130.07,
+              130.19,
+              130.52,
+              130.61,
+              130.75,
+              131.38,
+              131.62,
+              131.9,
+              132.03,
+              132.66
+            ],
+            "links": [
+              [
+                "competence",
+                "mahoratini"
+              ],
+              [
+                "deliberate",
+                "ongli ravishda"
+              ]
+            ]
           },
           {
             "id": "s4-4",
             "en": "A concise update, a well-prepared meeting, and consistent follow-through can make his work easier to recognize.",
             "uz": "Qisqa hisobot, yaxshi tayyorlangan uchrashuv va va’dalarni izchil bajarish uning ishini sezilarliroq qilishi mumkin.",
             "start": 133.57,
-            "end": 140.09
+            "end": 140.09,
+            "words": [
+              133.69,
+              133.75,
+              134.27,
+              134.95,
+              135.0,
+              135.69,
+              136.27,
+              136.37,
+              137.03,
+              137.7,
+              137.88,
+              138.11,
+              138.25,
+              138.52,
+              139.01,
+              139.13
+            ],
+            "links": [
+              [
+                "concise update",
+                "Qisqa hisobot"
+              ],
+              [
+                "well-prepared meeting",
+                "yaxshi tayyorlangan uchrashuv"
+              ],
+              [
+                "consistent",
+                "izchil"
+              ]
+            ]
           },
           {
             "id": "s4-5",
             "en": "But reputation built only on performance can collapse when reality catches up.",
             "uz": "Ammo faqat taassurotga qurilgan obro‘ haqiqat yuzaga chiqqanda qulab tushishi mumkin.",
             "start": 140.03,
-            "end": 144.74
+            "end": 144.74,
+            "words": [
+              140.15,
+              140.29,
+              141.01,
+              141.24,
+              141.66,
+              141.79,
+              142.46,
+              142.64,
+              143.27,
+              143.42,
+              143.95,
+              144.37
+            ],
+            "links": [
+              [
+                "reputation",
+                "obro‘"
+              ],
+              [
+                "collapse",
+                "qulab tushishi"
+              ],
+              [
+                "reality",
+                "haqiqat"
+              ]
+            ]
           },
           {
             "id": "s4-6",
             "en": "Rustam decides he would rather be reliably useful than merely look impressive.",
             "uz": "Rustam shunchaki ta’sirli ko‘rinishdan ko‘ra har doim chindan foydali bo‘lishni afzal biladi.",
             "start": 144.67,
-            "end": 149.42
+            "end": 149.42,
+            "words": [
+              144.79,
+              145.18,
+              145.71,
+              145.81,
+              145.97,
+              146.28,
+              146.45,
+              147.15,
+              147.85,
+              148.02,
+              148.3,
+              148.63
+            ],
+            "links": [
+              [
+                "useful",
+                "foydali"
+              ],
+              [
+                "impressive",
+                "ta’sirli"
+              ]
+            ]
           }
         ]
       },
@@ -291,56 +1171,252 @@
             "en": "One day, someone shares confidential information about a coworker and invites him to use it for advantage.",
             "uz": "Bir kuni kimdir unga hamkasbi haqidagi maxfiy ma’lumotni aytib, undan o‘z manfaati uchun foydalanishni taklif qiladi.",
             "start": 149.53,
-            "end": 155.53
+            "end": 155.53,
+            "words": [
+              149.65,
+              149.89,
+              150.36,
+              150.67,
+              151.01,
+              151.73,
+              152.29,
+              152.51,
+              152.55,
+              153.35,
+              153.48,
+              153.89,
+              153.99,
+              154.12,
+              154.4,
+              154.52,
+              154.69
+            ],
+            "links": [
+              [
+                "confidential information",
+                "maxfiy ma’lumotni"
+              ],
+              [
+                "coworker",
+                "hamkasbi"
+              ],
+              [
+                "advantage",
+                "manfaati"
+              ]
+            ]
           },
           {
             "id": "s5-2",
             "en": "He feels the temptation.",
             "uz": "U vasvasani his qiladi.",
             "start": 155.56,
-            "end": 157.33
+            "end": 157.33,
+            "words": [
+              155.68,
+              155.77,
+              156.24,
+              156.36
+            ],
+            "links": [
+              [
+                "temptation",
+                "vasvasani"
+              ]
+            ]
           },
           {
             "id": "s5-3",
             "en": "Knowing something others don't could give him leverage.",
             "uz": "Boshqalar bilmagan narsani bilish unga ustunlik berishi mumkin.",
             "start": 157.33,
-            "end": 160.51
+            "end": 160.51,
+            "words": [
+              157.45,
+              157.75,
+              158.14,
+              158.5,
+              159.11,
+              159.33,
+              159.52,
+              159.68
+            ],
+            "links": [
+              [
+                "leverage",
+                "ustunlik"
+              ],
+              [
+                "Knowing",
+                "bilish"
+              ]
+            ]
           },
           {
             "id": "s5-4",
             "en": "But he also sees the cost.",
             "uz": "Ammo u buning bahosini ham ko‘radi.",
             "start": 160.46,
-            "end": 162.53
+            "end": 162.53,
+            "words": [
+              160.58,
+              160.73,
+              160.86,
+              161.3,
+              161.63,
+              161.72
+            ],
+            "links": [
+              [
+                "cost",
+                "bahosini"
+              ]
+            ]
           },
           {
             "id": "s5-5",
             "en": "Betraying trust may win a small contest and destroy the possibility of healthy collaboration.",
             "uz": "Ishonchga xiyonat qilish kichik bir bahsda g‘alaba keltirishi, lekin sog‘lom hamkorlik imkoniyatini yo‘q qilishi mumkin.",
             "start": 162.46,
-            "end": 168.23
+            "end": 168.23,
+            "words": [
+              162.58,
+              163.1,
+              163.57,
+              163.78,
+              164.0,
+              164.04,
+              164.39,
+              165.21,
+              165.34,
+              165.85,
+              165.96,
+              166.67,
+              166.78,
+              167.15
+            ],
+            "links": [
+              [
+                "Betraying trust",
+                "Ishonchga xiyonat"
+              ],
+              [
+                "healthy collaboration",
+                "sog‘lom hamkorlik"
+              ],
+              [
+                "small contest",
+                "kichik bir bahsda"
+              ]
+            ]
           },
           {
             "id": "s5-6",
             "en": "He chooses not to spread the information.",
             "uz": "U bu ma’lumotni tarqatmaslikni tanlaydi.",
             "start": 168.22,
-            "end": 170.74
+            "end": 170.74,
+            "words": [
+              168.34,
+              168.46,
+              168.95,
+              169.32,
+              169.43,
+              169.74,
+              169.83
+            ],
+            "links": [
+              [
+                "spread",
+                "tarqatmaslikni"
+              ],
+              [
+                "information",
+                "ma’lumotni"
+              ]
+            ]
           },
           {
             "id": "s5-7",
             "en": "This is an important distinction between observing a power tactic and adopting it.",
             "uz": "Bu hokimiyat taktikasini kuzatish va uni o‘zlashtirish o‘rtasidagi muhim farqdir.",
             "start": 170.79,
-            "end": 175.52
+            "end": 175.52,
+            "words": [
+              170.91,
+              171.16,
+              171.35,
+              171.42,
+              171.96,
+              172.55,
+              172.91,
+              173.46,
+              173.51,
+              173.82,
+              174.39,
+              174.59,
+              175.12
+            ],
+            "links": [
+              [
+                "power tactic",
+                "hokimiyat taktikasini"
+              ],
+              [
+                "observing",
+                "kuzatish"
+              ],
+              [
+                "adopting",
+                "o‘zlashtirish"
+              ],
+              [
+                "distinction",
+                "farqdir"
+              ]
+            ]
           },
           {
             "id": "s5-8",
             "en": "Greene's book can sharpen awareness of manipulation, but awareness should make you less vulnerable to it, not automatically more willing to practice it.",
             "uz": "Grinning kitobi manipulyatsiyani sezishga yordam beradi, ammo bu bilim sizni unga qarshi himoyalashi kerak — o‘zingiz ham shunday yo‘l tutishingizga sabab bo‘lishi emas.",
             "start": 175.57,
-            "end": 183.58
+            "end": 183.58,
+            "words": [
+              175.69,
+              176.0,
+              176.3,
+              176.44,
+              176.88,
+              177.39,
+              177.48,
+              178.48,
+              178.61,
+              179.09,
+              179.31,
+              179.51,
+              179.69,
+              180.06,
+              180.57,
+              180.8,
+              181.12,
+              181.4,
+              181.99,
+              182.23,
+              182.57,
+              182.67,
+              183.2
+            ],
+            "links": [
+              [
+                "manipulation",
+                "manipulyatsiyani"
+              ],
+              [
+                "awareness",
+                "bilim"
+              ]
+            ]
           }
         ]
       },
@@ -356,63 +1432,259 @@
             "en": "Rustam starts noticing subtle pressure in negotiations.",
             "uz": "Rustam muzokaralardagi yashirin bosimni payqay boshlaydi.",
             "start": 183.68,
-            "end": 187.25
+            "end": 187.25,
+            "words": [
+              183.8,
+              184.17,
+              184.54,
+              185.02,
+              185.42,
+              185.93,
+              186.04
+            ],
+            "links": [
+              [
+                "subtle pressure",
+                "yashirin bosimni"
+              ],
+              [
+                "negotiations",
+                "muzokaralardagi"
+              ]
+            ]
           },
           {
             "id": "s6-2",
             "en": "A supplier creates an artificial deadline.",
             "uz": "Yetkazib beruvchi sun’iy muddat belgilaydi.",
             "start": 187.24,
-            "end": 189.9
+            "end": 189.9,
+            "words": [
+              187.36,
+              187.42,
+              187.98,
+              188.42,
+              188.52,
+              189.14
+            ],
+            "links": [
+              [
+                "supplier",
+                "Yetkazib beruvchi"
+              ],
+              [
+                "artificial deadline",
+                "sun’iy muddat"
+              ]
+            ]
           },
           {
             "id": "s6-3",
             "en": "A colleague offers praise immediately before asking for a favor.",
             "uz": "Hamkasbi biror narsa so‘rashdan oldin birdan maqtay boshlaydi.",
             "start": 189.88,
-            "end": 193.81
+            "end": 193.81,
+            "words": [
+              190.0,
+              190.07,
+              190.59,
+              190.96,
+              191.43,
+              192.12,
+              192.46,
+              192.87,
+              193.05,
+              193.08
+            ],
+            "links": [
+              [
+                "colleague",
+                "Hamkasbi"
+              ],
+              [
+                "praise",
+                "maqtay"
+              ],
+              [
+                "favor",
+                "biror narsa so‘rashdan"
+              ]
+            ]
           },
           {
             "id": "s6-4",
             "en": "A competitor tries to provoke an angry public response.",
             "uz": "Raqib uni hammaning oldida jahl bilan javob berishga undashga urinadi.",
             "start": 193.77,
-            "end": 197.27
+            "end": 197.27,
+            "words": [
+              193.89,
+              193.96,
+              194.6,
+              194.9,
+              195.01,
+              195.42,
+              195.52,
+              195.98,
+              196.41
+            ],
+            "links": [
+              [
+                "competitor",
+                "Raqib"
+              ],
+              [
+                "angry",
+                "jahl"
+              ],
+              [
+                "public",
+                "hammaning oldida"
+              ]
+            ]
           },
           {
             "id": "s6-5",
             "en": "Once Rustam sees the pattern, he can pause, verify the facts, and choose a response based on his actual interests.",
             "uz": "Bu qolipni payqagach, Rustam to‘xtab, faktlarni tekshirib, o‘zining haqiqiy manfaatlaridan kelib chiqib javob tanlay oladi.",
             "start": 197.28,
-            "end": 204.46
+            "end": 204.46,
+            "words": [
+              197.4,
+              197.64,
+              198.04,
+              198.36,
+              198.44,
+              199.13,
+              199.24,
+              199.42,
+              200.18,
+              200.65,
+              200.76,
+              201.39,
+              201.52,
+              201.81,
+              201.85,
+              202.42,
+              202.77,
+              202.87,
+              203.08,
+              203.62
+            ],
+            "links": [
+              [
+                "pattern",
+                "qolipni"
+              ],
+              [
+                "verify the facts",
+                "faktlarni tekshirib"
+              ],
+              [
+                "actual interests",
+                "haqiqiy manfaatlaridan"
+              ]
+            ]
           },
           {
             "id": "s6-6",
             "en": "He doesn't need to match every manipulation with another manipulation.",
             "uz": "U har bir manipulyatsiyaga boshqa manipulyatsiya bilan javob berishi shart emas.",
             "start": 204.4,
-            "end": 208.35
+            "end": 208.35,
+            "words": [
+              204.52,
+              204.63,
+              204.92,
+              205.09,
+              205.19,
+              205.52,
+              205.91,
+              206.71,
+              206.94,
+              207.31
+            ],
+            "links": [
+              [
+                "manipulation",
+                "manipulyatsiyaga"
+              ]
+            ]
           },
           {
             "id": "s6-7",
             "en": "Sometimes a firm boundary is stronger.",
             "uz": "Ba’zan qat’iy chegara kuchliroq bo‘ladi.",
             "start": 208.33,
-            "end": 211.15
+            "end": 211.15,
+            "words": [
+              208.45,
+              209.21,
+              209.26,
+              209.67,
+              210.2,
+              210.3
+            ],
+            "links": [
+              [
+                "firm boundary",
+                "qat’iy chegara"
+              ],
+              [
+                "stronger",
+                "kuchliroq"
+              ]
+            ]
           },
           {
             "id": "s6-8",
             "en": "Sometimes transparency is stronger.",
             "uz": "Ba’zan ochiqlik kuchliroq bo‘ladi.",
             "start": 211.09,
-            "end": 213.69
+            "end": 213.69,
+            "words": [
+              211.21,
+              211.91,
+              212.8,
+              212.92
+            ],
+            "links": [
+              [
+                "transparency",
+                "ochiqlik"
+              ],
+              [
+                "stronger",
+                "kuchliroq"
+              ]
+            ]
           },
           {
             "id": "s6-9",
             "en": "Sometimes refusing the game is the wisest move.",
             "uz": "Ba’zan esa bu o‘yinga qo‘shilmaslik eng oqilona yo‘ldir.",
             "start": 213.65,
-            "end": 217.07
+            "end": 217.07,
+            "words": [
+              213.77,
+              214.4,
+              215.07,
+              215.14,
+              215.53,
+              215.75,
+              215.83,
+              216.45
+            ],
+            "links": [
+              [
+                "game",
+                "o‘yinga"
+              ],
+              [
+                "wisest move",
+                "eng oqilona yo‘ldir"
+              ]
+            ]
           }
         ]
       },
@@ -428,56 +1700,301 @@
             "en": "The book also prompts a question about dependence.",
             "uz": "Kitob qaramlik haqida ham o‘ylashga undaydi.",
             "start": 217.15,
-            "end": 220.19
+            "end": 220.19,
+            "words": [
+              217.27,
+              217.34,
+              217.58,
+              218.0,
+              218.34,
+              218.38,
+              218.88,
+              219.2
+            ],
+            "links": [
+              [
+                "dependence",
+                "qaramlik"
+              ]
+            ]
           },
           {
             "id": "s7-2",
             "en": "If Rustam relies entirely on one person's approval for his career, a disagreement may feel catastrophic.",
             "uz": "Agar Rustamning martabasi butunlay bir kishining roziligiga bog‘liq bo‘lsa, bitta kelishmovchilik ham halokatdek tuyulishi mumkin.",
             "start": 220.16,
-            "end": 226.77
+            "end": 226.77,
+            "words": [
+              220.28,
+              220.46,
+              220.81,
+              221.24,
+              221.95,
+              222.1,
+              222.41,
+              222.83,
+              223.3,
+              223.46,
+              223.62,
+              224.34,
+              224.4,
+              225.1,
+              225.32,
+              225.6
+            ],
+            "links": [
+              [
+                "approval",
+                "roziligiga"
+              ],
+              [
+                "career",
+                "martabasi"
+              ],
+              [
+                "disagreement",
+                "kelishmovchilik"
+              ],
+              [
+                "catastrophic",
+                "halokatdek"
+              ]
+            ]
           },
           {
             "id": "s7-3",
             "en": "He begins developing useful skills and relationships across the organization, not to collect followers but to build professional resilience.",
             "uz": "U butun tashkilot bo‘ylab foydali ko‘nikmalar va munosabatlarni rivojlantira boshlaydi — tarafdorlar to‘plash uchun emas, balki kasbiy jihatdan mustahkamroq bo‘lish uchun.",
             "start": 226.79,
-            "end": 234.9
+            "end": 234.9,
+            "words": [
+              226.91,
+              227.01,
+              227.39,
+              227.94,
+              228.37,
+              228.84,
+              228.94,
+              229.67,
+              230.17,
+              230.29,
+              231.24,
+              231.42,
+              231.52,
+              231.88,
+              232.57,
+              232.79,
+              232.9,
+              233.26,
+              233.9
+            ],
+            "links": [
+              [
+                "useful skills",
+                "foydali ko‘nikmalar"
+              ],
+              [
+                "organization",
+                "tashkilot"
+              ],
+              [
+                "followers",
+                "tarafdorlar"
+              ],
+              [
+                "resilience",
+                "mustahkamroq"
+              ]
+            ]
           },
           {
             "id": "s7-4",
             "en": "His options expand because his value is not attached to a single patron.",
             "uz": "Uning imkoniyatlari kengayadi, chunki endi uning qadri yolg‘iz bir homiyga bog‘liq emas.",
             "start": 234.9,
-            "end": 239.44
+            "end": 239.44,
+            "words": [
+              235.02,
+              235.17,
+              235.62,
+              236.29,
+              236.6,
+              236.75,
+              237.15,
+              237.28,
+              237.56,
+              238.1,
+              238.23,
+              238.27,
+              238.69
+            ],
+            "links": [
+              [
+                "options",
+                "imkoniyatlari"
+              ],
+              [
+                "value",
+                "qadri"
+              ],
+              [
+                "patron",
+                "homiyga"
+              ]
+            ]
           },
           {
             "id": "s7-5",
             "en": "Over time, Rustam becomes less naive about status and more thoughtful about how he uses influence.",
             "uz": "Vaqt o‘tib, Rustam maqom masalasida soddalikni yo‘qotadi va ta’siridan qanday foydalanishini ko‘proq o‘ylaydigan bo‘ladi.",
             "start": 239.5,
-            "end": 245.69
+            "end": 245.69,
+            "words": [
+              239.62,
+              239.84,
+              240.47,
+              240.83,
+              241.22,
+              241.54,
+              241.96,
+              242.23,
+              242.86,
+              243.06,
+              243.25,
+              243.8,
+              244.02,
+              244.26,
+              244.41,
+              244.79
+            ],
+            "links": [
+              [
+                "naive",
+                "soddalikni"
+              ],
+              [
+                "status",
+                "maqom"
+              ],
+              [
+                "influence",
+                "ta’siridan"
+              ]
+            ]
           },
           {
             "id": "s7-6",
             "en": "He understands that workplaces contain competing interests, insecurity, and ambition.",
             "uz": "U ish joylarida raqobatdosh manfaatlar, ishonchsizlik va shuhratparastlik borligini tushunadi.",
             "start": 245.63,
-            "end": 250.88
+            "end": 250.88,
+            "words": [
+              245.75,
+              245.89,
+              246.49,
+              246.61,
+              247.29,
+              247.72,
+              248.25,
+              249.0,
+              249.93,
+              250.07
+            ],
+            "links": [
+              [
+                "workplaces",
+                "ish joylarida"
+              ],
+              [
+                "competing interests",
+                "raqobatdosh manfaatlar"
+              ],
+              [
+                "insecurity",
+                "ishonchsizlik"
+              ],
+              [
+                "ambition",
+                "shuhratparastlik"
+              ]
+            ]
           },
           {
             "id": "s7-7",
             "en": "He also understands that trust is a strategic asset with moral value.",
             "uz": "Shuningdek, ishonch ham strategik, ham axloqiy qadriyat ekanini anglaydi.",
             "start": 250.81,
-            "end": 255.48
+            "end": 255.48,
+            "words": [
+              250.93,
+              251.08,
+              251.49,
+              252.1,
+              252.25,
+              252.74,
+              252.91,
+              252.94,
+              253.63,
+              254.11,
+              254.3,
+              254.74
+            ],
+            "links": [
+              [
+                "trust",
+                "ishonch"
+              ],
+              [
+                "strategic",
+                "strategik"
+              ],
+              [
+                "moral",
+                "axloqiy"
+              ]
+            ]
           },
           {
             "id": "s7-8",
             "en": "The decisions he makes today shape the kind of professional others believe he is tomorrow.",
             "uz": "Bugungi qarorlari ertaga boshqalar uni qanday mutaxassis deb bilishini belgilaydi.",
             "start": 255.47,
-            "end": 260.53
+            "end": 260.53,
+            "words": [
+              255.59,
+              255.66,
+              256.19,
+              256.29,
+              256.56,
+              257.07,
+              257.46,
+              257.54,
+              257.83,
+              257.91,
+              258.66,
+              258.98,
+              259.34,
+              259.52,
+              259.7
+            ],
+            "links": [
+              [
+                "decisions",
+                "qarorlari"
+              ],
+              [
+                "today",
+                "Bugungi"
+              ],
+              [
+                "tomorrow",
+                "ertaga"
+              ],
+              [
+                "professional",
+                "mutaxassis"
+              ]
+            ]
           }
         ]
       },
@@ -493,35 +2010,142 @@
             "en": "Now think about a situation where power affects your choices.",
             "uz": "Endi hokimiyat tanlovlaringizga ta’sir qiladigan bir vaziyatni o‘ylab ko‘ring.",
             "start": 260.59,
-            "end": 264.25
+            "end": 264.25,
+            "words": [
+              260.71,
+              261.0,
+              261.28,
+              261.51,
+              261.54,
+              262.19,
+              262.35,
+              262.9,
+              263.26,
+              263.37
+            ],
+            "links": [
+              [
+                "situation",
+                "vaziyatni"
+              ],
+              [
+                "power",
+                "hokimiyat"
+              ],
+              [
+                "choices",
+                "tanlovlaringizga"
+              ]
+            ]
           },
           {
             "id": "s8-2",
             "en": "Perhaps you're afraid to disagree with someone important, or you feel your contributions are invisible.",
             "uz": "Balki siz muhim bir kishi bilan kelishmaslikdan qo‘rqarsiz yoki qo‘shgan hissangiz ko‘rinmayotgandek tuyular.",
             "start": 264.2,
-            "end": 269.61
+            "end": 269.61,
+            "words": [
+              264.32,
+              264.72,
+              264.88,
+              265.23,
+              265.32,
+              265.84,
+              266.03,
+              266.33,
+              267.12,
+              267.32,
+              267.46,
+              267.69,
+              267.83,
+              268.63,
+              268.75
+            ],
+            "links": [
+              [
+                "afraid",
+                "qo‘rqarsiz"
+              ],
+              [
+                "disagree",
+                "kelishmaslikdan"
+              ],
+              [
+                "contributions",
+                "hissangiz"
+              ],
+              [
+                "invisible",
+                "ko‘rinmayotgandek"
+              ]
+            ]
           },
           {
             "id": "s8-3",
             "en": "What are the actual incentives?",
             "uz": "Bu yerda har kim aslida nimadan manfaatdor?",
             "start": 269.55,
-            "end": 271.54
+            "end": 271.54,
+            "words": [
+              269.67,
+              269.82,
+              269.9,
+              270.08,
+              270.59
+            ]
           },
           {
             "id": "s8-4",
             "en": "What evidence do you have?",
             "uz": "Qanday dalillaringiz bor?",
             "start": 271.51,
-            "end": 273.1
+            "end": 273.1,
+            "words": [
+              271.63,
+              271.85,
+              272.32,
+              272.42,
+              272.53
+            ],
+            "links": [
+              [
+                "evidence",
+                "dalillaringiz"
+              ]
+            ]
           },
           {
             "id": "s8-5",
             "en": "What response would protect your interests without sacrificing your values?",
             "uz": "Qaysi javob qadriyatlaringizni qurbon qilmasdan manfaatlaringizni himoya qiladi?",
             "start": 273.12,
-            "end": 277.31
+            "end": 277.31,
+            "words": [
+              273.24,
+              273.42,
+              273.93,
+              274.07,
+              274.5,
+              274.64,
+              275.19,
+              275.59,
+              276.34,
+              276.47
+            ],
+            "links": [
+              [
+                "values",
+                "qadriyatlaringizni"
+              ],
+              [
+                "interests",
+                "manfaatlaringizni"
+              ],
+              [
+                "sacrificing",
+                "qurbon qilmasdan"
+              ]
+            ]
           }
         ]
       },
@@ -537,56 +2161,277 @@
             "en": "Rustam faces another situation that tests his judgment.",
             "uz": "Rustam aql-idrokini sinaydigan yana bir vaziyatga duch keladi.",
             "start": 277.41,
-            "end": 280.86
+            "end": 280.86,
+            "words": [
+              277.53,
+              277.92,
+              278.35,
+              278.71,
+              279.4,
+              279.54,
+              279.95,
+              280.12
+            ],
+            "links": [
+              [
+                "situation",
+                "vaziyatga"
+              ],
+              [
+                "judgment",
+                "aql-idrokini"
+              ]
+            ]
           },
           {
             "id": "s9-2",
             "en": "A senior employee repeatedly asks him to prepare research and then presents the findings without attribution.",
             "uz": "Katta lavozimdagi bir xodim undan qayta-qayta tadqiqot tayyorlashni so‘raydi, keyin esa natijalarni Rustamning nomini aytmasdan taqdim etadi.",
             "start": 280.81,
-            "end": 286.97
+            "end": 286.97,
+            "words": [
+              280.93,
+              280.99,
+              281.38,
+              281.9,
+              282.62,
+              282.99,
+              283.1,
+              283.22,
+              283.63,
+              284.17,
+              284.41,
+              284.56,
+              284.97,
+              285.05,
+              285.61,
+              286.07
+            ],
+            "links": [
+              [
+                "senior employee",
+                "Katta lavozimdagi bir xodim"
+              ],
+              [
+                "research",
+                "tadqiqot"
+              ],
+              [
+                "findings",
+                "natijalarni"
+              ]
+            ]
           },
           {
             "id": "s9-3",
             "en": "Rather than retaliating through gossip, Rustam begins documenting contributions in shared project notes and arranging brief updates where the relevant people can see the work.",
             "uz": "G‘iybat qilib o‘ch olish o‘rniga, Rustam kim nima qilganini umumiy loyiha qaydlarida yozib bora boshlaydi va tegishli odamlar ishni ko‘ra oladigan qisqa hisobotlar uyushtiradi.",
             "start": 286.9,
-            "end": 296.62
+            "end": 296.62,
+            "words": [
+              287.02,
+              287.33,
+              287.51,
+              288.23,
+              288.43,
+              289.25,
+              289.64,
+              290.01,
+              290.66,
+              291.51,
+              291.65,
+              292.08,
+              292.55,
+              292.96,
+              293.14,
+              293.6,
+              293.91,
+              294.48,
+              294.65,
+              294.74,
+              295.19,
+              295.53,
+              295.7,
+              295.95,
+              296.04
+            ],
+            "links": [
+              [
+                "gossip",
+                "G‘iybat"
+              ],
+              [
+                "project notes",
+                "loyiha qaydlarida"
+              ],
+              [
+                "brief updates",
+                "qisqa hisobotlar"
+              ]
+            ]
           },
           {
             "id": "s9-4",
             "en": "He also speaks privately with the colleague.",
             "uz": "U hamkasbi bilan yuzma-yuz ham gaplashadi.",
             "start": 296.6,
-            "end": 299.08
+            "end": 299.08,
+            "words": [
+              296.72,
+              296.86,
+              297.16,
+              297.5,
+              298.09,
+              298.25,
+              298.32
+            ],
+            "links": [
+              [
+                "privately",
+                "yuzma-yuz"
+              ],
+              [
+                "colleague",
+                "hamkasbi"
+              ]
+            ]
           },
           {
             "id": "s9-5",
             "en": "The first conversation is uncomfortable.",
             "uz": "Birinchi suhbat noqulay o‘tadi.",
             "start": 299.14,
-            "end": 301.7
+            "end": 301.7,
+            "words": [
+              299.26,
+              299.34,
+              299.65,
+              300.46,
+              300.76
+            ],
+            "links": [
+              [
+                "first conversation",
+                "Birinchi suhbat"
+              ],
+              [
+                "uncomfortable",
+                "noqulay"
+              ]
+            ]
           },
           {
             "id": "s9-6",
             "en": "The colleague explains that he assumed the work belonged to the team, while Rustam explains why accurate credit matters for accountability and career development.",
             "uz": "Hamkasbi bu ishni jamoaniki deb o‘ylaganini tushuntiradi, Rustam esa mehnat to‘g‘ri e’tirof etilishi mas’uliyat va martaba uchun nega muhimligini aytadi.",
             "start": 301.71,
-            "end": 310.28
+            "end": 310.28,
+            "words": [
+              301.83,
+              301.9,
+              302.29,
+              302.84,
+              302.96,
+              303.13,
+              303.65,
+              303.72,
+              304.03,
+              304.41,
+              304.5,
+              304.62,
+              305.32,
+              305.49,
+              305.89,
+              306.43,
+              306.57,
+              307.12,
+              307.47,
+              307.99,
+              308.14,
+              308.92,
+              309.07,
+              309.44
+            ],
+            "links": [
+              [
+                "team",
+                "jamoaniki"
+              ],
+              [
+                "accountability",
+                "mas’uliyat"
+              ],
+              [
+                "career",
+                "martaba"
+              ]
+            ]
           },
           {
             "id": "s9-7",
             "en": "They agree on a clearer way to present joint projects.",
             "uz": "Ular qo‘shma loyihalarni aniqroq taqdim etish usuliga kelishadi.",
             "start": 310.24,
-            "end": 313.55
+            "end": 313.55,
+            "words": [
+              310.36,
+              310.53,
+              310.92,
+              311.07,
+              311.12,
+              311.63,
+              311.87,
+              312.01,
+              312.39,
+              312.7
+            ],
+            "links": [
+              [
+                "joint projects",
+                "qo‘shma loyihalarni"
+              ],
+              [
+                "agree",
+                "kelishadi"
+              ]
+            ]
           },
           {
             "id": "s9-8",
             "en": "The resolution isn't perfect, but it works better than an escalating contest of humiliation.",
             "uz": "Yechim mukammal emas, lekin u bir-birini kamsitish bilan avj oladigan kurashdan ancha yaxshi.",
             "start": 313.54,
-            "end": 319.04
+            "end": 319.04,
+            "words": [
+              313.66,
+              313.75,
+              314.39,
+              314.68,
+              315.51,
+              315.63,
+              315.69,
+              316.0,
+              316.38,
+              316.53,
+              316.67,
+              317.27,
+              317.89,
+              317.97
+            ],
+            "links": [
+              [
+                "resolution",
+                "Yechim"
+              ],
+              [
+                "perfect",
+                "mukammal"
+              ],
+              [
+                "humiliation",
+                "kamsitish"
+              ]
+            ]
           }
         ]
       },
@@ -602,35 +2447,216 @@
             "en": "Rustam also notices that power is not only held by people with impressive job titles.",
             "uz": "Rustam hokimiyat faqat baland lavozimdagi odamlar qo‘lida emasligini ham payqaydi.",
             "start": 319.06,
-            "end": 324.37
+            "end": 324.37,
+            "words": [
+              319.18,
+              319.57,
+              319.96,
+              320.51,
+              320.67,
+              321.1,
+              321.25,
+              321.51,
+              321.74,
+              321.99,
+              322.18,
+              322.55,
+              322.73,
+              323.29,
+              323.63
+            ],
+            "links": [
+              [
+                "power",
+                "hokimiyat"
+              ],
+              [
+                "job titles",
+                "lavozimdagi"
+              ]
+            ]
           },
           {
             "id": "s10-2",
             "en": "A person who understands a critical process, earns trust, or connects teams may influence decisions without formal authority.",
             "uz": "Muhim jarayonni tushunadigan, ishonch qozongan yoki jamoalarni bog‘laydigan odam rasmiy vakolatisiz ham qarorlarga ta’sir qilishi mumkin.",
             "start": 324.33,
-            "end": 332.52
+            "end": 332.52,
+            "words": [
+              324.45,
+              324.53,
+              324.9,
+              325.08,
+              325.71,
+              325.76,
+              326.18,
+              327.19,
+              327.46,
+              328.15,
+              328.34,
+              328.77,
+              329.49,
+              329.79,
+              330.27,
+              330.85,
+              331.31,
+              331.77
+            ],
+            "links": [
+              [
+                "critical process",
+                "Muhim jarayonni"
+              ],
+              [
+                "trust",
+                "ishonch"
+              ],
+              [
+                "teams",
+                "jamoalarni"
+              ],
+              [
+                "formal authority",
+                "rasmiy vakolatisiz"
+              ]
+            ]
           },
           {
             "id": "s10-3",
             "en": "He invests in useful skills and dependable relationships instead of trying to appear mysterious or intimidating.",
             "uz": "U sirli yoki qo‘rqinchli ko‘rinishga urinish o‘rniga foydali ko‘nikmalar va ishonchli munosabatlarga e’tibor qaratadi.",
             "start": 332.5,
-            "end": 339.06
+            "end": 339.06,
+            "words": [
+              332.62,
+              332.75,
+              333.27,
+              333.41,
+              333.84,
+              334.41,
+              334.51,
+              335.06,
+              335.99,
+              336.35,
+              336.45,
+              336.72,
+              336.88,
+              337.2,
+              337.98,
+              338.14
+            ],
+            "links": [
+              [
+                "mysterious",
+                "sirli"
+              ],
+              [
+                "intimidating",
+                "qo‘rqinchli"
+              ],
+              [
+                "dependable relationships",
+                "ishonchli munosabatlarga"
+              ]
+            ]
           },
           {
             "id": "s10-4",
             "en": "In a conflict he asks three questions: what does each person want, what evidence supports my interpretation, and which response protects the long-term relationship or necessary boundary?",
             "uz": "Ziddiyatda u o‘ziga uchta savol beradi: har bir kishi nimani xohlaydi, mening talqinimni qanday dalillar tasdiqlaydi va qaysi javob uzoq muddatli munosabatni yoki zarur chegarani himoya qiladi?",
             "start": 339.09,
-            "end": 350.63
+            "end": 350.63,
+            "words": [
+              339.21,
+              339.31,
+              339.36,
+              340.1,
+              340.29,
+              340.68,
+              340.98,
+              342.0,
+              342.18,
+              342.37,
+              342.63,
+              343.0,
+              343.8,
+              344.02,
+              344.47,
+              344.97,
+              345.12,
+              346.29,
+              346.39,
+              346.69,
+              347.22,
+              347.77,
+              347.87,
+              348.42,
+              349.16,
+              349.32,
+              349.9
+            ],
+            "links": [
+              [
+                "conflict",
+                "Ziddiyatda"
+              ],
+              [
+                "three questions",
+                "uchta savol"
+              ],
+              [
+                "evidence",
+                "dalillar"
+              ],
+              [
+                "boundary",
+                "chegarani"
+              ]
+            ]
           },
           {
             "id": "s10-5",
             "en": "The more he understands the dynamics, the less he feels compelled to treat every disagreement as a battle he must win.",
             "uz": "U bu jarayonlarni qanchalik yaxshi tushunsa, har bir kelishmovchilikni albatta yutish kerak bo‘lgan jang deb bilish ehtiyoji shunchalik kamayadi.",
             "start": 350.66,
-            "end": 357.71
+            "end": 357.71,
+            "words": [
+              350.78,
+              350.86,
+              351.13,
+              351.28,
+              351.86,
+              351.98,
+              352.97,
+              353.04,
+              353.38,
+              353.5,
+              353.81,
+              354.33,
+              354.43,
+              354.82,
+              355.12,
+              355.84,
+              356.01,
+              356.05,
+              356.55,
+              356.7,
+              357.11
+            ],
+            "links": [
+              [
+                "disagreement",
+                "kelishmovchilikni"
+              ],
+              [
+                "battle",
+                "jang"
+              ],
+              [
+                "win",
+                "yutish"
+              ]
+            ]
           }
         ]
       },
@@ -646,42 +2672,173 @@
             "en": "Here's your Bookly challenge.",
             "uz": "Mana sizga Bookly topshirig‘i.",
             "start": 357.8,
-            "end": 359.36
+            "end": 359.36,
+            "words": [
+              357.92,
+              358.18,
+              358.3,
+              358.65
+            ],
+            "links": [
+              [
+                "challenge",
+                "topshirig‘i"
+              ]
+            ]
           },
           {
             "id": "s11-2",
             "en": "Identify one power dynamic in your environment.",
             "uz": "Atrofingizdagi bitta hokimiyat dinamikasini aniqlang.",
             "start": 359.45,
-            "end": 362.62
+            "end": 362.62,
+            "words": [
+              359.57,
+              360.09,
+              360.52,
+              360.88,
+              361.41,
+              361.53,
+              361.81
+            ],
+            "links": [
+              [
+                "power dynamic",
+                "hokimiyat dinamikasini"
+              ],
+              [
+                "environment",
+                "Atrofingizdagi"
+              ]
+            ]
           },
           {
             "id": "s11-3",
             "en": "Write down who makes decisions, what they may care about, and which boundaries you need to maintain.",
             "uz": "Qarorlarni kim qabul qilishini, ular nimaga e’tibor berishi mumkinligini va qaysi chegaralarni saqlashingiz kerakligini yozib qo‘ying.",
             "start": 362.64,
-            "end": 368.16
+            "end": 368.16,
+            "words": [
+              362.76,
+              362.99,
+              363.24,
+              363.48,
+              363.72,
+              364.68,
+              364.86,
+              364.97,
+              365.13,
+              365.42,
+              365.98,
+              366.12,
+              366.38,
+              366.94,
+              367.03,
+              367.22,
+              367.31
+            ],
+            "links": [
+              [
+                "decisions",
+                "Qarorlarni"
+              ],
+              [
+                "boundaries",
+                "chegaralarni"
+              ],
+              [
+                "Write down",
+                "yozib qo‘ying"
+              ]
+            ]
           },
           {
             "id": "s11-4",
             "en": "Choose one respectful action that improves clarity or protects your work.",
             "uz": "Aniqlikni oshiradigan yoki ishingizni himoya qiladigan bitta hurmatli harakatni tanlang.",
             "start": 368.1,
-            "end": 372.38
+            "end": 372.38,
+            "words": [
+              368.22,
+              368.5,
+              368.8,
+              369.46,
+              369.9,
+              370.01,
+              370.5,
+              371.07,
+              371.23,
+              371.7,
+              371.8
+            ],
+            "links": [
+              [
+                "respectful action",
+                "hurmatli harakatni"
+              ],
+              [
+                "clarity",
+                "Aniqlikni"
+              ],
+              [
+                "protects",
+                "himoya qiladigan"
+              ]
+            ]
           },
           {
             "id": "s11-5",
             "en": "Understanding power can help you navigate reality.",
             "uz": "Hokimiyatni tushunish hayotdagi haqiqiy vaziyatlarda to‘g‘ri yo‘l topishga yordam beradi.",
             "start": 372.45,
-            "end": 375.61
+            "end": 375.61,
+            "words": [
+              372.57,
+              373.18,
+              373.61,
+              373.78,
+              374.09,
+              374.19,
+              374.74
+            ],
+            "links": [
+              [
+                "Understanding power",
+                "Hokimiyatni tushunish"
+              ],
+              [
+                "reality",
+                "haqiqiy vaziyatlarda"
+              ]
+            ]
           },
           {
             "id": "s11-6",
             "en": "How you use that understanding is still a choice.",
             "uz": "Bu tushunchadan qanday foydalanish esa baribir sizning tanlovingiz.",
             "start": 375.55,
-            "end": 378.62
+            "end": 378.62,
+            "words": [
+              375.67,
+              375.88,
+              376.09,
+              376.4,
+              376.57,
+              377.33,
+              377.48,
+              377.97,
+              378.0
+            ],
+            "links": [
+              [
+                "choice",
+                "tanlovingiz"
+              ],
+              [
+                "understanding",
+                "tushunchadan"
+              ]
+            ]
           }
         ]
       }

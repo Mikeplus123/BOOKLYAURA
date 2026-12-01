@@ -3,6 +3,8 @@ import { NextResponse, type NextRequest } from "next/server";
 import { isAppUserAgent } from "@/lib/platform";
 import { SUPABASE_KEY, SUPABASE_URL, isSupabaseConfigured } from "@/lib/supabase/config";
 
+const NEEDS_ACCOUNT = /^\/(s\/[^/]+\/(learn|practice)|me)(\/|$)/;
+
 // Keeps the Supabase auth session fresh on every navigation (rotates cookies before expiry).
 export async function proxy(request: NextRequest) {
   // The content admin is a desktop tool; keep it out of the Android app.
@@ -30,7 +32,15 @@ export async function proxy(request: NextRequest) {
 
   // Do not put code between createServerClient and getClaims(): it refreshes an expiring session and
   // verifies the token locally (signing keys), so most navigations need no round trip to Supabase Auth.
-  await supabase.auth.getClaims();
+  const { data } = await supabase.auth.getClaims();
+
+  // Learning needs an account: the reader, practice and the learner's shelf. The landing page,
+  // library and book pages stay public so people can see what they get before signing up.
+  if (!data?.claims?.sub && NEEDS_ACCOUNT.test(request.nextUrl.pathname)) {
+    const login = new URL("/login", request.url);
+    login.searchParams.set("next", request.nextUrl.pathname + request.nextUrl.search);
+    return NextResponse.redirect(login);
+  }
   return response;
 }
 

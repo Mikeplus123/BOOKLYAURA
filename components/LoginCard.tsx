@@ -19,7 +19,7 @@ export function LoginCard({ next, error, aiEnabled = false }: { next: string; er
     <div className="login-card">
       <LogoMark size={56} />
       <h1>Bookly’ga kiring</h1>
-      <p className="muted">Bir bosishda — parol kerak emas.</p>
+      <p className="muted">Kitoblarni o‘qish va tinglash uchun hisob kerak. Bir bosishda — parol kerak emas.</p>
 
       {error && (
         <p className="alert" role="alert">
@@ -68,7 +68,7 @@ export function LoginCard({ next, error, aiEnabled = false }: { next: string; er
         Davom etib, <Link href="/terms">Foydalanish shartlari</Link> va <Link href="/privacy">Maxfiylik siyosati</Link>ga rozilik bildirasiz.
       </p>
       <Link href="/library" className="link-btn">
-        Hisobsiz davom etish
+        Avval kutubxonani ko‘rish
       </Link>
     </div>
   );

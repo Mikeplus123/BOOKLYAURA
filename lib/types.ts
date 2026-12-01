@@ -92,6 +92,10 @@ export interface Sentence {
   end?: number;
   /** Set by the AI builder when the translation was machine-generated and needs a human check. */
   review?: boolean;
+  /** English narration: start time of each whitespace-separated word (karaoke highlight). */
+  words?: number[];
+  /** Key word pairs [English phrase, Uzbek phrase] that light up together. */
+  links?: [string, string][];
 }
 
 export interface Section {
