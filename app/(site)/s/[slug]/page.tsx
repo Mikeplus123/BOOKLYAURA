@@ -41,7 +41,13 @@ export default async function SummaryPage({ params }: Params) {
         </div>
         <div className="summary-info">
           <div className="badges">
-            <span className={`badge ${summary.isFree ? "badge-free" : "badge-premium"}`}>{summary.isFree ? "Bepul" : "Premium"}</span>
+            {summary.isFree ? (
+              !viewer.isPremium && <span className="badge badge-free">Bepul</span>
+            ) : (
+              <span className="badge badge-premium badge-star">
+                <Icon name="star" size={12} /> Premium
+              </span>
+            )}
             {summary.languages.map((l) => (
               <span key={l} className="lang">
                 {LANG_LABEL[l]}
@@ -82,13 +88,15 @@ export default async function SummaryPage({ params }: Params) {
 
           {summary.locked ? (
             <div className="locked">
-              <Icon name="lock" size={22} />
+              <span className="locked-star" aria-hidden>
+                <Icon name="star" size={22} />
+              </span>
               <div>
-                <h2>Bu dars Premium a’zolar uchun</h2>
-                <p>Bepul darslar bilan Bookly’ni sinab ko‘ring. Yoqsa, Premium bilan butun kutubxonani oching.</p>
+                <h2>Premium kitob</h2>
+                <p>Bu kitob va butun kutubxona Premium’da ochiladi.</p>
                 <div className="locked-actions">
                   <Link href="/premium" className="btn btn-gold">
-                    Premiumni ko‘rish
+                    <Icon name="star" size={18} /> Premiumni ochish
                   </Link>
                   {isSupabaseConfigured && !viewer.userId && (
                     <Link href={`/login?next=/s/${slug}`} className="btn btn-soft">
@@ -125,7 +133,7 @@ export default async function SummaryPage({ params }: Params) {
           <section>
             <h2 className="h3">Darsdan keyin</h2>
             <p className="prose muted">
-              {summary.content.questions.length} ta tushunish savoli · {summary.content.vocab.length} ta foydali so‘z · 1 ta amaliy qadam (ixtiyoriy)
+              {summary.content.questions.length} ta savol · {summary.content.vocab.length} ta yangi so‘z · 1 ta amaliy topshiriq
             </p>
           </section>
         )}
@@ -136,7 +144,7 @@ export default async function SummaryPage({ params }: Params) {
       {next.length > 0 && (
         <section className="section-tight" aria-labelledby="next-title">
           <h2 className="h3" id="next-title">
-            Sizga yana yoqishi mumkin
+            Keyingi kitob
           </h2>
           <div className="grid-cards">
             {next.map((s) => (

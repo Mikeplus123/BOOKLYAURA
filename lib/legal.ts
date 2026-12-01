@@ -1,7 +1,7 @@
 // Legal texts: Privacy Policy, Terms of Use, account deletion. Uzbek first, full English version
 // below (Google Play reviewers read English). Update LEGAL_UPDATED whenever the text changes.
 
-export const LEGAL_UPDATED = "2026-11-25";
+export const LEGAL_UPDATED = "2026-12-01";
 export const OPERATOR = "Supernova’s jamoasi (Bookly loyihasi)";
 export const OPERATOR_EN = "the Supernova’s team (the Bookly project)";
 export const SUPPORT_EMAIL = process.env.NEXT_PUBLIC_SUPPORT_EMAIL || "";
@@ -38,11 +38,12 @@ export const privacyUz = (): LegalSection[] => [
     h: "2. Qanday ma’lumotlarni yig‘amiz",
     ul: [
       "Hisob ma’lumotlari (faqat Google orqali kirsangiz): ism, email manzil, profil rasmi va Google hisob identifikatori. Parolingizni hech qachon olmaymiz.",
+      "Profil savollari (birinchi kirishda): ism, tug‘ilgan sana, ingliz tili darajasi va qiziqishlar. Ular darslarni sizga moslashtirish uchun ishlatiladi va boshqalarga ko‘rsatilmaydi.",
       "O‘qish ma’lumotlari: darslardagi progress, saqlangan darslar, mashq natijalari, sozlamalar (mavzu, matn o‘lchami, tezlik) va AI tushuntirishlardan kunlik foydalanish soni.",
       "Siz yozgan kontent: baholar va sharhlar (ismingiz va profil rasmingiz sharh yonida boshqalarga ko‘rinadi), shikoyatlar va ularning sababi.",
       "Ilovadan foydalanish statistikasi: qaysi darslar ochilgani, tugatilgani, rejim almashtirilgani kabi hodisalar. Ular tasodifiy qurilma identifikatori (anonim ID) va kirgan bo‘lsangiz hisob ID bilan bog‘lanadi.",
       "Kutish ro‘yxati: email, ism va (ixtiyoriy) Telegram foydalanuvchi nomi — agar o‘zingiz qoldirsangiz.",
-      "Xaridlar (Premium): to‘lovni Google Play amalga oshiradi. Biz karta ma’lumotlarini ko‘rmaymiz; faqat obuna holati, muddati va xarid identifikatorini olamiz.",
+      "Xaridlar (Premium): ilovada to‘lovni Google Play amalga oshiradi. Saytda kartaga o‘tkazma qilsangiz, buyurtma (chek kodi, reja, summa, email) va sizga berilgan vaucher saqlanadi. Ikkala holatda ham karta ma’lumotlaringizni ko‘rmaymiz va saqlamaymiz.",
     ],
     after: [
       "Biz joylashuv, kontaktlar, rasmlar, mikrofon yoki kamera ma’lumotlarini yig‘maymiz. Ilovada reklama va reklama kuzatuv vositalari yo‘q.",
@@ -130,11 +131,12 @@ export const privacyEn = (): LegalSection[] => [
     h: "2. Data we collect",
     ul: [
       "Account data (only if you sign in with Google): name, email address, profile photo and Google account identifier. We never receive your password.",
+      "Profile questions (on first sign-in): name, date of birth, English level and interests. They are used to personalise lessons and are never shown to others.",
       "Learning data: lesson progress, saved lessons, practice results, preferences (theme, text size, speed) and your daily count of AI explanations.",
       "Content you create: ratings and reviews (your name and profile photo are shown publicly next to a review), and reports you submit with their reason.",
       "App usage analytics: events such as lesson opened, completed or mode changed, linked to a random device identifier and, if signed in, your account ID.",
       "Waitlist: email, name and (optional) Telegram username, only if you provide them.",
-      "Purchases (Premium): payments are processed by Google Play. We never see card details; we receive subscription status, expiry and a purchase identifier.",
+      "Purchases (Premium): in the app, payments are processed by Google Play. On the website, if you pay by card transfer, we store the order (check code, plan, amount, email) and the voucher issued to you. In both cases we never see or store your card details.",
     ],
     after: ["We do not collect location, contacts, photos, microphone or camera data. The app contains no ads and no advertising trackers."],
   },

@@ -3,6 +3,7 @@ import Link from "next/link";
 import { useBookly } from "@/lib/store";
 import type { SummaryMeta } from "@/lib/types";
 import { LANG_LABEL, levelEn, topicLabel } from "@/lib/types";
+import { useAuth } from "./AuthProvider";
 import { BookCover } from "./BookCover";
 import { Icon } from "./Icon";
 
@@ -10,18 +11,20 @@ export function SummaryCard({ meta }: { meta: SummaryMeta }) {
   const progress = useBookly((s) => s.progress[meta.slug]);
   const done = Boolean(progress?.completedAt);
   const pct = done ? 100 : Math.round(progress?.percent ?? 0);
+  const { isPremium } = useAuth();
 
   return (
     <Link href={`/s/${meta.slug}`} className="card" aria-label={`${meta.titleUz || meta.title} — ${meta.author}`}>
       <div className="card-cover">
         <BookCover meta={meta} size="md" />
-        <span className={`badge ${meta.isFree ? "badge-free" : "badge-premium"}`}>
-          {meta.isFree ? "Bepul" : (
-            <>
-              <Icon name="lock" size={12} /> Premium
-            </>
-          )}
-        </span>
+        {/* Premium books carry a gold star (an invitation, not a lock). Members don't need the "free" label. */}
+        {!meta.isFree ? (
+          <span className="badge badge-premium badge-star">
+            <Icon name="star" size={12} /> Premium
+          </span>
+        ) : (
+          !isPremium && <span className="badge badge-free">Bepul</span>
+        )}
       </div>
       <div className="card-body">
         <h3 className="card-title">{meta.titleUz || meta.title}</h3>

@@ -1,6 +1,6 @@
 "use client";
 import Link from "next/link";
-import { useEffect } from "react";
+import { useEffect, useState } from "react";
 import { haptic } from "@/lib/native/haptics";
 import { setSaved, useBookly } from "@/lib/store";
 import { track } from "@/lib/track";
@@ -12,6 +12,8 @@ export function SummaryActions({ slug, title, total, hasAudio }: { slug: string;
   const progress = useBookly((s) => s.progress[slug]);
   const saved = useBookly((s) => s.library[slug]?.saved ?? false);
   const practice = useBookly((s) => s.practice[slug]);
+
+  const [justSaved, setJustSaved] = useState(false);
 
   useEffect(() => track("summary_view", slug), [slug]);
 
@@ -41,11 +43,18 @@ export function SummaryActions({ slug, title, total, hasAudio }: { slug: string;
         </Link>
       </div>
       <div className="summary-actions-row">
-        <button type="button" className={`btn btn-soft${saved ? " is-on" : ""}`} aria-pressed={saved} onClick={() => {
+        <button
+          type="button"
+          className={`btn btn-soft${saved ? " is-on" : ""}`}
+          aria-pressed={saved}
+          title={saved ? "Kitoblarim → Keyinroq ro‘yxatidan olib tashlash" : "Kitoblarim → Keyinroq ro‘yxatiga qo‘shish"}
+          onClick={() => {
             haptic(saved ? "soft" : "success");
             setSaved(slug, !saved);
-          }}>
-          <Icon name={saved ? "bookmark-filled" : "bookmark"} /> {saved ? "Saqlangan" : "Saqlash"}
+            setJustSaved(!saved);
+          }}
+        >
+          <Icon name={saved ? "bookmark-filled" : "bookmark"} /> {saved ? "Ro‘yxatda" : "Keyinroq o‘qish"}
         </button>
         {progress?.completedAt && (
           <Link href={`/s/${slug}/practice`} className="btn btn-soft">
@@ -55,6 +64,11 @@ export function SummaryActions({ slug, title, total, hasAudio }: { slug: string;
         <ShareButton slug={slug} title={title} />
         <span className="muted small">{total} ta jumla</span>
       </div>
+      {justSaved && saved && (
+        <p className="save-note" role="status">
+          <Icon name="check" size={16} /> Qo‘shildi: <Link href="/me">Kitoblarim → Keyinroq</Link>
+        </p>
+      )}
     </div>
   );
 }
