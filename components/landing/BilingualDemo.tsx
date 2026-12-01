@@ -35,7 +35,7 @@ export function BilingualDemo() {
       <div className="demo-top">
         <span className="demo-dot" />
         <span className="demo-title">Atomic Habits</span>
-        <span className="demo-meta">5 daq · B1</span>
+        <span className="demo-meta">7 daq · B1</span>
       </div>
       <div className="segmented segmented-sm" role="radiogroup" aria-label="Matn rejimi (namuna)">
         {MODES.map((m) => (

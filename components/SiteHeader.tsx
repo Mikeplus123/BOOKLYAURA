@@ -6,6 +6,7 @@ import { useEffect, useRef, useState } from "react";
 import { useAuth } from "./AuthProvider";
 import { Icon } from "./Icon";
 import { Logo } from "./Logo";
+import { ThemeSwitch } from "./ThemeSwitch";
 import { isNativeApp } from "@/lib/platform";
 import { haptic } from "@/lib/native/haptics";
 
@@ -128,6 +129,9 @@ function AccountButton() {
               <Icon name="settings" /> Kontent boshqaruvi
             </Link>
           )}
+          <div className="menu-theme">
+            <ThemeSwitch compact />
+          </div>
           <button type="button" role="menuitem" onClick={() => signOut()}>
             <Icon name="logout" /> Chiqish
           </button>

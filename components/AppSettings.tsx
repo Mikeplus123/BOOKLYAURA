@@ -13,6 +13,7 @@ import { track } from "@/lib/track";
 import { useAuth } from "./AuthProvider";
 import { DeleteAccount } from "./DeleteAccount";
 import { Icon } from "./Icon";
+import { ThemeSwitch } from "./ThemeSwitch";
 
 const pad = (n: number) => String(n).padStart(2, "0");
 
@@ -60,13 +61,24 @@ export function AppSettings() {
       </h2>
 
       <div className="settings-group">
+        <div className="setting setting-theme">
+          <span className="setting-icon" aria-hidden>
+            <Icon name="auto" />
+          </span>
+          <div className="setting-text">
+            <strong>Mavzu</strong>
+            <small>Avto — telefoningiz sozlamasiga qarab</small>
+          </div>
+          <ThemeSwitch />
+        </div>
+
         <div className="setting">
           <span className="setting-icon" aria-hidden>
             <Icon name="bell" />
           </span>
           <div className="setting-text">
             <strong>Kunlik eslatma</strong>
-            <small>{native ? "Har kuni 5 daqiqalik dars uchun eslatma" : "Bookly Android ilovasida mavjud"}</small>
+            <small>{native ? "Har kuni 7 daqiqalik dars uchun eslatma" : "Bookly Android ilovasida mavjud"}</small>
           </div>
           {native ? (
             <label className="toggle">

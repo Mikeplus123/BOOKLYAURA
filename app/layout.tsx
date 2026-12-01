@@ -34,8 +34,8 @@ export const viewport: Viewport = {
   // Edge-to-edge in the Android app (required on Android 15+); content pads itself with env(safe-area-inset-*).
   viewportFit: "cover",
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#FBFAF6" },
-    { media: "(prefers-color-scheme: dark)", color: "#0C1714" },
+    { media: "(prefers-color-scheme: light)", color: "#F7F6F3" },
+    { media: "(prefers-color-scheme: dark)", color: "#131312" },
   ],
 };
 

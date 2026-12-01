@@ -42,6 +42,8 @@ export interface Prefs {
   mode: ReadingMode;
   /** Vibration feedback on taps, answers and gestures (phones only). */
   haptics: boolean;
+  /** Reading plan: local day ("YYYY-MM-DD") → summary slug. Synced with the other prefs. */
+  plan?: Record<string, string>;
   updatedAt: string;
 }
 
@@ -178,6 +180,17 @@ export function savePractice(slug: string, score: number, total: number, answers
 export function setPrefs(patch: Partial<Omit<Prefs, "updatedAt">>) {
   setState({ ...state, prefs: { ...state.prefs, ...patch, updatedAt: now() } });
   queuePush("prefs", "prefs");
+}
+
+/** Plan a book for a day, or clear the day with `slug = null`. */
+export function setPlanDay(day: string, slug: string | null) {
+  const plan = { ...(state.prefs.plan ?? {}) };
+  if (slug) plan[day] = slug;
+  else delete plan[day];
+  // Keep the plan small: forget days more than 60 days ago.
+  const cutoff = new Date(Date.now() - 60 * 864e5).toISOString().slice(0, 10);
+  for (const d of Object.keys(plan)) if (d < cutoff) delete plan[d];
+  setPrefs({ plan });
 }
 
 // ─── server sync ─────────────────────────────────────────────────────────────
