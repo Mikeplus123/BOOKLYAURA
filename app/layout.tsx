@@ -8,6 +8,7 @@ import { PrefsEffect } from "@/components/PrefsEffect";
 import { NativeBridge } from "@/components/native/NativeBridge";
 import { OfflineBanner } from "@/components/native/OfflineBanner";
 import { OnboardingGate } from "@/components/onboarding/OnboardingGate";
+import { ProfilePrompt } from "@/components/onboarding/ProfilePrompt";
 
 const siteUrl = process.env.NEXT_PUBLIC_SITE_URL || "http://localhost:3000";
 
@@ -53,6 +54,7 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
           <NativeBridge />
           <OfflineBanner />
           <OnboardingGate />
+          <ProfilePrompt />
           {children}
         </AuthProvider>
       </body>

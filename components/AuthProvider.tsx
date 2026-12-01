@@ -33,6 +33,8 @@ interface AuthValue {
   refreshEntitlements: () => Promise<void>;
   /** Signed in, profile loaded, and the welcome questions haven't been answered yet. */
   needsOnboarding: boolean;
+  /** Onboarded before the birthday / level questions existed: ask them in a popup. */
+  profileIncomplete: boolean;
 }
 
 const AuthContext = createContext<AuthValue | null>(null);
@@ -155,6 +157,7 @@ export function AuthProvider({ children }: { children: ReactNode }) {
       isPremium,
       isAdmin: profile?.role === "admin",
       needsOnboarding: Boolean(user && profile && profile.onboarded_at === null),
+      profileIncomplete: Boolean(user && profile && profile.onboarded_at && (!profile.birth_date || !profile.english_level)),
       signInWithGoogle,
       signInError,
       signOut,

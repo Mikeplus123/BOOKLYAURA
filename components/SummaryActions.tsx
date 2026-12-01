@@ -25,21 +25,16 @@ export function SummaryActions({ slug, title, total, hasAudio }: { slug: string;
           <Icon name="play" /> Davom ettirish · {Math.round(progress.percent)}%
         </Link>
       )}
-      <div className="start-grid">
+      <div className="start-grid start-grid-2">
         <Link href={`/s/${slug}/learn?format=both`} className={`start-option${inProgress ? "" : " is-primary"}`}>
-          <Icon name="both" size={22} />
-          <strong>O‘qib tinglash</strong>
-          <small>Matn diktor bilan birga belgilanadi</small>
-        </Link>
-        <Link href={`/s/${slug}/learn?format=read`} className="start-option">
           <Icon name="book" size={22} />
-          <strong>Faqat o‘qish</strong>
-          <small>O‘z tezligingizda</small>
+          <strong>Matn</strong>
+          <small>{hasAudio ? "O‘qing yoki diktor bilan birga" : "O‘z tezligingizda"}</small>
         </Link>
         <Link href={`/s/${slug}/learn?format=listen`} className="start-option">
           <Icon name="headphones" size={22} />
-          <strong>Faqat tinglash</strong>
-          <small>{hasAudio ? "Ekranga qaramasdan" : "Brauzer ovozi bilan (namuna)"}</small>
+          <strong>Tinglash</strong>
+          <small>{hasAudio ? "Katta taglavhalar bilan" : "Brauzer ovozi bilan"}</small>
         </Link>
       </div>
       <div className="summary-actions-row">

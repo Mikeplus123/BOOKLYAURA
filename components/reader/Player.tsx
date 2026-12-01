@@ -39,10 +39,11 @@ const MODES_RU: typeof MODES = [
 
 const audioLangKey = (slug: string) => `bookly:audio-lang:${slug}`;
 
-const FORMATS: { id: StudyFormat; label: string; icon: "book" | "headphones" | "both" }[] = [
-  { id: "both", label: "O‘qib tinglash", icon: "both" },
-  { id: "read", label: "Faqat o‘qish", icon: "book" },
-  { id: "listen", label: "Faqat tinglash", icon: "headphones" },
+// Two views of the same lesson: the text (read, or read along with the narrator) and full-screen
+// captions for listening. ("read" from older links opens the text view.)
+const VIEWS: { id: StudyFormat; label: string; icon: "book" | "headphones" }[] = [
+  { id: "both", label: "Matn", icon: "book" },
+  { id: "listen", label: "Tinglash", icon: "headphones" },
 ];
 
 const TEXT_SIZES = ["Kichik", "O‘rta", "Katta", "Juda katta"];
@@ -97,7 +98,10 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
   });
 
   const [mode, setMode] = useState<ReadingMode>(() => getState().prefs.mode);
-  const [format, setFormat] = useState<StudyFormat>(initialFormat ?? initial.format ?? "both");
+  const [format, setFormat] = useState<StudyFormat>(() => {
+    const f = initialFormat ?? initial.format ?? "both";
+    return f === "read" ? "both" : f;
+  });
   const [selected, setSelected] = useState<number | null>(null);
   const [revealed, setRevealed] = useState<Set<number>>(() => new Set());
   const [vocabOpen, setVocabOpen] = useState<{ index: number; rect: DOMRect } | null>(null);
@@ -107,7 +111,6 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
   const [completed, setCompleted] = useState(false);
   const [readIndex, setReadIndex] = useState(initial.index);
 
-  const [npOpen, setNpOpen] = useState(false);
   const [sleep, setSleep] = useState<SleepMode>({ kind: "off" });
   const [sleepToast, setSleepToast] = useState(false);
 
@@ -207,7 +210,8 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
   }, [audioLang]);
 
   // ─── progress saving ───
-  const position = format === "read" && !pb.playing ? readIndex : pb.index;
+  // Listening: the narrator's sentence. Reading with the audio paused: the sentence on screen.
+  const position = format === "listen" || pb.playing ? pb.index : readIndex;
   useEffect(() => {
     if (completed) return;
     const t = setTimeout(() => {
@@ -278,9 +282,11 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
   };
 
   const changeFormat = (f: StudyFormat) => {
+    if (f === format) return;
+    haptic("soft");
+    // Opening the captions from the text continues from where the learner is reading.
+    if (f === "listen" && !pb.playing && readIndex !== pb.index && pb.canFollow) pb.goTo(readIndex, { play: false });
     setFormat(f);
-    if (f === "read" && pb.playing) pb.pause();
-    if (f !== "read" && !pb.playing && format === "read") pb.goTo(readIndex, { play: false });
   };
 
   const onSelect = useCallback((i: number) => setSelected((cur) => (cur === i ? null : i)), []);
@@ -324,7 +330,7 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
         setSelected(null);
         return;
       }
-      if (format === "read" || pb.kind === "none") return;
+      if (pb.kind === "none") return;
       if (e.key === " " && !(e.target as HTMLElement)?.closest("button")) {
         e.preventDefault();
         pb.toggle();
@@ -405,14 +411,16 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
               ))}
             </div>
           )}
-          <div className="format-switch" role="radiogroup" aria-label="O‘rganish usuli">
-            {FORMATS.map((f) => (
-              <button key={f.id} type="button" role="radio" aria-checked={format === f.id} aria-label={f.label} title={f.label} className={format === f.id ? "is-on" : ""} onClick={() => changeFormat(f.id)}>
-                <Icon name={f.icon} />
-                <span>{f.label}</span>
-              </button>
-            ))}
-          </div>
+          {pb.kind !== "none" && (
+            <div className="view-switch" role="radiogroup" aria-label="Ko‘rinish">
+              {VIEWS.map((f) => (
+                <button key={f.id} type="button" role="radio" aria-checked={format === f.id} className={format === f.id ? "is-on" : ""} onClick={() => changeFormat(f.id)}>
+                  <Icon name={f.icon} size={18} />
+                  <span>{f.label}</span>
+                </button>
+              ))}
+            </div>
+          )}
         </div>
       </header>
 
@@ -466,9 +474,7 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
           </p>
         )}
 
-        {format === "listen" ? (
-          <ListenPanel pb={pb} total={total} sectionTitle={mode === "uzbek" ? (trLang === "ru" ? currentSection?.heading.ru ?? currentSection?.heading.uz : currentSection?.heading.uz) : currentSection?.heading.en} onShowText={() => changeFormat("both")} onExpand={() => setNpOpen(true)} />
-        ) : (
+        {
           <article className="reader-text" aria-label="Dars matni">
             {content.sections.map((section) => (
               <section key={section.id} className="reader-section">
@@ -486,6 +492,8 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
                         mode={mode}
                         trLang={trLang}
                         active={fs.index === activeIndex}
+                        karaoke={fs.index === activeIndex && pb.playing && audioLang === "en" && format !== "listen"}
+                        audio={pb.audioElement}
                         selected={fs.index === selected}
                         revealed={revealed.has(fs.index)}
                         onSelect={onSelect}
@@ -510,7 +518,7 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
               </section>
             ))}
 
-            {!isDone && format === "read" && (
+            {!isDone && !pb.playing && (
               <div className="read-finish">
                 <button type="button" className="btn btn-primary" onClick={markRead}>
                   <Icon name="check" /> O‘qib tugatdim
@@ -518,7 +526,7 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
               </div>
             )}
           </article>
-        )}
+        }
 
         {isDone && <FinishPanel offline={offline} slug={slug} hasPractice={content.questions.length > 0 || content.vocab.length > 0} takeaway={content.takeaway} nextUp={nextUp} onRestart={restart} />}
       </main>
@@ -537,29 +545,20 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
       )}
 
       {/* ─── player bar ─── */}
-      {format !== "read" && pb.kind !== "none" ? (
+      {pb.kind !== "none" && format !== "listen" ? (
         <PlayerBar
           pb={pb}
           progressPct={progressPct}
           total={total}
           onRate={setRate}
-          onExpand={() => {
-            haptic("soft");
-            setNpOpen(true);
-          }}
+          onExpand={() => changeFormat("listen")}
           sectionTitle={currentSection?.heading.uz || currentSection?.heading.en}
           cover={{ color: summary.coverColor, image: summary.coverImage }}
           sleepLeft={sleep.kind === "off" ? null : sleepLeft ?? "bo‘lim"}
         />
-      ) : format === "read" && pb.kind !== "none" ? (
-        <div className="read-mode-bar">
-          <button type="button" className="btn btn-soft" onClick={() => changeFormat("both")}>
-            <Icon name="play" /> Shu joydan tinglash
-          </button>
-        </div>
       ) : null}
 
-      {npOpen && pb.kind !== "none" && (
+      {format === "listen" && pb.kind !== "none" && (
         <NowPlaying
           pb={pb}
           meta={summary}
@@ -575,11 +574,10 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
           sleep={sleep}
           sleepLeft={sleepLeft}
           onSleep={chooseSleep}
-          onShowText={() => {
-            setNpOpen(false);
-            if (format === "listen") changeFormat("both");
-          }}
-          onClose={() => setNpOpen(false)}
+          onShowText={() => changeFormat("both")}
+          onClose={() => changeFormat("both")}
+          mode={mode}
+          onMode={changeMode}
         />
       )}
 
@@ -734,38 +732,6 @@ function PlayerBar({
           <Icon name="repeat" />
         </button>
       </div>
-    </div>
-  );
-}
-
-function ListenPanel({ pb, total, sectionTitle, onShowText, onExpand }: { pb: Playback; total: number; sectionTitle?: string; onShowText: () => void; onExpand: () => void }) {
-  return (
-    <div className="listen-panel">
-      <div className="listen-art" aria-hidden>
-        <div className={`listen-wave${pb.playing ? " is-playing" : ""}`}>
-          {Array.from({ length: 18 }).map((_, i) => (
-            <span key={i} style={{ animationDelay: `${(i % 6) * 0.12}s` }} />
-          ))}
-        </div>
-      </div>
-      <p className="listen-section">{sectionTitle}</p>
-      <p className="listen-count">
-        {pb.index + 1} / {total} jumla
-      </p>
-      <div className="listen-actions">
-        <button type="button" className="btn btn-soft" onClick={() => pb.replay(undefined, false)} disabled={pb.kind === "audio-untimed"}>
-          <Icon name="replay" /> Jumlani qayta
-        </button>
-        <button type="button" className="btn btn-soft" onClick={() => pb.replay(undefined, true)} disabled={pb.kind === "audio-untimed"}>
-          <Icon name="slow" /> Sekinroq
-        </button>
-      </div>
-      <button type="button" className="btn btn-primary" onClick={onExpand}>
-        <Icon name="chevron-up" /> Katta pleyer
-      </button>
-      <button type="button" className="link-btn" onClick={onShowText}>
-        Matnni ko‘rsatish
-      </button>
     </div>
   );
 }

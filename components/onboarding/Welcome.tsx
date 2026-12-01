@@ -30,7 +30,8 @@ function pickFirstBook(catalog: SummaryMeta[], level: string, interests: string[
   return [...open].sort((a, b) => score(b) - score(a) || a.sortOrder - b.sortOrder)[0] ?? catalog[0];
 }
 
-export function Welcome({ catalog, next }: { catalog: SummaryMeta[]; next: string }) {
+export function Welcome({ catalog, next, variant = "page", onClose }: { catalog: SummaryMeta[]; next: string; variant?: "page" | "modal"; onClose?: () => void }) {
+  const modal = variant === "modal";
   const { enabled, user, profile, loading, isPremium, refreshEntitlements } = useAuth();
   const router = useRouter();
   const [step, setStep] = useState(0);
@@ -45,8 +46,8 @@ export function Welcome({ catalog, next }: { catalog: SummaryMeta[]; next: strin
 
   // Signed-out visitors have nothing to set up.
   useEffect(() => {
-    if (!loading && (!enabled || !user)) router.replace(next);
-  }, [loading, enabled, user, next, router]);
+    if (!modal && !loading && (!enabled || !user)) router.replace(next);
+  }, [modal, loading, enabled, user, next, router]);
 
   useEffect(() => {
     if (!profile) return;
@@ -77,7 +78,7 @@ export function Welcome({ catalog, next }: { catalog: SummaryMeta[]; next: strin
     setError(null);
     const { error: err } = await supabase
       .from("profiles")
-      .update({ display_name: name.trim().slice(0, 60), birth_date: birthDate, english_level: level, interests, onboarded_at: new Date().toISOString() })
+      .update({ display_name: name.trim().slice(0, 60), birth_date: birthDate, english_level: level, interests, onboarded_at: profile?.onboarded_at ?? new Date().toISOString() })
       .eq("id", user.id);
     setBusy(false);
     if (err) {
@@ -85,10 +86,11 @@ export function Welcome({ catalog, next }: { catalog: SummaryMeta[]; next: strin
       return setError("Saqlab bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.");
     }
     // Stronger English → start in English-only mode; otherwise keep the translation under each sentence.
-    setPrefs({ mode: level === "advanced" ? "english" : "bilingual" });
+    if (!modal) setPrefs({ mode: level === "advanced" ? "english" : "bilingual" });
     haptic("success");
     await refreshEntitlements();
-    setStep(3);
+    if (modal) onClose?.();
+    else setStep(3);
   };
 
   const go = () => {
@@ -98,15 +100,19 @@ export function Welcome({ catalog, next }: { catalog: SummaryMeta[]; next: strin
     else setStep((s) => s + 1);
   };
 
-  if (loading || !user) return <div className="welcome" aria-busy="true" />;
+  if (loading || !user) return modal ? null : <div className="welcome" aria-busy="true" />;
 
   return (
-    <div className="welcome">
+    <div className={modal ? "welcome welcome-modal" : "welcome"} role={modal ? "dialog" : undefined} aria-modal={modal || undefined} aria-label={modal ? "Profilni to‘ldirish" : undefined}>
       <div className="welcome-card">
         <header className="welcome-top">
           {step > 0 && step < 3 ? (
             <button type="button" className="icon-btn sm" aria-label="Orqaga" onClick={() => setStep((s) => s - 1)}>
               <Icon name="back" />
+            </button>
+          ) : modal ? (
+            <button type="button" className="icon-btn sm" aria-label="Keyinroq" onClick={onClose}>
+              <Icon name="close" />
             </button>
           ) : (
             <LogoMark size={34} />
@@ -124,8 +130,8 @@ export function Welcome({ catalog, next }: { catalog: SummaryMeta[]; next: strin
         <div className="welcome-step" key={step}>
           {step === 0 && (
             <>
-              <h1>Tanishib olaylik</h1>
-              <p className="welcome-sub">Darslarni sizga moslashtiramiz. Bir daqiqa ham olmaydi.</p>
+              <h1>{modal ? "Profilingizni to‘ldiring" : "Tanishib olaylik"}</h1>
+              <p className="welcome-sub">{modal ? "Bookly yangilandi: darslarni sizga moslashtirish uchun 3 ta qisqa savol." : "Darslarni sizga moslashtiramiz. Bir daqiqa ham olmaydi."}</p>
               <label className="field">
                 <span className="field-label">Ismingiz</span>
                 <input value={name} onChange={(e) => setName(e.target.value)} placeholder="Masalan, Aziza" autoComplete="given-name" maxLength={60} autoFocus />

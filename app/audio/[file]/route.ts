@@ -11,7 +11,7 @@ export const dynamic = "force-dynamic";
 // Lesson JSON keeps the stable /audio/… address, so the player, offline downloads and the
 // service worker's cache keys don't change.
 
-async function lessonAccess(slug: string): Promise<"ok" | "premium" | "missing"> {
+async function lessonAccess(slug: string): Promise<"ok" | "login" | "premium" | "missing"> {
   const supabase = await getSupabaseServer();
   let isFree: boolean | null = null;
   if (supabase) {
@@ -27,8 +27,10 @@ async function lessonAccess(slug: string): Promise<"ok" | "premium" | "missing">
     if (!doc) return "missing";
     isFree = doc.isFree;
   }
-  if (isFree) return "ok";
+  // Every lesson needs an account; Premium lessons also need Premium.
   const viewer = await getViewer();
+  if (!viewer.userId) return "login";
+  if (isFree) return "ok";
   return viewer.isPremium || viewer.isAdmin ? "ok" : "premium";
 }
 
@@ -39,6 +41,7 @@ async function handle(req: NextRequest, file: string, method: "GET" | "HEAD") {
 
   const access = await lessonAccess(parsed.slug);
   if (access === "missing") return new NextResponse("Not found", { status: 404 });
+  if (access === "login") return new NextResponse("Sign in required", { status: 401, headers: { "Cache-Control": "private, no-store" } });
   if (access === "premium") return new NextResponse("Premium required", { status: 403, headers: { "Cache-Control": "private, no-store" } });
 
   return new NextResponse(null, {

@@ -1,7 +1,9 @@
 "use client";
-import { memo, useMemo } from "react";
-import { tokenize, type FlatSentence } from "@/lib/text";
+import { memo, useMemo, useState, type RefObject } from "react";
+import { wordTokens } from "@/lib/karaoke";
+import type { FlatSentence } from "@/lib/text";
 import type { ReadingMode, VocabItem } from "@/lib/types";
+import { EnLine, TrLine, useSpokenWord } from "./Lines";
 
 interface Props {
   sentence: FlatSentence;
@@ -10,6 +12,9 @@ interface Props {
   /** Language of the translation line: Uzbek by default, Russian while listening to the Russian narration. */
   trLang?: "uz" | "ru";
   active: boolean;
+  /** Follow the narrator word by word (active sentence, English narration playing). */
+  karaoke: boolean;
+  audio: RefObject<HTMLAudioElement | null>;
   selected: boolean;
   revealed: boolean;
   onSelect: (index: number) => void;
@@ -17,12 +22,18 @@ interface Props {
 }
 
 /** One sentence pair. Memoised so playback ticks only re-render the sentences that change. */
-export const SentenceBlock = memo(function SentenceBlock({ sentence, vocab, mode, trLang = "uz", active, selected, revealed, onSelect, onVocab }: Props) {
-  const tokens = useMemo(() => tokenize(sentence.en, vocab), [sentence.en, vocab]);
+export const SentenceBlock = memo(function SentenceBlock({ sentence, vocab, mode, trLang = "uz", active, karaoke, audio, selected, revealed, onSelect, onVocab }: Props) {
   const showEn = mode !== "uzbek";
-  const showUz = mode === "bilingual" || mode === "uzbek" || revealed;
+  const showTr = mode === "bilingual" || mode === "uzbek" || revealed;
   const translation = (trLang === "ru" && sentence.ru) || sentence.uz;
   const translationLang = trLang === "ru" && sentence.ru ? "ru" : "uz";
+
+  const spoken = useSpokenWord(audio, sentence.words, karaoke && showEn);
+  const [pointed, setPointed] = useState<number | null>(null);
+  const linkOfWord = useMemo(() => wordTokens(sentence.en, { phrases: sentence.links?.map((l) => l[0]) }).map((t) => t.link ?? null), [sentence.en, sentence.links]);
+  // Links light up when the linked English word is spoken, or when the learner points at either side.
+  const focus = pointed ?? (spoken >= 0 ? linkOfWord[spoken] ?? null : null);
+  const links = showEn && showTr ? sentence.links : undefined;
 
   return (
     <div
@@ -40,32 +51,16 @@ export const SentenceBlock = memo(function SentenceBlock({ sentence, vocab, mode
         }
       }}
     >
-      {showEn && (
-        <p className="sentence-en" lang="en">
-          {tokens.map((t, i) =>
-            t.vocab === undefined ? (
-              <span key={i}>{t.text}</span>
-            ) : (
-              <button
-                key={i}
-                type="button"
-                className="vocab-word"
-                aria-label={`${t.text}: lug‘at`}
-                onClick={(e) => {
-                  e.stopPropagation();
-                  onVocab(t.vocab!, e.currentTarget);
-                }}
-              >
-                {t.text}
-              </button>
-            ),
-          )}
-        </p>
-      )}
-      {showUz && (
-        <p className={`sentence-uz${mode === "english" ? " is-revealed" : ""}`} lang={translationLang}>
-          {translation}
-        </p>
+      {showEn && <EnLine text={sentence.en} vocab={vocab} links={links} spoken={spoken} focusLink={focus} onFocusLink={setPointed} onVocab={onVocab} />}
+      {showTr && (
+        <TrLine
+          text={translation}
+          lang={translationLang}
+          links={links}
+          focusLink={focus}
+          onFocusLink={setPointed}
+          className={`sentence-uz${mode === "english" ? " is-revealed" : ""}`}
+        />
       )}
     </div>
   );
