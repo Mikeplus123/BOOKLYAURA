@@ -3,7 +3,9 @@ import { Icon } from "@/components/Icon";
 import { PlayPremium } from "@/components/PlayPremium";
 import { PremiumActions } from "@/components/PremiumActions";
 import { WaitlistForm } from "@/components/WaitlistForm";
-import { PREMIUM_PRICE_UZS, SUPPORT_TELEGRAM, formatUzs } from "@/lib/pricing";
+import { RedeemVoucher } from "@/components/premium/RedeemVoucher";
+import { VoucherCheckout } from "@/components/premium/VoucherCheckout";
+import { PAYMENTS_ENABLED, PREMIUM_PRICE_UZS, SUPPORT_TELEGRAM, formatUzs } from "@/lib/pricing";
 import { isAppRequest } from "@/lib/platform-server";
 import { isAIConfigured } from "@/lib/ai";
 
@@ -15,10 +17,15 @@ export const metadata: Metadata = {
 const ALL_FREE = ["Bir nechta to‘liq bepul dars", "O‘qish, tinglash va ikki tilli rejim", "Mashqlar (bepul darslarda)", "Kuniga 15 ta AI tushuntirish", "Progressni qurilmalararo saqlash"];
 const ALL_PREMIUM = ["Butun kutubxona — har oy yangi darslar", "Barcha darslarda mashq va lug‘at", "Kuniga 100 ta AI tushuntirish", "Yangi darslarga birinchilardan kirish", "Mavzuli o‘quv to‘plamlari (tez orada)"];
 
-export default async function PremiumPage() {
+const one = (v: string | string[] | undefined) => (Array.isArray(v) ? v[0] : v) ?? "";
+
+export default async function PremiumPage({ searchParams }: { searchParams: Promise<Record<string, string | string[] | undefined>> }) {
   // In the Android app, Premium is sold through Google Play Billing only (Play payments policy):
-  // no local-payment prices or wording, and the price comes from the Play Store.
+  // no local-payment prices or wording, and the price comes from the Play Store. Vouchers bought on
+  // the website can still be redeemed in the app.
   const inApp = await isAppRequest();
+  const params = await searchParams;
+  const voucherCheckout = !inApp && PAYMENTS_ENABLED;
   // Only promise AI explanations once they are switched on.
   const FREE = ALL_FREE.filter((f) => isAIConfigured || !f.includes("AI"));
   const PREMIUM = ALL_PREMIUM.filter((f) => isAIConfigured || !f.includes("AI"));
@@ -47,7 +54,7 @@ export default async function PremiumPage() {
         <article className="plan plan-premium">
           <span className="plan-ribbon" aria-hidden />
           <h2>
-            Premium <span className="badge badge-premium">Oylik</span>
+            Premium {!voucherCheckout && <span className="badge badge-premium">Oylik</span>}
           </h2>
           <p className="plan-price">
             {inApp ? (
@@ -56,7 +63,8 @@ export default async function PremiumPage() {
               </>
             ) : PREMIUM_PRICE_UZS ? (
               <>
-                {formatUzs(PREMIUM_PRICE_UZS)} <small>/ oy</small>
+                {voucherCheckout && <small>oyiga </small>}
+                {formatUzs(PREMIUM_PRICE_UZS)} <small>{voucherCheckout ? "dan" : "/ oy"}</small>
               </>
             ) : (
               <>
@@ -71,11 +79,15 @@ export default async function PremiumPage() {
               </li>
             ))}
           </ul>
-          {inApp ? <PlayPremium /> : <PremiumActions />}
+          {inApp ? <PlayPremium /> : voucherCheckout ? <VoucherCheckout initialPlan={one(params.plan)} autoStart={one(params.go) === "1"} /> : <PremiumActions />}
         </article>
       </div>
 
-      {!inApp && (
+      <section className="redeem-section" id="kod" aria-label="Kodni faollashtirish">
+        <RedeemVoucher initialCode={one(params.code)} />
+      </section>
+
+      {!inApp && !voucherCheckout && (
       <section className="premium-waitlist" aria-labelledby="pw-title">
         <h2 className="h3" id="pw-title">
           Rasmiy ishga tushishni kutyapsizmi?
@@ -93,17 +105,36 @@ export default async function PremiumPage() {
           <div>
             <Icon name="sync" />
             <h3>Yangilanish</h3>
-            <p>{inApp ? "Obuna har oy Google Play orqali avtomatik yangilanadi." : "Obuna har oy avtomatik yangilanadi. Yangilanishdan oldin eslatma yuboramiz."}</p>
+            <p>
+              {inApp
+                ? "Obuna har oy Google Play orqali avtomatik yangilanadi."
+                : voucherCheckout
+                  ? "Kartangizdan avtomatik pul yechilmaydi. Muddat tugagach, xohlasangiz bir bosishda uzaytirasiz."
+                  : "Obuna har oy avtomatik yangilanadi. Yangilanishdan oldin eslatma yuboramiz."}
+            </p>
           </div>
           <div>
             <Icon name="close" />
             <h3>Bekor qilish</h3>
-            <p>{inApp ? "Google Play → Obunalar bo‘limida istalgan vaqtda bekor qiling" : "Istalgan vaqtda bekor qiling"} — to‘langan davr oxirigacha Premium ishlayveradi.</p>
+            <p>
+              {inApp
+                ? "Google Play → Obunalar bo‘limida istalgan vaqtda bekor qiling — to‘langan davr oxirigacha Premium ishlayveradi."
+                : voucherCheckout
+                  ? "Bekor qiladigan obuna yo‘q: to‘langan muddat tugagach, Premium o‘zi to‘xtaydi."
+                  : "Istalgan vaqtda bekor qiling — to‘langan davr oxirigacha Premium ishlayveradi."}
+            </p>
           </div>
           <div>
             <Icon name="lock" />
             <h3>Xavfsiz to‘lov</h3>
-            <p>{inApp ? "To‘lovni Google Play xavfsiz amalga oshiradi." : "To‘lov mahalliy to‘lov tizimlari orqali amalga oshiriladi."} Karta ma’lumotlari Bookly’da saqlanmaydi.</p>
+            <p>
+              {inApp
+                ? "To‘lovni Google Play xavfsiz amalga oshiradi."
+                : voucherCheckout
+                  ? "Har bir to‘lov alohida chek kodi bilan qo‘lda tekshiriladi."
+                  : "To‘lov mahalliy to‘lov tizimlari orqali amalga oshiriladi."}{" "}
+              Karta ma’lumotlaringiz Bookly’da saqlanmaydi.
+            </p>
           </div>
           <div>
             <Icon name="info" />

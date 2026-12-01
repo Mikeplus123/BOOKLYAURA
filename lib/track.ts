@@ -22,7 +22,9 @@ export type EventName =
   | "purchase_start"
   | "purchase_complete"
   | "app_open"
-  | "share";
+  | "share"
+  | "voucher_order"
+  | "voucher_redeem";
 
 let currentUserId: string | null = null;
 export function setTrackingUser(id: string | null) {

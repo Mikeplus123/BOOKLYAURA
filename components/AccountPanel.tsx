@@ -48,6 +48,11 @@ export function AccountPanel() {
                 {!isPremium && <span className="account-row-cta">Premium haqida</span>}
                 <Icon name="arrow" />
               </Link>
+              <Link href="/premium#kod" className="account-row">
+                <Icon name="gift" />
+                <span>Premium kodini faollashtirish</span>
+                <Icon name="arrow" />
+              </Link>
               <div className="account-row">
                 <Icon name="sync" />
                 <span>{SYNC_LABEL[status]}</span>
