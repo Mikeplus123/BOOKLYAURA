@@ -4,14 +4,14 @@
   "titleUz": "Boy ota, kambag‘al ota",
   "author": "Robert Kiyosaki",
   "topic": "practical",
-  "durationMin": 7,
+  "durationMin": 6,
   "level": "upper-intermediate",
   "languages": [
     "en",
     "uz"
   ],
   "isFree": false,
-  "isPublished": false,
+  "isPublished": true,
   "coverColor": "#6B4E16",
   "coverImage": "/covers/rich-dad-poor-dad.webp",
   "tagline": "Pul oqimini ko‘rishni o‘rganing va aktivlar, majburiyatlar hamda moliyaviy tavakkallarni baholang.",
@@ -36,42 +36,58 @@
           {
             "id": "s1-1",
             "en": "At the end of the month, Jamshid is proud of his new salary.",
-            "uz": "Oy oxirida Jamshid yangi maoshidan faxrlanadi."
+            "uz": "Oy oxirida Jamshid yangi maoshidan faxrlanadi.",
+            "start": 0.0,
+            "end": 3.6
           },
           {
             "id": "s1-2",
             "en": "He has worked hard, earned a promotion, and celebrated by upgrading his car.",
-            "uz": "U qattiq mehnat qildi, lavozimi oshdi va buni nishonlab, mashinasini yangisiga almashtirdi."
+            "uz": "U qattiq mehnat qildi, lavozimi ko‘tarildi va buni nishonlab, mashinasini yangisiga almashtirdi.",
+            "start": 3.54,
+            "end": 8.19
           },
           {
             "id": "s1-3",
             "en": "But as he studies his bank statement, he notices something strange.",
-            "uz": "Ammo bank ko‘chirmasini ko‘zdan kechirar ekan, g‘alati narsani payqaydi."
+            "uz": "Ammo bank ko‘chirmasini ko‘zdan kechirar ekan, g‘alati narsani payqaydi.",
+            "start": 8.13,
+            "end": 12.42
           },
           {
             "id": "s1-4",
             "en": "His income has increased, yet he has less money left over than before.",
-            "uz": "Daromadi oshgan, biroq qo‘lida avvalgidan kamroq pul qolmoqda."
+            "uz": "Daromadi oshgan, biroq qo‘lida avvalgidan kamroq pul qolmoqda.",
+            "start": 12.43,
+            "end": 17.0
           },
           {
             "id": "s1-5",
             "en": "Every raise seems to create a new monthly payment.",
-            "uz": "Har bir maosh oshishi go‘yo yangi oylik to‘lovni keltirib chiqaradi."
+            "uz": "Har safar maosh oshganda go‘yo yangi oylik to‘lov paydo bo‘ladi.",
+            "start": 16.99,
+            "end": 20.25
           },
           {
             "id": "s1-6",
             "en": "Welcome to Bookly.",
-            "uz": "Bookly’ga xush kelibsiz."
+            "uz": "Bookly’ga xush kelibsiz.",
+            "start": 20.57,
+            "end": 21.93
           },
           {
             "id": "s1-7",
             "en": "Today we're exploring Rich Dad Poor Dad by Robert Kiyosaki, a book that encourages readers to question familiar assumptions about income, assets, liabilities, and financial education.",
-            "uz": "Bugun Robert Kiyosakining «Rich Dad Poor Dad» («Boy ota, kambag‘al ota») kitobini o‘rganamiz — u o‘quvchilarni daromad, aktivlar, majburiyatlar va moliyaviy ta’lim haqidagi odatiy tasavvurlarni shubha ostiga olishga undaydi."
+            "uz": "Bugun Robert Kiyosakining «Rich Dad Poor Dad» («Boy ota, kambag‘al ota») kitobini o‘rganamiz — u o‘quvchilarni daromad, aktivlar, majburiyatlar va moliyaviy ta’lim haqidagi odatiy tasavvurlarni shubha ostiga olishga undaydi.",
+            "start": 21.86,
+            "end": 33.32
           },
           {
             "id": "s1-8",
             "en": "Some of its claims and examples are simplified or disputed, so the practical ideas should be checked against sound financial information rather than treated as a complete investment plan.",
-            "uz": "Kitobdagi ayrim da’vo va misollar soddalashtirilgan yoki bahsli, shuning uchun amaliy g‘oyalarni to‘liq investitsiya rejasi deb qabul qilish emas, balki ishonchli moliyaviy ma’lumotlar bilan tekshirish kerak."
+            "uz": "Kitobdagi ayrim da’vo va misollar soddalashtirilgan yoki bahsli, shuning uchun amaliy g‘oyalarni to‘liq investitsiya rejasi deb qabul qilish emas, balki ishonchli moliyaviy ma’lumotlar bilan tekshirish kerak.",
+            "start": 33.27,
+            "end": 43.38
           }
         ]
       },
@@ -85,52 +101,72 @@
           {
             "id": "s2-1",
             "en": "Jamshid grew up believing that earning a high salary was the main path to financial security.",
-            "uz": "Jamshid yuqori maosh olish moliyaviy xavfsizlikka eltuvchi asosiy yo‘l, degan ishonch bilan ulg‘aygan."
+            "uz": "Jamshid yuqori maosh olish moliyaviy xavfsizlikka eltuvchi asosiy yo‘l, degan ishonch bilan ulg‘aygan.",
+            "start": 43.69,
+            "end": 49.02
           },
           {
             "id": "s2-2",
             "en": "The new job seems to prove he's moving forward.",
-            "uz": "Yangi ish go‘yo uning oldinga borayotganini isbotlaydi."
+            "uz": "Yangi ish go‘yo uning olg‘a ketayotganini isbotlaydi.",
+            "start": 49.0,
+            "end": 51.71
           },
           {
             "id": "s2-3",
             "en": "But he hasn't paid much attention to what happens after money arrives.",
-            "uz": "Ammo u pul kelganidan keyin nima bo‘lishiga unchalik e’tibor bermagan."
+            "uz": "Ammo u pul qo‘liga tushgandan keyin nima bo‘lishiga unchalik e’tibor bermagan.",
+            "start": 51.64,
+            "end": 55.72
           },
           {
             "id": "s2-4",
             "en": "Kiyosaki's framework asks readers to distinguish between things that put money into their pockets and things that require ongoing payments.",
-            "uz": "Kiyosakining yondashuvi o‘quvchilardan cho‘ntagiga pul olib keladigan narsalarni doimiy to‘lov talab qiladigan narsalardan ajratishni so‘raydi."
+            "uz": "Kiyosaki o‘quvchilarni cho‘ntakka pul olib keladigan narsalarni doimiy to‘lov talab qiladigan narsalardan ajratishga chaqiradi.",
+            "start": 55.69,
+            "end": 63.56
           },
           {
             "id": "s2-5",
             "en": "In formal accounting, assets and liabilities have more precise definitions than the book's simplified language.",
-            "uz": "Rasmiy buxgalteriyada aktiv va majburiyatlar kitobdagi soddalashtirilgan tilga qaraganda aniqroq ta’riflarga ega."
+            "uz": "Rasmiy buxgalteriyada aktiv va majburiyatlar kitobdagi soddalashtirilgan tilga qaraganda aniqroq ta’riflarga ega.",
+            "start": 63.56,
+            "end": 69.68
           },
           {
             "id": "s2-6",
             "en": "Jamshid learns to use the distinction as a cash-flow question: is this purchase creating financial capacity, or adding a recurring obligation?",
-            "uz": "Jamshid bu farqni pul oqimi savoli sifatida qo‘llashni o‘rganadi: bu xarid moliyaviy imkoniyat yaratyaptimi yoki takrorlanuvchi majburiyat qo‘shyaptimi?"
+            "uz": "Jamshid bu farqni pul oqimi savoli sifatida qo‘llashni o‘rganadi: bu xarid moliyaviy imkoniyat yaratyaptimi yoki takrorlanuvchi majburiyat qo‘shyaptimi?",
+            "start": 69.69,
+            "end": 77.86
           },
           {
             "id": "s2-7",
             "en": "His car gives him transportation and pleasure.",
-            "uz": "Mashinasi unga yurish imkoniyati va zavq beradi."
+            "uz": "Mashinasi unga yurish imkoniyati va zavq beradi.",
+            "start": 77.86,
+            "end": 80.72
           },
           {
             "id": "s2-8",
             "en": "Those are real benefits.",
-            "uz": "Bular haqiqiy foydalar."
+            "uz": "Bular haqiqiy afzalliklar.",
+            "start": 80.65,
+            "end": 82.47
           },
           {
             "id": "s2-9",
             "en": "But it also creates loan payments, insurance, maintenance, and fuel costs.",
-            "uz": "Ammo u kredit to‘lovlari, sug‘urta, texnik xizmat va yoqilg‘i xarajatlarini ham keltirib chiqaradi."
+            "uz": "Ammo u kredit to‘lovlari, sug‘urta, texnik xizmat va yoqilg‘i xarajatlarini ham keltirib chiqaradi.",
+            "start": 82.43,
+            "end": 87.29
           },
           {
             "id": "s2-10",
             "en": "He begins to measure the full cost rather than only the monthly installment advertised at the dealership.",
-            "uz": "U salonda reklama qilingan oylik to‘lovgina emas, balki to‘liq xarajatni hisoblay boshlaydi."
+            "uz": "U avtosalonda reklama qilingan oylik to‘lovni emas, balki to‘liq xarajatni hisoblay boshlaydi.",
+            "start": 87.28,
+            "end": 92.86
           }
         ]
       },
@@ -144,42 +180,58 @@
           {
             "id": "s3-1",
             "en": "He also starts learning about income-producing assets.",
-            "uz": "U daromad keltiruvchi aktivlar haqida ham o‘rgana boshlaydi."
+            "uz": "U daromad keltiruvchi aktivlar haqida ham o‘rgana boshlaydi.",
+            "start": 92.9,
+            "end": 96.14
           },
           {
             "id": "s3-2",
             "en": "These might include ownership in a diversified business investment or carefully evaluated rental property.",
-            "uz": "Ular diversifikatsiyalangan biznes investitsiyasidagi ulush yoki puxta baholangan ijaraga beriladigan mulk bo‘lishi mumkin."
+            "uz": "Ular diversifikatsiyalangan biznes investitsiyasidagi ulush yoki puxta baholangan ijaraga beriladigan mulk bo‘lishi mumkin.",
+            "start": 96.11,
+            "end": 101.85
           },
           {
             "id": "s3-3",
             "en": "But nothing generates cash without risk, and an asset can lose value.",
-            "uz": "Ammo hech narsa tavakkalsiz pul keltirmaydi va aktiv qadrini yo‘qotishi mumkin."
+            "uz": "Ammo hech narsa tavakkalsiz pul keltirmaydi va aktiv qadrini yo‘qotishi mumkin.",
+            "start": 101.79,
+            "end": 106.48
           },
           {
             "id": "s3-4",
             "en": "A rental apartment may remain empty or require expensive repairs.",
-            "uz": "Ijaraga beriladigan kvartira bo‘sh turib qolishi yoki qimmat ta’mir talab qilishi mumkin."
+            "uz": "Ijaraga beriladigan kvartira bo‘sh turib qolishi yoki qimmat ta’mir talab qilishi mumkin.",
+            "start": 106.45,
+            "end": 110.64
           },
           {
             "id": "s3-5",
             "en": "Shares can fall.",
-            "uz": "Aksiyalar tushishi mumkin."
+            "uz": "Aksiyalar tushishi mumkin.",
+            "start": 110.57,
+            "end": 111.92
           },
           {
             "id": "s3-6",
             "en": "A business can fail.",
-            "uz": "Biznes inqirozga uchrashi mumkin."
+            "uz": "Biznes kasodga uchrashi mumkin.",
+            "start": 111.87,
+            "end": 113.33
           },
           {
             "id": "s3-7",
             "en": "Jamshid realizes that the useful lesson isn't 'buy anything called an asset.'",
-            "uz": "Jamshid foydali saboq «aktiv deb atalgan har qanday narsani sotib ol» emasligini tushunadi."
+            "uz": "Jamshid foydali saboq «aktiv deb atalgan har narsani sotib ol» emasligini tushunadi.",
+            "start": 113.31,
+            "end": 118.03
           },
           {
             "id": "s3-8",
             "en": "It's 'understand what you own, what it costs, and what can go wrong.'",
-            "uz": "Saboq shunday: «Nimaga egalik qilayotganingizni, u qanchaga tushishini va nima noto‘g‘ri ketishi mumkinligini tushuning»."
+            "uz": "Saboq shunday: «Nimaga egalik qilayotganingizni, u qanchaga tushishini va nima noto‘g‘ri ketishi mumkinligini tushuning».",
+            "start": 117.96,
+            "end": 122.56
           }
         ]
       },
@@ -193,32 +245,44 @@
           {
             "id": "s4-1",
             "en": "Another theme is financial literacy.",
-            "uz": "Yana bir mavzu — moliyaviy savodxonlik."
+            "uz": "Yana bir mavzu — moliyaviy savodxonlik.",
+            "start": 122.7,
+            "end": 125.09
           },
           {
             "id": "s4-2",
             "en": "Jamshid has spent years learning professional skills but very little time understanding taxes, interest, inflation, and financial statements.",
-            "uz": "Jamshid yillar davomida kasbiy ko‘nikmalarni o‘rgangan, ammo soliqlar, foizlar, inflyatsiya va moliyaviy hisobotlarni tushunishga juda kam vaqt sarflagan."
+            "uz": "Jamshid yillar davomida kasbiy ko‘nikmalarni o‘rgangan, ammo soliqlar, foizlar, inflyatsiya va moliyaviy hisobotlarni tushunishga juda kam vaqt sarflagan.",
+            "start": 125.02,
+            "end": 133.49
           },
           {
             "id": "s4-3",
             "en": "He decides to close the gap.",
-            "uz": "U bu bo‘shliqni to‘ldirishga qaror qiladi."
+            "uz": "U bu bo‘shliqni to‘ldirishga qaror qiladi.",
+            "start": 133.46,
+            "end": 135.38
           },
           {
             "id": "s4-4",
             "en": "He studies how compound interest works, how debt can become expensive, and how fees reduce returns.",
-            "uz": "Murakkab foiz qanday ishlashini, qarz qanday qilib qimmatga tushishini va komissiyalar daromadni qanday kamaytirishini o‘rganadi."
+            "uz": "U murakkab foiz qanday ishlashini, qarz qanday qilib qimmatga tushishini va komissiyalar daromadni qanday kamaytirishini o‘rganadi.",
+            "start": 135.38,
+            "end": 141.71
           },
           {
             "id": "s4-5",
             "en": "When he considers an investment, he asks what creates its value and why he should expect that value to continue.",
-            "uz": "Investitsiyani ko‘rib chiqayotganda, uning qiymatini nima yaratishini va bu qiymat nega saqlanib qolishini kutish kerakligini so‘raydi."
+            "uz": "Investitsiyani ko‘rib chiqayotganda, uning qiymatini nima yaratishini va bu qiymat nega saqlanib qolishini kutish kerakligini so‘raydi.",
+            "start": 141.64,
+            "end": 148.01
           },
           {
             "id": "s4-6",
             "en": "He doesn't accept confident promises as proof.",
-            "uz": "U ishonch bilan berilgan va’dalarni dalil sifatida qabul qilmaydi."
+            "uz": "U ishonch bilan berilgan va’dalarni dalil deb qabul qilmaydi.",
+            "start": 148.08,
+            "end": 151.15
           }
         ]
       },
@@ -232,47 +296,65 @@
           {
             "id": "s5-1",
             "en": "Kiyosaki also challenges the assumption that an employee's salary is the only possible source of income.",
-            "uz": "Kiyosaki xodimning maoshi yagona mumkin bo‘lgan daromad manbai, degan tasavvurga ham qarshi chiqadi."
+            "uz": "Kiyosaki xodimning maoshi yagona daromad manbai bo‘lishi kerak, degan qarashga ham qarshi chiqadi.",
+            "start": 151.42,
+            "end": 157.6
           },
           {
             "id": "s5-2",
             "en": "Jamshid begins exploring a small weekend service using skills he already possesses.",
-            "uz": "Jamshid o‘zida bor ko‘nikmalardan foydalanib, dam olish kunlari kichik xizmat ko‘rsatish g‘oyasini o‘rgana boshlaydi."
+            "uz": "Jamshid o‘zida bor ko‘nikmalardan foydalanib, dam olish kunlari kichik xizmat ko‘rsatish g‘oyasini o‘rgana boshlaydi.",
+            "start": 157.72,
+            "end": 162.8
           },
           {
             "id": "s5-3",
             "en": "He estimates startup costs, talks to potential customers, and tests demand before spending heavily.",
-            "uz": "Katta pul sarflashdan oldin u boshlang‘ich xarajatlarni hisoblaydi, potentsial mijozlar bilan gaplashadi va talabni sinab ko‘radi."
+            "uz": "Katta pul sarflashdan oldin u boshlang‘ich xarajatlarni hisoblaydi, potentsial mijozlar bilan gaplashadi va talabni sinab ko‘radi.",
+            "start": 162.82,
+            "end": 168.91
           },
           {
             "id": "s5-4",
             "en": "The side project doesn't make him wealthy overnight.",
-            "uz": "Qo‘shimcha loyiha uni bir kechada boy qilib qo‘ymaydi."
+            "uz": "Bu qo‘shimcha loyiha uni bir kechada boyitib qo‘ymaydi.",
+            "start": 168.97,
+            "end": 171.84
           },
           {
             "id": "s5-5",
             "en": "It teaches him about pricing, customers, and responsibility.",
-            "uz": "U unga narx belgilash, mijozlar va mas’uliyat haqida saboq beradi."
+            "uz": "Lekin u narx belgilash, mijozlar va mas’uliyat haqida ko‘p narsa o‘rgatadi.",
+            "start": 171.81,
+            "end": 175.79
           },
           {
             "id": "s5-6",
             "en": "More importantly, he learns that ownership and entrepreneurship involve risks as well as opportunities.",
-            "uz": "Eng muhimi, u egalik va tadbirkorlik imkoniyatlar bilan birga tavakkalni ham o‘z ichiga olishini anglaydi."
+            "uz": "Eng muhimi, u egalik va tadbirkorlik imkoniyatlar bilan birga tavakkalni ham o‘z ichiga olishini anglaydi.",
+            "start": 175.89,
+            "end": 181.96
           },
           {
             "id": "s5-7",
             "en": "He still values his job and the stability it provides.",
-            "uz": "U hamon o‘z ishini va u beradigan barqarorlikni qadrlaydi."
+            "uz": "U hamon o‘z ishini va u beradigan barqarorlikni qadrlaydi.",
+            "start": 181.91,
+            "end": 185.38
           },
           {
             "id": "s5-8",
             "en": "The question isn't whether employment is inferior.",
-            "uz": "Savol yollanib ishlash pastroq narsami-yo‘qmi, degani emas."
+            "uz": "Gap yollanib ishlash yomonmi-yo‘qmi, degan savolda emas.",
+            "start": 185.38,
+            "end": 188.23
           },
           {
             "id": "s5-9",
             "en": "It's whether he can create a financial plan that fits his skills, needs, and tolerance for uncertainty.",
-            "uz": "Savol — u o‘z ko‘nikmalari, ehtiyojlari va noaniqlikka chidamiga mos moliyaviy reja tuza oladimi, yo‘qmi."
+            "uz": "Gap shunda: u o‘z ko‘nikmalari, ehtiyojlari va noaniqlikka chidamiga mos moliyaviy reja tuza oladimi?",
+            "start": 188.16,
+            "end": 194.16
           }
         ]
       },
@@ -286,32 +368,44 @@
           {
             "id": "s6-1",
             "en": "One evening, Jamshid's friend urges him to borrow heavily to buy a property because 'real estate always goes up.'",
-            "uz": "Bir oqshom Jamshidning do‘sti uni «ko‘chmas mulk doim qimmatlashadi» deb, katta qarz olib uy sotib olishga undaydi."
+            "uz": "Bir kuni kechqurun do‘sti Jamshidni «ko‘chmas mulk doim qimmatlashadi» deb, katta qarz olib uy sotib olishga undaydi.",
+            "start": 194.33,
+            "end": 201.07
           },
           {
             "id": "s6-2",
             "en": "Jamshid now knows that no asset is guaranteed to rise.",
-            "uz": "Jamshid endi hech bir aktivning qimmatlashishi kafolatlanmaganini biladi."
+            "uz": "Jamshid endi hech bir aktivning qimmatlashishi kafolatlanmaganini biladi.",
+            "start": 201.15,
+            "end": 204.89
           },
           {
             "id": "s6-3",
             "en": "He checks interest rates, ownership costs, local demand, and the possibility of a long vacancy.",
-            "uz": "U foiz stavkalarini, egalik xarajatlarini, mahalliy talabni va mulk uzoq vaqt bo‘sh turib qolish ehtimolini tekshiradi."
+            "uz": "U foiz stavkalarini, egalik xarajatlarini, mahalliy talabni va mulk uzoq vaqt bo‘sh turib qolish ehtimolini tekshiradi.",
+            "start": 204.87,
+            "end": 210.94
           },
           {
             "id": "s6-4",
             "en": "The numbers don't work for him, so he declines.",
-            "uz": "Raqamlar unga mos kelmaydi, shuning uchun u rad etadi."
+            "uz": "Raqamlar unga mos kelmaydi, shuning uchun u rad etadi.",
+            "start": 210.98,
+            "end": 213.98
           },
           {
             "id": "s6-5",
             "en": "That's not a failure of ambition.",
-            "uz": "Bu intilishning yo‘qligi emas."
+            "uz": "Bu intiluvchanlik yetishmasligi emas.",
+            "start": 213.99,
+            "end": 216.04
           },
           {
             "id": "s6-6",
             "en": "It's financial judgment.",
-            "uz": "Bu moliyaviy aql-idrok."
+            "uz": "Bu moliyaviy aql-idrok.",
+            "start": 215.97,
+            "end": 217.72
           }
         ]
       },
@@ -325,42 +419,58 @@
           {
             "id": "s7-1",
             "en": "The book also invites readers to rethink lifestyle inflation.",
-            "uz": "Kitob o‘quvchilarni turmush tarzi inflyatsiyasi haqida qayta o‘ylashga ham chorlaydi."
+            "uz": "Kitob o‘quvchilarni turmush tarzi inflyatsiyasi haqida qayta o‘ylashga ham chorlaydi.",
+            "start": 217.8,
+            "end": 221.56
           },
           {
             "id": "s7-2",
             "en": "Each raise can become an opportunity to strengthen savings and investments, or an invitation to increase spending automatically.",
-            "uz": "Har bir maosh oshishi jamg‘arma va investitsiyalarni mustahkamlash imkoniyatiga yoki xarajatlarni avtomatik ravishda oshirishga taklifnomaga aylanishi mumkin."
+            "uz": "Har bir maosh oshishi jamg‘arma va investitsiyalarni mustahkamlash imkoniyati bo‘lishi ham, xarajatlarni o‘z-o‘zidan ko‘paytirishga sabab bo‘lishi ham mumkin.",
+            "start": 221.57,
+            "end": 228.81
           },
           {
             "id": "s7-3",
             "en": "Jamshid chooses to enjoy part of his promotion while directing another part toward reducing expensive debt and building reserves.",
-            "uz": "Jamshid lavozim oshishining bir qismidan zavqlanishni, boshqa qismini esa qimmat qarzni kamaytirish va zaxira yaratishga yo‘naltirishni tanlaydi."
+            "uz": "Jamshid oshgan maoshning bir qismidan bahramand bo‘lishni, qolgan qismini esa qimmat qarzni kamaytirish va zaxira yaratishga yo‘naltirishni tanlaydi.",
+            "start": 228.83,
+            "end": 235.89
           },
           {
             "id": "s7-4",
             "en": "The balance reflects his circumstances rather than a rigid rule.",
-            "uz": "Bu muvozanat qat’iy qoidani emas, balki uning sharoitini aks ettiradi."
+            "uz": "Bu muvozanat qat’iy qoidani emas, balki uning sharoitini aks ettiradi.",
+            "start": 235.87,
+            "end": 239.73
           },
           {
             "id": "s7-5",
             "en": "A year later, he isn't rich.",
-            "uz": "Bir yildan keyin u boy emas."
+            "uz": "Bir yildan keyin u boy emas.",
+            "start": 239.81,
+            "end": 241.89
           },
           {
             "id": "s7-6",
             "en": "But he can explain where his money goes.",
-            "uz": "Ammo u pulining qayerga ketayotganini tushuntira oladi."
+            "uz": "Ammo u pulining qayerga ketayotganini tushuntira oladi.",
+            "start": 241.82,
+            "end": 244.18
           },
           {
             "id": "s7-7",
             "en": "He understands the difference between earning income and keeping financial flexibility.",
-            "uz": "U daromad topish va moliyaviy moslashuvchanlikni saqlash o‘rtasidagi farqni tushunadi."
+            "uz": "U daromad topish va moliyaviy moslashuvchanlikni saqlash o‘rtasidagi farqni tushunadi.",
+            "start": 244.16,
+            "end": 249.0
           },
           {
             "id": "s7-8",
             "en": "He has fewer decisions based solely on appearances and more decisions based on costs and risks.",
-            "uz": "Endi uning faqat tashqi ko‘rinishga asoslangan qarorlari kamroq, xarajat va tavakkalga asoslangan qarorlari esa ko‘proq."
+            "uz": "Endi u faqat tashqi ko‘rinishga qarab kamroq, xarajat va tavakkalni hisoblab ko‘proq qaror qabul qiladi.",
+            "start": 248.97,
+            "end": 255.09
           }
         ]
       },
@@ -374,17 +484,23 @@
           {
             "id": "s8-1",
             "en": "Think about your own money habits.",
-            "uz": "O‘zingizning pul odatlaringiz haqida o‘ylab ko‘ring."
+            "uz": "O‘zingizning pul odatlaringiz haqida o‘ylab ko‘ring.",
+            "start": 255.18,
+            "end": 257.06
           },
           {
             "id": "s8-2",
             "en": "When your income changes, do your obligations change just as quickly?",
-            "uz": "Daromadingiz o‘zgarganda, majburiyatlaringiz ham xuddi shunday tez o‘zgaradimi?"
+            "uz": "Daromadingiz o‘zgarganda, majburiyatlaringiz ham xuddi shunday tez o‘zgaradimi?",
+            "start": 257.1,
+            "end": 261.08
           },
           {
             "id": "s8-3",
             "en": "Have you evaluated the total cost of a purchase or the risks behind an investment?",
-            "uz": "Biror xaridning umumiy narxini yoki investitsiya ortidagi tavakkallarni baholaganmisiz?"
+            "uz": "Biror xaridning umumiy narxini yoki investitsiya ortidagi tavakkallarni baholaganmisiz?",
+            "start": 261.11,
+            "end": 265.84
           }
         ]
       },
@@ -398,37 +514,51 @@
           {
             "id": "s9-1",
             "en": "Jamshid also learns to examine the difference between a business story and a financial statement.",
-            "uz": "Jamshid biznes hikoyasi va moliyaviy hisobot o‘rtasidagi farqni tahlil qilishni ham o‘rganadi."
+            "uz": "Jamshid biznes hikoyasi va moliyaviy hisobot o‘rtasidagi farqni tahlil qilishni ham o‘rganadi.",
+            "start": 265.92,
+            "end": 271.16
           },
           {
             "id": "s9-2",
             "en": "Someone at a networking event describes a property deal with impressive revenue.",
-            "uz": "Tanishuv tadbirida kimdir ta’sirli tushumga ega ko‘chmas mulk bitimi haqida gapirib beradi."
+            "uz": "Bir tanishuv uchrashuvida kimdir katta tushum keltirayotgan ko‘chmas mulk bitimi haqida gapirib beradi.",
+            "start": 271.15,
+            "end": 275.49
           },
           {
             "id": "s9-3",
             "en": "The speaker mentions the rent collected but skips loan payments, vacancy periods, repairs, taxes, and management costs.",
-            "uz": "Ma’ruzachi yig‘ilgan ijara haqini tilga oladi-yu, kredit to‘lovlari, bo‘sh turgan davrlar, ta’mir, soliqlar va boshqaruv xarajatlarini tashlab ketadi."
+            "uz": "Ma’ruzachi yig‘ilgan ijara haqini tilga oladi-yu, kredit to‘lovlari, mulk bo‘sh turgan davrlar, ta’mir, soliqlar va boshqaruv xarajatlarini aytmay o‘tib ketadi.",
+            "start": 275.48,
+            "end": 283.18
           },
           {
             "id": "s9-4",
             "en": "Jamshid asks about those expenses.",
-            "uz": "Jamshid aynan shu xarajatlar haqida so‘raydi."
+            "uz": "Jamshid aynan shu xarajatlar haqida so‘raydi.",
+            "start": 283.19,
+            "end": 285.49
           },
           {
             "id": "s9-5",
             "en": "The expected profit becomes much smaller.",
-            "uz": "Kutilgan foyda ancha kichrayadi."
+            "uz": "Kutilgan foyda ancha kichrayadi.",
+            "start": 285.43,
+            "end": 288.14
           },
           {
             "id": "s9-6",
             "en": "That doesn't automatically make the project bad, but it changes how it should be evaluated.",
-            "uz": "Bu loyihani avtomatik ravishda yomon qilib qo‘ymaydi, lekin uni qanday baholash kerakligini o‘zgartiradi."
+            "uz": "Bu loyihani avtomatik ravishda yomon qilib qo‘ymaydi, lekin uni qanday baholash kerakligini o‘zgartiradi.",
+            "start": 288.14,
+            "end": 293.04
           },
           {
             "id": "s9-7",
             "en": "He realizes that money entering an account isn't the same as money remaining after obligations.",
-            "uz": "U hisobga tushayotgan pul majburiyatlardan keyin qoladigan pul bilan bir xil emasligini anglaydi."
+            "uz": "U hisobga tushayotgan pul majburiyatlardan keyin qoladigan pul bilan bir xil emasligini anglaydi.",
+            "start": 292.97,
+            "end": 298.82
           }
         ]
       },
@@ -442,42 +572,58 @@
           {
             "id": "s10-1",
             "en": "The same lesson applies to his weekend service.",
-            "uz": "Xuddi shu saboq uning dam olish kunlaridagi xizmatiga ham tegishli."
+            "uz": "Xuddi shu saboq uning dam olish kunlaridagi xizmatiga ham tegishli.",
+            "start": 298.84,
+            "end": 301.58
           },
           {
             "id": "s10-2",
             "en": "He earns from a few customers and feels successful until he counts the hours spent on travel and revisions.",
-            "uz": "U bir nechta mijozdan pul topib, o‘zini muvaffaqiyatli his qiladi — yo‘lga va qayta ishlashlarga ketgan soatlarni hisoblamaguncha."
+            "uz": "U bir nechta mijozdan pul topib, o‘zini muvaffaqiyatli his qiladi — to yo‘lga va qayta ishlashlarga ketgan soatlarni hisoblamaguncha.",
+            "start": 301.59,
+            "end": 307.93
           },
           {
             "id": "s10-3",
             "en": "He raises his prices cautiously, improves his process, and tests whether customers still value the service.",
-            "uz": "U narxlarini ehtiyotkorlik bilan oshiradi, ish jarayonini yaxshilaydi va mijozlar xizmatni hamon qadrlayaptimi, yo‘qmi, sinab ko‘radi."
+            "uz": "U narxlarini ehtiyotkorlik bilan oshiradi, ish jarayonini yaxshilaydi va mijozlar xizmatni hamon qadrlayaptimi, yo‘qmi, sinab ko‘radi.",
+            "start": 307.89,
+            "end": 314.67
           },
           {
             "id": "s10-4",
             "en": "Through that experience, he understands that financial literacy is a way of seeing the entire system rather than only the exciting part.",
-            "uz": "Shu tajriba orqali u moliyaviy savodxonlik faqat qiziqarli qismni emas, butun tizimni ko‘rish usuli ekanini tushunadi."
+            "uz": "Shu tajriba orqali u moliyaviy savodxonlik faqat qiziqarli qismini emas, butun tizimni ko‘ra bilish ekanini tushunadi.",
+            "start": 314.72,
+            "end": 322.51
           },
           {
             "id": "s10-5",
             "en": "He also stops treating a salary as something to be ashamed of.",
-            "uz": "U maoshga uyaladigan narsa sifatida qarashni ham to‘xtatadi."
+            "uz": "U maoshga uyaladigan narsa deb qarashni ham bas qiladi.",
+            "start": 322.54,
+            "end": 326.02
           },
           {
             "id": "s10-6",
             "en": "Stable employment can fund learning, savings, and careful experiments.",
-            "uz": "Barqaror ish o‘qish, jamg‘arma va ehtiyotkor tajribalarni moliyalashtirishi mumkin."
+            "uz": "Barqaror ish o‘qish, jamg‘arish va ehtiyotkor tajribalar uchun mablag‘ berishi mumkin.",
+            "start": 326.13,
+            "end": 330.69
           },
           {
             "id": "s10-7",
             "en": "Ownership may create opportunities but also exposes the owner to risk.",
-            "uz": "Egalik imkoniyatlar yaratishi mumkin, ammo egasini tavakkalga ham duchor qiladi."
+            "uz": "Egalik imkoniyatlar yaratishi mumkin, ammo egasini tavakkalga ham duchor qiladi.",
+            "start": 330.73,
+            "end": 335.34
           },
           {
             "id": "s10-8",
             "en": "What matters is building a sustainable financial position, not choosing a label that sounds impressive at a conference.",
-            "uz": "Muhimi — konferensiyada ta’sirli eshitiladigan yorliqni tanlash emas, balki barqaror moliyaviy holatni qurish."
+            "uz": "Muhimi — konferensiyada ta’sirli eshitiladigan nom tanlash emas, balki barqaror moliyaviy holat qurish.",
+            "start": 335.36,
+            "end": 341.95
           }
         ]
       },
@@ -491,27 +637,37 @@
           {
             "id": "s11-1",
             "en": "Here's your Bookly challenge.",
-            "uz": "Mana sizga Bookly topshirig‘i."
+            "uz": "Mana sizga Bookly topshirig‘i.",
+            "start": 342.16,
+            "end": 343.69
           },
           {
             "id": "s11-2",
             "en": "Choose one significant financial commitment.",
-            "uz": "Bitta muhim moliyaviy majburiyatingizni tanlang."
+            "uz": "Bitta muhim moliyaviy majburiyatingizni tanlang.",
+            "start": 343.72,
+            "end": 346.61
           },
           {
             "id": "s11-3",
             "en": "List the money it brings in, the money it costs, and the possible downside.",
-            "uz": "U keltiradigan pulni, u talab qiladigan xarajatni va mumkin bo‘lgan salbiy oqibatlarni yozib chiqing."
+            "uz": "U keltiradigan pulni, u talab qiladigan xarajatni va mumkin bo‘lgan salbiy oqibatlarni yozib chiqing.",
+            "start": 346.61,
+            "end": 351.22
           },
           {
             "id": "s11-4",
             "en": "Check the numbers using reliable local information before making a decision.",
-            "uz": "Qaror qabul qilishdan oldin raqamlarni ishonchli mahalliy ma’lumotlar asosida tekshiring."
+            "uz": "Qaror qabul qilishdan oldin raqamlarni ishonchli mahalliy ma’lumotlar asosida tekshiring.",
+            "start": 351.23,
+            "end": 355.6
           },
           {
             "id": "s11-5",
             "en": "Financial freedom begins not with a slogan about wealth, but with learning how money actually moves.",
-            "uz": "Moliyaviy erkinlik boylik haqidagi shiordan emas, balki pul aslida qanday harakatlanishini o‘rganishdan boshlanadi."
+            "uz": "Moliyaviy erkinlik boylik haqidagi shiordan emas, balki pul aslida qanday harakatlanishini o‘rganishdan boshlanadi.",
+            "start": 355.63,
+            "end": 361.59
           }
         ]
       }
@@ -643,6 +799,10 @@
       "en": "Choose one financial commitment and list what it brings in, what it costs and what could go wrong.",
       "uz": "Bitta moliyaviy majburiyatingizni tanlang va u nima keltirishini, qanchaga tushishini va nima noto‘g‘ri ketishi mumkinligini yozib chiqing."
     },
-    "audio": null
+    "audio": {
+      "url": "/audio/rich-dad-poor-dad.mp3",
+      "voice": "AI narrator (ElevenLabs)",
+      "durationSec": 361.64
+    }
   }
 }

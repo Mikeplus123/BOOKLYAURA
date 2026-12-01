@@ -4,14 +4,14 @@
   "titleUz": "Pul psixologiyasi",
   "author": "Morgan Housel",
   "topic": "practical",
-  "durationMin": 7,
+  "durationMin": 6,
   "level": "upper-intermediate",
   "languages": [
     "en",
     "uz"
   ],
   "isFree": false,
-  "isPublished": false,
+  "isPublished": true,
   "coverColor": "#24476B",
   "coverImage": "/covers/the-psychology-of-money.webp",
   "tagline": "Xulq-atvor, sabr, tavakkal va «yetarli» tushunchasi boylikni qanday shakllantirishini tushuning.",
@@ -36,47 +36,65 @@
           {
             "id": "s1-1",
             "en": "When two friends receive their first proper salaries, they make very different choices.",
-            "uz": "Ikki do‘st ilk haqiqiy maoshlarini olganda, ular butunlay boshqacha tanlov qiladi."
+            "uz": "Ikki do‘st ilk jiddiy maoshlarini olganda, butunlay boshqa-boshqa tanlov qiladi.",
+            "start": 0.0,
+            "end": 4.94
           },
           {
             "id": "s1-2",
             "en": "Aziz buys an expensive phone.",
-            "uz": "Aziz qimmat telefon sotib oladi."
+            "uz": "Aziz qimmat telefon sotib oladi.",
+            "start": 5.01,
+            "end": 7.26
           },
           {
             "id": "s1-3",
             "en": "He says the purchase proves he's finally successful.",
-            "uz": "Uning aytishicha, bu xarid nihoyat muvaffaqiyatga erishganini isbotlaydi."
+            "uz": "Uning aytishicha, bu xarid nihoyat muvaffaqiyatga erishganining isboti.",
+            "start": 7.22,
+            "end": 10.46
           },
           {
             "id": "s1-4",
             "en": "Bakhtiyor keeps using his old phone and quietly starts building savings.",
-            "uz": "Baxtiyor eski telefonidan foydalanishda davom etadi va jimgina jamg‘arma to‘play boshlaydi."
+            "uz": "Baxtiyor eski telefonidan foydalanishda davom etadi va jimgina jamg‘arma to‘play boshlaydi.",
+            "start": 10.43,
+            "end": 14.99
           },
           {
             "id": "s1-5",
             "en": "A year later, Aziz looks wealthier.",
-            "uz": "Bir yildan keyin Aziz boyroq ko‘rinadi."
+            "uz": "Bir yildan keyin Aziz boyroq ko‘rinadi.",
+            "start": 15.07,
+            "end": 17.76
           },
           {
             "id": "s1-6",
             "en": "Bakhtiyor has more financial breathing room.",
-            "uz": "Baxtiyorning esa moliyaviy jihatdan erkinroq nafas olishga imkoni ko‘proq."
+            "uz": "Baxtiyorda esa moliyaviy jihatdan erkinroq nafas olish imkoni ko‘proq.",
+            "start": 17.69,
+            "end": 20.22
           },
           {
             "id": "s1-7",
             "en": "Which one is actually doing better?",
-            "uz": "Aslida qaysi biri yaxshiroq ahvolda?"
+            "uz": "Aslida qaysi biri yaxshiroq ahvolda?",
+            "start": 20.28,
+            "end": 22.46
           },
           {
             "id": "s1-8",
             "en": "Welcome to Bookly.",
-            "uz": "Bookly’ga xush kelibsiz."
+            "uz": "Bookly’ga xush kelibsiz.",
+            "start": 22.62,
+            "end": 23.92
           },
           {
             "id": "s1-9",
             "en": "Today we're exploring The Psychology of Money by Morgan Housel, a book about why managing money depends as much on behavior, expectations, and emotions as on mathematics.",
-            "uz": "Bugun Morgan Xauzelning «The Psychology of Money» («Pul psixologiyasi») kitobini o‘rganamiz — bu kitob pulni boshqarish nega matematikaga qanchalik bog‘liq bo‘lsa, xulq-atvor, kutishlar va hissiyotlarga ham shunchalik bog‘liqligi haqida."
+            "uz": "Bugun Morgan Xauzelning «The Psychology of Money» («Pul psixologiyasi») kitobini o‘rganamiz — bu kitob pulni boshqarish matematikaga qanchalik bog‘liq bo‘lsa, xulq-atvor, kutish va hissiyotlarga ham shunchalik bog‘liq ekani haqida.",
+            "start": 23.86,
+            "end": 34.66
           }
         ]
       },
@@ -90,27 +108,37 @@
           {
             "id": "s2-1",
             "en": "Bakhtiyor isn't a financial genius.",
-            "uz": "Baxtiyor moliya dahosi emas."
+            "uz": "Baxtiyor moliya dahosi emas.",
+            "start": 34.76,
+            "end": 37.21
           },
           {
             "id": "s2-2",
             "en": "He has made impulsive purchases and worried about missing out on opportunities.",
-            "uz": "U ham o‘ylamasdan xarid qilgan va imkoniyatni boy berib qo‘yishdan xavotirlangan."
+            "uz": "U ham o‘ylamay xarid qilgan, imkoniyatni qo‘ldan boy berishdan xavotirlangan paytlari bo‘lgan.",
+            "start": 37.24,
+            "end": 41.63
           },
           {
             "id": "s2-3",
             "en": "But he begins noticing something: money is not only a way to buy things.",
-            "uz": "Ammo u bir narsani payqay boshlaydi: pul faqat narsa sotib olish vositasi emas."
+            "uz": "Ammo u bir narsani payqay boshlaydi: pul faqat narsa sotib olish vositasi emas.",
+            "start": 41.59,
+            "end": 46.14
           },
           {
             "id": "s2-4",
             "en": "It's also a way to buy options.",
-            "uz": "U imkoniyatlar sotib olish vositasi hamdir."
+            "uz": "U imkoniyatlar sotib olish vositasi hamdir.",
+            "start": 46.07,
+            "end": 48.43
           },
           {
             "id": "s2-5",
             "en": "The ability to handle an unexpected bill, leave a harmful situation, or take time to make a decision has value even when nobody else can see it.",
-            "uz": "Kutilmagan to‘lovni uddalash, zararli vaziyatni tark etish yoki qaror qabul qilish uchun vaqt olish imkoniyati hech kim ko‘rmasa ham qimmatga ega."
+            "uz": "Kutilmagan to‘lovni uddalash, zararli vaziyatni tark etish yoki qaror qabul qilish uchun vaqt olish imkoniyati hech kim ko‘rmasa ham qimmatga ega.",
+            "start": 48.44,
+            "end": 57.33
           }
         ]
       },
@@ -124,42 +152,58 @@
           {
             "id": "s3-1",
             "en": "Housel distinguishes between looking wealthy and actually having wealth.",
-            "uz": "Xauzel boy ko‘rinish va haqiqatan boylikka ega bo‘lishni bir-biridan ajratadi."
+            "uz": "Xauzel boy ko‘rinish va haqiqatan boylikka ega bo‘lishni bir-biridan ajratadi.",
+            "start": 57.37,
+            "end": 61.74
           },
           {
             "id": "s3-2",
             "en": "Expensive possessions are visible.",
-            "uz": "Qimmat buyumlar ko‘zga tashlanadi."
+            "uz": "Qimmat buyumlar ko‘zga tashlanadi.",
+            "start": 61.73,
+            "end": 63.91
           },
           {
             "id": "s3-3",
             "en": "Savings, manageable debt, and financial resilience often aren't.",
-            "uz": "Jamg‘arma, boshqarsa bo‘ladigan qarz va moliyaviy bardoshlilik esa ko‘pincha ko‘rinmaydi."
+            "uz": "Jamg‘arma, boshqarsa bo‘ladigan qarz va moliyaviy mustahkamlik esa ko‘pincha ko‘rinmaydi.",
+            "start": 63.89,
+            "end": 68.22
           },
           {
             "id": "s3-4",
             "en": "Aziz begins to understand this when his company delays salaries for several weeks.",
-            "uz": "Aziz buni kompaniyasi maoshlarni bir necha hafta kechiktirganda tushuna boshlaydi."
+            "uz": "Aziz buni kompaniyasi maoshlarni bir necha hafta kechiktirganda tushuna boshlaydi.",
+            "start": 68.2,
+            "end": 72.97
           },
           {
             "id": "s3-5",
             "en": "He owns an impressive phone but has almost no reserve for everyday expenses.",
-            "uz": "Uning ta’sirli telefoni bor, lekin kundalik xarajatlar uchun deyarli hech qanday zaxirasi yo‘q."
+            "uz": "Uning ta’sirli telefoni bor, lekin kundalik xarajatlar uchun deyarli hech qanday zaxirasi yo‘q.",
+            "start": 73.0,
+            "end": 77.73
           },
           {
             "id": "s3-6",
             "en": "Bakhtiyor has enough savings to cover the disruption without immediately borrowing.",
-            "uz": "Baxtiyorning esa darhol qarz olmasdan bu uzilishni qoplashga yetadigan jamg‘armasi bor."
+            "uz": "Baxtiyorning esa darhol qarz olmasdan bu qiyin davrni o‘tkazishga yetadigan jamg‘armasi bor.",
+            "start": 77.7,
+            "end": 82.33
           },
           {
             "id": "s3-7",
             "en": "The difference isn't that Bakhtiyor never spends money.",
-            "uz": "Farq Baxtiyor hech qachon pul sarflamasligida emas."
+            "uz": "Farq Baxtiyor hech qachon pul sarflamasligida emas.",
+            "start": 82.35,
+            "end": 85.24
           },
           {
             "id": "s3-8",
             "en": "It's that he has left some room between what he earns and what he uses.",
-            "uz": "Farq shundaki, u topgani va sarflagani o‘rtasida biroz bo‘shliq qoldirgan."
+            "uz": "Gap shundaki, u topgani bilan sarflagani o‘rtasida biroz bo‘shliq qoldirgan.",
+            "start": 85.17,
+            "end": 89.3
           }
         ]
       },
@@ -173,37 +217,51 @@
           {
             "id": "s4-1",
             "en": "Housel also explores the role of luck and risk.",
-            "uz": "Xauzel omad va tavakkalning rolini ham o‘rganadi."
+            "uz": "Xauzel omad va tavakkalning rolini ham o‘rganadi.",
+            "start": 89.33,
+            "end": 92.71
           },
           {
             "id": "s4-2",
             "en": "People often describe a successful investor or entrepreneur as though every outcome came from wisdom and effort.",
-            "uz": "Odamlar ko‘pincha muvaffaqiyatli investor yoki tadbirkorni go‘yo har bir natija faqat donolik va mehnatdan kelgandek tasvirlaydi."
+            "uz": "Odamlar ko‘pincha muvaffaqiyatli investor yoki tadbirkor haqida go‘yo har bir natija faqat aql va mehnat tufayli bo‘lgandek gapiradi.",
+            "start": 92.72,
+            "end": 99.39
           },
           {
             "id": "s4-3",
             "en": "But timing, opportunity, and events outside anyone's control can shape results.",
-            "uz": "Ammo vaqt, imkoniyat va hech kimning nazoratida bo‘lmagan voqealar natijalarni belgilashi mumkin."
+            "uz": "Ammo vaqt, imkoniyat va hech kimning nazoratida bo‘lmagan voqealar natijalarni belgilashi mumkin.",
+            "start": 99.34,
+            "end": 104.58
           },
           {
             "id": "s4-4",
             "en": "Likewise, a setback doesn't always prove someone was foolish.",
-            "uz": "Xuddi shunday, muvaffaqiyatsizlik har doim ham kimningdir ahmoqligini isbotlamaydi."
+            "uz": "Xuddi shunday, omadsizlik har doim ham kimdir ahmoqlik qilganini isbotlamaydi.",
+            "start": 104.6,
+            "end": 108.46
           },
           {
             "id": "s4-5",
             "en": "Bakhtiyor remembers a friend who started a business just before a major market disruption.",
-            "uz": "Baxtiyor bozordagi katta inqirozdan sal oldin biznes boshlagan bir do‘stini eslaydi."
+            "uz": "Baxtiyor bozordagi katta inqirozdan sal oldin biznes boshlagan bir do‘stini eslaydi.",
+            "start": 108.49,
+            "end": 113.49
           },
           {
             "id": "s4-6",
             "en": "The friend worked hard, yet the timing was terrible.",
-            "uz": "Do‘sti qattiq mehnat qilgan, biroq vaqt juda noqulay kelgan."
+            "uz": "Do‘sti qattiq mehnat qilgan, biroq vaqti juda noqulay kelgan.",
+            "start": 113.48,
+            "end": 116.71
           },
           {
             "id": "s4-7",
             "en": "This makes Bakhtiyor more cautious about judging financial outcomes by the stories told afterward.",
-            "uz": "Bu Baxtiyorni moliyaviy natijalarni keyin aytiladigan hikoyalarga qarab baholashda ehtiyotkorroq qiladi."
+            "uz": "Shu sabab Baxtiyor moliyaviy natijalarni keyinroq aytiladigan hikoyalarga qarab baholashda ehtiyotkorroq bo‘ladi.",
+            "start": 116.67,
+            "end": 122.18
           }
         ]
       },
@@ -217,32 +275,44 @@
           {
             "id": "s5-1",
             "en": "Another theme is compounding.",
-            "uz": "Yana bir mavzu — murakkab o‘sish."
+            "uz": "Yana bir mavzu — murakkab o‘sish.",
+            "start": 122.2,
+            "end": 124.15
           },
           {
             "id": "s5-2",
             "en": "Growth that builds on previous growth can become powerful over long periods, but only when money stays invested and risks remain manageable.",
-            "uz": "Avvalgi o‘sish ustiga quriladigan o‘sish uzoq muddatda kuchli bo‘lishi mumkin, ammo faqat pul investitsiyada qolsa va tavakkallar boshqarib bo‘ladigan darajada bo‘lsa."
+            "uz": "Avvalgi o‘sish ustiga qo‘shilib boradigan o‘sish uzoq muddatda kuchli bo‘lishi mumkin, ammo faqat pul investitsiyada qolsa va tavakkal boshqarib bo‘ladigan darajada bo‘lsa.",
+            "start": 124.2,
+            "end": 132.59
           },
           {
             "id": "s5-3",
             "en": "Bakhtiyor learns that chasing spectacular returns can expose him to losses that interrupt the process.",
-            "uz": "Baxtiyor ajoyib daromad ortidan quvish uni jarayonni to‘xtatib qo‘yadigan zararlarga duchor qilishi mumkinligini o‘rganadi."
+            "uz": "Baxtiyor ajoyib daromad ortidan quvish uni bu jarayonni to‘xtatib qo‘yadigan zararlarga olib kelishi mumkinligini tushunadi.",
+            "start": 132.55,
+            "end": 138.66
           },
           {
             "id": "s5-4",
             "en": "He's more interested in developing a sustainable plan than finding a secret investment that promises instant success.",
-            "uz": "Uni darhol muvaffaqiyat va’da qiladigan sirli investitsiyani topishdan ko‘ra barqaror reja tuzish ko‘proq qiziqtiradi."
+            "uz": "Uni bir zumda muvaffaqiyat va’da qiladigan sirli investitsiyani topishdan ko‘ra barqaror reja tuzish ko‘proq qiziqtiradi.",
+            "start": 138.66,
+            "end": 145.36
           },
           {
             "id": "s5-5",
             "en": "He studies diversification, fees, and the possibility of losing money.",
-            "uz": "U diversifikatsiya, komissiyalar va pul yo‘qotish ehtimolini o‘rganadi."
+            "uz": "U diversifikatsiya, komissiyalar va pul yo‘qotish ehtimolini o‘rganadi.",
+            "start": 145.41,
+            "end": 149.84
           },
           {
             "id": "s5-6",
             "en": "He asks how much uncertainty he can actually tolerate.",
-            "uz": "U aslida qancha noaniqlikka chiday olishini o‘zidan so‘raydi."
+            "uz": "U aslida qancha noaniqlikka chiday olishini o‘zidan so‘raydi.",
+            "start": 149.77,
+            "end": 153.35
           }
         ]
       },
@@ -256,42 +326,58 @@
           {
             "id": "s6-1",
             "en": "Housel also highlights the idea of enough.",
-            "uz": "Xauzel «yetarli» g‘oyasini ham alohida ta’kidlaydi."
+            "uz": "Xauzel «yetarli» g‘oyasini ham alohida ta’kidlaydi.",
+            "start": 153.28,
+            "end": 156.52
           },
           {
             "id": "s6-2",
             "en": "Without a sense of what would be sufficient, every comparison can push the finish line farther away.",
-            "uz": "Nima yetarli bo‘lishini his qilmasangiz, har bir taqqoslash marra chizig‘ini yanada uzoqlashtirishi mumkin."
+            "uz": "Nima yetarli ekanini his qilmasangiz, har bir taqqoslash marra chizig‘ini yana uzoqlashtiradi.",
+            "start": 156.51,
+            "end": 162.1
           },
           {
             "id": "s6-3",
             "en": "Aziz sees a colleague buy a better car and immediately wants one.",
-            "uz": "Aziz hamkasbining yaxshiroq mashina sotib olganini ko‘radi va darhol o‘zi ham shuni xohlaydi."
+            "uz": "Aziz hamkasbining yaxshiroq mashina sotib olganini ko‘radi va darhol o‘zi ham shuni xohlaydi.",
+            "start": 162.23,
+            "end": 166.21
           },
           {
             "id": "s6-4",
             "en": "A month later, someone else upgrades their apartment.",
-            "uz": "Bir oydan keyin boshqa birov kvartirasini yaxshirog‘iga almashtiradi."
+            "uz": "Bir oydan keyin boshqa birov kvartirasini yaxshirog‘iga almashtiradi.",
+            "start": 166.19,
+            "end": 169.18
           },
           {
             "id": "s6-5",
             "en": "The comparison never ends.",
-            "uz": "Taqqoslash hech qachon tugamaydi."
+            "uz": "Taqqoslash hech qachon tugamaydi.",
+            "start": 169.16,
+            "end": 171.16
           },
           {
             "id": "s6-6",
             "en": "Bakhtiyor chooses a different question: what level of spending supports the life I genuinely want, and what sacrifices am I willing to make?",
-            "uz": "Baxtiyor boshqacha savolni tanlaydi: qanday darajadagi xarajat men chin dildan xohlagan hayotni qo‘llab-quvvatlaydi va men qanday qurbonliklarga tayyorman?"
+            "uz": "Baxtiyor o‘ziga boshqa savol beradi: qanday darajadagi xarajat men chin dildan xohlagan hayotni ta’minlaydi va buning uchun nimalardan voz kechishga tayyorman?",
+            "start": 171.18,
+            "end": 179.48
           },
           {
             "id": "s6-7",
             "en": "This doesn't mean ambition is bad or that everyone should live cheaply.",
-            "uz": "Bu intilish yomon yoki hamma tejab yashashi kerak, degani emas."
+            "uz": "Bu intilish yomon yoki hamma tejab yashashi kerak, degani emas.",
+            "start": 179.51,
+            "end": 183.41
           },
           {
             "id": "s6-8",
             "en": "It means money decisions become more meaningful when they reflect personal priorities rather than endless competition.",
-            "uz": "Bu pul bilan bog‘liq qarorlar cheksiz raqobatni emas, shaxsiy ustuvorliklarni aks ettirganda mazmunliroq bo‘lishini anglatadi."
+            "uz": "Bu shuni anglatadiki, pul bilan bog‘liq qarorlar cheksiz raqobatni emas, shaxsiy ustuvorliklarni aks ettirganda mazmunliroq bo‘ladi.",
+            "start": 183.36,
+            "end": 189.95
           }
         ]
       },
@@ -305,52 +391,72 @@
           {
             "id": "s7-1",
             "en": "One afternoon, Bakhtiyor receives an offer to invest in a project promising unusually high returns with almost no risk.",
-            "uz": "Bir kuni tushdan keyin Baxtiyorga deyarli tavakkalsiz, g‘ayrioddiy yuqori daromad va’da qilayotgan loyihaga sarmoya kiritish taklif qilinadi."
+            "uz": "Bir kuni tushdan keyin Baxtiyorga deyarli tavakkalsiz, g‘ayrioddiy yuqori daromad va’da qilayotgan loyihaga pul tikish taklif qilinadi.",
+            "start": 189.98,
+            "end": 197.44
           },
           {
             "id": "s7-2",
             "en": "He feels the temptation.",
-            "uz": "U vasvasani his qiladi."
+            "uz": "U vasvasani his qiladi.",
+            "start": 197.41,
+            "end": 199.14
           },
           {
             "id": "s7-3",
             "en": "The person presenting it sounds confident and points to several early success stories.",
-            "uz": "Taklifni taqdim etayotgan odam ishonchli gapiradi va bir nechta dastlabki muvaffaqiyat hikoyalarini ko‘rsatadi."
+            "uz": "Taklifni taqdim etayotgan odam ishonchli gapiradi va bir nechta dastlabki muvaffaqiyat hikoyalarini ko‘rsatadi.",
+            "start": 199.15,
+            "end": 203.94
           },
           {
             "id": "s7-4",
             "en": "But Bakhtiyor remembers that surviving financially requires staying in the game.",
-            "uz": "Ammo Baxtiyor moliyaviy jihatdan omon qolish uchun o‘yinda qolish kerakligini eslaydi."
+            "uz": "Ammo Baxtiyor moliyaviy jihatdan omon qolish uchun o‘yindan chiqib ketmaslik kerakligini eslaydi.",
+            "start": 203.87,
+            "end": 208.63
           },
           {
             "id": "s7-5",
             "en": "He asks about the business model, downside risks, access to his money, and independent evidence.",
-            "uz": "U biznes modeli, salbiy tavakkallar, puliga qanday kira olishi va mustaqil dalillar haqida so‘raydi."
+            "uz": "U biznes modeli, ehtimoliy zararlar, pulini qachon qaytarib olishi mumkinligi va mustaqil dalillar haqida so‘raydi.",
+            "start": 208.59,
+            "end": 214.49
           },
           {
             "id": "s7-6",
             "en": "The answers are vague.",
-            "uz": "Javoblar noaniq."
+            "uz": "Javoblar noaniq.",
+            "start": 214.47,
+            "end": 216.03
           },
           {
             "id": "s7-7",
             "en": "He declines.",
-            "uz": "U rad etadi."
+            "uz": "U rad etadi.",
+            "start": 216.02,
+            "end": 217.14
           },
           {
             "id": "s7-8",
             "en": "Later, the project runs into serious trouble.",
-            "uz": "Keyinroq loyiha jiddiy muammolarga duch keladi."
+            "uz": "Keyinroq loyiha jiddiy muammolarga duch keladi.",
+            "start": 217.17,
+            "end": 220.08
           },
           {
             "id": "s7-9",
             "en": "He didn't predict the future.",
-            "uz": "U kelajakni oldindan aytmagan."
+            "uz": "U kelajakni oldindan bilmagan.",
+            "start": 220.1,
+            "end": 221.93
           },
           {
             "id": "s7-10",
             "en": "He simply refused a risk he didn't understand.",
-            "uz": "U shunchaki o‘zi tushunmagan tavakkaldan voz kechgan."
+            "uz": "U shunchaki o‘zi tushunmagan tavakkaldan voz kechgan.",
+            "start": 221.87,
+            "end": 224.99
           }
         ]
       },
@@ -364,32 +470,44 @@
           {
             "id": "s8-1",
             "en": "Housel's ideas can also help us appreciate how personal experiences shape financial beliefs.",
-            "uz": "Xauzelning g‘oyalari shaxsiy tajriba moliyaviy qarashlarni qanday shakllantirishini tushunishga ham yordam beradi."
+            "uz": "Xauzelning g‘oyalari shaxsiy tajriba moliyaviy qarashlarni qanday shakllantirishini tushunishga ham yordam beradi.",
+            "start": 224.98,
+            "end": 230.62
           },
           {
             "id": "s8-2",
             "en": "Someone who grew up with financial insecurity may value cash reserves intensely.",
-            "uz": "Moliyaviy ishonchsizlik sharoitida ulg‘aygan odam naqd zaxiralarni juda qadrlashi mumkin."
+            "uz": "Moliyaviy ishonchsizlik sharoitida ulg‘aygan odam naqd zaxiralarni juda qadrlashi mumkin.",
+            "start": 230.67,
+            "end": 235.53
           },
           {
             "id": "s8-3",
             "en": "Someone who experienced rapid economic growth may be more comfortable with risk.",
-            "uz": "Tez iqtisodiy o‘sishni boshdan kechirgan odam esa tavakkalga osonroq borishi mumkin."
+            "uz": "Tez iqtisodiy o‘sish davrini ko‘rgan odam esa tavakkalga osonroq borishi mumkin.",
+            "start": 235.49,
+            "end": 239.9
           },
           {
             "id": "s8-4",
             "en": "Neither reaction is automatically irrational.",
-            "uz": "Bu munosabatlarning hech biri avtomatik ravishda mantiqsiz emas."
+            "uz": "Bu munosabatlarning hech biri avtomatik ravishda mantiqsiz emas.",
+            "start": 239.92,
+            "end": 242.84
           },
           {
             "id": "s8-5",
             "en": "Our histories influence what feels safe.",
-            "uz": "Bizning o‘tmishimiz nima xavfsiz tuyulishiga ta’sir qiladi."
+            "uz": "O‘tmishimiz nima xavfsiz tuyulishiga ta’sir qiladi.",
+            "start": 242.8,
+            "end": 245.5
           },
           {
             "id": "s8-6",
             "en": "The task is to examine those assumptions instead of treating them as universal laws.",
-            "uz": "Vazifa — bu tasavvurlarni umumbashariy qonun deb qabul qilish o‘rniga ularni tekshirib ko‘rish."
+            "uz": "Vazifa — bu qarashlarni hamma uchun qonun deb bilish o‘rniga ularni tekshirib ko‘rish.",
+            "start": 245.47,
+            "end": 250.55
           }
         ]
       },
@@ -403,27 +521,37 @@
           {
             "id": "s9-1",
             "en": "Years later, Aziz and Bakhtiyor still make different choices.",
-            "uz": "Yillar o‘tib ham Aziz va Baxtiyor turlicha tanlov qiladi."
+            "uz": "Yillar o‘tib ham Aziz va Baxtiyor turlicha tanlov qiladi.",
+            "start": 250.56,
+            "end": 254.29
           },
           {
             "id": "s9-2",
             "en": "Aziz begins saving more carefully after his difficult month.",
-            "uz": "Aziz og‘ir o‘tgan oydan keyin ehtiyotkorroq jamg‘ara boshlaydi."
+            "uz": "Aziz og‘ir o‘tgan oydan keyin ehtiyotkorroq jamg‘ara boshlaydi.",
+            "start": 254.3,
+            "end": 257.6
           },
           {
             "id": "s9-3",
             "en": "Bakhtiyor occasionally spends generously on experiences he values.",
-            "uz": "Baxtiyor esa ba’zan o‘zi qadrlaydigan taassurotlarga saxiylik bilan pul sarflaydi."
+            "uz": "Baxtiyor esa ba’zan o‘zi qadrlaydigan taassurotlar uchun pulni ayamaydi.",
+            "start": 257.6,
+            "end": 261.95
           },
           {
             "id": "s9-4",
             "en": "Neither has a perfect formula.",
-            "uz": "Hech birida mukammal formula yo‘q."
+            "uz": "Hech birida mukammal formula yo‘q.",
+            "start": 261.91,
+            "end": 263.8
           },
           {
             "id": "s9-5",
             "en": "The important change is that both begin asking what their money is actually for.",
-            "uz": "Muhim o‘zgarish shundaki, ikkalasi ham pullari aslida nima uchun kerakligini so‘ray boshlaydi."
+            "uz": "Muhim o‘zgarish shuki, ikkalasi ham pullari aslida nima uchun kerakligini o‘ylay boshlaydi.",
+            "start": 263.87,
+            "end": 268.73
           }
         ]
       },
@@ -437,52 +565,72 @@
           {
             "id": "s10-1",
             "en": "A few years later, Bakhtiyor faces another kind of decision.",
-            "uz": "Bir necha yildan keyin Baxtiyor boshqa turdagi qarorga duch keladi."
+            "uz": "Bir necha yildan keyin Baxtiyor boshqa turdagi qarorga duch keladi.",
+            "start": 268.72,
+            "end": 272.35
           },
           {
             "id": "s10-2",
             "en": "He has saved enough to feel more secure, but a friend shows him a dramatic chart of an investment that recently doubled.",
-            "uz": "U o‘zini xavfsizroq his qilish uchun yetarlicha jamg‘argan, ammo do‘sti unga yaqinda ikki baravar oshgan investitsiyaning hayratlanarli grafigini ko‘rsatadi."
+            "uz": "U o‘zini xavfsizroq his qilish uchun yetarlicha jamg‘argan, ammo do‘sti unga yaqinda ikki baravar oshgan investitsiyaning hayratlanarli grafigini ko‘rsatadi.",
+            "start": 272.3,
+            "end": 278.88
           },
           {
             "id": "s10-3",
             "en": "For one afternoon, his steady progress begins to feel painfully slow.",
-            "uz": "Bir tushlik vaqtida uning barqaror o‘sishi juda sekindek tuyula boshlaydi."
+            "uz": "Shu kuni tushdan keyin uning barqaror o‘sishi alam qiladigan darajada sekindek tuyula boshlaydi.",
+            "start": 278.88,
+            "end": 283.46
           },
           {
             "id": "s10-4",
             "en": "He imagines all the money he might have earned.",
-            "uz": "U topishi mumkin bo‘lgan barcha pullarni tasavvur qiladi."
+            "uz": "U topishi mumkin bo‘lgan pullarni xayolan sanaydi.",
+            "start": 283.41,
+            "end": 286.04
           },
           {
             "id": "s10-5",
             "en": "Then he asks what he would need to risk to chase a similar return.",
-            "uz": "Keyin shunga o‘xshash daromad ortidan quvish uchun nimani tavakkal qilishi kerakligini o‘zidan so‘raydi."
+            "uz": "Keyin shunday daromad ortidan quvish uchun nimani tavakkal qilishi kerakligini o‘zidan so‘raydi.",
+            "start": 286.01,
+            "end": 290.01
           },
           {
             "id": "s10-6",
             "en": "The answer includes more than the possibility of a loss.",
-            "uz": "Javob faqat zarar ko‘rish ehtimolidan iborat emas."
+            "uz": "Javob faqat zarar ko‘rish ehtimolidan iborat emas.",
+            "start": 289.97,
+            "end": 293.12
           },
           {
             "id": "s10-7",
             "en": "It includes sleepless nights, uncertainty about the future, and the chance of needing to sell at exactly the wrong time.",
-            "uz": "U uyqusiz tunlarni, kelajak haqidagi noaniqlikni va aynan eng noqulay paytda sotishga majbur bo‘lish ehtimolini ham o‘z ichiga oladi."
+            "uz": "U uyqusiz tunlarni, kelajak haqidagi noaniqlikni va aynan eng noqulay paytda sotishga majbur bo‘lish ehtimolini ham o‘z ichiga oladi.",
+            "start": 293.05,
+            "end": 300.1
           },
           {
             "id": "s10-8",
             "en": "He recognizes that a financial plan must fit the person living with it.",
-            "uz": "U moliyaviy reja shu reja bilan yashaydigan insonga mos bo‘lishi kerakligini tan oladi."
+            "uz": "U moliyaviy reja shu reja bilan yashaydigan insonga mos bo‘lishi kerakligini tan oladi.",
+            "start": 300.1,
+            "end": 304.08
           },
           {
             "id": "s10-9",
             "en": "A strategy that looks excellent in a spreadsheet may fail if he cannot tolerate its fluctuations.",
-            "uz": "Jadvalda a’lo ko‘rinadigan strategiya, agar u uning tebranishlariga chiday olmasa, barbod bo‘lishi mumkin."
+            "uz": "Jadvalda a’lo ko‘ringan strategiya, agar u narxlarning tebranishiga chiday olmasa, barbod bo‘lishi mumkin.",
+            "start": 304.09,
+            "end": 309.75
           },
           {
             "id": "s10-10",
             "en": "He decides to keep learning rather than copying another person's risk.",
-            "uz": "U boshqa birovning tavakkalini ko‘r-ko‘rona takrorlash o‘rniga o‘rganishda davom etishga qaror qiladi."
+            "uz": "U boshqa birovning tavakkalini ko‘r-ko‘rona takrorlash o‘rniga o‘rganishda davom etishga qaror qiladi.",
+            "start": 309.68,
+            "end": 313.76
           }
         ]
       },
@@ -496,37 +644,51 @@
           {
             "id": "s11-1",
             "en": "Housel's message also changes how he talks about money with friends.",
-            "uz": "Xauzelning g‘oyasi uning do‘stlari bilan pul haqida qanday gaplashishini ham o‘zgartiradi."
+            "uz": "Xauzelning g‘oyalari Baxtiyorning do‘stlari bilan pul haqida qanday gaplashishini ham o‘zgartiradi.",
+            "start": 313.88,
+            "end": 317.77
           },
           {
             "id": "s11-2",
             "en": "When Aziz regrets the expensive phone, Bakhtiyor doesn't mock him.",
-            "uz": "Aziz qimmat telefon olganidan afsuslanganda, Baxtiyor uni masxara qilmaydi."
+            "uz": "Aziz qimmat telefon olganidan afsuslanganda, Baxtiyor uni masxara qilmaydi.",
+            "start": 317.76,
+            "end": 321.86
           },
           {
             "id": "s11-3",
             "en": "He remembers that everyone arrives at financial decisions with different histories, pressures, and expectations.",
-            "uz": "U har kim moliyaviy qarorlarga turli o‘tmish, bosim va kutishlar bilan kelishini eslaydi."
+            "uz": "U har kim moliyaviy qarorlarga turli o‘tmish, bosim va kutishlar bilan kelishini eslaydi.",
+            "start": 321.79,
+            "end": 328.1
           },
           {
             "id": "s11-4",
             "en": "They discuss what each of them wants their money to make possible.",
-            "uz": "Ular har biri pullari nimalarga imkon berishini xohlashini muhokama qiladi."
+            "uz": "Ular pul har biriga aynan nimaga imkon berishini xohlashlari haqida gaplashadi.",
+            "start": 328.1,
+            "end": 331.47
           },
           {
             "id": "s11-5",
             "en": "The conversation becomes less about who looks richer and more about how each person can build a resilient life.",
-            "uz": "Suhbat kim boyroq ko‘rinishi haqida emas, ko‘proq har biri qanday qilib bardoshli hayot qurishi haqida bo‘lib qoladi."
+            "uz": "Suhbat kim boyroq ko‘rinishi haqida emas, ko‘proq har biri qanday qilib mustahkam hayot qurishi haqida bo‘lib qoladi.",
+            "start": 331.4,
+            "end": 337.75
           },
           {
             "id": "s11-6",
             "en": "There is no perfect number that means 'enough' for everyone.",
-            "uz": "Hamma uchun «yetarli»ni anglatadigan mukammal raqam yo‘q."
+            "uz": "Hamma uchun «yetarli»ni anglatadigan mukammal raqam yo‘q.",
+            "start": 337.87,
+            "end": 341.57
           },
           {
             "id": "s11-7",
             "en": "There is only a clearer understanding of needs, risks, and the freedom money can support.",
-            "uz": "Faqat ehtiyojlar, tavakkallar va pul qo‘llab-quvvatlay oladigan erkinlikni aniqroq tushunish bor."
+            "uz": "Faqat ehtiyojlar, tavakkallar va pul beradigan erkinlikni aniqroq tushunish bor.",
+            "start": 341.55,
+            "end": 347.01
           }
         ]
       },
@@ -540,32 +702,44 @@
           {
             "id": "s12-1",
             "en": "Here's your Bookly challenge.",
-            "uz": "Mana sizga Bookly topshirig‘i."
+            "uz": "Mana sizga Bookly topshirig‘i.",
+            "start": 347.13,
+            "end": 348.78
           },
           {
             "id": "s12-2",
             "en": "Review one recent financial decision.",
-            "uz": "Yaqinda qabul qilgan bitta moliyaviy qaroringizni ko‘rib chiqing."
+            "uz": "Yaqinda qabul qilgan bitta moliyaviy qaroringizni ko‘rib chiqing.",
+            "start": 348.77,
+            "end": 351.36
           },
           {
             "id": "s12-3",
             "en": "Was it driven by your real needs, comparison with others, fear, or excitement?",
-            "uz": "Unga haqiqiy ehtiyojlaringiz, boshqalar bilan taqqoslash, qo‘rquv yoki hayajon sabab bo‘lganmidi?"
+            "uz": "Unga haqiqiy ehtiyojlaringiz, boshqalar bilan taqqoslash, qo‘rquv yoki hayajon sabab bo‘lganmidi?",
+            "start": 351.33,
+            "end": 356.42
           },
           {
             "id": "s12-4",
             "en": "Identify one action that could increase your financial resilience, such as reviewing expenses or setting aside a manageable reserve.",
-            "uz": "Moliyaviy bardoshliligingizni oshirishi mumkin bo‘lgan bitta harakatni aniqlang, masalan, xarajatlarni ko‘rib chiqish yoki imkoningizga yarasha zaxira ajratish."
+            "uz": "Moliyaviy mustahkamligingizni oshiradigan bitta harakatni aniqlang, masalan, xarajatlarni ko‘rib chiqish yoki imkoningizga yarasha zaxira ajratish.",
+            "start": 356.43,
+            "end": 364.0
           },
           {
             "id": "s12-5",
             "en": "You don't need to appear wealthy to make a thoughtful money decision.",
-            "uz": "O‘ylangan moliyaviy qaror qabul qilish uchun boy ko‘rinishingiz shart emas."
+            "uz": "O‘ylangan moliyaviy qaror qabul qilish uchun boy ko‘rinishingiz shart emas.",
+            "start": 364.05,
+            "end": 367.61
           },
           {
             "id": "s12-6",
             "en": "Sometimes the most valuable financial achievement is the freedom nobody can see.",
-            "uz": "Ba’zan eng qimmatli moliyaviy yutuq — hech kim ko‘rmaydigan erkinlik."
+            "uz": "Ba’zan eng qimmatli moliyaviy yutuq — hech kim ko‘rmaydigan erkinlik.",
+            "start": 367.56,
+            "end": 372.22
           }
         ]
       }
@@ -591,10 +765,10 @@
       },
       {
         "term": "resilience",
-        "uz": "bardoshlilik",
+        "uz": "mustahkamlik, bardoshlilik",
         "definition": "the ability to recover from difficulties",
         "example": "Savings give you financial resilience.",
-        "exampleUz": "Jamg‘arma sizga moliyaviy bardoshlilik beradi."
+        "exampleUz": "Jamg‘arma sizga moliyaviy mustahkamlik beradi."
       },
       {
         "term": "setback",
@@ -687,8 +861,12 @@
     ],
     "takeaway": {
       "en": "Review one recent money decision and choose one action that makes you more financially resilient.",
-      "uz": "Yaqindagi bitta moliyaviy qaroringizni ko‘rib chiqing va moliyaviy bardoshliligingizni oshiradigan bitta harakatni tanlang."
+      "uz": "Yaqindagi bitta moliyaviy qaroringizni ko‘rib chiqing va moliyaviy mustahkamligingizni oshiradigan bitta harakatni tanlang."
     },
-    "audio": null
+    "audio": {
+      "url": "/audio/the-psychology-of-money.mp3",
+      "voice": "AI narrator (ElevenLabs)",
+      "durationSec": 372.27
+    }
   }
 }
