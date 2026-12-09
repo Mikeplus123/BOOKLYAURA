@@ -1,0 +1,3086 @@
+{
+  "slug": "your-money-or-your-life",
+  "title": "Your Money or Your Life",
+  "titleUz": "Pulingiz yoki hayotingiz",
+  "author": "Vicki Robin & Joe Dominguez",
+  "topic": "practical",
+  "durationMin": 9,
+  "level": "upper-intermediate",
+  "languages": [
+    "en",
+    "uz"
+  ],
+  "isFree": true,
+  "isPublished": true,
+  "coverColor": "#1E4A5A",
+  "coverImage": "/covers/your-money-or-your-life.webp",
+  "tagline": "Pul — hayot energiyasi: haqiqiy soatlik daromadingizni hisoblang va «yetarli»ni toping.",
+  "intro": "Har bir xarid hayotingizning necha soatiga teng? Bu darsda Viki Robin va Jo Domingesning to‘qqiz bosqichli dasturi bilan tanishasiz: haqiqiy soatlik daromad, qoniqish egri chizig‘i, ongli xarajat va moliyaviy mustaqillikka olib boradigan kesishish nuqtasi.",
+  "learnPoints": [
+    "Pulni hayot energiyasi sifatida ko‘rish",
+    "Haqiqiy soatlik daromadni hisoblash",
+    "Har bir xarajatga uchta savol berish",
+    "Kesishish nuqtasi: kapital xarajatni qoplaganda"
+  ],
+  "attribution": "Independent Bookly summary and commentary on “Your Money or Your Life” by Vicki Robin & Joe Dominguez. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
+  "sortOrder": 14,
+  "content": {
+    "sections": [
+      {
+        "id": "s1",
+        "heading": {
+          "en": "Buying back your life",
+          "uz": "Umringizni qaytarib sotib olish"
+        },
+        "sentences": [
+          {
+            "id": "s1-1",
+            "en": "If you could buy back one year of your life, what would you be willing to pay for it?",
+            "uz": "Agar umringizning bir yilini qaytarib sotib olish mumkin bo‘lganida, uning uchun qancha pul berardingiz?",
+            "start": 0,
+            "end": 4.47,
+            "words": [
+              0,
+              0.17,
+              0.3,
+              0.47,
+              0.69,
+              0.98,
+              1.35,
+              1.62,
+              1.71,
+              1.84,
+              2.65,
+              2.81,
+              2.94,
+              3.04,
+              3.15,
+              3.45,
+              3.56,
+              3.8,
+              4.09
+            ]
+          },
+          {
+            "id": "s1-2",
+            "en": "Discover more about today’s book, Your Money or Your Life by Vicki Robin and Joe Dominguez, on the Bookly app.",
+            "uz": "Bugun Viki Robin va Jo Domingesning «Pulingiz yoki hayotingiz», ya’ni Your Money or Your Life kitobi bilan tanishamiz. Asar haqida ko‘proq ma’lumotni Bookly ilovasidan olishingiz mumkin.",
+            "start": 4.66,
+            "end": 11.27,
+            "words": [
+              4.78,
+              5.21,
+              5.49,
+              5.74,
+              6.12,
+              6.67,
+              6.83,
+              7.22,
+              7.4,
+              7.52,
+              8.1,
+              8.27,
+              8.6,
+              9.06,
+              9.22,
+              9.44,
+              10.27,
+              10.38,
+              10.45,
+              10.82
+            ]
+          },
+          {
+            "id": "s1-3",
+            "en": "Joe Dominguez worked as a financial analyst on Wall Street.",
+            "uz": "Jo Dominges Uoll-stritda moliyaviy tahlilchi bo‘lib ishlagan.",
+            "start": 11.52,
+            "end": 14.92,
+            "words": [
+              11.64,
+              11.83,
+              12.41,
+              12.71,
+              12.83,
+              12.86,
+              13.46,
+              13.94,
+              14.05,
+              14.31
+            ]
+          },
+          {
+            "id": "s1-4",
+            "en": "He saved with an unusual objective: to make paid employment optional.",
+            "uz": "U ishlashni majburiyat emas, tanlovga aylantirish uchun pul yig‘di.",
+            "start": 14.86,
+            "end": 19.59,
+            "words": [
+              14.98,
+              15.14,
+              15.52,
+              15.71,
+              15.8,
+              16.43,
+              17.37,
+              17.51,
+              17.77,
+              18.12,
+              18.78
+            ]
+          },
+          {
+            "id": "s1-5",
+            "en": "At thirty-one, he retired and devoted himself to other pursuits, including volunteer work.",
+            "uz": "O‘ttiz bir yoshida ishini tark etib, ko‘ngilli ishlarga ham vaqt ajratdi.",
+            "start": 19.61,
+            "end": 25.08,
+            "words": [
+              19.73,
+              19.86,
+              20.68,
+              20.81,
+              21.55,
+              21.66,
+              22.03,
+              22.47,
+              22.65,
+              22.86,
+              23.62,
+              24.13,
+              24.62
+            ]
+          },
+          {
+            "id": "s1-6",
+            "en": "Together with Vicki Robin, he developed a nine-step program that asks what we are actually getting in exchange for our working lives.",
+            "uz": "Viki Robin bilan birga moliyaviy hayotni o‘zgartirishning to‘qqiz bosqichli dasturini yaratdi. Biz mehnatga sarflayotgan umrimiz evaziga aslida nima olyapmiz?",
+            "start": 25.17,
+            "end": 32.75,
+            "words": [
+              25.29,
+              25.65,
+              25.81,
+              26.11,
+              26.71,
+              26.85,
+              27.29,
+              27.32,
+              28.04,
+              28.6,
+              28.72,
+              29.12,
+              29.4,
+              29.52,
+              29.67,
+              30.15,
+              30.63,
+              30.75,
+              31.32,
+              31.5,
+              31.59,
+              31.97
+            ]
+          },
+          {
+            "id": "s1-7",
+            "en": "Most people think financial freedom begins with earning more.",
+            "uz": "Ko‘pchilik moliyaviy erkinlikka erishish uchun birinchi navbatda ko‘proq pul topish kerak deb o‘ylaydi.",
+            "start": 32.76,
+            "end": 36.19,
+            "words": [
+              32.88,
+              33.09,
+              33.4,
+              33.64,
+              34.13,
+              34.55,
+              35.08,
+              35.34,
+              35.62
+            ]
+          },
+          {
+            "id": "s1-8",
+            "en": "But imagine receiving a raise and immediately upgrading your car, your apartment, and your lifestyle.",
+            "uz": "Tasavvur qiling, maoshingiz oshdi va siz darhol qimmatroq mashina oldingiz, kattaroq uyga ko‘chdingiz, turmush tarzingizni yangiladingiz.",
+            "start": 36.14,
+            "end": 42.12,
+            "words": [
+              36.26,
+              36.39,
+              36.81,
+              37.28,
+              37.31,
+              37.89,
+              38.04,
+              38.7,
+              39.18,
+              39.31,
+              39.99,
+              40.14,
+              40.85,
+              41.1,
+              41.22
+            ]
+          },
+          {
+            "id": "s1-9",
+            "en": "Your income increases, yet your dependence on your next paycheck remains unchanged.",
+            "uz": "Daromadingiz ko‘paydi, lekin keyingi maoshga qaramligingiz o‘zgarmadi.",
+            "start": 42.07,
+            "end": 47.21,
+            "words": [
+              42.19,
+              42.32,
+              42.73,
+              43.76,
+              43.9,
+              44.03,
+              44.62,
+              44.73,
+              44.84,
+              45.16,
+              45.74,
+              46.18
+            ]
+          },
+          {
+            "id": "s1-10",
+            "en": "You might even need to work harder to maintain the improvements that were supposed to make your life better.",
+            "uz": "Hatto hayotingizni yaxshilashi kerak bo‘lgan narsalarning xarajatlarini qoplash uchun yanada ko‘proq ishlashingizga to‘g‘ri kelishi mumkin.",
+            "start": 47.21,
+            "end": 52.28,
+            "words": [
+              47.33,
+              47.43,
+              47.63,
+              47.83,
+              48.01,
+              48.1,
+              48.36,
+              48.82,
+              48.95,
+              49.45,
+              49.56,
+              50.24,
+              50.35,
+              50.47,
+              50.97,
+              51.05,
+              51.27,
+              51.37,
+              51.65
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": {
+          "en": "The fulfillment curve",
+          "uz": "Qoniqish egri chizig‘i"
+        },
+        "sentences": [
+          {
+            "id": "s2-1",
+            "en": "The authors describe a fulfillment curve.",
+            "uz": "Mualliflar xarajat va qoniqish o‘rtasidagi bog‘liqlikni egri chiziq yordamida izohlaydi.",
+            "start": 52.34,
+            "end": 55.04,
+            "words": [
+              52.46,
+              52.59,
+              52.96,
+              53.62,
+              53.67,
+              54.39
+            ]
+          },
+          {
+            "id": "s2-2",
+            "en": "Initially, spending provides enormous benefits: food, shelter, safety, and basic comforts.",
+            "uz": "Dastlab pul juda katta foyda beradi: ovqat, boshpana, xavfsizlik va asosiy qulayliklar.",
+            "start": 55.06,
+            "end": 61.74,
+            "words": [
+              55.18,
+              55.94,
+              56.41,
+              56.88,
+              57.51,
+              58.38,
+              59.01,
+              59.72,
+              60.45,
+              60.59,
+              60.93
+            ]
+          },
+          {
+            "id": "s2-3",
+            "en": "Beyond these, spending can bring further enjoyment.",
+            "uz": "Keyingi xarajatlar hayotga qo‘shimcha zavq olib kirishi mumkin.",
+            "start": 61.7,
+            "end": 64.66,
+            "words": [
+              61.82,
+              62.22,
+              62.72,
+              63.18,
+              63.34,
+              63.59,
+              64.05
+            ]
+          },
+          {
+            "id": "s2-4",
+            "en": "But eventually, additional possessions may contribute less satisfaction while demanding more maintenance and work.",
+            "uz": "Lekin ma’lum nuqtadan keyin yangi buyumlarning har biri kamroq qoniqish, ko‘proq parvarish va ortiqcha ish talab qiladi.",
+            "start": 64.66,
+            "end": 71.15,
+            "words": [
+              64.66,
+              65.01,
+              65.89,
+              66.34,
+              66.95,
+              67.12,
+              67.67,
+              67.96,
+              68.85,
+              69.11,
+              69.56,
+              69.81,
+              70.4,
+              70.55
+            ]
+          },
+          {
+            "id": "s2-5",
+            "en": "Somewhere along that curve is enough: what you need for a fulfilling life without unnecessary burdens.",
+            "uz": "Ana shu chiziqning bir joyida yetarlilik nuqtasi bor. Bu ortiqcha yuklarsiz mazmunli hayot kechirish uchun kerak bo‘lgan narsalardir.",
+            "start": 71.21,
+            "end": 77.68,
+            "words": [
+              71.33,
+              71.75,
+              72.06,
+              72.25,
+              72.68,
+              72.93,
+              73.75,
+              73.92,
+              74.1,
+              74.39,
+              74.61,
+              74.64,
+              75.26,
+              75.61,
+              76.16,
+              76.87
+            ]
+          },
+          {
+            "id": "s2-6",
+            "en": "Enough is not a universal salary or a prescribed lifestyle.",
+            "uz": "Yetarlilik hamma uchun bir xil maosh emas.",
+            "start": 77.71,
+            "end": 81.76,
+            "words": [
+              77.83,
+              78.32,
+              78.52,
+              78.81,
+              78.85,
+              79.42,
+              80.07,
+              80.31,
+              80.34,
+              80.87
+            ]
+          },
+          {
+            "id": "s2-7",
+            "en": "Finding it requires understanding what actually matters to you.",
+            "uz": "Uni topish uchun sizga nima muhimligini tushunish zarur.",
+            "start": 81.72,
+            "end": 85.46,
+            "words": [
+              81.84,
+              82.27,
+              82.47,
+              83,
+              83.67,
+              83.9,
+              84.37,
+              84.85,
+              84.98
+            ]
+          },
+          {
+            "id": "s2-8",
+            "en": "The book’s nine steps are designed to turn that understanding into a practical financial system.",
+            "uz": "To‘qqiz bosqich shu tushunchani amaliy tizimga aylantiradi.",
+            "start": 85.47,
+            "end": 90.76,
+            "words": [
+              85.59,
+              85.65,
+              85.97,
+              86.32,
+              86.74,
+              86.85,
+              87.28,
+              87.38,
+              87.68,
+              87.85,
+              88.58,
+              88.85,
+              88.89,
+              89.52,
+              90.05
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": {
+          "en": "Step 1: Make peace with the past",
+          "uz": "1-bosqich: o‘tmish bilan yarashish"
+        },
+        "sentences": [
+          {
+            "id": "s3-1",
+            "en": "The first step is making peace with the past.",
+            "uz": "Birinchi bosqich o‘tmish bilan yarashishdan boshlanadi.",
+            "start": 90.89,
+            "end": 93.67,
+            "words": [
+              91.01,
+              91.07,
+              91.39,
+              91.71,
+              91.92,
+              92.29,
+              92.66,
+              92.81,
+              92.88
+            ]
+          },
+          {
+            "id": "s3-2",
+            "en": "Calculate the total gross income you have earned throughout your life.",
+            "uz": "Umringiz davomida ishlab topgan jami daromadingizni hisoblang.",
+            "start": 93.65,
+            "end": 97.32,
+            "words": [
+              93.77,
+              94.33,
+              94.42,
+              94.87,
+              95.2,
+              95.6,
+              95.73,
+              95.86,
+              96.2,
+              96.6,
+              96.71
+            ]
+          },
+          {
+            "id": "s3-3",
+            "en": "Include wages, salaries, and other earnings, from your earliest job onward.",
+            "uz": "Eng birinchi ishingizdan boshlab maoshlaringizni va boshqa daromadlarni imkon qadar to‘liq aniqlang.",
+            "start": 97.34,
+            "end": 102.22,
+            "words": [
+              97.46,
+              97.79,
+              98.53,
+              99.27,
+              99.45,
+              99.72,
+              100.31,
+              100.48,
+              100.58,
+              101.13,
+              101.43
+            ]
+          },
+          {
+            "id": "s3-4",
+            "en": "Then calculate your current net worth by listing what you own and subtracting what you owe.",
+            "uz": "Keyin hozirgi sof boyligingizni hisoblang. O‘zingizga tegishli mol-mulkning haqiqiy sotish qiymatini yozib, undan barcha qarzlaringizni ayiring.",
+            "start": 102.2,
+            "end": 107.48,
+            "words": [
+              102.32,
+              102.74,
+              103.29,
+              103.43,
+              103.87,
+              104.07,
+              104.43,
+              104.59,
+              105.04,
+              105.18,
+              105.39,
+              105.83,
+              105.94,
+              106.57,
+              106.73,
+              106.93
+            ]
+          },
+          {
+            "id": "s3-5",
+            "en": "Use realistic resale values rather than what you originally paid for possessions.",
+            "uz": "Buyumni sotib olgan paytdagi narx emas, hozir qancha pulga sotilishi mumkinligi muhim.",
+            "start": 107.45,
+            "end": 112.29,
+            "words": [
+              107.57,
+              107.82,
+              108.47,
+              108.95,
+              109.5,
+              109.85,
+              109.99,
+              110.17,
+              110.33,
+              110.88,
+              111.21,
+              111.35
+            ]
+          },
+          {
+            "id": "s3-6",
+            "en": "One number tells you how much money has passed through your life. The other tells you what remains financially.",
+            "uz": "Bir raqam umringizdan qancha pul o‘tganini, ikkinchisi nima qolganini ko‘rsatadi.",
+            "start": 112.27,
+            "end": 118.51,
+            "words": [
+              112.39,
+              112.61,
+              112.93,
+              113.22,
+              113.34,
+              113.53,
+              113.77,
+              114.05,
+              114.21,
+              114.6,
+              114.78,
+              114.91,
+              115.64,
+              115.8,
+              116.17,
+              116.48,
+              116.58,
+              116.76,
+              117.58
+            ]
+          },
+          {
+            "id": "s3-7",
+            "en": "Much of your income paid for necessities and worthwhile experiences.",
+            "uz": "Farqning hammasi isrof emas: zarur ehtiyojlar va qimmatli tajribalar ham bor.",
+            "start": 118.53,
+            "end": 122.66,
+            "words": [
+              118.65,
+              118.89,
+              118.98,
+              119.1,
+              119.57,
+              119.83,
+              119.98,
+              120.77,
+              120.88,
+              121.52
+            ]
+          },
+          {
+            "id": "s3-8",
+            "en": "The purpose is to understand your financial history without shame, not to regret every dollar that disappeared.",
+            "uz": "Maqsad aybdorlik emas, moliyaviy tarixni anglash.",
+            "start": 122.63,
+            "end": 128.97,
+            "words": [
+              122.75,
+              122.84,
+              123.33,
+              123.47,
+              123.59,
+              124.18,
+              124.29,
+              124.81,
+              125.23,
+              125.63,
+              126.45,
+              126.64,
+              126.75,
+              127.25,
+              127.52,
+              127.91,
+              128.06
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "heading": {
+          "en": "Step 2: Money is life energy",
+          "uz": "2-bosqich: pul — hayot energiyasi"
+        },
+        "sentences": [
+          {
+            "id": "s4-1",
+            "en": "The second step introduces the central idea of the book: money represents life energy.",
+            "uz": "Ikkinchi bosqich kitobning markaziy g‘oyasini tushuntiradi. Pul hayotiy energiyamizning ifodasidir.",
+            "start": 129.07,
+            "end": 134.8,
+            "words": [
+              129.19,
+              129.27,
+              129.65,
+              129.98,
+              130.63,
+              130.74,
+              131.23,
+              131.66,
+              131.78,
+              131.86,
+              132.57,
+              132.95,
+              133.6,
+              133.99
+            ]
+          },
+          {
+            "id": "s4-2",
+            "en": "When you earn money through employment, you exchange a portion of your finite time for it.",
+            "uz": "Ishlaganimizda qaytarib bo‘lmaydigan vaqtimizning bir qismini pulga almashtiramiz.",
+            "start": 134.76,
+            "end": 139.52,
+            "words": [
+              134.88,
+              135,
+              135.16,
+              135.39,
+              135.67,
+              135.89,
+              136.68,
+              136.84,
+              137.29,
+              137.33,
+              137.85,
+              137.96,
+              138.06,
+              138.55,
+              138.88,
+              139.13
+            ]
+          },
+          {
+            "id": "s4-3",
+            "en": "The authors ask you to calculate your real hourly wage, which may be surprisingly different from your official salary.",
+            "uz": "Mualliflar haqiqiy soatlik daromadni hisoblashni taklif qiladi. Bu raqam rasmiy maoshdan ancha farq qilishi mumkin.",
+            "start": 139.49,
+            "end": 145.97,
+            "words": [
+              139.61,
+              139.75,
+              140.12,
+              140.41,
+              140.49,
+              140.57,
+              141.15,
+              141.31,
+              141.8,
+              142.21,
+              142.87,
+              143.04,
+              143.19,
+              143.32,
+              144.06,
+              144.5,
+              144.67,
+              144.82,
+              145.19
+            ]
+          },
+          {
+            "id": "s4-4",
+            "en": "Imagine taking home eight hundred dollars a week after taxes while working forty hours.",
+            "uz": "Masalan, haftasiga qirq soat ishlab, soliqlardan keyin sakkiz yuz dollar olasiz.",
+            "start": 145.93,
+            "end": 151.41,
+            "words": [
+              146.05,
+              146.51,
+              146.86,
+              147.29,
+              147.47,
+              147.82,
+              148.2,
+              148.25,
+              148.62,
+              148.99,
+              149.64,
+              149.87,
+              150.21,
+              150.67
+            ]
+          },
+          {
+            "id": "s4-5",
+            "en": "On paper, that is twenty dollars an hour.",
+            "uz": "Oddiy hisobda soatingiz yigirma dollar turadi.",
+            "start": 151.36,
+            "end": 154.03,
+            "words": [
+              151.48,
+              151.64,
+              152.29,
+              152.45,
+              152.58,
+              152.95,
+              153.33,
+              153.42
+            ]
+          },
+          {
+            "id": "s4-6",
+            "en": "But suppose commuting, preparing for work, and recovering from work-related stress consume another ten hours, while transportation and other job-related expenses cost a hundred dollars.",
+            "uz": "Lekin ishga borib kelish, tayyorgarlik va ish bilan bog‘liq charchoqdan tiklanish yana o‘n soatni olsa-chi?",
+            "start": 153.97,
+            "end": 164.64,
+            "words": [
+              154.09,
+              154.25,
+              154.68,
+              155.49,
+              155.94,
+              156.13,
+              156.56,
+              156.74,
+              157.33,
+              157.56,
+              158.14,
+              158.69,
+              159.18,
+              159.54,
+              159.8,
+              160.44,
+              160.58,
+              161.51,
+              161.7,
+              161.96,
+              162.59,
+              163.22,
+              163.55,
+              163.58,
+              163.94
+            ]
+          },
+          {
+            "id": "s4-7",
+            "en": "Your real hourly wage is fourteen dollars: seven hundred dollars divided by fifty hours.",
+            "uz": "Transport va boshqa ish xarajatlariga yuz dollar ketsa, haqiqiy daromad yetti yuz dollar, sarflangan vaqt esa ellik soat bo‘ladi. Demak, bir soatlik hayotiy energiyangiz o‘n to‘rt dollarga teng.",
+            "start": 164.64,
+            "end": 170.57,
+            "words": [
+              164.76,
+              165,
+              165.39,
+              165.76,
+              166.2,
+              166.42,
+              166.99,
+              167.81,
+              168.11,
+              168.4,
+              168.86,
+              169.31,
+              169.46,
+              169.91
+            ]
+          },
+          {
+            "id": "s4-8",
+            "en": "At that rate, a hundred-and-forty-dollar purchase represents ten hours of your life.",
+            "uz": "Yuz qirq dollarlik buyum sizning o‘n soatingiz evaziga olinadi.",
+            "start": 170.62,
+            "end": 175.58,
+            "words": [
+              170.74,
+              170.86,
+              171.08,
+              171.57,
+              171.61,
+              172.67,
+              173.22,
+              173.85,
+              174.28,
+              174.7,
+              174.81,
+              174.91
+            ]
+          },
+          {
+            "id": "s4-9",
+            "en": "The other half of step two is tracking every amount of money that enters or leaves your life.",
+            "uz": "Ikkinchi bosqichning qolgan qismi har bir kirim va chiqimni qayd etishdan iborat.",
+            "start": 175.67,
+            "end": 180.85,
+            "words": [
+              175.79,
+              175.92,
+              176.14,
+              176.42,
+              176.5,
+              176.8,
+              177.22,
+              177.34,
+              177.86,
+              178.23,
+              178.5,
+              178.58,
+              178.91,
+              179.12,
+              179.6,
+              179.76,
+              180.13,
+              180.24
+            ]
+          },
+          {
+            "id": "s4-10",
+            "en": "A coffee, a subscription, a gift, a paycheck.",
+            "uz": "Qahva, obuna, sovg‘a, maosh yoki kichik yo‘l kira.",
+            "start": 180.89,
+            "end": 184.28,
+            "words": [
+              181.01,
+              181.06,
+              181.8,
+              181.87,
+              182.83,
+              182.89,
+              183.54,
+              183.63
+            ]
+          },
+          {
+            "id": "s4-11",
+            "en": "Record them without judging yourself.",
+            "uz": "Hammasini o‘zingizga mos shaklda yozib boring. Hozircha xarajatga yaxshi yoki yomon degan baho berish shart emas.",
+            "start": 184.46,
+            "end": 186.67,
+            "words": [
+              184.58,
+              185,
+              185.33,
+              185.67,
+              186.03
+            ]
+          },
+          {
+            "id": "s4-12",
+            "en": "The objective is awareness, not punishment.",
+            "uz": "Avval pul qayerga ketayotganini anglash muhim.",
+            "start": 186.8,
+            "end": 189.68,
+            "words": [
+              186.92,
+              187.03,
+              187.55,
+              187.72,
+              188.58,
+              188.85
+            ]
+          },
+          {
+            "id": "s4-13",
+            "en": "A small expense may be entirely worthwhile, but you cannot make that judgment accurately if you never notice it.",
+            "uz": "Payqamagan xarajatingiz qanchalik foydali bo‘lganini xolis baholay olmaysiz.",
+            "start": 189.7,
+            "end": 196.17,
+            "words": [
+              189.82,
+              189.87,
+              190.22,
+              190.73,
+              190.94,
+              191.08,
+              191.68,
+              192.57,
+              192.72,
+              192.82,
+              193.25,
+              193.47,
+              193.65,
+              194.05,
+              194.83,
+              194.91,
+              195.03,
+              195.4,
+              195.81
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "heading": {
+          "en": "Steps 3 and 4: Tally and ask",
+          "uz": "3–4-bosqichlar: jamlash va savol berish"
+        },
+        "sentences": [
+          {
+            "id": "s5-1",
+            "en": "The third step is monthly tabulation.",
+            "uz": "Uchinchi bosqichda har oyning natijalarini jamlang.",
+            "start": 196.2,
+            "end": 198.75,
+            "words": [
+              196.32,
+              196.4,
+              196.72,
+              197.08,
+              197.29,
+              197.74
+            ]
+          },
+          {
+            "id": "s5-2",
+            "en": "Organize expenses into categories that reflect your actual lifestyle: transportation, groceries, meals with friends, entertainment, or purchases made when you’re stressed.",
+            "uz": "Xarajatlarni hayotingizga mos toifalarga ajrating. Masalan, transport, oziq-ovqat, do‘stlar bilan uchrashuv, dam olish yoki asabiylashgan paytingizdagi shoshilinch xaridlar.",
+            "start": 198.78,
+            "end": 208.96,
+            "words": [
+              198.9,
+              199.34,
+              199.95,
+              200.12,
+              200.82,
+              200.95,
+              201.39,
+              201.55,
+              202.06,
+              202.99,
+              203.93,
+              204.92,
+              205.27,
+              205.39,
+              206.12,
+              206.96,
+              207.09,
+              207.65,
+              207.89,
+              208.03,
+              208.15
+            ]
+          },
+          {
+            "id": "s5-3",
+            "en": "Total your income and spending, then divide each expense category by your real hourly wage.",
+            "uz": "Jami kirim va chiqimni hisoblang. Har bir toifaga sarflangan pulni haqiqiy soatlik daromadingizga bo‘ling.",
+            "start": 208.93,
+            "end": 214.5,
+            "words": [
+              209.05,
+              209.41,
+              209.57,
+              209.94,
+              210.05,
+              210.79,
+              210.96,
+              211.33,
+              211.63,
+              212.05,
+              212.62,
+              212.81,
+              212.98,
+              213.4,
+              213.79
+            ]
+          },
+          {
+            "id": "s5-4",
+            "en": "Your report now shows how many hours of your life each category required.",
+            "uz": "Shunda hisobot faqat qancha pul ketganini emas, har bir ehtiyoj uchun hayotingizning qancha soati sarflanganini ham ko‘rsatadi.",
+            "start": 214.51,
+            "end": 218.82,
+            "words": [
+              214.63,
+              214.74,
+              215.16,
+              215.38,
+              215.76,
+              215.98,
+              216.22,
+              216.54,
+              216.63,
+              216.73,
+              217.14,
+              217.41,
+              217.95
+            ]
+          },
+          {
+            "id": "s5-5",
+            "en": "The fourth step is the heart of the program.",
+            "uz": "To‘rtinchi bosqich dasturning eng muhim qismidir.",
+            "start": 218.84,
+            "end": 221.33,
+            "words": [
+              218.96,
+              219.03,
+              219.37,
+              219.81,
+              219.93,
+              220.01,
+              220.37,
+              220.48,
+              220.55
+            ]
+          },
+          {
+            "id": "s5-6",
+            "en": "For each spending category, ask three questions.",
+            "uz": "Har bir xarajat toifasiga uchta savol bering.",
+            "start": 221.34,
+            "end": 224.44,
+            "words": [
+              221.46,
+              221.6,
+              221.85,
+              222.24,
+              223.06,
+              223.31,
+              223.57
+            ]
+          },
+          {
+            "id": "s5-7",
+            "en": "Did the satisfaction I received justify the time I exchanged for it?",
+            "uz": "Birinchisi, olgan qoniqishim bunga sarflagan vaqtimga arziydimi?",
+            "start": 224.42,
+            "end": 228.5,
+            "words": [
+              224.54,
+              224.69,
+              224.76,
+              225.56,
+              225.63,
+              226.23,
+              226.82,
+              226.93,
+              227.31,
+              227.4,
+              227.93,
+              228.16
+            ]
+          },
+          {
+            "id": "s5-8",
+            "en": "Does this spending reflect my values and purpose?",
+            "uz": "Ikkinchisi, bu xarajat qadriyatlarim va hayotiy maqsadlarimga mos keladimi?",
+            "start": 228.5,
+            "end": 231.5,
+            "words": [
+              228.62,
+              228.81,
+              229.02,
+              229.5,
+              229.93,
+              230.06,
+              230.62,
+              230.74
+            ]
+          },
+          {
+            "id": "s5-9",
+            "en": "And how would this expense change if I no longer had to work for money?",
+            "uz": "Uchinchisi, pul topish uchun ishlashga majbur bo‘lmaganimda, ushbu xarajat qanday o‘zgarardi?",
+            "start": 231.53,
+            "end": 235.79,
+            "words": [
+              231.65,
+              232.11,
+              232.33,
+              232.48,
+              232.65,
+              233.09,
+              233.61,
+              233.78,
+              233.85,
+              234.12,
+              234.49,
+              234.69,
+              234.78,
+              235.03,
+              235.17
+            ]
+          },
+          {
+            "id": "s5-10",
+            "en": "Your answers might indicate that you should spend less, spend more, or maintain the same level.",
+            "uz": "Javobingiz har doim ham kamroq pul sarflash kerak degani emas.",
+            "start": 235.81,
+            "end": 241.08,
+            "words": [
+              235.93,
+              236.07,
+              236.45,
+              236.7,
+              237.18,
+              237.29,
+              237.4,
+              237.59,
+              237.89,
+              238.5,
+              238.86,
+              239.48,
+              239.64,
+              240.11,
+              240.18,
+              240.47
+            ]
+          },
+          {
+            "id": "s5-11",
+            "en": "Imagine discovering that you rarely enjoy the clothes you buy but deeply value the money you spend visiting family.",
+            "uz": "Balki kiyimga ko‘p pul ajratayotganingizni, ammo ularni deyarli kiymasligingizni payqarsiz. Ayni paytda uzoqda yashaydigan ota-onangizni ko‘rishga sarflagan pulingizdan katta qoniqish olarsiz.",
+            "start": 241.08,
+            "end": 247.51,
+            "words": [
+              241.2,
+              241.63,
+              242.25,
+              242.37,
+              242.57,
+              243.01,
+              243.33,
+              243.45,
+              243.85,
+              243.95,
+              244.44,
+              244.65,
+              245.09,
+              245.47,
+              245.55,
+              245.89,
+              246,
+              246.35,
+              246.74
+            ]
+          },
+          {
+            "id": "s5-12",
+            "en": "The authors are not asking you to cut both categories equally.",
+            "uz": "Mualliflar ikkala xarajatni teng kamaytirishni so‘ramaydi.",
+            "start": 247.47,
+            "end": 250.99,
+            "words": [
+              247.59,
+              247.72,
+              248.08,
+              248.15,
+              248.46,
+              248.85,
+              248.96,
+              249.03,
+              249.31,
+              249.6,
+              250.21
+            ]
+          },
+          {
+            "id": "s5-13",
+            "en": "They want your spending to become a more accurate reflection of your priorities.",
+            "uz": "Ular pulingiz siz uchun muhim bo‘lgan narsalarni aks ettirishini istaydi.",
+            "start": 250.92,
+            "end": 254.96,
+            "words": [
+              251.04,
+              251.11,
+              251.36,
+              251.47,
+              251.93,
+              252.02,
+              252.37,
+              252.41,
+              252.7,
+              253.16,
+              253.75,
+              253.84,
+              253.96
+            ]
+          },
+          {
+            "id": "s5-14",
+            "en": "The third question reveals costs hidden inside the working lifestyle.",
+            "uz": "Uchinchi savol ish bilan bog‘liq yashirin xarajatlarni ochadi.",
+            "start": 254.97,
+            "end": 259.16,
+            "words": [
+              255.09,
+              255.16,
+              255.47,
+              255.93,
+              256.35,
+              256.86,
+              257.25,
+              257.84,
+              257.91,
+              258.29
+            ]
+          },
+          {
+            "id": "s5-15",
+            "en": "Without a commute, you might spend less on transportation.",
+            "uz": "Ishga qatnamasangiz, transportga kamroq pul ketishi mumkin.",
+            "start": 259.15,
+            "end": 262.4,
+            "words": [
+              259.27,
+              259.56,
+              259.59,
+              260.19,
+              260.35,
+              260.57,
+              260.85,
+              261.19,
+              261.3
+            ]
+          },
+          {
+            "id": "s5-16",
+            "en": "Without exhaustion after work, cooking might become enjoyable again. Not every expense would decline; you might travel more or invest in a hobby.",
+            "uz": "Boshqa xarajatlar, masalan, sevimli mashg‘ulot yoki sayohatga ajratadigan pulingiz oshishi mumkin.",
+            "start": 262.38,
+            "end": 270.73,
+            "words": [
+              262.5,
+              262.78,
+              263.35,
+              263.6,
+              264.17,
+              264.58,
+              264.79,
+              265.08,
+              265.62,
+              266.34,
+              266.6,
+              266.92,
+              267.34,
+              267.48,
+              268.32,
+              268.42,
+              268.59,
+              269,
+              269.33,
+              269.54,
+              269.93,
+              270.01,
+              270.05
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "heading": {
+          "en": "Step 5: Make progress visible",
+          "uz": "5-bosqich: rivojni ko‘rinadigan qilish"
+        },
+        "sentences": [
+          {
+            "id": "s6-1",
+            "en": "Step five makes your progress visible.",
+            "uz": "Beshinchi bosqich rivojlanishni ko‘zga ko‘rinadigan qiladi.",
+            "start": 270.75,
+            "end": 273.25,
+            "words": [
+              270.87,
+              271.17,
+              271.64,
+              271.9,
+              272,
+              272.53
+            ]
+          },
+          {
+            "id": "s6-2",
+            "en": "Create a chart with time along the bottom and money along the side.",
+            "uz": "Grafik chizing. Pastki qismida oylar, yon tomonida pul miqdori belgilansin.",
+            "start": 273.23,
+            "end": 277.03,
+            "words": [
+              273.35,
+              273.67,
+              273.73,
+              274.12,
+              274.29,
+              274.63,
+              274.9,
+              274.96,
+              275.46,
+              275.64,
+              275.97,
+              276.29,
+              276.35
+            ]
+          },
+          {
+            "id": "s6-3",
+            "en": "Each month, plot your total income and total expenses.",
+            "uz": "Har oy jami daromad va xarajatni alohida chiziqlar bilan ko‘rsating.",
+            "start": 277,
+            "end": 280.54,
+            "words": [
+              277.12,
+              277.35,
+              277.74,
+              278.15,
+              278.28,
+              278.69,
+              279.18,
+              279.32,
+              279.65
+            ]
+          },
+          {
+            "id": "s6-4",
+            "en": "Keep the chart somewhere you will see regularly.",
+            "uz": "Grafikni muntazam ko‘radigan joyda saqlang.",
+            "start": 280.48,
+            "end": 283.17,
+            "words": [
+              280.6,
+              280.83,
+              280.93,
+              281.26,
+              281.65,
+              281.79,
+              281.9,
+              282.19
+            ]
+          },
+          {
+            "id": "s6-5",
+            "en": "As you make more deliberate choices, the gap between income and spending may widen.",
+            "uz": "Ongli qarorlar ko‘paygani sari daromad va xarajat orasidagi farq kengayishi mumkin.",
+            "start": 283.14,
+            "end": 288.07,
+            "words": [
+              283.26,
+              283.4,
+              283.49,
+              283.74,
+              283.92,
+              284.42,
+              285.23,
+              285.3,
+              285.64,
+              285.98,
+              286.46,
+              286.58,
+              287.08,
+              287.3
+            ]
+          },
+          {
+            "id": "s6-6",
+            "en": "That gap represents savings, which can eventually give you greater control over your time.",
+            "uz": "Shu farq jamg‘armangizni, demak, o‘z vaqtingizni erkin boshqarish uchun yaratayotgan imkoniyatingizni ifodalaydi.",
+            "start": 288.07,
+            "end": 293.44,
+            "words": [
+              288.19,
+              288.47,
+              288.86,
+              289.42,
+              290.21,
+              290.36,
+              290.52,
+              291.08,
+              291.28,
+              291.39,
+              291.8,
+              292.42,
+              292.61,
+              292.74
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "heading": {
+          "en": "Step 6: Spend less, enjoy more",
+          "uz": "6-bosqich: kamroq sarflab, ko‘proq zavqlaning"
+        },
+        "sentences": [
+          {
+            "id": "s7-1",
+            "en": "Step six focuses on reducing spending without reducing fulfillment.",
+            "uz": "Oltinchi bosqich hayotdan qoniqishni kamaytirmagan holda xarajatni qisqartirishga qaratilgan.",
+            "start": 293.52,
+            "end": 298.38,
+            "words": [
+              293.64,
+              293.92,
+              294.64,
+              295.2,
+              295.33,
+              295.92,
+              296.5,
+              297.02,
+              297.5
+            ]
+          },
+          {
+            "id": "s7-2",
+            "en": "Frugality means getting genuine value from your resources, not deprivation.",
+            "uz": "Tejamkorlik o‘zingizni hamma narsadan mahrum qilish emas, mavjud resurslardan haqiqiy foyda olishdir.",
+            "start": 298.46,
+            "end": 303.33,
+            "words": [
+              298.58,
+              299.23,
+              299.53,
+              299.84,
+              300.42,
+              300.84,
+              301.04,
+              301.15,
+              302.08,
+              302.37
+            ]
+          },
+          {
+            "id": "s7-3",
+            "en": "Consider repairing a possession rather than replacing it, borrowing equipment you rarely need, or enjoying a public library.",
+            "uz": "Buzilgan buyumni almashtirish o‘rniga ta’mirlash, kam ishlatiladigan asbobni ijaraga olish yoki kutubxonadan foydalanish bunga misol.",
+            "start": 303.38,
+            "end": 310.53,
+            "words": [
+              303.5,
+              303.91,
+              304.48,
+              304.54,
+              305.11,
+              305.42,
+              305.58,
+              306.11,
+              306.54,
+              306.97,
+              307.49,
+              307.63,
+              307.99,
+              308.62,
+              308.88,
+              309.33,
+              309.38,
+              309.73
+            ]
+          },
+          {
+            "id": "s7-4",
+            "en": "Sometimes spending less requires learning a new skill.",
+            "uz": "Ba’zan kamroq sarflash uchun yangi hunar kerak bo‘ladi.",
+            "start": 310.55,
+            "end": 314.33,
+            "words": [
+              310.67,
+              311.49,
+              312,
+              312.34,
+              312.9,
+              313.27,
+              313.33,
+              313.59
+            ]
+          },
+          {
+            "id": "s7-5",
+            "en": "Sometimes it requires recognizing that you already have enough.",
+            "uz": "Ba’zan esa mavjud narsalaringiz allaqachon yetarli ekanini anglash kifoya.",
+            "start": 314.29,
+            "end": 318.2,
+            "words": [
+              314.41,
+              315.09,
+              315.19,
+              315.68,
+              316.46,
+              316.59,
+              316.74,
+              317.17,
+              317.51
+            ]
+          },
+          {
+            "id": "s7-6",
+            "en": "Examine why you buy things. Is a purchase meeting a genuine need, relieving boredom, or keeping up with someone else’s lifestyle?",
+            "uz": "Xarid haqiqiy ehtiyojni qondiradimi, zerikishni bosadimi yoki boshqalarga ergashish istagidan kelib chiqadimi?",
+            "start": 318.22,
+            "end": 326.17,
+            "words": [
+              318.34,
+              318.89,
+              319.29,
+              319.5,
+              319.75,
+              320.54,
+              320.68,
+              320.73,
+              321.2,
+              321.52,
+              321.56,
+              322.14,
+              322.78,
+              323.21,
+              323.9,
+              324.12,
+              324.47,
+              324.62,
+              324.73,
+              325.01,
+              325.32
+            ]
+          },
+          {
+            "id": "s7-7",
+            "en": "Consumer culture encourages us to treat dissatisfaction as a shopping problem. But a purchase cannot necessarily solve the loneliness or exhaustion that motivated it.",
+            "uz": "Buyum har doim yolg‘izlik yoki charchoqni bartaraf etmaydi.",
+            "start": 326.15,
+            "end": 335.92,
+            "words": [
+              326.27,
+              326.77,
+              327.25,
+              327.97,
+              328.15,
+              328.29,
+              328.61,
+              329.66,
+              329.82,
+              329.86,
+              330.36,
+              331.15,
+              331.28,
+              331.32,
+              331.81,
+              332.24,
+              332.91,
+              333.34,
+              333.43,
+              334.14,
+              334.3,
+              334.97,
+              335.08,
+              335.66
+            ]
+          },
+          {
+            "id": "s7-8",
+            "en": "Using possessions longer and consuming fewer unnecessary goods can reduce waste. Sharing tools or helping neighbors can strengthen relationships. The book connects personal financial integrity with the wider world in which our choices take place.",
+            "uz": "Buyumlardan uzoqroq foydalanish chiqindini kamaytiradi, qo‘shnilar bilan jihozlarni bo‘lishish munosabatlarni mustahkamlaydi.",
+            "start": 336.08,
+            "end": 350.96,
+            "words": [
+              336.2,
+              336.57,
+              337.13,
+              337.74,
+              337.87,
+              338.38,
+              338.9,
+              339.64,
+              340.12,
+              340.34,
+              340.78,
+              341.62,
+              342.09,
+              342.62,
+              342.76,
+              343.1,
+              343.58,
+              343.73,
+              344.18,
+              345.37,
+              345.46,
+              345.73,
+              346.16,
+              346.7,
+              347.26,
+              347.87,
+              348.1,
+              348.17,
+              348.64,
+              349.15,
+              349.23,
+              349.45,
+              349.54,
+              350.04,
+              350.26
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "heading": {
+          "en": "Step 7: Respect your life energy",
+          "uz": "7-bosqich: hayot energiyasini qadrlang"
+        },
+        "sentences": [
+          {
+            "id": "s8-1",
+            "en": "The seventh step is maximizing income while respecting your life energy.",
+            "uz": "Yettinchi bosqich hayotiy energiyangizni qadrlagan holda daromadni oshirishdir.",
+            "start": 350.99,
+            "end": 355.72,
+            "words": [
+              351.11,
+              351.2,
+              351.64,
+              352.16,
+              352.32,
+              353.12,
+              353.69,
+              353.84,
+              354.48,
+              354.62,
+              354.97
+            ]
+          },
+          {
+            "id": "s8-2",
+            "en": "If you are exchanging time for money, seek a fair return for that time.",
+            "uz": "Vaqtingizni pulga almashtirayotgan bo‘lsangiz, o‘sha vaqt uchun adolatli haq olish haqida o‘ylang.",
+            "start": 355.74,
+            "end": 360.05,
+            "words": [
+              355.86,
+              355.97,
+              356.12,
+              356.23,
+              356.8,
+              357.17,
+              357.3,
+              357.97,
+              358.24,
+              358.3,
+              358.65,
+              359.15,
+              359.28,
+              359.48
+            ]
+          },
+          {
+            "id": "s8-3",
+            "en": "Developing useful skills, negotiating compensation, or changing jobs may increase your earnings without requiring proportionately more hours.",
+            "uz": "Yangi malaka, maosh haqida muzokara yoki mosroq ishga o‘tish ish soatlarini mutanosib oshirmasdan daromadni ko‘paytirishi mumkin.",
+            "start": 360.06,
+            "end": 368.76,
+            "words": [
+              360.18,
+              360.72,
+              361.12,
+              361.89,
+              362.51,
+              363.58,
+              363.74,
+              364.17,
+              364.69,
+              364.99,
+              365.4,
+              365.51,
+              366.02,
+              366.41,
+              366.98,
+              367.76,
+              368.02
+            ]
+          },
+          {
+            "id": "s8-4",
+            "en": "But the authors don’t equate your human worth with your income.",
+            "uz": "Ammo insonning qadrini uning daromadi belgilamaydi.",
+            "start": 368.75,
+            "end": 372.25,
+            "words": [
+              368.87,
+              368.99,
+              369.12,
+              369.57,
+              369.84,
+              370.27,
+              370.41,
+              370.81,
+              371.22,
+              371.39,
+              371.51
+            ]
+          },
+          {
+            "id": "s8-5",
+            "en": "They distinguish paid employment from work itself.",
+            "uz": "Mualliflar haq to‘lanadigan ish bilan mehnat tushunchasini ajratadilar.",
+            "start": 372.26,
+            "end": 375.3,
+            "words": [
+              372.38,
+              372.48,
+              373.09,
+              373.4,
+              374,
+              374.22,
+              374.5
+            ]
+          },
+          {
+            "id": "s8-6",
+            "en": "Raising children, caring for relatives, creating art, and serving a community are meaningful forms of work even when nobody pays for them.",
+            "uz": "Farzand tarbiyasi, qarindoshga g‘amxo‘rlik, ijod yoki jamiyatga ko‘ngilli xizmat ham qimmatli mehnatdir. Bular uchun hech kim maosh bermasligi mumkin.",
+            "start": 375.35,
+            "end": 383.56,
+            "words": [
+              375.47,
+              375.83,
+              376.57,
+              376.88,
+              377.01,
+              377.74,
+              378.29,
+              378.81,
+              378.95,
+              379.34,
+              379.39,
+              380.04,
+              380.2,
+              380.83,
+              381.21,
+              381.34,
+              381.84,
+              382.12,
+              382.34,
+              382.7,
+              383.04,
+              383.14
+            ]
+          },
+          {
+            "id": "s8-7",
+            "en": "Your job does not need to provide your entire identity or fulfill every ambition.",
+            "uz": "Kasbingiz butun shaxsiyatingizni ifodalashi yoki barcha orzularingizni amalga oshirishi shart emas.",
+            "start": 383.63,
+            "end": 388.74,
+            "words": [
+              383.75,
+              383.9,
+              384.24,
+              384.43,
+              384.74,
+              384.94,
+              385.03,
+              385.48,
+              385.61,
+              386.15,
+              386.76,
+              387.02,
+              387.62,
+              387.96
+            ]
+          },
+          {
+            "id": "s8-8",
+            "en": "Its financial purpose may be to support the activities that matter most to you.",
+            "uz": "Uning moliyaviy vazifasi siz uchun eng muhim faoliyatlarni qo‘llab-quvvatlashdan iborat bo‘lishi ham mumkin.",
+            "start": 388.75,
+            "end": 393.19,
+            "words": [
+              388.87,
+              389.03,
+              389.51,
+              389.98,
+              390.21,
+              390.36,
+              390.48,
+              390.94,
+              391.08,
+              391.68,
+              391.81,
+              392.13,
+              392.54,
+              392.66
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "heading": {
+          "en": "Steps 8 and 9: The crossover point",
+          "uz": "8–9-bosqichlar: kesishish nuqtasi"
+        },
+        "sentences": [
+          {
+            "id": "s9-1",
+            "en": "The eighth step introduces capital and the crossover point.",
+            "uz": "Sakkizinchi bosqich kapital va kesishish nuqtasi haqida.",
+            "start": 393.14,
+            "end": 396.84,
+            "words": [
+              393.26,
+              393.46,
+              393.73,
+              394.1,
+              394.76,
+              395.49,
+              395.58,
+              395.64,
+              396.24
+            ]
+          },
+          {
+            "id": "s9-2",
+            "en": "As savings accumulate, some of that money can become invested capital.",
+            "uz": "Jamg‘arma yig‘ilgani sari uning bir qismi daromad keltiruvchi kapitalga aylanishi mumkin.",
+            "start": 396.88,
+            "end": 401.05,
+            "words": [
+              397,
+              397.14,
+              397.58,
+              398.43,
+              398.68,
+              398.78,
+              398.96,
+              399.25,
+              399.42,
+              399.76,
+              400.38
+            ]
+          },
+          {
+            "id": "s9-3",
+            "en": "The book suggests adding a third line to your chart: the estimated monthly income your capital could support.",
+            "uz": "Grafikda uchinchi chiziq paydo bo‘ladi. Bu kapital yordamida qoplanishi mumkin bo‘lgan taxminiy oylik xarajatdir.",
+            "start": 401.12,
+            "end": 407.3,
+            "words": [
+              401.24,
+              401.32,
+              401.55,
+              402.11,
+              402.44,
+              402.47,
+              402.9,
+              403.22,
+              403.33,
+              403.46,
+              404.15,
+              404.3,
+              404.89,
+              405.32,
+              405.74,
+              405.87,
+              406.38,
+              406.57
+            ]
+          },
+          {
+            "id": "s9-4",
+            "en": "For illustration, four percent of three hundred thousand dollars is twelve thousand dollars a year, or a thousand dollars a month.",
+            "uz": "Misol uchun, uch yuz ming dollarning to‘rt foizi yiliga o‘n ikki ming dollar, oyiga ming dollar bo‘ladi.",
+            "start": 407.35,
+            "end": 414.54,
+            "words": [
+              407.47,
+              407.59,
+              408.54,
+              408.8,
+              409.27,
+              409.36,
+              409.67,
+              409.97,
+              410.34,
+              410.86,
+              411.04,
+              411.44,
+              411.82,
+              412.19,
+              412.23,
+              412.83,
+              413.1,
+              413.15,
+              413.59,
+              413.93,
+              413.96
+            ]
+          },
+          {
+            "id": "s9-5",
+            "en": "This is a planning assumption, not a guaranteed investment return.",
+            "uz": "Bu rejalash uchun ishlatiladigan taxmin, kafolatlangan investitsiya daromadi emas.",
+            "start": 414.59,
+            "end": 418.5,
+            "words": [
+              414.71,
+              414.93,
+              415.1,
+              415.14,
+              415.62,
+              416.33,
+              416.65,
+              416.7,
+              417.34,
+              417.84
+            ]
+          },
+          {
+            "id": "s9-6",
+            "en": "As your capital grows and your spending becomes more predictable, the estimated investment income line may eventually cross the expense line.",
+            "uz": "Kapital ko‘payib, xarajatlar barqarorlashsa, taxminiy investitsiya daromadi chizig‘i xarajatlar chizig‘i bilan kesishishi mumkin.",
+            "start": 418.53,
+            "end": 426.26,
+            "words": [
+              418.65,
+              418.78,
+              418.88,
+              419.34,
+              419.94,
+              420.04,
+              420.15,
+              420.61,
+              420.98,
+              421.15,
+              422.03,
+              422.15,
+              422.72,
+              423.26,
+              423.65,
+              424.02,
+              424.21,
+              424.78,
+              425.15,
+              425.25,
+              425.74
+            ]
+          },
+          {
+            "id": "s9-7",
+            "en": "The authors call this the crossover point.",
+            "uz": "Mualliflar buni kesishish nuqtasi deb ataydi.",
+            "start": 426.31,
+            "end": 428.92,
+            "words": [
+              426.43,
+              426.55,
+              426.91,
+              427.18,
+              427.52,
+              427.68,
+              428.32
+            ]
+          },
+          {
+            "id": "s9-8",
+            "en": "It represents the possibility that your assets could support your lifestyle without a paycheck.",
+            "uz": "Shu nuqtada aktivlar maoshsiz ham turmush xarajatlarini qoplash imkonini beradi.",
+            "start": 428.91,
+            "end": 433.91,
+            "words": [
+              429.03,
+              429.15,
+              429.71,
+              429.79,
+              430.58,
+              430.72,
+              430.9,
+              431.37,
+              431.56,
+              431.97,
+              432.09,
+              432.77,
+              433.26,
+              433.3
+            ]
+          },
+          {
+            "id": "s9-9",
+            "en": "Reaching it requires accounting for taxes, inflation, market uncertainty, and changing needs, not simply extrapolating a graph.",
+            "uz": "Lekin oddiy grafikning o‘zi yetarli emas. Soliqlar, inflyatsiya, bozorning pasayishi va kelajakda ehtiyojlarning o‘zgarishi ham rejalashtirilishi kerak.",
+            "start": 433.96,
+            "end": 442.06,
+            "words": [
+              434.08,
+              434.47,
+              434.68,
+              435.17,
+              435.63,
+              435.75,
+              436.55,
+              437.44,
+              437.81,
+              438.6,
+              438.79,
+              439.24,
+              439.92,
+              440.16,
+              440.52,
+              441.3,
+              441.35
+            ]
+          },
+          {
+            "id": "s9-10",
+            "en": "The ninth step is learning to manage money for long-term independence.",
+            "uz": "To‘qqizinchi bosqich uzoq muddatli mustaqillik uchun pulni boshqarishni o‘rganishdir.",
+            "start": 442.17,
+            "end": 446.36,
+            "words": [
+              442.29,
+              442.38,
+              442.73,
+              443.07,
+              443.27,
+              443.63,
+              443.77,
+              444.15,
+              444.46,
+              444.62,
+              445.32
+            ]
+          },
+          {
+            "id": "s9-11",
+            "en": "The revised edition discusses several approaches, including bonds, low-cost diversified index funds, and income-producing real estate.",
+            "uz": "Kitobning yangilangan nashrida obligatsiyalar, arzon va diversifikatsiyalangan indeks fondlari hamda daromad keltiruvchi ko‘chmas mulk muhokama qilinadi.",
+            "start": 446.33,
+            "end": 454.36,
+            "words": [
+              446.45,
+              446.54,
+              447.01,
+              447.41,
+              447.93,
+              448.37,
+              449.11,
+              449.52,
+              450.27,
+              450.86,
+              451.5,
+              451.94,
+              452.46,
+              452.69,
+              453.5,
+              453.76
+            ]
+          },
+          {
+            "id": "s9-12",
+            "en": "Each has different risks and demands.",
+            "uz": "Har birining xavfi va boshqarish talablari bor.",
+            "start": 454.34,
+            "end": 456.83,
+            "words": [
+              454.46,
+              454.74,
+              454.97,
+              455.32,
+              455.8,
+              455.98
+            ]
+          },
+          {
+            "id": "s9-13",
+            "en": "The authors emphasize understanding your investments instead of blindly delegating decisions or chasing extraordinary returns.",
+            "uz": "Mualliflar favqulodda yuqori daromad ortidan quvish yoki barcha qarorni boshqalarga topshirish o‘rniga, sarmoyangiz qanday ishlashini tushunishga urg‘u beradi.",
+            "start": 456.83,
+            "end": 464.13,
+            "words": [
+              456.95,
+              457.07,
+              457.48,
+              458.08,
+              458.83,
+              458.98,
+              459.67,
+              460.03,
+              460.15,
+              460.68,
+              461.24,
+              461.89,
+              462.03,
+              462.47,
+              463.24
+            ]
+          },
+          {
+            "id": "s9-14",
+            "en": "Their framework includes three components: capital, cushion, and cache.",
+            "uz": "Ularning tizimida uchta himoya qatlami mavjud.",
+            "start": 464.1,
+            "end": 468.86,
+            "words": [
+              464.22,
+              464.35,
+              464.9,
+              465.35,
+              465.64,
+              466.56,
+              467.29,
+              467.95,
+              468.09
+            ]
+          },
+          {
+            "id": "s9-15",
+            "en": "Capital is the income-producing foundation.",
+            "uz": "Kapital daromad yaratadigan asosdir.",
+            "start": 468.87,
+            "end": 471.6,
+            "words": [
+              468.99,
+              469.52,
+              469.65,
+              469.81,
+              470.68
+            ]
+          },
+          {
+            "id": "s9-16",
+            "en": "The cushion is accessible cash, with the book suggesting six months of expenses, to help absorb disruptions.",
+            "uz": "Moliyaviy yostiq, ya’ni zarur paytda foydalanish mumkin bo‘lgan naqd zaxira, kutilmagan qiyinchilikni yengishga yordam beradi. Kitobda taxminan olti oylik xarajat miqdoridagi zaxira taklif qilinadi.",
+            "start": 471.56,
+            "end": 478.09,
+            "words": [
+              471.68,
+              471.76,
+              472.25,
+              472.41,
+              472.96,
+              473.67,
+              473.79,
+              473.87,
+              474.12,
+              474.68,
+              475.07,
+              475.36,
+              475.45,
+              476.3,
+              476.38,
+              476.63,
+              477.06
+            ]
+          },
+          {
+            "id": "s9-17",
+            "en": "The cache is additional surplus that can strengthen your financial position.",
+            "uz": "Qo‘shimcha ortiqcha mablag‘ esa moliyaviy holatni yanada mustahkamlaydi.",
+            "start": 478.04,
+            "end": 482.2,
+            "words": [
+              478.16,
+              478.23,
+              478.78,
+              478.92,
+              479.42,
+              480.01,
+              480.15,
+              480.29,
+              480.81,
+              480.93,
+              481.41
+            ]
+          },
+          {
+            "id": "s9-18",
+            "en": "These layers acknowledge that a life outside conventional employment still requires preparation and flexibility.",
+            "uz": "Doimiy ishdan tashqaridagi hayot ham tayyorgarlik va moslashuvchanlik talab qiladi.",
+            "start": 482.18,
+            "end": 488.59,
+            "words": [
+              482.3,
+              482.51,
+              482.9,
+              483.46,
+              483.61,
+              483.64,
+              484.07,
+              484.59,
+              485.18,
+              485.75,
+              486.09,
+              486.62,
+              487.41,
+              487.56
+            ]
+          },
+          {
+            "id": "s9-19",
+            "en": "The authors describe financial intelligence as understanding your money, financial integrity as aligning it with your values, financial independence as gaining freedom from dependence on paid work, and financial interdependence as recognizing that a meaningful life still depends on relationships, communities, and the natural world.",
+            "uz": "Moliyaviy savodxonlik pulingizni tushunishdir. Moliyaviy uyg‘unlik uni qadriyatlaringizga mos ishlatishdir. Moliyaviy mustaqillik maoshga qaramlikdan xalos bo‘lish imkoniyati bo‘lsa, o‘zaro bog‘liqlik mazmunli hayot uchun baribir boshqa insonlar, jamiyat va tabiatga ehtiyojimiz borligini tan olishdir.",
+            "start": 488.59,
+            "end": 507.3,
+            "words": [
+              488.71,
+              488.83,
+              489.2,
+              489.67,
+              490.23,
+              490.88,
+              491.14,
+              491.86,
+              491.97,
+              492.58,
+              493.05,
+              493.68,
+              493.84,
+              494.32,
+              494.4,
+              494.58,
+              494.72,
+              495.58,
+              496.07,
+              496.83,
+              497.01,
+              497.36,
+              497.82,
+              498,
+              498.54,
+              498.69,
+              498.97,
+              499.56,
+              499.7,
+              500.25,
+              501.14,
+              501.34,
+              502.11,
+              502.23,
+              502.28,
+              502.9,
+              503.19,
+              503.59,
+              504.06,
+              504.19,
+              505.08,
+              505.99,
+              506.15,
+              506.21,
+              506.65
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s10",
+        "heading": {
+          "en": "Your next step",
+          "uz": "Keyingi qadam"
+        },
+        "sentences": [
+          {
+            "id": "s10-1",
+            "en": "You don’t need to retire at thirty-one to benefit from this program.",
+            "uz": "Bu dasturdan foyda olish uchun o‘ttiz bir yoshda ishdan ketish shart emas.",
+            "start": 507.36,
+            "end": 511.08,
+            "words": [
+              507.48,
+              507.58,
+              507.84,
+              508.01,
+              508.1,
+              508.6,
+              508.7,
+              509.39,
+              509.5,
+              509.95,
+              510.13,
+              510.28
+            ]
+          },
+          {
+            "id": "s10-2",
+            "en": "Paying down debt, building a reserve, or reducing the financial pressure that keeps you in an unsuitable job can be meaningful progress. People have different obligations and opportunities, and the pace of change will differ.",
+            "uz": "Qarzni kamaytirish, zaxira yaratish yoki yoqimsiz ishni tark etishga to‘sqinlik qilayotgan moliyaviy bosimni yengillashtirish ham katta rivojlanishdir.",
+            "start": 511.06,
+            "end": 523.55,
+            "words": [
+              511.18,
+              511.47,
+              511.74,
+              512.22,
+              512.58,
+              512.61,
+              513.28,
+              513.5,
+              514.02,
+              514.09,
+              514.58,
+              515,
+              515.16,
+              515.49,
+              515.64,
+              515.72,
+              515.86,
+              516.5,
+              516.96,
+              517.19,
+              517.33,
+              517.88,
+              518.93,
+              519.21,
+              519.39,
+              519.77,
+              520.55,
+              520.64,
+              521.68,
+              521.77,
+              521.83,
+              522.17,
+              522.26,
+              522.71,
+              522.88
+            ]
+          },
+          {
+            "id": "s10-3",
+            "en": "Start by calculating your real hourly wage and recording your spending.",
+            "uz": "Bugun haqiqiy soatlik daromadingizni hisoblab ko‘ring.",
+            "start": 523.52,
+            "end": 527.65,
+            "words": [
+              523.64,
+              523.94,
+              524.07,
+              524.73,
+              524.88,
+              525.3,
+              525.66,
+              526.14,
+              526.3,
+              526.77,
+              526.89
+            ]
+          },
+          {
+            "id": "s10-4",
+            "en": "At the end of the month, choose one category and ask whether it gave you enough fulfillment to justify the hours it cost. Your answer might change what you buy, or it might confirm that the expense deserves a place in your life.",
+            "uz": "Oy oxirida bir xarajatni tanlab, u hayotingizning shu qadar ko‘p soatiga arzigulik bo‘lgan-bo‘lmaganini so‘rang.",
+            "start": 527.61,
+            "end": 539.92,
+            "words": [
+              527.73,
+              527.85,
+              527.98,
+              528.1,
+              528.2,
+              528.27,
+              528.77,
+              529.06,
+              529.36,
+              530.04,
+              530.2,
+              530.56,
+              530.81,
+              530.87,
+              531.12,
+              531.28,
+              531.56,
+              532.2,
+              532.3,
+              532.95,
+              533.12,
+              533.47,
+              533.55,
+              534.37,
+              534.55,
+              534.9,
+              535.12,
+              535.43,
+              535.58,
+              535.72,
+              536.38,
+              536.56,
+              536.63,
+              536.84,
+              537.37,
+              537.52,
+              537.64,
+              538.14,
+              538.68,
+              538.72,
+              539.08,
+              539.15,
+              539.27
+            ]
+          },
+          {
+            "id": "s10-5",
+            "en": "Your Money or Your Life is not simply a method for accumulating savings.",
+            "uz": "Pulingiz yoki hayotingiz kitobi shunchaki pul yig‘ish usuli emas.",
+            "start": 539.93,
+            "end": 544.26,
+            "words": [
+              540.05,
+              540.2,
+              540.56,
+              540.71,
+              540.85,
+              541.27,
+              541.46,
+              541.73,
+              542.12,
+              542.17,
+              542.59,
+              542.77,
+              543.41
+            ]
+          },
+          {
+            "id": "s10-6",
+            "en": "It is a way of seeing every financial decision as a decision about your time.",
+            "uz": "U har bir moliyaviy qarorning vaqt haqidagi qaror ekanini ko‘rsatadi.",
+            "start": 544.27,
+            "end": 548.81,
+            "words": [
+              544.39,
+              544.5,
+              544.63,
+              544.66,
+              544.92,
+              545.02,
+              545.42,
+              545.76,
+              546.27,
+              546.86,
+              547.05,
+              547.09,
+              547.63,
+              547.94,
+              548.07
+            ]
+          },
+          {
+            "id": "s10-7",
+            "en": "Money can be earned again, but the hours of your life cannot be deposited back into an account.",
+            "uz": "Pulni qaytadan topish mumkin. O‘tgan soatlarni esa hisobingizga qaytarib bo‘lmaydi.",
+            "start": 548.81,
+            "end": 554.32,
+            "words": [
+              548.93,
+              549.21,
+              549.38,
+              549.54,
+              549.77,
+              550.44,
+              550.6,
+              550.8,
+              551.17,
+              551.26,
+              551.37,
+              551.73,
+              552.25,
+              552.36,
+              552.98,
+              553.3,
+              553.55,
+              553.62
+            ]
+          },
+          {
+            "id": "s10-8",
+            "en": "The real purpose of financial independence is to decide for yourself what those hours are worth and what you want to do with them.",
+            "uz": "Moliyaviy mustaqillikning asl maqsadi shu soatlarning qiymatini o‘zingiz belgilashingiz va ularni qayerga sarflashni tanlashingizdir.",
+            "start": 554.34,
+            "end": 561.19,
+            "words": [
+              554.46,
+              554.55,
+              554.88,
+              555.32,
+              555.41,
+              555.94,
+              556.63,
+              556.8,
+              556.93,
+              557.38,
+              557.52,
+              558.13,
+              558.39,
+              558.64,
+              558.98,
+              559.07,
+              559.71,
+              559.81,
+              560,
+              560.15,
+              560.36,
+              560.45,
+              560.65,
+              560.82
+            ]
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "term": "life energy",
+        "uz": "hayot energiyasi",
+        "definition": "the hours of your life you trade for money",
+        "example": "Money represents life energy.",
+        "exampleUz": "Pul hayot energiyasining ifodasidir."
+      },
+      {
+        "term": "real hourly wage",
+        "uz": "haqiqiy soatlik daromad",
+        "definition": "what you really earn per hour after all work costs and time",
+        "example": "His real hourly wage was only fourteen dollars.",
+        "exampleUz": "Uning haqiqiy soatlik daromadi atigi o‘n to‘rt dollar edi."
+      },
+      {
+        "term": "fulfillment",
+        "uz": "qoniqish",
+        "definition": "a feeling of happiness because your needs and values are met",
+        "example": "More things don’t always bring more fulfillment.",
+        "exampleUz": "Ko‘proq buyum har doim ko‘proq qoniqish bermaydi."
+      },
+      {
+        "term": "enough",
+        "uz": "yetarli",
+        "definition": "as much as you need for a good life",
+        "example": "Find out what enough means for you.",
+        "exampleUz": "Siz uchun «yetarli» nima ekanini aniqlang."
+      },
+      {
+        "term": "net worth",
+        "uz": "sof boylik",
+        "definition": "what you own minus what you owe",
+        "example": "List your possessions to find your net worth.",
+        "exampleUz": "Sof boyligingizni bilish uchun mulkingizni ro‘yxatga oling."
+      },
+      {
+        "term": "frugality",
+        "uz": "tejamkorlik",
+        "definition": "getting real value from your money without waste",
+        "example": "Frugality is not deprivation.",
+        "exampleUz": "Tejamkorlik o‘zingizni mahrum qilish emas."
+      },
+      {
+        "term": "crossover point",
+        "uz": "kesishish nuqtasi",
+        "definition": "when income from your investments covers your expenses",
+        "example": "At the crossover point, work becomes optional.",
+        "exampleUz": "Kesishish nuqtasida ishlash tanlovga aylanadi."
+      },
+      {
+        "term": "cushion",
+        "uz": "moliyaviy yostiq (zaxira)",
+        "definition": "cash kept ready for unexpected problems",
+        "example": "A cushion of six months of expenses helps in hard times.",
+        "exampleUz": "Olti oylik xarajatga teng zaxira qiyin paytda yordam beradi."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "You take home $800 for 40 hours, but work costs you 10 more hours and $100. What is your real hourly wage?",
+        "promptUz": "40 soat uchun 800 dollar olasiz, ammo ish yana 10 soat va 100 dollar talab qiladi. Haqiqiy soatlik daromadingiz qancha?",
+        "options": [
+          "$20",
+          "$14",
+          "$16"
+        ],
+        "optionsUz": [
+          "20 dollar",
+          "14 dollar",
+          "16 dollar"
+        ],
+        "answer": 1,
+        "explanationUz": "(800 − 100) ÷ (40 + 10) = 700 ÷ 50 = 14 dollar."
+      },
+      {
+        "id": "q2",
+        "prompt": "What does the fulfillment curve show?",
+        "promptUz": "Qoniqish egri chizig‘i nimani ko‘rsatadi?",
+        "options": [
+          "More spending always brings more happiness",
+          "After a point, more things bring less satisfaction and more burden",
+          "Spending has no effect on happiness"
+        ],
+        "optionsUz": [
+          "Ko‘proq xarajat doim ko‘proq baxt keltiradi",
+          "Ma’lum nuqtadan keyin yangi buyumlar kamroq qoniqish va ko‘proq yuk beradi",
+          "Xarajat baxtga ta’sir qilmaydi"
+        ],
+        "answer": 1,
+        "explanationUz": "Avval pul katta foyda beradi, keyin qo‘shimcha buyumlar kamroq quvonch va ko‘proq parvarish talab qiladi. Orada «yetarli» nuqtasi bor."
+      },
+      {
+        "id": "q3",
+        "prompt": "What is the crossover point?",
+        "promptUz": "Kesishish nuqtasi nima?",
+        "options": [
+          "When investment income could cover your monthly expenses",
+          "When you get your first job",
+          "When your debt is bigger than your income"
+        ],
+        "optionsUz": [
+          "Investitsiya daromadi oylik xarajatlaringizni qoplay oladigan payt",
+          "Birinchi ishga kirgan payt",
+          "Qarz daromaddan oshgan payt"
+        ],
+        "answer": 0,
+        "explanationUz": "Grafikda kapital daromadi chizig‘i xarajat chizig‘ini kesib o‘tganda, aktivlar maoshsiz ham hayotni ta’minlashi mumkin."
+      }
+    ],
+    "takeaway": {
+      "en": "Calculate your real hourly wage, then ask whether one spending category this month was worth the hours it cost.",
+      "uz": "Haqiqiy soatlik daromadingizni hisoblang va bu oydagi bitta xarajat toifasi unga sarflangan soatlarga arziganini so‘rang."
+    },
+    "audio": {
+      "url": "/audio/your-money-or-your-life.mp3",
+      "voice": "AI narrator",
+      "durationSec": 561.24
+    },
+    "audioAlt": {
+      "uz": {
+        "url": "/audio/your-money-or-your-life.uz.mp3",
+        "voice": "AI narrator",
+        "durationSec": 571.79,
+        "timings": {
+          "s1-1": [
+            0,
+            5.72
+          ],
+          "s1-2": [
+            5.81,
+            17.56
+          ],
+          "s1-3": [
+            17.73,
+            21.33
+          ],
+          "s1-4": [
+            21.32,
+            25.2
+          ],
+          "s1-5": [
+            25.24,
+            29.14
+          ],
+          "s1-6": [
+            29.23,
+            38.85
+          ],
+          "s1-7": [
+            38.98,
+            44.31
+          ],
+          "s1-8": [
+            44.37,
+            52.57
+          ],
+          "s1-9": [
+            52.57,
+            56.87
+          ],
+          "s1-10": [
+            56.89,
+            64.06
+          ],
+          "s2-1": [
+            64.14,
+            69.5
+          ],
+          "s2-2": [
+            69.55,
+            75.52
+          ],
+          "s2-3": [
+            75.53,
+            78.95
+          ],
+          "s2-4": [
+            78.98,
+            86.31
+          ],
+          "s2-5": [
+            86.32,
+            93.96
+          ],
+          "s2-6": [
+            94.06,
+            96.76
+          ],
+          "s2-7": [
+            96.75,
+            99.93
+          ],
+          "s2-8": [
+            99.95,
+            103.27
+          ],
+          "s3-1": [
+            103.39,
+            106.55
+          ],
+          "s3-2": [
+            106.63,
+            110.26
+          ],
+          "s3-3": [
+            110.28,
+            116.09
+          ],
+          "s3-4": [
+            116.1,
+            124.72
+          ],
+          "s3-5": [
+            124.71,
+            129.72
+          ],
+          "s3-6": [
+            129.72,
+            135.03
+          ],
+          "s3-7": [
+            135.03,
+            140.09
+          ],
+          "s3-8": [
+            140.12,
+            143.7
+          ],
+          "s4-1": [
+            143.81,
+            149.71
+          ],
+          "s4-2": [
+            149.71,
+            153.85
+          ],
+          "s4-3": [
+            153.94,
+            160.62
+          ],
+          "s4-4": [
+            160.58,
+            165.18
+          ],
+          "s4-5": [
+            165.13,
+            167.74
+          ],
+          "s4-6": [
+            167.69,
+            173.85
+          ],
+          "s4-7": [
+            173.87,
+            185.27
+          ],
+          "s4-8": [
+            185.25,
+            188.9
+          ],
+          "s4-9": [
+            189.05,
+            193.49
+          ],
+          "s4-10": [
+            193.55,
+            197.66
+          ],
+          "s4-11": [
+            197.58,
+            204.2
+          ],
+          "s4-12": [
+            204.14,
+            206.97
+          ],
+          "s4-13": [
+            206.89,
+            211.44
+          ],
+          "s5-1": [
+            211.53,
+            214.51
+          ],
+          "s5-2": [
+            214.45,
+            224.95
+          ],
+          "s5-3": [
+            224.91,
+            231.18
+          ],
+          "s5-4": [
+            231.13,
+            238.29
+          ],
+          "s5-5": [
+            238.33,
+            241.26
+          ],
+          "s5-6": [
+            241.25,
+            243.97
+          ],
+          "s5-7": [
+            243.94,
+            247.92
+          ],
+          "s5-8": [
+            247.94,
+            252.71
+          ],
+          "s5-9": [
+            252.73,
+            258.05
+          ],
+          "s5-10": [
+            258.13,
+            261.95
+          ],
+          "s5-11": [
+            261.88,
+            272.97
+          ],
+          "s5-12": [
+            272.92,
+            276.26
+          ],
+          "s5-13": [
+            276.21,
+            280.45
+          ],
+          "s5-14": [
+            280.57,
+            284.1
+          ],
+          "s5-15": [
+            284.11,
+            287.49
+          ],
+          "s5-16": [
+            287.41,
+            293.27
+          ],
+          "s6-1": [
+            293.48,
+            296.85
+          ],
+          "s6-2": [
+            296.96,
+            301.69
+          ],
+          "s6-3": [
+            301.67,
+            305.9
+          ],
+          "s6-4": [
+            305.86,
+            308.42
+          ],
+          "s6-5": [
+            308.39,
+            313.22
+          ],
+          "s6-6": [
+            313.17,
+            319.8
+          ],
+          "s7-1": [
+            319.93,
+            325.16
+          ],
+          "s7-2": [
+            325.17,
+            331.21
+          ],
+          "s7-3": [
+            331.16,
+            338.79
+          ],
+          "s7-4": [
+            338.75,
+            341.99
+          ],
+          "s7-5": [
+            341.92,
+            346.45
+          ],
+          "s7-6": [
+            346.45,
+            353.09
+          ],
+          "s7-7": [
+            353.06,
+            356.8
+          ],
+          "s7-8": [
+            356.77,
+            363.5
+          ],
+          "s8-1": [
+            363.67,
+            368.52
+          ],
+          "s8-2": [
+            368.52,
+            373.82
+          ],
+          "s8-3": [
+            373.78,
+            381.82
+          ],
+          "s8-4": [
+            381.8,
+            385.02
+          ],
+          "s8-5": [
+            385.01,
+            389.05
+          ],
+          "s8-6": [
+            389.02,
+            398.1
+          ],
+          "s8-7": [
+            398.06,
+            403.97
+          ],
+          "s8-8": [
+            403.89,
+            409.83
+          ],
+          "s9-1": [
+            410.04,
+            413.58
+          ],
+          "s9-2": [
+            413.67,
+            418.4
+          ],
+          "s9-3": [
+            418.36,
+            425.16
+          ],
+          "s9-4": [
+            425.15,
+            431.08
+          ],
+          "s9-5": [
+            431.05,
+            435.81
+          ],
+          "s9-6": [
+            435.79,
+            442.89
+          ],
+          "s9-7": [
+            442.88,
+            445.74
+          ],
+          "s9-8": [
+            445.72,
+            450.21
+          ],
+          "s9-9": [
+            450.2,
+            459.4
+          ],
+          "s9-10": [
+            459.63,
+            464.51
+          ],
+          "s9-11": [
+            464.6,
+            473.57
+          ],
+          "s9-12": [
+            473.53,
+            476.26
+          ],
+          "s9-13": [
+            476.24,
+            485.39
+          ],
+          "s9-14": [
+            485.37,
+            488.01
+          ],
+          "s9-15": [
+            488.07,
+            490.57
+          ],
+          "s9-16": [
+            490.55,
+            502.03
+          ],
+          "s9-17": [
+            502.01,
+            506.24
+          ],
+          "s9-18": [
+            506.19,
+            511.02
+          ],
+          "s9-19": [
+            511,
+            528.99
+          ],
+          "s10-1": [
+            528.96,
+            532.99
+          ],
+          "s10-2": [
+            532.94,
+            541.35
+          ],
+          "s10-3": [
+            541.32,
+            544.46
+          ],
+          "s10-4": [
+            544.45,
+            550.9
+          ],
+          "s10-5": [
+            550.88,
+            555.1
+          ],
+          "s10-6": [
+            555.09,
+            559.13
+          ],
+          "s10-7": [
+            559.11,
+            563.94
+          ],
+          "s10-8": [
+            563.92,
+            571.75
+          ]
+        }
+      }
+    }
+  }
+}

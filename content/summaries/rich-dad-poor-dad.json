@@ -4,322 +4,285 @@
   "titleUz": "Boy ota, kambag‘al ota",
   "author": "Robert Kiyosaki",
   "topic": "practical",
-  "durationMin": 7,
+  "durationMin": 10,
   "level": "upper-intermediate",
   "languages": [
     "en",
     "uz"
   ],
-  "isFree": false,
+  "isFree": true,
   "isPublished": true,
-  "coverColor": "#6B4E16",
+  "coverColor": "#3D1F5C",
   "coverImage": "/covers/rich-dad-poor-dad.webp",
-  "tagline": "Pul oqimini ko‘rishni o‘rganing va aktivlar, majburiyatlar hamda moliyaviy tavakkallarni baholang.",
-  "intro": "Nega daromad oshsa ham qo‘lda pul kamayadi? Bu darsda Robert Kiyosakining aktivlar, majburiyatlar va moliyaviy savodxonlik haqidagi g‘oyalarini yangi lavozimga ko‘tarilgan Jamshid misolida ko‘rib chiqasiz — va ularni ishonchli moliyaviy ma’lumotlar bilan tekshirishni o‘rganasiz.",
+  "tagline": "Aktiv va majburiyatni ajrating, kalamushlar poygasidan chiqing va pulni siz uchun ishlating.",
+  "intro": "Nega katta maosh ham erkinlik bermaydi? Bu darsda Robert Kiyosakining ikki otasi — biri diplom va barqaror ishni, ikkinchisi aktivlar va moliyaviy savodxonlikni o‘rgatgan — orqali uning oltita asosiy saboqini va harakatga xalaqit beradigan beshta to‘siqni ko‘rib chiqasiz.",
   "learnPoints": [
-    "Xarid imkoniyat yaratadimi yoki majburiyat qo‘shadimi",
-    "Daromad keltiruvchi aktivlar va ularning tavakkallari",
-    "Turmush tarzi inflyatsiyasidan qanday saqlanish",
-    "Biznes hikoyasini moliyaviy raqamlar bilan tekshirish"
+    "Qo‘rquv, istak va «kalamushlar poygasi»",
+    "Aktiv va majburiyat: pul oqimiga asoslangan ta’rif",
+    "Kasbingiz va shaxsiy aktivlaringizni ajratish",
+    "Moliyaviy aql va o‘rganish uchun ishlash"
   ],
-  "attribution": "Independent Bookly summary and commentary on “Rich Dad Poor Dad” by Robert Kiyosaki. Original examples by Bookly. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
+  "attribution": "Independent Bookly summary and commentary on “Rich Dad Poor Dad” by Robert Kiyosaki. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
   "sortOrder": 5,
   "content": {
     "sections": [
       {
         "id": "s1",
         "heading": {
-          "en": "More income, less money",
-          "uz": "Daromad oshdi, pul kamaydi"
+          "en": "Two dads",
+          "uz": "Ikki ota"
         },
         "sentences": [
           {
             "id": "s1-1",
-            "en": "At the end of the month, Jamshid is proud of his new salary.",
-            "uz": "Oy oxirida Jamshid yangi maoshidan faxrlanadi.",
-            "start": 0.0,
-            "end": 3.6,
+            "en": "How many of your ambitions are really yours, and how many were handed to you by other people?",
+            "uz": "Orzularingizning qanchasi haqiqatan sizniki, qanchasi esa boshqalar sizga o‘rgatgan maqsadlar?",
+            "start": 0,
+            "end": 5.61,
             "words": [
-              0.0,
-              0.17,
-              0.32,
-              0.44,
-              0.54,
-              0.6,
-              1.19,
-              1.67,
-              1.83,
-              2.34,
-              2.43,
-              2.61,
-              2.76
-            ],
-            "links": [
-              [
-                "end of the month",
-                "Oy oxirida"
-              ],
-              [
-                "proud",
-                "faxrlanadi"
-              ],
-              [
-                "new salary",
-                "yangi maoshidan"
-              ]
+              0.14,
+              0.3,
+              0.57,
+              0.68,
+              0.87,
+              1.51,
+              1.77,
+              2.11,
+              3.07,
+              3.16,
+              3.36,
+              3.62,
+              3.77,
+              4.21,
+              4.33,
+              4.48,
+              4.64,
+              4.88
             ]
           },
           {
             "id": "s1-2",
-            "en": "He has worked hard, earned a promotion, and celebrated by upgrading his car.",
-            "uz": "U qattiq mehnat qildi, lavozimi ko‘tarildi va buni nishonlab, mashinasini yangisiga almashtirdi.",
-            "start": 3.54,
-            "end": 8.19,
+            "en": "Discover more about today’s book, Rich Dad, Poor Dad by Robert Kiyosaki and Sharon Lechter, on the Bookly app.",
+            "uz": "Bugun Robert Kiyosaki va Sheron Lekterning «Boy ota, kambag‘al ota», ya’ni Rich Dad, Poor Dad kitobi haqida gaplashamiz. Asar haqida ko‘proq ma’lumotni Bookly ilovasidan topishingiz mumkin.",
+            "start": 5.78,
+            "end": 12.66,
             "words": [
-              3.66,
-              3.75,
-              3.94,
-              4.25,
-              4.87,
-              5.07,
-              5.11,
-              5.83,
-              6.02,
-              6.68,
-              6.91,
-              7.34,
-              7.52
-            ],
-            "links": [
-              [
-                "worked hard",
-                "qattiq mehnat"
-              ],
-              [
-                "promotion",
-                "lavozimi"
-              ],
-              [
-                "car",
-                "mashinasini"
-              ]
+              5.9,
+              6.35,
+              6.64,
+              6.88,
+              7.3,
+              7.82,
+              8.1,
+              8.39,
+              8.67,
+              9.04,
+              9.25,
+              9.65,
+              10.4,
+              10.55,
+              10.93,
+              11.58,
+              11.72,
+              11.79,
+              12.18
             ]
           },
           {
             "id": "s1-3",
-            "en": "But as he studies his bank statement, he notices something strange.",
-            "uz": "Ammo bank ko‘chirmasini ko‘zdan kechirar ekan, g‘alati narsani payqaydi.",
-            "start": 8.13,
-            "end": 12.42,
+            "en": "Robert Kiyosaki describes growing up in Hawaii with two very different models of success.",
+            "uz": "Robert Kiyosaki Gavayi orollarida ulg‘aygan davrini ikki xil muvaffaqiyat namunasi orqali tasvirlaydi.",
+            "start": 12.93,
+            "end": 18.46,
             "words": [
-              8.25,
-              8.57,
-              8.74,
-              8.84,
-              9.28,
-              9.46,
-              9.72,
-              10.45,
-              10.6,
-              11.1,
-              11.49
-            ],
-            "links": [
-              [
-                "bank statement",
-                "bank ko‘chirmasini"
-              ],
-              [
-                "strange",
-                "g‘alati"
-              ]
+              13.05,
+              13.35,
+              14.01,
+              14.52,
+              14.87,
+              15.01,
+              15.09,
+              15.7,
+              15.96,
+              16.41,
+              16.76,
+              17.11,
+              17.52,
+              17.6
             ]
           },
           {
             "id": "s1-4",
-            "en": "His income has increased, yet he has less money left over than before.",
-            "uz": "Daromadi oshgan, biroq qo‘lida avvalgidan kamroq pul qolmoqda.",
-            "start": 12.43,
-            "end": 17.0,
+            "en": "His biological father was highly educated and worked in public education.",
+            "uz": "Uning biologik otasi yuqori ma’lumotli bo‘lib, ta’lim tizimida ishlagan.",
+            "start": 18.53,
+            "end": 22.83,
             "words": [
-              12.55,
-              12.69,
-              13.15,
-              13.32,
-              14.2,
-              14.45,
-              14.63,
-              14.87,
-              15.24,
-              15.54,
-              15.84,
-              16.08,
-              16.24
-            ],
-            "links": [
-              [
-                "income",
-                "Daromadi"
-              ],
-              [
-                "less money",
-                "kamroq pul"
-              ]
+              18.65,
+              18.78,
+              19.45,
+              19.81,
+              19.95,
+              20.39,
+              21.12,
+              21.26,
+              21.49,
+              21.59,
+              21.94
             ]
           },
           {
             "id": "s1-5",
-            "en": "Every raise seems to create a new monthly payment.",
-            "uz": "Har safar maosh oshganda go‘yo yangi oylik to‘lov paydo bo‘ladi.",
-            "start": 16.99,
-            "end": 20.25,
+            "en": "His friend Mike’s father, whom he calls his rich dad, had less formal schooling but built businesses and accumulated wealth.",
+            "uz": "Do‘sti Maykning otasi esa, Kiyosaki boy ota deb atagan inson, kamroq rasmiy ta’lim olganiga qaramay bizneslar yaratib, boylik to‘plagan.",
+            "start": 22.85,
+            "end": 30.26,
             "words": [
-              17.11,
-              17.43,
-              17.86,
-              18.18,
-              18.28,
-              18.72,
-              18.76,
-              19.15,
-              19.54
-            ],
-            "links": [
-              [
-                "raise",
-                "maosh oshganda"
-              ],
-              [
-                "monthly payment",
-                "oylik to‘lov"
-              ]
+              22.97,
+              23.14,
+              23.41,
+              23.77,
+              24.4,
+              24.52,
+              24.62,
+              25,
+              25.25,
+              25.65,
+              26.22,
+              26.39,
+              26.69,
+              27.05,
+              27.62,
+              27.9,
+              28.13,
+              28.86,
+              28.97,
+              29.63
             ]
           },
           {
             "id": "s1-6",
-            "en": "Welcome to Bookly.",
-            "uz": "Bookly’ga xush kelibsiz.",
-            "start": 20.57,
-            "end": 21.93,
+            "en": "Both men valued hard work and education, yet they taught Robert to think about money in entirely different ways.",
+            "uz": "Ikkalasi ham mehnat va ta’limni qadrlardi, lekin Robertga pul haqida mutlaqo boshqacha fikrlarni o‘rgatardi.",
+            "start": 30.33,
+            "end": 37.05,
             "words": [
-              20.69,
-              21.09,
-              21.2
-            ],
-            "links": [
-              [
-                "Welcome",
-                "xush kelibsiz"
-              ]
+              30.45,
+              30.76,
+              31.04,
+              31.46,
+              31.81,
+              32.14,
+              32.32,
+              33.26,
+              33.4,
+              33.5,
+              33.83,
+              34.18,
+              34.28,
+              34.51,
+              34.75,
+              35.14,
+              35.25,
+              35.93,
+              36.34
             ]
           },
           {
             "id": "s1-7",
-            "en": "Today we're exploring Rich Dad Poor Dad by Robert Kiyosaki, a book that encourages readers to question familiar assumptions about income, assets, liabilities, and financial education.",
-            "uz": "Bugun Robert Kiyosakining «Rich Dad Poor Dad» («Boy ota, kambag‘al ota») kitobini o‘rganamiz — u o‘quvchilarni daromad, aktivlar, majburiyatlar va moliyaviy ta’lim haqidagi odatiy tasavvurlarni shubha ostiga olishga undaydi.",
-            "start": 21.86,
-            "end": 33.32,
+            "en": "One emphasized good grades, professional qualifications, and a secure job.",
+            "uz": "Birinchi ota yaxshi baholar, diplom va barqaror ishni muhim deb bilgan.",
+            "start": 37.05,
+            "end": 42.05,
             "words": [
-              21.98,
-              22.39,
-              22.65,
-              23.22,
-              23.56,
-              23.89,
-              24.2,
-              24.51,
-              24.69,
-              25.08,
-              25.96,
-              26.03,
-              26.31,
-              26.43,
-              27.02,
-              27.4,
-              27.51,
-              28.03,
-              28.59,
-              29.2,
-              29.48,
-              30.21,
-              30.82,
-              31.69,
-              31.95,
-              32.48
-            ],
-            "links": [
-              [
-                "income",
-                "daromad"
-              ],
-              [
-                "assets",
-                "aktivlar"
-              ],
-              [
-                "liabilities",
-                "majburiyatlar"
-              ],
-              [
-                "financial education",
-                "moliyaviy ta’lim"
-              ]
+              37.17,
+              37.54,
+              38.22,
+              38.44,
+              39.04,
+              39.65,
+              40.76,
+              40.89,
+              40.92,
+              41.39
             ]
           },
           {
             "id": "s1-8",
-            "en": "Some of its claims and examples are simplified or disputed, so the practical ideas should be checked against sound financial information rather than treated as a complete investment plan.",
-            "uz": "Kitobdagi ayrim da’vo va misollar soddalashtirilgan yoki bahsli, shuning uchun amaliy g‘oyalarni to‘liq investitsiya rejasi deb qabul qilish emas, balki ishonchli moliyaviy ma’lumotlar bilan tekshirish kerak.",
-            "start": 33.27,
-            "end": 43.38,
+            "en": "The other emphasized understanding money, acquiring assets, and building sources of income beyond a paycheck.",
+            "uz": "Ikkinchisi aktivlar yaratish va maoshdan tashqari daromadga urg‘u bergan.",
+            "start": 42.1,
+            "end": 48.96,
             "words": [
-              33.39,
-              33.59,
-              33.69,
-              33.83,
-              34.27,
-              34.36,
-              34.93,
-              35.06,
-              35.8,
-              35.98,
-              36.8,
-              37.07,
-              37.17,
-              37.71,
-              38.13,
-              38.36,
-              38.48,
-              38.87,
-              39.19,
-              39.49,
-              40.03,
-              40.77,
-              41.12,
-              41.29,
-              41.66,
-              41.79,
-              41.84,
-              42.35,
-              42.88
-            ],
-            "links": [
-              [
-                "simplified",
-                "soddalashtirilgan"
-              ],
-              [
-                "disputed",
-                "bahsli"
-              ],
-              [
-                "investment plan",
-                "investitsiya rejasi"
-              ],
-              [
-                "checked",
-                "tekshirish"
-              ]
+              42.22,
+              42.4,
+              42.77,
+              43.48,
+              44.17,
+              44.8,
+              45.35,
+              46.13,
+              46.28,
+              46.66,
+              47.1,
+              47.18,
+              47.67,
+              48.13,
+              48.16
+            ]
+          },
+          {
+            "id": "s1-9",
+            "en": "The book uses their contrasting attitudes to challenge the assumption that earning a high salary automatically leads to financial freedom.",
+            "uz": "Kitob katta maosh avtomatik ravishda erkinlik beradi degan fikrni shubha ostiga qo‘yadi.",
+            "start": 49.03,
+            "end": 56.59,
+            "words": [
+              49.15,
+              49.24,
+              49.52,
+              49.87,
+              50.01,
+              50.7,
+              51.32,
+              51.44,
+              51.98,
+              52.12,
+              52.68,
+              52.84,
+              53.16,
+              53.22,
+              53.52,
+              54.2,
+              54.95,
+              55.28,
+              55.38,
+              55.88
+            ]
+          },
+          {
+            "id": "s1-10",
+            "en": "Its stories are Kiyosaki’s accounts and teaching illustrations, not proof that one approach always produces wealth.",
+            "uz": "Hikoyalar muallifning ta’limiy misollari, boylikning kafolati emas.",
+            "start": 56.59,
+            "end": 63.5,
+            "words": [
+              56.71,
+              56.9,
+              57.41,
+              57.51,
+              58.22,
+              58.75,
+              58.94,
+              59.31,
+              60.33,
+              60.62,
+              61.07,
+              61.21,
+              61.43,
+              61.85,
+              62.36,
+              62.84
             ]
           }
         ]
@@ -327,354 +290,417 @@
       {
         "id": "s2",
         "heading": {
-          "en": "Assets and obligations",
-          "uz": "Aktivlar va majburiyatlar"
+          "en": "Lesson 1: The rich don’t work for money",
+          "uz": "1-saboq: boylar pul uchun ishlamaydi"
         },
         "sentences": [
           {
             "id": "s2-1",
-            "en": "Jamshid grew up believing that earning a high salary was the main path to financial security.",
-            "uz": "Jamshid yuqori maosh olish moliyaviy xavfsizlikka eltuvchi asosiy yo‘l, degan ishonch bilan ulg‘aygan.",
-            "start": 43.69,
-            "end": 49.02,
+            "en": "The first lesson begins when Robert and Mike, still children, ask Mike’s father to teach them how to become rich.",
+            "uz": "Birinchi saboq Robert va Maykning bolaligidan boshlanadi. Ular boy bo‘lishni o‘rgatishini so‘rab Maykning otasiga murojaat qiladi.",
+            "start": 63.66,
+            "end": 70.12,
             "words": [
-              43.81,
-              44.29,
-              44.54,
-              44.64,
-              45.14,
-              45.31,
-              45.6,
-              45.67,
-              45.97,
-              46.51,
-              46.7,
-              46.8,
-              47.19,
-              47.57,
-              47.66,
-              48.14
-            ],
-            "links": [
-              [
-                "high salary",
-                "yuqori maosh"
-              ],
-              [
-                "financial security",
-                "moliyaviy xavfsizlikka"
-              ],
-              [
-                "main path",
-                "asosiy yo‘l"
-              ]
+              63.78,
+              63.86,
+              64.2,
+              64.52,
+              65.02,
+              65.15,
+              65.54,
+              65.65,
+              66.14,
+              66.45,
+              67.2,
+              67.48,
+              67.78,
+              68.15,
+              68.28,
+              68.61,
+              68.77,
+              68.99,
+              69.05,
+              69.47
             ]
           },
           {
             "id": "s2-2",
-            "en": "The new job seems to prove he's moving forward.",
-            "uz": "Yangi ish go‘yo uning olg‘a ketayotganini isbotlaydi.",
-            "start": 49.0,
-            "end": 51.71,
+            "en": "Rather than giving them a lecture, he puts them to work in one of his stores for a small wage.",
+            "uz": "U esa ma’ruza o‘qish o‘rniga ularni do‘konlaridan biriga juda kichik haq evaziga ishga qo‘yadi.",
+            "start": 70.14,
+            "end": 74.99,
             "words": [
-              49.12,
-              49.19,
-              49.41,
-              49.73,
-              50.01,
-              50.11,
-              50.54,
-              50.71,
-              51.0
-            ],
-            "links": [
-              [
-                "new job",
-                "Yangi ish"
-              ],
-              [
-                "moving forward",
-                "olg‘a ketayotganini"
-              ]
+              70.26,
+              70.51,
+              70.7,
+              70.94,
+              71.07,
+              71.11,
+              71.84,
+              71.94,
+              72.22,
+              72.36,
+              72.47,
+              72.77,
+              72.85,
+              73.02,
+              73.1,
+              73.22,
+              73.72,
+              73.89,
+              73.92,
+              74.32
             ]
           },
           {
             "id": "s2-3",
-            "en": "But he hasn't paid much attention to what happens after money arrives.",
-            "uz": "Ammo u pul qo‘liga tushgandan keyin nima bo‘lishiga unchalik e’tibor bermagan.",
-            "start": 51.64,
-            "end": 55.72,
+            "en": "Robert grows frustrated and demands more money.",
+            "uz": "Robert bundan norozi bo‘lib, ko‘proq pul talab qiladi.",
+            "start": 75.03,
+            "end": 78.04,
             "words": [
-              51.76,
-              51.99,
-              52.15,
-              52.52,
-              52.74,
-              52.94,
-              53.43,
-              53.53,
-              53.7,
-              54.23,
-              54.64,
-              54.93
-            ],
-            "links": [
-              [
-                "money",
-                "pul"
-              ],
-              [
-                "attention",
-                "e’tibor"
-              ]
+              75.15,
+              75.48,
+              75.77,
+              76.62,
+              76.73,
+              77.25,
+              77.44
             ]
           },
           {
             "id": "s2-4",
-            "en": "Kiyosaki's framework asks readers to distinguish between things that put money into their pockets and things that require ongoing payments.",
-            "uz": "Kiyosaki o‘quvchilarni cho‘ntakka pul olib keladigan narsalarni doimiy to‘lov talab qiladigan narsalardan ajratishga chaqiradi.",
-            "start": 55.69,
-            "end": 63.56,
+            "en": "His rich dad uses the frustration to introduce two forces that often shape financial decisions: fear and desire.",
+            "uz": "Boy ota uning noroziligidan foydalanib, ko‘plab moliyaviy qarorlarning ortida ikki kuch turishini tushuntiradi. Bular qo‘rquv va istak.",
+            "start": 78.09,
+            "end": 85.77,
             "words": [
-              55.81,
-              56.49,
-              56.97,
-              57.4,
-              57.77,
-              57.89,
-              58.49,
-              58.88,
-              59.21,
-              59.35,
-              59.54,
-              59.88,
-              60.15,
-              60.29,
-              60.9,
-              61.24,
-              61.53,
-              61.65,
-              62.21,
-              62.77
-            ],
-            "links": [
-              [
-                "pockets",
-                "cho‘ntakka"
-              ],
-              [
-                "ongoing payments",
-                "doimiy to‘lov"
-              ]
+              78.21,
+              78.37,
+              78.67,
+              78.97,
+              79.34,
+              79.43,
+              80.15,
+              80.24,
+              80.8,
+              81.09,
+              81.64,
+              81.84,
+              82.22,
+              82.56,
+              83.06,
+              84.1,
+              84.84,
+              84.94
             ]
           },
           {
             "id": "s2-5",
-            "en": "In formal accounting, assets and liabilities have more precise definitions than the book's simplified language.",
-            "uz": "Rasmiy buxgalteriyada aktiv va majburiyatlar kitobdagi soddalashtirilgan tilga qaraganda aniqroq ta’riflarga ega.",
-            "start": 63.56,
-            "end": 69.68,
+            "en": "Fear of being unable to pay bills pushes people to work.",
+            "uz": "To‘lovlarni qoplay olmaslikdan qo‘rqish insonni ishlashga undaydi.",
+            "start": 85.8,
+            "end": 89.49,
             "words": [
-              63.68,
-              63.79,
-              64.18,
-              64.92,
-              65.34,
-              65.48,
-              66.19,
-              66.37,
-              66.6,
-              67.15,
-              67.86,
-              68.02,
-              68.08,
-              68.39,
-              68.95
-            ],
-            "links": [
-              [
-                "accounting",
-                "buxgalteriyada"
-              ],
-              [
-                "assets",
-                "aktiv"
-              ],
-              [
-                "liabilities",
-                "majburiyatlar"
-              ],
-              [
-                "definitions",
-                "ta’riflarga"
-              ]
+              85.92,
+              86.31,
+              86.42,
+              86.7,
+              87.15,
+              87.27,
+              87.51,
+              87.97,
+              88.45,
+              88.76,
+              88.88
             ]
           },
           {
             "id": "s2-6",
-            "en": "Jamshid learns to use the distinction as a cash-flow question: is this purchase creating financial capacity, or adding a recurring obligation?",
-            "uz": "Jamshid bu farqni pul oqimi savoli sifatida qo‘llashni o‘rganadi: bu xarid moliyaviy imkoniyat yaratyaptimi yoki takrorlanuvchi majburiyat qo‘shyaptimi?",
-            "start": 69.69,
-            "end": 77.86,
+            "en": "Desire encourages them to spend what they earn.",
+            "uz": "Istak esa ishlab topganini sarflashga majbur qilishi mumkin.",
+            "start": 89.49,
+            "end": 92.58,
             "words": [
-              69.81,
-              70.25,
-              70.56,
-              70.68,
-              70.97,
-              71.06,
-              71.65,
-              71.8,
-              71.85,
-              72.47,
-              73.29,
-              73.44,
-              73.63,
-              74.05,
-              74.47,
-              74.93,
-              75.76,
-              76.06,
-              76.39,
-              76.43,
-              76.95
-            ],
-            "links": [
-              [
-                "cash-flow",
-                "pul oqimi"
-              ],
-              [
-                "purchase",
-                "xarid"
-              ],
-              [
-                "recurring obligation",
-                "takrorlanuvchi majburiyat"
-              ]
+              89.61,
+              90.23,
+              90.9,
+              91.09,
+              91.2,
+              91.65,
+              91.8,
+              91.97
             ]
           },
           {
             "id": "s2-7",
-            "en": "His car gives him transportation and pleasure.",
-            "uz": "Mashinasi unga yurish imkoniyati va zavq beradi.",
-            "start": 77.86,
-            "end": 80.72,
+            "en": "A larger paycheck can temporarily relieve the fear and satisfy more desires, but it can also lead to larger obligations.",
+            "uz": "Kattaroq maosh vaqtincha qo‘rquvni kamaytiradi va ko‘proq istakni qondiradi. Lekin u bilan birga katta majburiyatlar ham paydo bo‘lishi mumkin.",
+            "start": 92.6,
+            "end": 100.19,
             "words": [
-              77.98,
-              78.12,
-              78.49,
-              78.74,
-              78.84,
-              79.71,
-              80.0
-            ],
-            "links": [
-              [
-                "car",
-                "Mashinasi"
-              ],
-              [
-                "pleasure",
-                "zavq"
-              ]
+              92.72,
+              92.76,
+              93.17,
+              93.69,
+              93.86,
+              94.6,
+              95.07,
+              95.16,
+              95.61,
+              95.76,
+              96.34,
+              96.58,
+              97.27,
+              97.56,
+              97.63,
+              97.77,
+              98.2,
+              98.51,
+              98.61,
+              99.12
             ]
           },
           {
             "id": "s2-8",
-            "en": "Those are real benefits.",
-            "uz": "Bular haqiqiy afzalliklar.",
-            "start": 80.65,
-            "end": 82.47,
+            "en": "If a raise is followed immediately by a more expensive car, house, and lifestyle, the person may be just as dependent on the next paycheck as before.",
+            "uz": "Maosh oshishi bilan qimmatroq mashina, uy va turmush tarzi tanlansa, keyingi maoshga qaramlik avvalgidek qoladi.",
+            "start": 100.2,
+            "end": 108.92,
             "words": [
-              80.77,
-              81.09,
-              81.23,
-              81.64
-            ],
-            "links": [
-              [
-                "real benefits",
-                "haqiqiy afzalliklar"
-              ]
+              100.32,
+              100.46,
+              100.49,
+              100.9,
+              101.04,
+              101.4,
+              102.05,
+              102.24,
+              102.29,
+              102.51,
+              103,
+              103.68,
+              104.14,
+              104.29,
+              105.17,
+              105.23,
+              105.65,
+              105.8,
+              105.93,
+              106.33,
+              106.44,
+              106.94,
+              107.05,
+              107.13,
+              107.47,
+              107.96,
+              108.13
             ]
           },
           {
             "id": "s2-9",
-            "en": "But it also creates loan payments, insurance, maintenance, and fuel costs.",
-            "uz": "Ammo u kredit to‘lovlari, sug‘urta, texnik xizmat va yoqilg‘i xarajatlarini ham keltirib chiqaradi.",
-            "start": 82.43,
-            "end": 87.29,
+            "en": "Kiyosaki calls this recurring pattern the Rat Race.",
+            "uz": "Kiyosaki bu tinimsiz aylanmani kalamushlar poygasi deb ataydi.",
+            "start": 108.91,
+            "end": 112.49,
             "words": [
-              82.55,
-              82.8,
-              82.93,
-              83.25,
-              83.67,
-              83.97,
-              84.55,
-              85.34,
-              85.94,
-              86.2,
-              86.52
-            ],
-            "links": [
-              [
-                "loan payments",
-                "kredit to‘lovlari"
-              ],
-              [
-                "insurance",
-                "sug‘urta"
-              ],
-              [
-                "maintenance",
-                "texnik xizmat"
-              ],
-              [
-                "fuel",
-                "yoqilg‘i"
-              ]
+              109.03,
+              109.65,
+              109.97,
+              110.15,
+              110.68,
+              111.34,
+              111.43,
+              111.82
             ]
           },
           {
             "id": "s2-10",
-            "en": "He begins to measure the full cost rather than only the monthly installment advertised at the dealership.",
-            "uz": "U avtosalonda reklama qilingan oylik to‘lovni emas, balki to‘liq xarajatni hisoblay boshlaydi.",
-            "start": 87.28,
-            "end": 92.86,
+            "en": "Later, the boys notice that a store employee throws away old comic books after removing part of their covers for the distributor.",
+            "uz": "Keyin bolalar do‘kon xodimi eski komikslarning muqovasidan bir qismini tarqatuvchiga yuborish uchun olib, qolganini tashlab yuborishini payqaydi.",
+            "start": 112.61,
+            "end": 119.56,
             "words": [
-              87.4,
-              87.5,
-              87.87,
-              87.97,
-              88.31,
-              88.42,
-              88.79,
-              89.34,
-              89.65,
-              89.82,
-              90.12,
-              90.21,
-              90.63,
-              91.26,
-              91.9,
-              91.98,
-              92.06
-            ],
-            "links": [
-              [
-                "full cost",
-                "to‘liq xarajatni"
-              ],
-              [
-                "monthly installment",
-                "oylik to‘lovni"
-              ],
-              [
-                "dealership",
-                "avtosalonda"
-              ]
+              112.73,
+              113.32,
+              113.39,
+              113.73,
+              114.07,
+              114.2,
+              114.24,
+              114.63,
+              115.12,
+              115.52,
+              115.79,
+              116.06,
+              116.44,
+              116.8,
+              117.11,
+              117.57,
+              117.79,
+              117.88,
+              118.01,
+              118.49,
+              118.58,
+              118.68
+            ]
+          },
+          {
+            "id": "s2-11",
+            "en": "They obtain the discarded comics with permission, create a little reading library, and charge other children for access.",
+            "uz": "Ruxsat olib, tashlanadigan komikslarni to‘plashadi va kichik o‘qish kutubxonasini ochishadi. Boshqa bolalar komiks o‘qish uchun haq to‘laydi.",
+            "start": 119.56,
+            "end": 126.02,
+            "words": [
+              119.68,
+              119.8,
+              120.21,
+              120.28,
+              120.8,
+              121.23,
+              121.38,
+              122.14,
+              122.46,
+              122.49,
+              122.73,
+              123.08,
+              123.88,
+              124,
+              124.32,
+              124.63,
+              125.02,
+              125.18
+            ]
+          },
+          {
+            "id": "s2-12",
+            "en": "Mike’s sister runs the library while they are elsewhere.",
+            "uz": "Robert va Mayk boshqa joyda bo‘lganida kutubxonani Maykning singlisi boshqaradi.",
+            "start": 126.02,
+            "end": 129.06,
+            "words": [
+              126.14,
+              126.43,
+              126.84,
+              127.15,
+              127.24,
+              127.78,
+              128.01,
+              128.15,
+              128.26
+            ]
+          },
+          {
+            "id": "s2-13",
+            "en": "The venture eventually closes, but the boys have discovered a distinction between being paid for each hour of work and creating a system that can generate income without their constant presence.",
+            "uz": "Bu biznes keyinchalik yopiladi, ammo bolalar muhim farqni anglab yetgan edi. Har bir soat uchun haq olish bilan doimiy ishtirokingizsiz ham daromad keltirishi mumkin bo‘lgan tizim yaratish boshqa-boshqa narsalar.",
+            "start": 129.07,
+            "end": 139.46,
+            "words": [
+              129.19,
+              129.28,
+              129.67,
+              130.2,
+              130.98,
+              131.13,
+              131.2,
+              131.55,
+              131.64,
+              132.15,
+              132.2,
+              132.87,
+              133.24,
+              133.5,
+              133.85,
+              134.02,
+              134.34,
+              134.65,
+              134.78,
+              135.29,
+              135.42,
+              135.85,
+              135.89,
+              136.34,
+              136.47,
+              136.63,
+              137.11,
+              137.57,
+              138.05,
+              138.18,
+              138.69
+            ]
+          },
+          {
+            "id": "s2-14",
+            "en": "This is what Kiyosaki means when he says the rich don’t work for money. He isn’t suggesting that wealthy people never work.",
+            "uz": "Boylar pul uchun ishlamaydi degan fikr ularning hech qachon ishlamasligini anglatmaydi.",
+            "start": 139.47,
+            "end": 146.64,
+            "words": [
+              139.59,
+              139.76,
+              139.89,
+              140.04,
+              140.69,
+              141.11,
+              141.22,
+              141.34,
+              141.92,
+              142,
+              142.46,
+              142.67,
+              143.02,
+              143.17,
+              143.91,
+              144.05,
+              144.28,
+              144.9,
+              145,
+              145.38,
+              145.77,
+              146.16
+            ]
+          },
+          {
+            "id": "s2-15",
+            "en": "He is describing a shift in purpose: work can be a means of acquiring the skills and resources to build future income, rather than the only mechanism by which you can support yourself.",
+            "uz": "Ish kelajakda boshqa daromad manbalarini yaratish uchun bilim, tajriba va resurs to‘plash vositasi bo‘lishi mumkin.",
+            "start": 146.57,
+            "end": 157.15,
+            "words": [
+              146.69,
+              146.83,
+              146.98,
+              147.6,
+              147.67,
+              148.16,
+              148.3,
+              149.12,
+              149.48,
+              149.66,
+              149.81,
+              149.85,
+              150.24,
+              150.32,
+              150.92,
+              150.99,
+              151.55,
+              151.67,
+              152.38,
+              152.49,
+              152.8,
+              153.23,
+              153.86,
+              154.21,
+              154.38,
+              154.57,
+              154.91,
+              155.5,
+              155.62,
+              155.88,
+              155.96,
+              156.1,
+              156.5
             ]
           }
         ]
@@ -682,247 +708,444 @@
       {
         "id": "s3",
         "heading": {
-          "en": "Income-producing assets",
-          "uz": "Daromad keltiruvchi aktivlar"
+          "en": "Lesson 2: Financial literacy",
+          "uz": "2-saboq: moliyaviy savodxonlik"
         },
         "sentences": [
           {
             "id": "s3-1",
-            "en": "He also starts learning about income-producing assets.",
-            "uz": "U daromad keltiruvchi aktivlar haqida ham o‘rgana boshlaydi.",
-            "start": 92.9,
-            "end": 96.14,
+            "en": "His second lesson is financial literacy.",
+            "uz": "Ikkinchi saboq moliyaviy savodxonlik.",
+            "start": 157.24,
+            "end": 159.8,
             "words": [
-              93.02,
-              93.16,
-              93.47,
-              93.81,
-              94.13,
-              94.44,
-              95.31
-            ],
-            "links": [
-              [
-                "income-producing assets",
-                "daromad keltiruvchi aktivlar"
-              ]
+              157.36,
+              157.48,
+              157.88,
+              158.3,
+              158.49,
+              159.08
             ]
           },
           {
             "id": "s3-2",
-            "en": "These might include ownership in a diversified business investment or carefully evaluated rental property.",
-            "uz": "Ular diversifikatsiyalangan biznes investitsiyasidagi ulush yoki puxta baholangan ijaraga beriladigan mulk bo‘lishi mumkin.",
-            "start": 96.11,
-            "end": 101.85,
+            "en": "To explain it, Kiyosaki uses two basic financial statements.",
+            "uz": "Kiyosaki buning uchun ikki asosiy moliyaviy hisobotni tushuntiradi.",
+            "start": 159.78,
+            "end": 163.88,
             "words": [
-              96.23,
-              96.42,
-              96.6,
-              96.99,
-              97.52,
-              97.62,
-              97.67,
-              98.37,
-              98.76,
-              99.37,
-              99.64,
-              100.18,
-              100.83,
-              101.12
-            ],
-            "links": [
-              [
-                "business investment",
-                "biznes investitsiyasidagi"
-              ],
-              [
-                "rental property",
-                "ijaraga beriladigan mulk"
-              ]
+              159.9,
+              160.03,
+              160.47,
+              160.68,
+              161.39,
+              161.8,
+              162.14,
+              162.6,
+              163.09
             ]
           },
           {
             "id": "s3-3",
-            "en": "But nothing generates cash without risk, and an asset can lose value.",
-            "uz": "Ammo hech narsa tavakkalsiz pul keltirmaydi va aktiv qadrini yo‘qotishi mumkin.",
-            "start": 101.79,
-            "end": 106.48,
+            "en": "The income statement tracks money coming in and expenses going out.",
+            "uz": "Birinchisi daromad va xarajatlar hisoboti: qancha pul kelgani va qancha pul chiqib ketganini ko‘rsatadi.",
+            "start": 163.81,
+            "end": 167.81,
             "words": [
-              101.91,
-              102.08,
-              102.57,
-              103.05,
-              103.45,
-              103.84,
-              104.46,
-              104.77,
-              104.91,
-              105.38,
-              105.54,
-              105.83
-            ],
-            "links": [
-              [
-                "risk",
-                "tavakkalsiz"
-              ],
-              [
-                "asset",
-                "aktiv"
-              ],
-              [
-                "lose value",
-                "qadrini yo‘qotishi"
-              ]
+              163.93,
+              164.1,
+              164.44,
+              164.94,
+              165.31,
+              165.58,
+              165.92,
+              166.32,
+              166.48,
+              167.09,
+              167.39
             ]
           },
           {
             "id": "s3-4",
-            "en": "A rental apartment may remain empty or require expensive repairs.",
-            "uz": "Ijaraga beriladigan kvartira bo‘sh turib qolishi yoki qimmat ta’mir talab qilishi mumkin.",
-            "start": 106.45,
-            "end": 110.64,
+            "en": "The balance sheet shows assets and liabilities.",
+            "uz": "Ikkinchisi balans: qanday aktivlar va majburiyatlarga ega ekaningizni ko‘rsatadi.",
+            "start": 167.74,
+            "end": 170.7,
             "words": [
-              106.57,
-              106.62,
-              107.0,
-              107.45,
-              107.61,
-              107.93,
-              108.43,
-              108.69,
-              109.2,
-              109.79
-            ],
-            "links": [
-              [
-                "rental apartment",
-                "Ijaraga beriladigan kvartira"
-              ],
-              [
-                "empty",
-                "bo‘sh"
-              ],
-              [
-                "expensive repairs",
-                "qimmat ta’mir"
-              ]
+              167.86,
+              167.94,
+              168.36,
+              168.69,
+              169.01,
+              169.54,
+              169.71
             ]
           },
           {
             "id": "s3-5",
-            "en": "Shares can fall.",
-            "uz": "Aksiyalar tushishi mumkin.",
-            "start": 110.57,
-            "end": 111.92,
+            "en": "Together, they reveal where your money goes, and whether your financial position is improving.",
+            "uz": "Ular birgalikda pulingiz qayerga ketayotganini va moliyaviy holatingiz yaxshilanayotganini tushunishga yordam beradi.",
+            "start": 170.63,
+            "end": 175.66,
             "words": [
-              110.69,
-              111.12,
-              111.28
-            ],
-            "links": [
-              [
-                "Shares",
-                "Aksiyalar"
-              ],
-              [
-                "fall",
-                "tushishi"
-              ]
+              170.75,
+              171.39,
+              171.51,
+              172,
+              172.23,
+              172.37,
+              172.62,
+              173.28,
+              173.43,
+              173.66,
+              173.78,
+              174.29,
+              174.77,
+              174.92
             ]
           },
           {
             "id": "s3-6",
-            "en": "A business can fail.",
-            "uz": "Biznes kasodga uchrashi mumkin.",
-            "start": 111.87,
-            "end": 113.33,
+            "en": "Kiyosaki gives assets and liabilities a deliberately simple, cash-flow-based definition.",
+            "uz": "Muallif aktiv va passivni pul oqimiga asoslangan sodda ta’rif orqali izohlaydi.",
+            "start": 175.59,
+            "end": 181.25,
             "words": [
-              111.99,
-              112.04,
-              112.53,
-              112.7
-            ],
-            "links": [
-              [
-                "business",
-                "Biznes"
-              ],
-              [
-                "fail",
-                "kasodga"
-              ]
+              175.71,
+              176.34,
+              176.64,
+              177.1,
+              177.25,
+              178.03,
+              178.09,
+              178.77,
+              179.33,
+              180.47
             ]
           },
           {
             "id": "s3-7",
-            "en": "Jamshid realizes that the useful lesson isn't 'buy anything called an asset.'",
-            "uz": "Jamshid foydali saboq «aktiv deb atalgan har narsani sotib ol» emasligini tushunadi.",
-            "start": 113.31,
-            "end": 118.03,
+            "en": "An asset brings money into your pocket; a liability takes money out.",
+            "uz": "Aktiv cho‘ntagingizga pul olib kiradi, passiv esa cho‘ntagingizdan pul olib chiqadi.",
+            "start": 181.18,
+            "end": 185.55,
             "words": [
-              113.43,
-              113.88,
-              114.5,
-              114.65,
-              114.78,
-              115.22,
-              115.59,
-              116.0,
-              116.4,
-              116.89,
-              117.18,
-              117.29
-            ],
-            "links": [
-              [
-                "useful lesson",
-                "foydali saboq"
-              ],
-              [
-                "asset",
-                "aktiv"
-              ],
-              [
-                "buy",
-                "sotib ol"
-              ]
+              181.3,
+              181.42,
+              181.93,
+              182.2,
+              182.55,
+              182.83,
+              182.96,
+              183.61,
+              183.66,
+              184.42,
+              184.73,
+              185.05
             ]
           },
           {
             "id": "s3-8",
-            "en": "It's 'understand what you own, what it costs, and what can go wrong.'",
-            "uz": "Saboq shunday: «Nimaga egalik qilayotganingizni, u qanchaga tushishini va nima noto‘g‘ri ketishi mumkinligini tushuning».",
-            "start": 117.96,
-            "end": 122.56,
+            "en": "A profitable rental property or business may produce recurring income.",
+            "uz": "Foydali ijara mulki yoki biznes muntazam daromad keltirishi mumkin.",
+            "start": 185.48,
+            "end": 189.48,
             "words": [
-              118.08,
-              118.54,
-              119.17,
-              119.32,
-              119.53,
-              120.15,
-              120.29,
-              120.37,
-              121.14,
-              121.28,
-              121.56,
-              121.75,
-              121.94
-            ],
-            "links": [
-              [
-                "own",
-                "egalik"
-              ],
-              [
-                "costs",
-                "qanchaga tushishini"
-              ],
-              [
-                "go wrong",
-                "noto‘g‘ri ketishi"
-              ]
+              185.6,
+              185.63,
+              186.2,
+              186.55,
+              187.05,
+              187.17,
+              187.74,
+              187.95,
+              188.34,
+              188.88
+            ]
+          },
+          {
+            "id": "s3-9",
+            "en": "A consumer loan produces recurring payments.",
+            "uz": "Iste’mol krediti esa muntazam to‘lovlarni talab qiladi.",
+            "start": 189.41,
+            "end": 192.15,
+            "words": [
+              189.53,
+              189.6,
+              190.1,
+              190.44,
+              190.92,
+              191.41
+            ]
+          },
+          {
+            "id": "s3-10",
+            "en": "These are teaching definitions rather than standard accounting definitions, under which a house or car can be an asset even when it creates expenses.",
+            "uz": "Bular ta’lim uchun soddalashtirilgan ta’riflar. Standart buxgalteriyada uy yoki avtomobil xarajat keltirib chiqarsa ham aktiv hisoblanishi mumkin.",
+            "start": 192.08,
+            "end": 200.59,
+            "words": [
+              192.2,
+              192.54,
+              192.63,
+              193.15,
+              193.9,
+              194.25,
+              194.42,
+              194.93,
+              195.4,
+              196.27,
+              196.47,
+              196.74,
+              196.83,
+              197.23,
+              197.36,
+              197.79,
+              197.97,
+              198.11,
+              198.18,
+              198.78,
+              199.1,
+              199.24,
+              199.32,
+              199.72
+            ]
+          },
+          {
+            "id": "s3-11",
+            "en": "That distinction explains his controversial claim about the home you live in.",
+            "uz": "Shu farq kitobdagi bahsli fikrlardan biri, inson o‘zi yashayotgan uyga oid qarashni tushuntiradi.",
+            "start": 200.52,
+            "end": 204.72,
+            "words": [
+              200.64,
+              200.87,
+              201.44,
+              202,
+              202.14,
+              202.86,
+              203.27,
+              203.51,
+              203.6,
+              203.97,
+              204.1,
+              204.32
+            ]
+          },
+          {
+            "id": "s3-12",
+            "en": "A house may appreciate and contribute to your net worth, but it also requires maintenance, insurance, taxes, and possibly mortgage payments.",
+            "uz": "Uy qiymati oshib, sof boyligingizni ko‘paytirishi mumkin. Ammo unga ta’mirlash, sug‘urta, soliqlar va ehtimol ipoteka to‘lovlari ham kerak.",
+            "start": 204.65,
+            "end": 212.92,
+            "words": [
+              204.77,
+              204.83,
+              205.18,
+              205.35,
+              206.05,
+              206.16,
+              206.73,
+              206.84,
+              206.96,
+              207.18,
+              207.65,
+              207.85,
+              207.97,
+              208.28,
+              208.84,
+              209.66,
+              210.5,
+              211.23,
+              211.36,
+              211.85,
+              212.27
+            ]
+          },
+          {
+            "id": "s3-13",
+            "en": "It doesn’t automatically generate money to support your household.",
+            "uz": "U har doim oilaning xarajatlarini qoplaydigan naqd pul yaratmaydi.",
+            "start": 212.85,
+            "end": 216.36,
+            "words": [
+              212.97,
+              213.1,
+              213.42,
+              214.17,
+              214.63,
+              214.96,
+              215.1,
+              215.51,
+              215.63
+            ]
+          },
+          {
+            "id": "s3-14",
+            "en": "Kiyosaki wants people to understand the cash obligations of homeownership before treating a larger home as evidence that they are getting richer.",
+            "uz": "Kiyosaki kattaroq uyni boyib borayotganingizning dalili sifatida qabul qilishdan oldin uyga egalik qilish majburiyatlarini tushunishingizni istaydi.",
+            "start": 216.29,
+            "end": 224.02,
+            "words": [
+              216.41,
+              217.04,
+              217.37,
+              217.67,
+              217.78,
+              218.38,
+              218.45,
+              218.87,
+              219.61,
+              219.71,
+              220.51,
+              220.93,
+              221.31,
+              221.34,
+              221.81,
+              222.17,
+              222.34,
+              222.79,
+              222.94,
+              223.06,
+              223.14,
+              223.43
+            ]
+          },
+          {
+            "id": "s3-15",
+            "en": "He is not establishing that all homes are poor purchases.",
+            "uz": "Bu barcha uylar yomon xarid degani emas.",
+            "start": 223.95,
+            "end": 227.56,
+            "words": [
+              224.07,
+              224.2,
+              224.34,
+              224.59,
+              225.27,
+              225.47,
+              225.75,
+              226.14,
+              226.25,
+              226.61
+            ]
+          },
+          {
+            "id": "s3-16",
+            "en": "For Kiyosaki, wealth is closely related to how long you could maintain your life without working.",
+            "uz": "Kiyosaki boylikni ishlamasdan qancha vaqt yashay olishingiz bilan ham bog‘laydi.",
+            "start": 227.5,
+            "end": 233.09,
+            "words": [
+              227.62,
+              227.75,
+              228.67,
+              229,
+              229.15,
+              229.66,
+              230.11,
+              230.2,
+              230.47,
+              230.85,
+              230.95,
+              231.12,
+              231.6,
+              231.73,
+              232.15,
+              232.46
+            ]
+          },
+          {
+            "id": "s3-17",
+            "en": "His preferred destination is a situation in which income from assets covers living expenses.",
+            "uz": "Uning tasavvuridagi moliyaviy mustaqillik aktivlardan tushadigan daromad yashash xarajatlarini qoplay oladigan holatdir.",
+            "start": 233.02,
+            "end": 238.44,
+            "words": [
+              233.14,
+              233.31,
+              233.75,
+              234.44,
+              234.63,
+              234.66,
+              235.38,
+              235.49,
+              235.7,
+              236.16,
+              236.36,
+              236.9,
+              237.3,
+              237.59
+            ]
+          },
+          {
+            "id": "s3-18",
+            "en": "That requires attention to both sides of the equation.",
+            "uz": "Buning uchun tenglamaning ikkala tomoniga e’tibor beriladi.",
+            "start": 238.37,
+            "end": 241.46,
+            "words": [
+              238.49,
+              238.7,
+              239.21,
+              239.68,
+              239.78,
+              240.16,
+              240.53,
+              240.6,
+              240.72
+            ]
+          },
+          {
+            "id": "s3-19",
+            "en": "You can acquire productive resources, but you can also make independence easier to reach by avoiding unnecessary recurring costs.",
+            "uz": "Daromad keltiruvchi resurslarni ko‘paytirish mumkin, ayni paytda keraksiz muntazam xarajatlarni kamaytirish mustaqillikka erishishni yengillashtiradi.",
+            "start": 241.39,
+            "end": 249.09,
+            "words": [
+              241.51,
+              241.61,
+              241.75,
+              242.17,
+              242.7,
+              243.48,
+              243.68,
+              243.78,
+              243.91,
+              244.33,
+              244.58,
+              245.22,
+              245.7,
+              245.83,
+              246.28,
+              246.47,
+              246.95,
+              247.81,
+              248.3
+            ]
+          },
+          {
+            "id": "s3-20",
+            "en": "Investment income is not guaranteed, so a reliable plan must allow for losses and interruptions.",
+            "uz": "Investitsiya daromadi kafolatlanmagani uchun ishonchli rejada zarar va uzilishlar uchun ham joy qoldiriladi.",
+            "start": 249.02,
+            "end": 255.2,
+            "words": [
+              249.14,
+              249.67,
+              250.08,
+              250.24,
+              250.55,
+              251.39,
+              251.58,
+              251.61,
+              252.21,
+              252.6,
+              252.96,
+              253.26,
+              253.41,
+              254.04,
+              254.16
             ]
           }
         ]
@@ -930,206 +1153,314 @@
       {
         "id": "s4",
         "heading": {
-          "en": "Financial literacy",
-          "uz": "Moliyaviy savodxonlik"
+          "en": "Lesson 3: Mind your own business",
+          "uz": "3-saboq: o‘z biznesingiz"
         },
         "sentences": [
           {
             "id": "s4-1",
-            "en": "Another theme is financial literacy.",
-            "uz": "Yana bir mavzu — moliyaviy savodxonlik.",
-            "start": 122.7,
-            "end": 125.09,
+            "en": "The third lesson is to mind your own business.",
+            "uz": "Uchinchi saboq o‘z biznesingiz haqida o‘ylash.",
+            "start": 255.14,
+            "end": 258.06,
             "words": [
-              122.82,
-              123.15,
-              123.5,
-              123.7,
-              124.23
-            ],
-            "links": [
-              [
-                "financial literacy",
-                "moliyaviy savodxonlik"
-              ],
-              [
-                "theme",
-                "mavzu"
-              ]
+              255.26,
+              255.37,
+              255.72,
+              256.13,
+              256.29,
+              256.4,
+              256.83,
+              257.02,
+              257.31
             ]
           },
           {
             "id": "s4-2",
-            "en": "Jamshid has spent years learning professional skills but very little time understanding taxes, interest, inflation, and financial statements.",
-            "uz": "Jamshid yillar davomida kasbiy ko‘nikmalarni o‘rgangan, ammo soliqlar, foizlar, inflyatsiya va moliyaviy hisobotlarni tushunishga juda kam vaqt sarflagan.",
-            "start": 125.02,
-            "end": 133.49,
+            "en": "Kiyosaki separates your profession, which may provide your salary, from your personal collection of assets.",
+            "uz": "Bu yerda muallif kasbingizni shaxsiy aktivlaringizdan ajratadi.",
+            "start": 257.99,
+            "end": 263.93,
             "words": [
-              125.14,
-              125.59,
-              125.73,
-              126.01,
-              126.54,
-              126.85,
-              127.43,
-              127.94,
-              128.23,
-              128.56,
-              128.82,
-              129.19,
-              129.82,
-              130.62,
-              131.16,
-              131.92,
-              132.21,
-              132.7
-            ],
-            "links": [
-              [
-                "professional skills",
-                "kasbiy ko‘nikmalarni"
-              ],
-              [
-                "taxes",
-                "soliqlar"
-              ],
-              [
-                "interest",
-                "foizlar"
-              ],
-              [
-                "inflation",
-                "inflyatsiya"
-              ]
+              258.11,
+              258.75,
+              259.32,
+              259.42,
+              260.22,
+              260.4,
+              260.57,
+              260.94,
+              261.06,
+              261.75,
+              261.92,
+              262.03,
+              262.54,
+              263.04,
+              263.13
             ]
           },
           {
             "id": "s4-3",
-            "en": "He decides to close the gap.",
-            "uz": "U bu bo‘shliqni to‘ldirishga qaror qiladi.",
-            "start": 133.46,
-            "end": 135.38,
+            "en": "A teacher can continue teaching while building investments.",
+            "uz": "O‘qituvchi dars berishni davom ettirib, investitsiyalar yaratishi mumkin.",
+            "start": 263.86,
+            "end": 267.02,
             "words": [
-              133.58,
-              133.67,
-              134.2,
-              134.3,
-              134.73,
-              134.83
-            ],
-            "links": [
-              [
-                "gap",
-                "bo‘shliqni"
-              ]
+              263.98,
+              264.04,
+              264.48,
+              264.65,
+              265.13,
+              265.59,
+              265.81,
+              266.16
             ]
           },
           {
             "id": "s4-4",
-            "en": "He studies how compound interest works, how debt can become expensive, and how fees reduce returns.",
-            "uz": "U murakkab foiz qanday ishlashini, qarz qanday qilib qimmatga tushishini va komissiyalar daromadni qanday kamaytirishini o‘rganadi.",
-            "start": 135.38,
-            "end": 141.71,
+            "en": "An engineer can remain an engineer while gradually acquiring ownership interests in businesses.",
+            "uz": "Muhandis ham o‘z sohasida ishlab, asta-sekin bizneslarda ulush to‘plashi mumkin.",
+            "start": 266.95,
+            "end": 272.22,
             "words": [
-              135.5,
-              135.61,
-              136.03,
-              136.19,
-              136.8,
-              137.19,
-              137.81,
-              137.94,
-              138.24,
-              138.41,
-              138.69,
-              139.56,
-              139.81,
-              139.99,
-              140.46,
-              140.82
-            ],
-            "links": [
-              [
-                "compound interest",
-                "murakkab foiz"
-              ],
-              [
-                "debt",
-                "qarz"
-              ],
-              [
-                "fees",
-                "komissiyalar"
-              ],
-              [
-                "returns",
-                "daromadni"
-              ]
+              267.07,
+              267.19,
+              267.76,
+              267.94,
+              268.36,
+              268.47,
+              268.99,
+              269.22,
+              269.8,
+              270.32,
+              270.82,
+              271.3,
+              271.42
             ]
           },
           {
             "id": "s4-5",
-            "en": "When he considers an investment, he asks what creates its value and why he should expect that value to continue.",
-            "uz": "Investitsiyani ko‘rib chiqayotganda, uning qiymatini nima yaratishini va bu qiymat nega saqlanib qolishini kutish kerakligini so‘raydi.",
-            "start": 141.64,
-            "end": 148.01,
+            "en": "You don’t have to quit your job to start developing a financial life beyond it.",
+            "uz": "Maoshdan tashqari moliyaviy hayot qurishni boshlash uchun ishingizni tashlab ketishingiz shart emas.",
+            "start": 272.15,
+            "end": 276.47,
             "words": [
-              141.76,
-              141.88,
-              141.99,
-              142.51,
-              142.6,
-              143.22,
-              143.47,
-              143.84,
-              144.13,
-              144.57,
-              144.73,
-              145.29,
-              145.47,
-              145.79,
-              145.93,
-              146.11,
-              146.6,
-              146.77,
-              147.1,
-              147.22
-            ],
-            "links": [
-              [
-                "investment",
-                "Investitsiyani"
-              ],
-              [
-                "value",
-                "qiymatini"
-              ]
+              272.27,
+              272.42,
+              272.71,
+              272.91,
+              273.02,
+              273.26,
+              273.4,
+              273.83,
+              273.93,
+              274.23,
+              274.78,
+              274.82,
+              275.4,
+              275.66,
+              276.17
             ]
           },
           {
             "id": "s4-6",
-            "en": "He doesn't accept confident promises as proof.",
-            "uz": "U ishonch bilan berilgan va’dalarni dalil deb qabul qilmaydi.",
-            "start": 148.08,
-            "end": 151.15,
+            "en": "The book illustrates this distinction through Ray Kroc and McDonald’s.",
+            "uz": "Kiyosaki Rey Krok va McDonald’s misolini keltiradi.",
+            "start": 276.4,
+            "end": 280.27,
             "words": [
-              148.2,
-              148.35,
-              148.71,
-              149.15,
-              149.72,
-              150.32,
-              150.45
-            ],
-            "links": [
-              [
-                "promises",
-                "va’dalarni"
-              ],
-              [
-                "proof",
-                "dalil"
-              ]
+              276.52,
+              276.6,
+              276.9,
+              277.54,
+              277.71,
+              278.32,
+              278.58,
+              278.81,
+              279.25,
+              279.42
+            ]
+          },
+          {
+            "id": "s4-7",
+            "en": "In Kiyosaki’s account, Kroc explained that real estate was central to the company’s business model, even though hamburgers were what customers saw. The visible product was only part of the economic system.",
+            "uz": "Krok kompaniya biznesida ko‘chmas mulk markaziy o‘rin tutishini tushuntirgan, mijozlar esa gamburgerlarni ko‘rardi.",
+            "start": 280.2,
+            "end": 291.45,
+            "words": [
+              280.32,
+              280.43,
+              281.1,
+              281.61,
+              281.94,
+              282.5,
+              282.64,
+              282.95,
+              283.29,
+              283.44,
+              283.95,
+              284.06,
+              284.15,
+              284.62,
+              285.01,
+              285.53,
+              285.78,
+              285.93,
+              286.62,
+              286.73,
+              286.91,
+              287.41,
+              288.08,
+              288.2,
+              288.6,
+              289.16,
+              289.38,
+              289.65,
+              290.1,
+              290.18,
+              290.31,
+              290.8
+            ]
+          },
+          {
+            "id": "s4-8",
+            "en": "Similarly, what you do to earn money and what you do to accumulate wealth are two separate activities. Kiyosaki encourages readers to use the income from their profession to strengthen the second.",
+            "uz": "Pul topish uchun kasb bilan shug‘ullanish va boylik uchun aktiv to‘plash ikki alohida faoliyatdir.",
+            "start": 291.48,
+            "end": 303.04,
+            "words": [
+              291.6,
+              292.47,
+              292.62,
+              292.79,
+              293.01,
+              293.14,
+              293.42,
+              293.89,
+              294.06,
+              294.17,
+              294.33,
+              294.52,
+              294.69,
+              295.28,
+              295.8,
+              296,
+              296.36,
+              296.83,
+              297.8,
+              298.48,
+              299.11,
+              299.52,
+              299.64,
+              299.96,
+              300.11,
+              300.51,
+              300.68,
+              300.8,
+              301.49,
+              301.65,
+              302.29,
+              302.35
+            ]
+          },
+          {
+            "id": "s4-9",
+            "en": "He lists possible assets such as businesses that do not require his presence, stocks, bonds, income-producing real estate, and royalties.",
+            "uz": "U o‘zining doimiy ishtirokini talab qilmaydigan bizneslar, aksiyalar, obligatsiyalar, daromad keltiruvchi ko‘chmas mulk va intellektual mulkdan olinadigan royalti kabi aktivlarni misol qiladi.",
+            "start": 303.04,
+            "end": 312.16,
+            "words": [
+              303.16,
+              303.29,
+              303.68,
+              304.21,
+              304.87,
+              305.09,
+              305.27,
+              305.84,
+              306.01,
+              306.14,
+              306.39,
+              306.83,
+              306.98,
+              307.83,
+              308.69,
+              309.48,
+              310.28,
+              310.51,
+              311.12,
+              311.24
+            ]
+          },
+          {
+            "id": "s4-10",
+            "en": "Each requires a different combination of knowledge, capital, work, and risk.",
+            "uz": "Har biri turlicha bilim, kapital, mehnat va xavfni talab qiladi.",
+            "start": 312.16,
+            "end": 317.43,
+            "words": [
+              312.28,
+              312.55,
+              313.14,
+              313.19,
+              313.64,
+              314.31,
+              314.43,
+              315.23,
+              316.03,
+              316.63,
+              316.76
+            ]
+          },
+          {
+            "id": "s4-11",
+            "en": "He favors acquiring assets first and allowing their proceeds to help pay for luxuries later.",
+            "uz": "Muallif avval aktivlarga ega bo‘lib, keyinchalik ulardan tushadigan mablag‘ orqali qimmatbaho buyumlar olishni afzal ko‘radi.",
+            "start": 317.44,
+            "end": 323.05,
+            "words": [
+              317.56,
+              317.69,
+              318.12,
+              318.71,
+              319.15,
+              319.84,
+              319.94,
+              320.34,
+              320.47,
+              321.13,
+              321.22,
+              321.5,
+              321.71,
+              321.86,
+              322.39
+            ]
+          },
+          {
+            "id": "s4-12",
+            "en": "That reverses the usual pattern of buying the luxury first and spending years working to pay for it.",
+            "uz": "Bu avval hashamatli buyumni qarzga olib, so‘ng yillar davomida uni to‘lash uchun ishlash odatining aksidir.",
+            "start": 322.98,
+            "end": 328.96,
+            "words": [
+              323.1,
+              323.27,
+              323.95,
+              324.07,
+              324.52,
+              324.97,
+              325.13,
+              325.51,
+              325.58,
+              326.02,
+              326.63,
+              326.8,
+              327.23,
+              327.73,
+              328.09,
+              328.18,
+              328.4,
+              328.69
             ]
           }
         ]
@@ -1137,309 +1468,132 @@
       {
         "id": "s5",
         "heading": {
-          "en": "More than one salary",
-          "uz": "Bitta maoshdan tashqari"
+          "en": "Lesson 4: Taxes and corporations",
+          "uz": "4-saboq: soliqlar va kompaniyalar"
         },
         "sentences": [
           {
             "id": "s5-1",
-            "en": "Kiyosaki also challenges the assumption that an employee's salary is the only possible source of income.",
-            "uz": "Kiyosaki xodimning maoshi yagona daromad manbai bo‘lishi kerak, degan qarashga ham qarshi chiqadi.",
-            "start": 151.42,
-            "end": 157.6,
+            "en": "The fourth lesson concerns taxes and corporations.",
+            "uz": "To‘rtinchi saboq soliqlar va kompaniyalar haqida.",
+            "start": 329.04,
+            "end": 332.42,
             "words": [
-              151.54,
-              152.25,
-              152.63,
-              153.17,
-              153.31,
-              153.9,
-              154.07,
-              154.17,
-              154.72,
-              155.38,
-              155.48,
-              155.66,
-              156.04,
-              156.54,
-              156.86,
-              156.95
-            ],
-            "links": [
-              [
-                "employee",
-                "xodimning"
-              ],
-              [
-                "salary",
-                "maoshi"
-              ],
-              [
-                "source of income",
-                "daromad manbai"
-              ]
+              329.16,
+              329.24,
+              329.57,
+              329.97,
+              330.52,
+              331.18,
+              331.31
             ]
           },
           {
             "id": "s5-2",
-            "en": "Jamshid begins exploring a small weekend service using skills he already possesses.",
-            "uz": "Jamshid o‘zida bor ko‘nikmalardan foydalanib, dam olish kunlari kichik xizmat ko‘rsatish g‘oyasini o‘rgana boshlaydi.",
-            "start": 157.72,
-            "end": 162.8,
+            "en": "Kiyosaki argues that employees and business owners can face different rules about income and expenses.",
+            "uz": "Xodim va biznes egasiga turli daromad va xarajat qoidalari qo‘llanilishi mumkin.",
+            "start": 332.37,
+            "end": 338.47,
             "words": [
-              157.84,
-              158.27,
-              158.62,
-              159.18,
-              159.24,
-              159.73,
-              160.11,
-              160.62,
-              160.93,
-              161.37,
-              161.5,
-              161.95
-            ],
-            "links": [
-              [
-                "weekend",
-                "dam olish kunlari"
-              ],
-              [
-                "small",
-                "kichik"
-              ],
-              [
-                "skills",
-                "ko‘nikmalardan"
-              ]
+              332.49,
+              333.14,
+              333.61,
+              333.74,
+              334.43,
+              334.61,
+              334.99,
+              335.34,
+              335.5,
+              335.83,
+              336.26,
+              336.66,
+              336.96,
+              337.44,
+              337.55
             ]
           },
           {
             "id": "s5-3",
-            "en": "He estimates startup costs, talks to potential customers, and tests demand before spending heavily.",
-            "uz": "Katta pul sarflashdan oldin u boshlang‘ich xarajatlarni hisoblaydi, potentsial mijozlar bilan gaplashadi va talabni sinab ko‘radi.",
-            "start": 162.82,
-            "end": 168.91,
+            "en": "Corporations may also separate certain business risks from personal assets.",
+            "uz": "Kompaniya ayrim biznes xavflarini shaxsiy mulkdan ajratadi.",
+            "start": 338.41,
+            "end": 342.98,
             "words": [
-              162.94,
-              163.1,
-              163.59,
-              163.98,
-              164.72,
-              164.99,
-              165.09,
-              165.49,
-              166.28,
-              166.45,
-              166.88,
-              167.43,
-              167.85,
-              168.21
-            ],
-            "links": [
-              [
-                "startup costs",
-                "boshlang‘ich xarajatlarni"
-              ],
-              [
-                "customers",
-                "mijozlar"
-              ],
-              [
-                "demand",
-                "talabni"
-              ]
+              338.53,
+              339.25,
+              339.41,
+              339.78,
+              340.29,
+              340.68,
+              341.08,
+              341.55,
+              341.75,
+              342.2
             ]
           },
           {
             "id": "s5-4",
-            "en": "The side project doesn't make him wealthy overnight.",
-            "uz": "Bu qo‘shimcha loyiha uni bir kechada boyitib qo‘ymaydi.",
-            "start": 168.97,
-            "end": 171.84,
+            "en": "His descriptions reflect his interpretation of American law and history.",
+            "uz": "Ammo Amerika qonunlariga asoslangan misollar hamma joyga mos emas.",
+            "start": 342.98,
+            "end": 347.19,
             "words": [
-              169.09,
-              169.16,
-              169.46,
-              169.99,
-              170.29,
-              170.53,
-              170.68,
-              171.07
-            ],
-            "links": [
-              [
-                "side project",
-                "qo‘shimcha loyiha"
-              ],
-              [
-                "overnight",
-                "bir kechada"
-              ]
+              343.1,
+              343.25,
+              343.88,
+              344.36,
+              344.49,
+              345.35,
+              345.47,
+              345.99,
+              346.37,
+              346.53
             ]
           },
           {
             "id": "s5-5",
-            "en": "It teaches him about pricing, customers, and responsibility.",
-            "uz": "Lekin u narx belgilash, mijozlar va mas’uliyat haqida ko‘p narsa o‘rgatadi.",
-            "start": 171.81,
-            "end": 175.79,
+            "en": "Forming a company does not make personal spending deductible or eliminate taxes, and legal protections vary.",
+            "uz": "Kompaniya ochish shaxsiy xarajatni avtomatik soliq chegirmasiga aylantirmaydi.",
+            "start": 347.25,
+            "end": 354.01,
             "words": [
-              171.93,
-              172.06,
-              172.45,
-              172.6,
-              172.89,
-              173.7,
-              174.56,
-              174.67
-            ],
-            "links": [
-              [
-                "pricing",
-                "narx belgilash"
-              ],
-              [
-                "customers",
-                "mijozlar"
-              ],
-              [
-                "responsibility",
-                "mas’uliyat"
-              ]
+              347.37,
+              347.73,
+              347.79,
+              348.25,
+              348.47,
+              348.79,
+              349.04,
+              349.47,
+              349.9,
+              350.73,
+              350.97,
+              351.44,
+              352.3,
+              352.45,
+              352.71,
+              353.33
             ]
           },
           {
             "id": "s5-6",
-            "en": "More importantly, he learns that ownership and entrepreneurship involve risks as well as opportunities.",
-            "uz": "Eng muhimi, u egalik va tadbirkorlik imkoniyatlar bilan birga tavakkalni ham o‘z ichiga olishini anglaydi.",
-            "start": 175.89,
-            "end": 181.96,
+            "en": "The lasting lesson is to understand the rules and obtain qualified help.",
+            "uz": "Qoidalarni tushunish va malakali maslahat olish muhim.",
+            "start": 353.95,
+            "end": 358.37,
             "words": [
-              176.01,
-              176.18,
-              177.02,
-              177.12,
-              177.46,
-              177.67,
-              178.23,
-              178.38,
-              179.38,
-              179.79,
-              180.37,
-              180.57,
-              180.84,
-              180.96
-            ],
-            "links": [
-              [
-                "ownership",
-                "egalik"
-              ],
-              [
-                "entrepreneurship",
-                "tadbirkorlik"
-              ],
-              [
-                "risks",
-                "tavakkalni"
-              ],
-              [
-                "opportunities",
-                "imkoniyatlar"
-              ]
-            ]
-          },
-          {
-            "id": "s5-7",
-            "en": "He still values his job and the stability it provides.",
-            "uz": "U hamon o‘z ishini va u beradigan barqarorlikni qadrlaydi.",
-            "start": 181.91,
-            "end": 185.38,
-            "words": [
-              182.03,
-              182.18,
-              182.51,
-              182.96,
-              183.13,
-              183.56,
-              183.84,
-              183.9,
-              184.45,
-              184.55
-            ],
-            "links": [
-              [
-                "job",
-                "ishini"
-              ],
-              [
-                "stability",
-                "barqarorlikni"
-              ]
-            ]
-          },
-          {
-            "id": "s5-8",
-            "en": "The question isn't whether employment is inferior.",
-            "uz": "Gap yollanib ishlash yomonmi-yo‘qmi, degan savolda emas.",
-            "start": 185.38,
-            "end": 188.23,
-            "words": [
-              185.5,
-              185.63,
-              186.06,
-              186.37,
-              186.71,
-              187.24,
-              187.36
-            ],
-            "links": [
-              [
-                "employment",
-                "yollanib ishlash"
-              ]
-            ]
-          },
-          {
-            "id": "s5-9",
-            "en": "It's whether he can create a financial plan that fits his skills, needs, and tolerance for uncertainty.",
-            "uz": "Gap shunda: u o‘z ko‘nikmalari, ehtiyojlari va noaniqlikka chidamiga mos moliyaviy reja tuza oladimi?",
-            "start": 188.16,
-            "end": 194.16,
-            "words": [
-              188.28,
-              188.42,
-              188.69,
-              188.83,
-              189.0,
-              189.35,
-              189.4,
-              190.01,
-              190.36,
-              190.49,
-              190.79,
-              190.93,
-              191.71,
-              192.38,
-              192.52,
-              193.09,
-              193.26
-            ],
-            "links": [
-              [
-                "financial plan",
-                "moliyaviy reja"
-              ],
-              [
-                "skills",
-                "ko‘nikmalari"
-              ],
-              [
-                "uncertainty",
-                "noaniqlikka"
-              ]
+              354.07,
+              354.13,
+              354.61,
+              355.06,
+              355.23,
+              355.41,
+              355.97,
+              356.04,
+              356.67,
+              356.77,
+              357.22,
+              357.83
             ]
           }
         ]
@@ -1447,184 +1601,262 @@
       {
         "id": "s6",
         "heading": {
-          "en": "Saying no to a bad deal",
-          "uz": "Yomon bitimga «yo‘q» deyish"
+          "en": "Lesson 5: The rich invent money",
+          "uz": "5-saboq: boylar pulni ixtiro qiladi"
         },
         "sentences": [
           {
             "id": "s6-1",
-            "en": "One evening, Jamshid's friend urges him to borrow heavily to buy a property because 'real estate always goes up.'",
-            "uz": "Bir kuni kechqurun do‘sti Jamshidni «ko‘chmas mulk doim qimmatlashadi» deb, katta qarz olib uy sotib olishga undaydi.",
-            "start": 194.33,
-            "end": 201.07,
+            "en": "The fifth lesson is that the rich invent money.",
+            "uz": "Beshinchi saboq boylar pulni ixtiro qiladi degan ibora bilan ifodalangan.",
+            "start": 358.46,
+            "end": 361.55,
             "words": [
-              194.45,
-              194.6,
-              195.19,
-              195.69,
-              196.07,
-              196.47,
-              196.62,
-              196.72,
-              197.11,
-              197.61,
-              197.73,
-              197.94,
-              198.0,
-              198.53,
-              199.14,
-              199.42,
-              199.8,
-              200.31,
-              200.6
-            ],
-            "links": [
-              [
-                "friend",
-                "do‘sti"
-              ],
-              [
-                "borrow heavily",
-                "katta qarz olib"
-              ],
-              [
-                "real estate",
-                "ko‘chmas mulk"
-              ]
+              358.58,
+              358.66,
+              359,
+              359.43,
+              359.63,
+              359.8,
+              359.89,
+              360.35,
+              360.9
             ]
           },
           {
             "id": "s6-2",
-            "en": "Jamshid now knows that no asset is guaranteed to rise.",
-            "uz": "Jamshid endi hech bir aktivning qimmatlashishi kafolatlanmaganini biladi.",
-            "start": 201.15,
-            "end": 204.89,
+            "en": "Kiyosaki uses this phrase to describe recognizing and structuring opportunities that other people overlook.",
+            "uz": "Kiyosaki buni boshqalar payqamagan iqtisodiy imkoniyatlarni ko‘ra olish va ularni foydali bitimga aylantirish deb tushuntiradi.",
+            "start": 361.53,
+            "end": 367.92,
             "words": [
-              201.27,
-              201.75,
-              201.98,
-              202.34,
-              202.51,
-              202.87,
-              203.35,
-              203.46,
-              204.04,
-              204.14
-            ],
-            "links": [
-              [
-                "asset",
-                "aktivning"
-              ],
-              [
-                "guaranteed",
-                "kafolatlanmaganini"
-              ]
+              361.65,
+              362.31,
+              362.7,
+              362.9,
+              363.29,
+              363.41,
+              363.91,
+              364.75,
+              364.88,
+              365.49,
+              366.25,
+              366.5,
+              366.72,
+              367.15
             ]
           },
           {
             "id": "s6-3",
-            "en": "He checks interest rates, ownership costs, local demand, and the possibility of a long vacancy.",
-            "uz": "U foiz stavkalarini, egalik xarajatlarini, mahalliy talabni va mulk uzoq vaqt bo‘sh turib qolish ehtimolini tekshiradi.",
-            "start": 204.87,
-            "end": 210.94,
+            "en": "He recalls finding real estate opportunities during weak markets and arranging transactions that required knowledge of financing, negotiation, and the local market.",
+            "uz": "U bozor sust bo‘lgan davrlarda ko‘chmas mulk imkoniyatlarini izlaganini, moliyalashtirish, muzokara va mahalliy bozor haqidagi bilim yordamida bitimlar tuzganini hikoya qiladi.",
+            "start": 367.85,
+            "end": 377.03,
             "words": [
-              204.99,
-              205.12,
-              205.42,
-              205.88,
-              206.49,
-              206.94,
-              207.67,
-              207.98,
-              208.68,
-              208.87,
-              208.94,
-              209.65,
-              209.75,
-              209.78,
-              210.14
-            ],
-            "links": [
-              [
-                "interest rates",
-                "foiz stavkalarini"
-              ],
-              [
-                "local demand",
-                "mahalliy talabni"
-              ],
-              [
-                "vacancy",
-                "bo‘sh turib qolish"
-              ]
+              367.97,
+              368.08,
+              368.56,
+              368.91,
+              369.17,
+              369.47,
+              370.18,
+              370.42,
+              370.76,
+              371.46,
+              371.56,
+              372,
+              372.77,
+              372.89,
+              373.38,
+              373.78,
+              373.88,
+              374.82,
+              375.92,
+              376.02,
+              376.08,
+              376.44
             ]
           },
           {
             "id": "s6-4",
-            "en": "The numbers don't work for him, so he declines.",
-            "uz": "Raqamlar unga mos kelmaydi, shuning uchun u rad etadi.",
-            "start": 210.98,
-            "end": 213.98,
+            "en": "Those stories involve risks and circumstances that cannot simply be reproduced.",
+            "uz": "Bunday bitimlarning har biri muayyan sharoit va xavflarga bog‘liq. Ularni aynan takrorlash bir xil natija bermaydi.",
+            "start": 377.03,
+            "end": 382.01,
             "words": [
-              211.1,
-              211.18,
-              211.54,
-              211.77,
-              211.97,
-              212.12,
-              212.57,
-              213.03,
-              213.13
-            ],
-            "links": [
-              [
-                "numbers",
-                "Raqamlar"
-              ],
-              [
-                "declines",
-                "rad etadi"
-              ]
+              377.15,
+              377.38,
+              377.83,
+              378.22,
+              378.75,
+              378.92,
+              379.81,
+              379.97,
+              380.47,
+              380.86,
+              381.03
             ]
           },
           {
             "id": "s6-5",
-            "en": "That's not a failure of ambition.",
-            "uz": "Bu intiluvchanlik yetishmasligi emas.",
-            "start": 213.99,
-            "end": 216.04,
+            "en": "Their broader point is that a trained person can sometimes recognize value that is invisible to someone unfamiliar with the subject.",
+            "uz": "Kengroq saboq shuki, tayyorlangan inson muayyan sohani bilmaydigan kishiga ko‘rinmaydigan qiymatni sezishi mumkin.",
+            "start": 381.97,
+            "end": 389.27,
             "words": [
-              214.11,
-              214.37,
-              214.62,
-              214.67,
-              215.12,
-              215.23
-            ],
-            "links": [
-              [
-                "ambition",
-                "intiluvchanlik"
-              ]
+              382.09,
+              382.22,
+              382.6,
+              383.02,
+              383.15,
+              383.28,
+              383.35,
+              383.81,
+              384.24,
+              384.41,
+              384.98,
+              385.59,
+              386.07,
+              386.22,
+              386.36,
+              387,
+              387.11,
+              387.51,
+              388.22,
+              388.38,
+              388.47
             ]
           },
           {
             "id": "s6-6",
-            "en": "It's financial judgment.",
-            "uz": "Bu moliyaviy aql-idrok.",
-            "start": 215.97,
-            "end": 217.72,
+            "en": "Kiyosaki describes financial intelligence as a combination of accounting, investing, understanding markets, and understanding the law.",
+            "uz": "Muallif moliyaviy aqlni to‘rtta bilim yo‘nalishining uyg‘unligi sifatida tasvirlaydi.",
+            "start": 389.22,
+            "end": 397.18,
             "words": [
-              216.09,
-              216.25,
-              216.89
-            ],
-            "links": [
-              [
-                "financial judgment",
-                "moliyaviy aql-idrok"
-              ]
+              389.34,
+              389.96,
+              390.51,
+              391.02,
+              391.69,
+              391.85,
+              391.9,
+              392.63,
+              392.74,
+              393.59,
+              394.51,
+              395.11,
+              395.84,
+              395.98,
+              396.65,
+              396.71
+            ]
+          },
+          {
+            "id": "s6-7",
+            "en": "Accounting helps you interpret numbers.",
+            "uz": "Buxgalteriya raqamlarni tushunishga yordam beradi.",
+            "start": 397.35,
+            "end": 399.66,
+            "words": [
+              397.47,
+              397.99,
+              398.31,
+              398.42,
+              398.86
+            ]
+          },
+          {
+            "id": "s6-8",
+            "en": "Investing helps you understand how capital can generate returns.",
+            "uz": "Investitsiya kapital qanday daromad keltirishini o‘rgatadi.",
+            "start": 399.6,
+            "end": 403.53,
+            "words": [
+              399.72,
+              400.37,
+              400.66,
+              400.8,
+              401.33,
+              401.49,
+              402.03,
+              402.22,
+              402.65
+            ]
+          },
+          {
+            "id": "s6-9",
+            "en": "Market knowledge helps you recognize supply, demand, and changing conditions.",
+            "uz": "Bozor haqidagi bilim talab, taklif va o‘zgarayotgan sharoitni ko‘rish imkonini beradi.",
+            "start": 403.47,
+            "end": 408.29,
+            "words": [
+              403.59,
+              403.95,
+              404.37,
+              404.62,
+              404.73,
+              405.29,
+              406.13,
+              406.75,
+              406.98,
+              407.39
+            ]
+          },
+          {
+            "id": "s6-10",
+            "en": "Legal knowledge helps you understand the boundaries of a transaction.",
+            "uz": "Huquqiy savodxonlik bitimning qonuniy chegaralarini aniqlashga yordam beradi.",
+            "start": 408.27,
+            "end": 411.88,
+            "words": [
+              408.39,
+              408.73,
+              409.13,
+              409.39,
+              409.53,
+              410.06,
+              410.12,
+              410.76,
+              410.84,
+              410.89
+            ]
+          },
+          {
+            "id": "s6-11",
+            "en": "These skills reinforce one another.",
+            "uz": "Bu ko‘nikmalar bir-birini mustahkamlaydi.",
+            "start": 411.84,
+            "end": 414.14,
+            "words": [
+              411.96,
+              412.17,
+              412.64,
+              413.36,
+              413.54
+            ]
+          },
+          {
+            "id": "s6-12",
+            "en": "Confidence without them can make a risky opportunity look much safer than it is.",
+            "uz": "Ular bo‘lmasa, kuchli o‘ziga ishonchning o‘zi xavfli imkoniyatni xavfsizdek ko‘rsatib qo‘yishi mumkin.",
+            "start": 414.07,
+            "end": 418.89,
+            "words": [
+              414.19,
+              414.72,
+              415.11,
+              415.36,
+              415.55,
+              415.73,
+              415.76,
+              416.24,
+              416.91,
+              417.2,
+              417.55,
+              418,
+              418.18,
+              418.29
             ]
           }
         ]
@@ -1632,281 +1864,168 @@
       {
         "id": "s7",
         "heading": {
-          "en": "Lifestyle inflation",
-          "uz": "Turmush tarzi inflyatsiyasi"
+          "en": "Lesson 6: Work to learn",
+          "uz": "6-saboq: o‘rganish uchun ishlang"
         },
         "sentences": [
           {
             "id": "s7-1",
-            "en": "The book also invites readers to rethink lifestyle inflation.",
-            "uz": "Kitob o‘quvchilarni turmush tarzi inflyatsiyasi haqida qayta o‘ylashga ham chorlaydi.",
-            "start": 217.8,
-            "end": 221.56,
+            "en": "In the sixth lesson, Kiyosaki asks readers to work to learn, rather than choosing work only for the money.",
+            "uz": "Oltinchi saboq faqat pul uchun emas, o‘rganish uchun ishlash.",
+            "start": 418.92,
+            "end": 425.45,
             "words": [
-              217.92,
-              218.0,
-              218.22,
-              218.65,
-              219.0,
-              219.38,
-              219.51,
-              220.14,
-              220.75
-            ],
-            "links": [
-              [
-                "lifestyle inflation",
-                "turmush tarzi inflyatsiyasi"
-              ],
-              [
-                "rethink",
-                "qayta o‘ylashga"
-              ]
+              419.04,
+              419.16,
+              419.23,
+              419.63,
+              420.25,
+              420.9,
+              421.27,
+              421.67,
+              421.8,
+              422.18,
+              422.33,
+              423.05,
+              423.32,
+              423.5,
+              423.87,
+              424.27,
+              424.59,
+              424.74,
+              424.82
             ]
           },
           {
             "id": "s7-2",
-            "en": "Each raise can become an opportunity to strengthen savings and investments, or an invitation to increase spending automatically.",
-            "uz": "Har bir maosh oshishi jamg‘arma va investitsiyalarni mustahkamlash imkoniyati bo‘lishi ham, xarajatlarni o‘z-o‘zidan ko‘paytirishga sabab bo‘lishi ham mumkin.",
-            "start": 221.57,
-            "end": 228.81,
+            "en": "He recalls joining the Marine Corps and later working in sales at Xerox.",
+            "uz": "Kiyosaki dengiz piyodalari safida xizmat qilgani va keyinchalik Xerox kompaniyasida savdo bo‘yicha ishlaganini eslaydi.",
+            "start": 425.39,
+            "end": 429.64,
             "words": [
-              221.69,
-              221.94,
-              222.33,
-              222.48,
-              222.77,
-              222.87,
-              223.55,
-              223.68,
-              224.23,
-              224.78,
-              224.89,
-              225.76,
-              226.09,
-              226.2,
-              226.85,
-              227.0,
-              227.4,
-              227.81
-            ],
-            "links": [
-              [
-                "raise",
-                "maosh oshishi"
-              ],
-              [
-                "savings",
-                "jamg‘arma"
-              ],
-              [
-                "spending",
-                "xarajatlarni"
-              ]
+              425.51,
+              425.6,
+              426.05,
+              426.39,
+              426.45,
+              426.83,
+              427.32,
+              427.45,
+              427.75,
+              428.11,
+              428.21,
+              428.69,
+              428.8
             ]
           },
           {
             "id": "s7-3",
-            "en": "Jamshid chooses to enjoy part of his promotion while directing another part toward reducing expensive debt and building reserves.",
-            "uz": "Jamshid oshgan maoshning bir qismidan bahramand bo‘lishni, qolgan qismini esa qimmat qarzni kamaytirish va zaxira yaratishga yo‘naltirishni tanlaydi.",
-            "start": 228.83,
-            "end": 235.89,
+            "en": "Sales was not simply a source of income; it was an opportunity to develop communication skills and become more comfortable with rejection.",
+            "uz": "Savdo uning uchun shunchaki maosh manbai bo‘lmagan. U muloqot qilish, mahsulotni tushuntirish va rad javobidan cho‘chimaslikni o‘rganish imkoniyati edi.",
+            "start": 429.58,
+            "end": 437.31,
             "words": [
-              228.95,
-              229.4,
-              229.82,
-              229.99,
-              230.35,
-              230.6,
-              230.69,
-              230.83,
-              231.39,
-              231.65,
-              232.1,
-              232.46,
-              232.82,
-              233.08,
-              233.58,
-              234.17,
-              234.53,
-              234.72,
-              235.05
-            ],
-            "links": [
-              [
-                "expensive debt",
-                "qimmat qarzni"
-              ],
-              [
-                "reserves",
-                "zaxira"
-              ],
-              [
-                "enjoy",
-                "bahramand"
-              ]
+              429.7,
+              430.1,
+              430.25,
+              430.48,
+              430.84,
+              430.88,
+              431.21,
+              431.31,
+              432.13,
+              432.22,
+              432.37,
+              432.47,
+              433.29,
+              433.4,
+              433.8,
+              434.56,
+              435.16,
+              435.25,
+              435.58,
+              435.75,
+              436.31,
+              436.49
             ]
           },
           {
             "id": "s7-4",
-            "en": "The balance reflects his circumstances rather than a rigid rule.",
-            "uz": "Bu muvozanat qat’iy qoidani emas, balki uning sharoitini aks ettiradi.",
-            "start": 235.87,
-            "end": 239.73,
+            "en": "In his view, people can become exceptionally talented at a technical profession while remaining unfamiliar with marketing, negotiation, or managing a business.",
+            "uz": "Inson o‘zining texnik kasbida juda iqtidorli bo‘lib, marketing, muzokara yoki biznes boshqaruvida tajribasiz qolishi mumkin.",
+            "start": 437.33,
+            "end": 446.52,
             "words": [
-              235.99,
-              236.07,
-              236.5,
-              236.96,
-              237.09,
-              238.16,
-              238.5,
-              238.65,
-              238.68,
-              239.09
-            ],
-            "links": [
-              [
-                "balance",
-                "muvozanat"
-              ],
-              [
-                "rigid rule",
-                "qat’iy qoidani"
-              ],
-              [
-                "circumstances",
-                "sharoitini"
-              ]
+              437.45,
+              437.55,
+              437.84,
+              438.19,
+              438.59,
+              438.74,
+              439.1,
+              439.9,
+              440.47,
+              440.57,
+              440.64,
+              441.13,
+              441.85,
+              442,
+              442.4,
+              443.14,
+              443.33,
+              444.05,
+              445.07,
+              445.26,
+              445.7,
+              445.74
             ]
           },
           {
             "id": "s7-5",
-            "en": "A year later, he isn't rich.",
-            "uz": "Bir yildan keyin u boy emas.",
-            "start": 239.81,
-            "end": 241.89,
+            "en": "A talented furniture maker who struggles to find customers may benefit more from learning marketing and pricing than from refining their carpentry further.",
+            "uz": "Mahoratli mebel ustasi mijoz topishda qiynalsa, marketing va narx belgilashni o‘rganishi foydali bo‘lishi mumkin.",
+            "start": 446.53,
+            "end": 454.84,
             "words": [
-              239.93,
-              239.98,
-              240.22,
-              240.85,
-              241.03,
-              241.25
-            ],
-            "links": [
-              [
-                "year later",
-                "yildan keyin"
-              ],
-              [
-                "rich",
-                "boy"
-              ]
+              446.65,
+              446.71,
+              447.22,
+              447.69,
+              448.02,
+              448.16,
+              448.69,
+              448.78,
+              449.06,
+              449.78,
+              449.98,
+              450.4,
+              450.71,
+              450.92,
+              451.2,
+              451.74,
+              451.87,
+              452.56,
+              452.69,
+              452.86,
+              453.4,
+              453.52,
+              454.08
             ]
           },
           {
             "id": "s7-6",
-            "en": "But he can explain where his money goes.",
-            "uz": "Ammo u pulining qayerga ketayotganini tushuntira oladi.",
-            "start": 241.82,
-            "end": 244.18,
+            "en": "Complementary skills make existing knowledge more valuable.",
+            "uz": "Bir-birini to‘ldiradigan ko‘nikmalar mavjud bilimning qiymatini oshiradi.",
+            "start": 454.8,
+            "end": 458.52,
             "words": [
-              241.94,
-              242.06,
-              242.16,
-              242.3,
-              242.82,
-              243.1,
-              243.29,
-              243.54
-            ],
-            "links": [
-              [
-                "money",
-                "pulining"
-              ],
-              [
-                "explain",
-                "tushuntira oladi"
-              ]
-            ]
-          },
-          {
-            "id": "s7-7",
-            "en": "He understands the difference between earning income and keeping financial flexibility.",
-            "uz": "U daromad topish va moliyaviy moslashuvchanlikni saqlash o‘rtasidagi farqni tushunadi.",
-            "start": 244.16,
-            "end": 249.0,
-            "words": [
-              244.28,
-              244.43,
-              245.01,
-              245.1,
-              245.57,
-              245.97,
-              246.35,
-              246.96,
-              247.07,
-              247.46,
-              247.97
-            ],
-            "links": [
-              [
-                "earning income",
-                "daromad topish"
-              ],
-              [
-                "flexibility",
-                "moslashuvchanlikni"
-              ],
-              [
-                "difference",
-                "farqni"
-              ]
-            ]
-          },
-          {
-            "id": "s7-8",
-            "en": "He has fewer decisions based solely on appearances and more decisions based on costs and risks.",
-            "uz": "Endi u faqat tashqi ko‘rinishga qarab kamroq, xarajat va tavakkalni hisoblab ko‘proq qaror qabul qiladi.",
-            "start": 248.97,
-            "end": 255.09,
-            "words": [
-              249.09,
-              249.23,
-              249.45,
-              249.77,
-              250.37,
-              250.67,
-              251.13,
-              251.25,
-              252.16,
-              252.28,
-              252.53,
-              253.08,
-              253.37,
-              253.51,
-              254.13,
-              254.32
-            ],
-            "links": [
-              [
-                "appearances",
-                "tashqi ko‘rinishga"
-              ],
-              [
-                "costs",
-                "xarajat"
-              ],
-              [
-                "risks",
-                "tavakkalni"
-              ],
-              [
-                "decisions",
-                "qaror"
-              ]
+              454.92,
+              455.62,
+              456.17,
+              456.36,
+              456.9,
+              457.36,
+              457.69
             ]
           }
         ]
@@ -1914,105 +2033,259 @@
       {
         "id": "s8",
         "heading": {
-          "en": "Your money habits",
-          "uz": "Sizning pul odatlaringiz"
+          "en": "Five obstacles",
+          "uz": "Beshta to‘siq"
         },
         "sentences": [
           {
             "id": "s8-1",
-            "en": "Think about your own money habits.",
-            "uz": "O‘zingizning pul odatlaringiz haqida o‘ylab ko‘ring.",
-            "start": 255.18,
-            "end": 257.06,
+            "en": "Even after learning about money, Kiyosaki says, five obstacles can prevent people from acting.",
+            "uz": "Muallifning fikricha, moliyaviy bilimdan keyin ham harakat qilishga xalaqit beradigan beshta to‘siq mavjud.",
+            "start": 458.51,
+            "end": 464.2,
             "words": [
-              255.3,
-              255.48,
-              255.69,
-              255.88,
-              256.1,
-              256.33
-            ],
-            "links": [
-              [
-                "money habits",
-                "pul odatlaringiz"
-              ]
+              458.63,
+              458.87,
+              459.12,
+              459.43,
+              459.66,
+              460.15,
+              460.79,
+              461.36,
+              461.79,
+              462.44,
+              462.6,
+              462.98,
+              463.28,
+              463.48
             ]
           },
           {
             "id": "s8-2",
-            "en": "When your income changes, do your obligations change just as quickly?",
-            "uz": "Daromadingiz o‘zgarganda, majburiyatlaringiz ham xuddi shunday tez o‘zgaradimi?",
-            "start": 257.1,
-            "end": 261.08,
+            "en": "Fear of loss can lead to permanent avoidance.",
+            "uz": "Birinchisi yo‘qotishdan qo‘rqish, bu insonni barcha imkoniyatlardan chekinishga olib kelishi mumkin.",
+            "start": 464.22,
+            "end": 467.15,
             "words": [
-              257.22,
-              257.33,
-              257.46,
-              257.88,
-              258.62,
-              258.73,
-              258.88,
-              259.64,
-              260.01,
-              260.3,
-              260.41
-            ],
-            "links": [
-              [
-                "income",
-                "Daromadingiz"
-              ],
-              [
-                "obligations",
-                "majburiyatlaringiz"
-              ],
-              [
-                "quickly",
-                "tez"
-              ]
+              464.34,
+              464.65,
+              464.77,
+              465.21,
+              465.37,
+              465.58,
+              465.68,
+              466.27
             ]
           },
           {
             "id": "s8-3",
-            "en": "Have you evaluated the total cost of a purchase or the risks behind an investment?",
-            "uz": "Biror xaridning umumiy narxini yoki investitsiya ortidagi tavakkallarni baholaganmisiz?",
-            "start": 261.11,
-            "end": 265.84,
+            "en": "Cynicism can make every unfamiliar idea seem impossible.",
+            "uz": "Ikkinchisi haddan tashqari shubhalanish, bunda har qanday notanish fikr imkonsizdek tuyuladi.",
+            "start": 467.2,
+            "end": 471.23,
             "words": [
-              261.23,
-              261.35,
-              261.52,
-              262.2,
-              262.28,
-              262.69,
-              263.06,
-              263.14,
-              263.19,
-              263.8,
-              264.01,
-              264.11,
-              264.53,
-              264.91,
-              265.01
-            ],
-            "links": [
-              [
-                "total cost",
-                "umumiy narxini"
-              ],
-              [
-                "purchase",
-                "xaridning"
-              ],
-              [
-                "risks",
-                "tavakkallarni"
-              ],
-              [
-                "investment",
-                "investitsiya"
-              ]
+              467.32,
+              467.99,
+              468.16,
+              468.47,
+              468.84,
+              469.46,
+              469.9,
+              470.18
+            ]
+          },
+          {
+            "id": "s8-4",
+            "en": "Laziness can hide behind constant busyness, when someone works all day but never makes time to examine their finances.",
+            "uz": "Uchinchisi doimiy bandlik ortida yashirinadigan dangasalik. Inson kun bo‘yi ishlaydi, lekin moliyaviy holatini tahlil qilishga vaqt topmaydi.",
+            "start": 471.23,
+            "end": 478.25,
+            "words": [
+              471.35,
+              471.94,
+              472.09,
+              472.42,
+              472.77,
+              473.37,
+              474.13,
+              474.24,
+              474.6,
+              474.84,
+              475.16,
+              475.56,
+              475.74,
+              476.07,
+              476.33,
+              476.62,
+              476.75,
+              477.16,
+              477.27
+            ]
+          },
+          {
+            "id": "s8-5",
+            "en": "Bad habits can direct every paycheck toward consumption.",
+            "uz": "To‘rtinchisi zararli odatlar, masalan, har bir maoshni faqat iste’molga yo‘naltirish.",
+            "start": 478.31,
+            "end": 481.83,
+            "words": [
+              478.43,
+              478.72,
+              479.19,
+              479.36,
+              479.77,
+              480.11,
+              480.62,
+              480.92
+            ]
+          },
+          {
+            "id": "s8-6",
+            "en": "Arrogance can convince someone that admitting ignorance is unnecessary.",
+            "uz": "Beshinchisi takabburlik, ya’ni bilmagan narsangizni tan olishga ehtiyoj sezmaslik.",
+            "start": 481.83,
+            "end": 486.01,
+            "words": [
+              481.95,
+              482.48,
+              482.64,
+              483.09,
+              483.47,
+              483.63,
+              484.08,
+              484.62,
+              484.89
+            ]
+          },
+          {
+            "id": "s8-7",
+            "en": "Kiyosaki also emphasizes paying yourself first, setting aside money for your future rather than saving only what survives your spending.",
+            "uz": "Kiyosaki avval o‘zingizga haq to‘lash, ya’ni kelajak uchun pulni ongli ajratishni ham ta’kidlaydi.",
+            "start": 486.04,
+            "end": 494.16,
+            "words": [
+              486.16,
+              486.82,
+              487.23,
+              487.93,
+              488.38,
+              488.82,
+              489.52,
+              489.85,
+              490.17,
+              490.41,
+              490.56,
+              490.69,
+              491.36,
+              491.63,
+              491.8,
+              492.19,
+              492.55,
+              492.75,
+              493.3,
+              493.4
+            ]
+          },
+          {
+            "id": "s8-8",
+            "en": "Some of his examples favor an aggressive approach even when bills are pressing.",
+            "uz": "Ayrim misollarida juda faol jamg‘arishga urg‘u beriladi.",
+            "start": 494.15,
+            "end": 498.48,
+            "words": [
+              494.27,
+              494.49,
+              494.59,
+              494.75,
+              495.33,
+              495.68,
+              495.78,
+              496.3,
+              496.9,
+              497.15,
+              497.36,
+              497.65,
+              497.72
+            ]
+          },
+          {
+            "id": "s8-9",
+            "en": "The useful principle is to make saving intentional, without neglecting essential expenses or required payments.",
+            "uz": "Bunda zarur ehtiyojlar va majburiy to‘lovlarni unutmaslik kerak.",
+            "start": 498.5,
+            "end": 505.02,
+            "words": [
+              498.62,
+              498.7,
+              499.12,
+              499.69,
+              499.84,
+              499.94,
+              500.17,
+              500.66,
+              501.54,
+              501.85,
+              502.38,
+              502.85,
+              503.53,
+              503.74,
+              504.23
+            ]
+          },
+          {
+            "id": "s8-10",
+            "en": "He encourages choosing friends and mentors who broaden your understanding, learning new methods, and valuing competent professional advice.",
+            "uz": "Bilim doirangizni kengaytiradigan ustozlar, do‘stlar va malakali mutaxassislarni qadrlang.",
+            "start": 505.02,
+            "end": 512.62,
+            "words": [
+              505.14,
+              505.26,
+              505.86,
+              506.25,
+              506.7,
+              506.79,
+              507.36,
+              507.47,
+              507.9,
+              508.08,
+              508.97,
+              509.28,
+              509.45,
+              510.06,
+              510.23,
+              510.73,
+              511.3,
+              511.88
+            ]
+          },
+          {
+            "id": "s8-11",
+            "en": "He also emphasizes generosity, arguing that teaching, helping others, and sharing what you know are part of a richer life.",
+            "uz": "Boshqalarga yordam berish va saxiylik ham muallifning boy hayot haqidagi qarashlariga kiradi.",
+            "start": 512.64,
+            "end": 519.88,
+            "words": [
+              512.76,
+              512.89,
+              513.24,
+              513.89,
+              514.83,
+              515.24,
+              515.4,
+              516.11,
+              516.43,
+              516.91,
+              517.07,
+              517.48,
+              517.59,
+              517.73,
+              518.15,
+              518.3,
+              518.64,
+              518.73,
+              518.76,
+              519.19
             ]
           }
         ]
@@ -2020,700 +2293,244 @@
       {
         "id": "s9",
         "heading": {
-          "en": "Story versus statement",
-          "uz": "Hikoya va moliyaviy hisobot"
+          "en": "Your next step",
+          "uz": "Keyingi qadam"
         },
         "sentences": [
           {
             "id": "s9-1",
-            "en": "Jamshid also learns to examine the difference between a business story and a financial statement.",
-            "uz": "Jamshid biznes hikoyasi va moliyaviy hisobot o‘rtasidagi farqni tahlil qilishni ham o‘rganadi.",
-            "start": 265.92,
-            "end": 271.16,
+            "en": "You can begin applying the book’s ideas without purchasing a property, starting a company, or taking on debt.",
+            "uz": "Bu g‘oyalarni qo‘llash uchun darhol uy sotib olish, kompaniya ochish yoki qarzga kirish shart emas.",
+            "start": 519.88,
+            "end": 525.77,
             "words": [
-              266.04,
-              266.49,
-              266.9,
-              267.26,
-              267.4,
-              267.82,
-              267.91,
-              268.34,
-              268.68,
-              268.72,
-              269.2,
-              269.69,
-              269.84,
-              269.88,
-              270.4
-            ],
-            "links": [
-              [
-                "business story",
-                "biznes hikoyasi"
-              ],
-              [
-                "financial statement",
-                "moliyaviy hisobot"
-              ]
+              520,
+              520.11,
+              520.27,
+              520.54,
+              520.98,
+              521.04,
+              521.33,
+              521.84,
+              522.22,
+              522.69,
+              522.74,
+              523.46,
+              523.82,
+              523.87,
+              524.51,
+              524.69,
+              525.06,
+              525.23
             ]
           },
           {
             "id": "s9-2",
-            "en": "Someone at a networking event describes a property deal with impressive revenue.",
-            "uz": "Bir tanishuv uchrashuvida kimdir katta tushum keltirayotgan ko‘chmas mulk bitimi haqida gapirib beradi.",
-            "start": 271.15,
-            "end": 275.49,
+            "en": "Look at the money that entered your household last month and where it went.",
+            "uz": "O‘tgan oy oilangizga qancha pul kelganini va qayerga ketganini yozing.",
+            "start": 525.79,
+            "end": 529.39,
             "words": [
-              271.27,
-              271.64,
-              271.73,
-              271.79,
-              272.33,
-              272.68,
-              273.18,
-              273.23,
-              273.74,
-              274.02,
-              274.19,
-              274.8
-            ],
-            "links": [
-              [
-                "networking event",
-                "tanishuv uchrashuvida"
-              ],
-              [
-                "revenue",
-                "tushum"
-              ],
-              [
-                "property deal",
-                "ko‘chmas mulk bitimi"
-              ]
+              525.91,
+              526.11,
+              526.19,
+              526.27,
+              526.57,
+              526.73,
+              527.03,
+              527.14,
+              527.64,
+              527.92,
+              528.37,
+              528.47,
+              528.7,
+              528.76
             ]
           },
           {
             "id": "s9-3",
-            "en": "The speaker mentions the rent collected but skips loan payments, vacancy periods, repairs, taxes, and management costs.",
-            "uz": "Ma’ruzachi yig‘ilgan ijara haqini tilga oladi-yu, kredit to‘lovlari, mulk bo‘sh turgan davrlar, ta’mir, soliqlar va boshqaruv xarajatlarini aytmay o‘tib ketadi.",
-            "start": 275.48,
-            "end": 283.18,
+            "en": "Identify which expenses supported your life, which created long-term obligations, and which contributions could help build your future.",
+            "uz": "Qaysi xarajat hayotingizga foyda keltirdi, qaysi biri uzoq majburiyat yaratdi, qaysi mablag‘ kelajagingizni mustahkamlashi mumkinligini o‘ylang.",
+            "start": 529.39,
+            "end": 536.82,
             "words": [
-              275.6,
-              275.67,
-              276.05,
-              276.49,
-              276.58,
-              276.85,
-              277.54,
-              277.7,
-              278.06,
-              278.38,
-              279.06,
-              279.57,
-              280.31,
-              281.08,
-              281.76,
-              281.93,
-              282.44
-            ],
-            "links": [
-              [
-                "rent",
-                "ijara haqini"
-              ],
-              [
-                "loan payments",
-                "kredit to‘lovlari"
-              ],
-              [
-                "repairs",
-                "ta’mir"
-              ],
-              [
-                "taxes",
-                "soliqlar"
-              ]
+              529.51,
+              530.06,
+              530.38,
+              530.95,
+              531.45,
+              531.56,
+              532.12,
+              532.28,
+              532.71,
+              533.23,
+              534.15,
+              534.32,
+              534.48,
+              535.28,
+              535.42,
+              535.67,
+              535.94,
+              536.05
             ]
           },
           {
             "id": "s9-4",
-            "en": "Jamshid asks about those expenses.",
-            "uz": "Jamshid aynan shu xarajatlar haqida so‘raydi.",
-            "start": 283.19,
-            "end": 285.49,
+            "en": "Then choose a financial skill you don’t understand yet and devote time to learning it.",
+            "uz": "Hali tushunmaydigan bitta moliyaviy tushunchani tanlab, uni o‘rganishga vaqt ajrating.",
+            "start": 536.79,
+            "end": 541.77,
             "words": [
-              283.31,
-              283.74,
-              284.17,
-              284.41,
-              284.61
-            ],
-            "links": [
-              [
-                "expenses",
-                "xarajatlar"
-              ],
-              [
-                "asks",
-                "so‘raydi"
-              ]
+              536.91,
+              537.44,
+              537.72,
+              537.78,
+              538.31,
+              538.62,
+              538.8,
+              539.14,
+              539.73,
+              540.06,
+              540.2,
+              540.58,
+              540.89,
+              541,
+              541.37
             ]
           },
           {
             "id": "s9-5",
-            "en": "The expected profit becomes much smaller.",
-            "uz": "Kutilgan foyda ancha kichrayadi.",
-            "start": 285.43,
-            "end": 288.14,
+            "en": "The point is to become a more informed decision-maker, not to copy every transaction described in the book.",
+            "uz": "Maqsad kitobdagi har bir bitimni takrorlash emas, mustaqil fikrlaydigan qaror egasiga aylanishdir.",
+            "start": 541.7,
+            "end": 547.86,
             "words": [
-              285.55,
-              285.65,
-              286.16,
-              286.64,
-              287.05,
-              287.4
-            ],
-            "links": [
-              [
-                "expected profit",
-                "Kutilgan foyda"
-              ],
-              [
-                "smaller",
-                "kichrayadi"
-              ]
+              541.82,
+              541.92,
+              542.27,
+              542.41,
+              542.5,
+              542.87,
+              542.92,
+              543.26,
+              543.91,
+              544.9,
+              545.11,
+              545.21,
+              545.67,
+              545.97,
+              546.65,
+              547.12,
+              547.22,
+              547.28
             ]
           },
           {
             "id": "s9-6",
-            "en": "That doesn't automatically make the project bad, but it changes how it should be evaluated.",
-            "uz": "Bu loyihani avtomatik ravishda yomon qilib qo‘ymaydi, lekin uni qanday baholash kerakligini o‘zgartiradi.",
-            "start": 288.14,
-            "end": 293.04,
+            "en": "Rich Dad, Poor Dad challenges you to look beyond the next payday.",
+            "uz": "Boy ota, kambag‘al ota sizni navbatdagi maoshdan nariga qarashga undaydi.",
+            "start": 547.9,
+            "end": 551.88,
             "words": [
-              288.26,
-              288.4,
-              288.67,
-              289.34,
-              289.54,
-              289.62,
-              290.11,
-              290.73,
-              290.87,
-              290.97,
-              291.49,
-              291.69,
-              291.77,
-              292.03,
-              292.17
-            ],
-            "links": [
-              [
-                "project",
-                "loyihani"
-              ],
-              [
-                "evaluated",
-                "baholash"
-              ]
+              548.02,
+              548.31,
+              548.56,
+              548.86,
+              549.17,
+              549.79,
+              549.92,
+              550.04,
+              550.33,
+              550.81,
+              550.87,
+              551.14
             ]
           },
           {
             "id": "s9-7",
-            "en": "He realizes that money entering an account isn't the same as money remaining after obligations.",
-            "uz": "U hisobga tushayotgan pul majburiyatlardan keyin qoladigan pul bilan bir xil emasligini anglaydi.",
-            "start": 292.97,
-            "end": 298.82,
+            "en": "A career can be meaningful, a salary can be valuable, and a home can be worth owning.",
+            "uz": "Kasb mazmunli, maosh qimmatli, uy esa yaxshi xarid bo‘lishi mumkin.",
+            "start": 551.87,
+            "end": 556.93,
             "words": [
-              293.09,
-              293.23,
-              293.91,
-              294.06,
-              294.46,
-              294.87,
-              294.94,
-              295.5,
-              295.93,
-              295.99,
-              296.4,
-              296.53,
-              296.8,
-              297.39,
-              297.75
-            ],
-            "links": [
-              [
-                "account",
-                "hisobga"
-              ],
-              [
-                "obligations",
-                "majburiyatlardan"
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "id": "s10",
-        "heading": {
-          "en": "Seeing the whole system",
-          "uz": "Butun tizimni ko‘rish"
-        },
-        "sentences": [
-          {
-            "id": "s10-1",
-            "en": "The same lesson applies to his weekend service.",
-            "uz": "Xuddi shu saboq uning dam olish kunlaridagi xizmatiga ham tegishli.",
-            "start": 298.84,
-            "end": 301.58,
-            "words": [
-              298.96,
-              299.03,
-              299.33,
-              299.72,
-              300.14,
-              300.27,
-              300.43,
-              300.84
-            ],
-            "links": [
-              [
-                "lesson",
-                "saboq"
-              ],
-              [
-                "weekend service",
-                "dam olish kunlaridagi xizmatiga"
-              ]
+              551.99,
+              552.04,
+              552.48,
+              552.65,
+              552.78,
+              553.53,
+              553.59,
+              554.11,
+              554.26,
+              554.37,
+              555.08,
+              555.2,
+              555.24,
+              555.7,
+              555.86,
+              555.96,
+              556.23
             ]
           },
           {
-            "id": "s10-2",
-            "en": "He earns from a few customers and feels successful until he counts the hours spent on travel and revisions.",
-            "uz": "U bir nechta mijozdan pul topib, o‘zini muvaffaqiyatli his qiladi — to yo‘lga va qayta ishlashlarga ketgan soatlarni hisoblamaguncha.",
-            "start": 301.59,
-            "end": 307.93,
+            "id": "s9-8",
+            "en": "But none of them replaces the ability to understand your own finances.",
+            "uz": "Ammo bularning hech biri o‘z moliyangizni tushunish qobiliyatining o‘rnini bosa olmaydi.",
+            "start": 556.87,
+            "end": 561.28,
             "words": [
-              301.71,
-              301.89,
-              302.19,
-              302.36,
-              302.41,
-              302.68,
-              303.38,
-              303.53,
-              303.8,
-              304.68,
-              305.01,
-              305.12,
-              305.44,
-              305.6,
-              305.96,
-              306.28,
-              306.41,
-              306.95,
-              307.05
-            ],
-            "links": [
-              [
-                "customers",
-                "mijozdan"
-              ],
-              [
-                "successful",
-                "muvaffaqiyatli"
-              ],
-              [
-                "hours",
-                "soatlarni"
-              ],
-              [
-                "travel",
-                "yo‘lga"
-              ]
+              556.99,
+              557.15,
+              557.46,
+              557.59,
+              557.73,
+              558.33,
+              558.48,
+              558.92,
+              559.15,
+              559.78,
+              560.03,
+              560.28
             ]
           },
           {
-            "id": "s10-3",
-            "en": "He raises his prices cautiously, improves his process, and tests whether customers still value the service.",
-            "uz": "U narxlarini ehtiyotkorlik bilan oshiradi, ish jarayonini yaxshilaydi va mijozlar xizmatni hamon qadrlayaptimi, yo‘qmi, sinab ko‘radi.",
-            "start": 307.89,
-            "end": 314.67,
+            "id": "s9-9",
+            "en": "Kiyosaki’s central question is whether the money you earn today is simply supporting the life you have now, or gradually giving you more freedom to choose the life you’ll have tomorrow.",
+            "uz": "Asosiy savol shuki, bugun ishlab topayotgan pulingiz faqat hozirgi hayotingizni ta’minlayaptimi yoki ertaga qanday yashashni tanlash uchun erkinligingizni ham oshiryaptimi?",
+            "start": 561.29,
+            "end": 570.96,
             "words": [
-              308.01,
-              308.16,
-              308.61,
-              308.75,
-              309.19,
-              310.15,
-              310.63,
-              310.76,
-              311.63,
-              311.79,
-              312.25,
-              312.49,
-              313.04,
-              313.43,
-              313.79,
-              313.88
-            ],
-            "links": [
-              [
-                "prices",
-                "narxlarini"
-              ],
-              [
-                "cautiously",
-                "ehtiyotkorlik bilan"
-              ],
-              [
-                "process",
-                "ish jarayonini"
-              ]
-            ]
-          },
-          {
-            "id": "s10-4",
-            "en": "Through that experience, he understands that financial literacy is a way of seeing the entire system rather than only the exciting part.",
-            "uz": "Shu tajriba orqali u moliyaviy savodxonlik faqat qiziqarli qismini emas, butun tizimni ko‘ra bilish ekanini tushunadi.",
-            "start": 314.72,
-            "end": 322.51,
-            "words": [
-              314.84,
-              315.06,
-              315.23,
-              316.05,
-              316.21,
-              316.81,
-              316.96,
-              317.53,
-              318.21,
-              318.31,
-              318.35,
-              318.6,
-              318.69,
-              319.08,
-              319.19,
-              319.75,
-              320.49,
-              320.84,
-              321.01,
-              321.37,
-              321.49,
-              321.99
-            ],
-            "links": [
-              [
-                "financial literacy",
-                "moliyaviy savodxonlik"
-              ],
-              [
-                "entire system",
-                "butun tizimni"
-              ],
-              [
-                "exciting",
-                "qiziqarli"
-              ]
-            ]
-          },
-          {
-            "id": "s10-5",
-            "en": "He also stops treating a salary as something to be ashamed of.",
-            "uz": "U maoshga uyaladigan narsa deb qarashni ham bas qiladi.",
-            "start": 322.54,
-            "end": 326.02,
-            "words": [
-              322.66,
-              322.8,
-              323.12,
-              323.49,
-              323.81,
-              323.86,
-              324.42,
-              324.55,
-              324.91,
-              325.0,
-              325.14,
-              325.61
-            ],
-            "links": [
-              [
-                "salary",
-                "maoshga"
-              ],
-              [
-                "ashamed",
-                "uyaladigan"
-              ]
-            ]
-          },
-          {
-            "id": "s10-6",
-            "en": "Stable employment can fund learning, savings, and careful experiments.",
-            "uz": "Barqaror ish o‘qish, jamg‘arish va ehtiyotkor tajribalar uchun mablag‘ berishi mumkin.",
-            "start": 326.13,
-            "end": 330.69,
-            "words": [
-              326.25,
-              326.7,
-              327.22,
-              327.4,
-              327.71,
-              328.39,
-              329.14,
-              329.28,
-              329.73
-            ],
-            "links": [
-              [
-                "Stable employment",
-                "Barqaror ish"
-              ],
-              [
-                "learning",
-                "o‘qish"
-              ],
-              [
-                "savings",
-                "jamg‘arish"
-              ]
-            ]
-          },
-          {
-            "id": "s10-7",
-            "en": "Ownership may create opportunities but also exposes the owner to risk.",
-            "uz": "Egalik imkoniyatlar yaratishi mumkin, ammo egasini tavakkalga ham duchor qiladi.",
-            "start": 330.73,
-            "end": 335.34,
-            "words": [
-              330.85,
-              331.35,
-              331.55,
-              331.93,
-              332.83,
-              333.04,
-              333.44,
-              334.06,
-              334.21,
-              334.47,
-              334.6
-            ],
-            "links": [
-              [
-                "Ownership",
-                "Egalik"
-              ],
-              [
-                "opportunities",
-                "imkoniyatlar"
-              ],
-              [
-                "risk",
-                "tavakkalga"
-              ]
-            ]
-          },
-          {
-            "id": "s10-8",
-            "en": "What matters is building a sustainable financial position, not choosing a label that sounds impressive at a conference.",
-            "uz": "Muhimi — konferensiyada ta’sirli eshitiladigan nom tanlash emas, balki barqaror moliyaviy holat qurish.",
-            "start": 335.36,
-            "end": 341.95,
-            "words": [
-              335.48,
-              335.63,
-              336.2,
-              336.36,
-              336.76,
-              336.82,
-              337.54,
-              338.06,
-              338.89,
-              339.13,
-              339.47,
-              339.5,
-              339.97,
-              340.13,
-              340.4,
-              340.96,
-              341.04,
-              341.07
-            ],
-            "links": [
-              [
-                "sustainable",
-                "barqaror"
-              ],
-              [
-                "conference",
-                "konferensiyada"
-              ],
-              [
-                "label",
-                "nom"
-              ]
-            ]
-          }
-        ]
-      },
-      {
-        "id": "s11",
-        "heading": {
-          "en": "Your Bookly challenge",
-          "uz": "Bookly topshirig‘i"
-        },
-        "sentences": [
-          {
-            "id": "s11-1",
-            "en": "Here's your Bookly challenge.",
-            "uz": "Mana sizga Bookly topshirig‘i.",
-            "start": 342.16,
-            "end": 343.69,
-            "words": [
-              342.28,
-              342.5,
-              342.61,
-              342.96
-            ],
-            "links": [
-              [
-                "challenge",
-                "topshirig‘i"
-              ]
-            ]
-          },
-          {
-            "id": "s11-2",
-            "en": "Choose one significant financial commitment.",
-            "uz": "Bitta muhim moliyaviy majburiyatingizni tanlang.",
-            "start": 343.72,
-            "end": 346.61,
-            "words": [
-              343.84,
-              344.17,
-              344.54,
-              345.3,
-              345.78
-            ],
-            "links": [
-              [
-                "financial commitment",
-                "moliyaviy majburiyatingizni"
-              ],
-              [
-                "Choose",
-                "tanlang"
-              ]
-            ]
-          },
-          {
-            "id": "s11-3",
-            "en": "List the money it brings in, the money it costs, and the possible downside.",
-            "uz": "U keltiradigan pulni, u talab qiladigan xarajatni va mumkin bo‘lgan salbiy oqibatlarni yozib chiqing.",
-            "start": 346.61,
-            "end": 351.22,
-            "words": [
-              346.73,
-              347.0,
-              347.08,
-              347.33,
-              347.46,
-              347.78,
-              348.29,
-              348.36,
-              348.61,
-              348.73,
-              349.54,
-              349.81,
-              349.87,
-              350.37
-            ],
-            "links": [
-              [
-                "downside",
-                "salbiy oqibatlarni"
-              ],
-              [
-                "List",
-                "yozib chiqing"
-              ]
-            ]
-          },
-          {
-            "id": "s11-4",
-            "en": "Check the numbers using reliable local information before making a decision.",
-            "uz": "Qaror qabul qilishdan oldin raqamlarni ishonchli mahalliy ma’lumotlar asosida tekshiring.",
-            "start": 351.23,
-            "end": 355.6,
-            "words": [
-              351.35,
-              351.6,
-              351.68,
-              352.11,
-              352.38,
-              353.04,
-              353.38,
-              354.05,
-              354.46,
-              354.8,
-              354.84
-            ],
-            "links": [
-              [
-                "numbers",
-                "raqamlarni"
-              ],
-              [
-                "reliable",
-                "ishonchli"
-              ],
-              [
-                "decision",
-                "Qaror"
-              ]
-            ]
-          },
-          {
-            "id": "s11-5",
-            "en": "Financial freedom begins not with a slogan about wealth, but with learning how money actually moves.",
-            "uz": "Moliyaviy erkinlik boylik haqidagi shiordan emas, balki pul aslida qanday harakatlanishini o‘rganishdan boshlanadi.",
-            "start": 355.63,
-            "end": 361.59,
-            "words": [
-              355.75,
-              356.21,
-              356.62,
-              357.09,
-              357.34,
-              357.51,
-              357.54,
-              358.02,
-              358.32,
-              358.82,
-              359.1,
-              359.26,
-              359.62,
-              359.83,
-              360.24,
-              360.83
-            ],
-            "links": [
-              [
-                "Financial freedom",
-                "Moliyaviy erkinlik"
-              ],
-              [
-                "wealth",
-                "boylik"
-              ],
-              [
-                "slogan",
-                "shiordan"
-              ]
+              561.41,
+              562.11,
+              562.52,
+              563.06,
+              563.23,
+              563.48,
+              563.6,
+              563.88,
+              564.04,
+              564.24,
+              564.84,
+              564.94,
+              565.3,
+              565.85,
+              565.91,
+              566.2,
+              566.32,
+              566.54,
+              567.12,
+              567.23,
+              567.82,
+              568.1,
+              568.23,
+              568.55,
+              569.02,
+              569.15,
+              569.54,
+              569.62,
+              569.94,
+              570.07,
+              570.32
             ]
           }
         ]
@@ -2726,9 +2543,9 @@
           "assets"
         ],
         "uz": "aktiv",
-        "definition": "something you own that has value",
-        "example": "An asset can lose value too.",
-        "exampleUz": "Aktiv ham qadrini yo‘qotishi mumkin."
+        "definition": "something that brings money into your pocket",
+        "example": "A rental flat can be an asset.",
+        "exampleUz": "Ijaraga berilgan kvartira aktiv bo‘lishi mumkin."
       },
       {
         "term": "liability",
@@ -2736,120 +2553,530 @@
           "liabilities"
         ],
         "uz": "majburiyat, passiv",
-        "definition": "something you owe or must keep paying for",
-        "example": "A car loan is a liability.",
-        "exampleUz": "Avtomobil krediti — majburiyat."
+        "definition": "something that takes money out of your pocket",
+        "example": "A consumer loan is a liability.",
+        "exampleUz": "Iste’mol krediti — majburiyat."
       },
       {
-        "term": "cash-flow",
+        "term": "Rat Race",
+        "uz": "kalamushlar poygasi",
+        "definition": "working only to pay bills that grow with every raise",
+        "example": "A bigger salary alone won’t get you out of the Rat Race.",
+        "exampleUz": "Faqat katta maosh sizni kalamushlar poygasidan olib chiqmaydi."
+      },
+      {
+        "term": "financial literacy",
+        "uz": "moliyaviy savodxonlik",
+        "definition": "knowing how money, income and expenses work",
+        "example": "Financial literacy starts with tracking your money.",
+        "exampleUz": "Moliyaviy savodxonlik pulingizni kuzatishdan boshlanadi."
+      },
+      {
+        "term": "balance sheet",
+        "uz": "balans",
+        "definition": "a list of what you own and what you owe",
+        "example": "The balance sheet shows your assets and liabilities.",
+        "exampleUz": "Balans aktiv va majburiyatlaringizni ko‘rsatadi."
+      },
+      {
+        "term": "mortgage",
+        "uz": "ipoteka",
+        "definition": "a loan used to buy a home",
+        "example": "A mortgage means monthly payments for many years.",
+        "exampleUz": "Ipoteka ko‘p yillik oylik to‘lovlarni anglatadi."
+      },
+      {
+        "term": "royalty",
         "forms": [
-          "cash flow"
+          "royalties"
         ],
-        "uz": "pul oqimi",
-        "definition": "the money moving in and out over time",
-        "example": "Track your cash-flow every month.",
-        "exampleUz": "Pul oqimingizni har oy kuzatib boring."
+        "uz": "royalti",
+        "definition": "money paid to the owner of a book, song or idea each time it is used",
+        "example": "Authors earn royalties from book sales.",
+        "exampleUz": "Mualliflar kitob sotuvidan royalti oladi."
       },
       {
-        "term": "installment",
-        "uz": "bo‘lib to‘lash, muntazam to‘lov",
-        "definition": "one of many regular payments for something you bought",
-        "example": "The monthly installment looked small.",
-        "exampleUz": "Oylik to‘lov kichik ko‘rindi."
-      },
-      {
-        "term": "compound interest",
-        "uz": "murakkab foiz",
-        "definition": "interest earned on both money and earlier interest",
-        "example": "Compound interest works over many years.",
-        "exampleUz": "Murakkab foiz ko‘p yillar davomida ishlaydi."
-      },
-      {
-        "term": "obligation",
-        "forms": [
-          "obligations"
-        ],
-        "uz": "majburiyat",
-        "definition": "something you must do or pay",
-        "example": "Every new obligation reduces your freedom.",
-        "exampleUz": "Har bir yangi majburiyat erkinligingizni kamaytiradi."
-      },
-      {
-        "term": "lifestyle inflation",
-        "uz": "turmush tarzi inflyatsiyasi",
-        "definition": "spending more every time you earn more",
-        "example": "Lifestyle inflation can eat every raise.",
-        "exampleUz": "Turmush tarzi inflyatsiyasi har bir maosh oshishini yeb qo‘yishi mumkin."
-      },
-      {
-        "term": "vacancy",
-        "uz": "bo‘sh turish (ijarachisiz)",
-        "definition": "a period when a rented place has no tenant",
-        "example": "A long vacancy means no rent income.",
-        "exampleUz": "Uzoq bo‘sh turish ijara daromadi yo‘qligini anglatadi."
+        "term": "paying yourself first",
+        "uz": "avval o‘zingizga haq to‘lash",
+        "definition": "saving for your future before you spend",
+        "example": "Paying yourself first makes saving a habit.",
+        "exampleUz": "Avval o‘zingizga haq to‘lash jamg‘arishni odatga aylantiradi."
       }
     ],
     "questions": [
       {
         "id": "q1",
-        "prompt": "What question does Jamshid ask about each purchase?",
-        "promptUz": "Jamshid har bir xarid haqida qanday savol beradi?",
+        "prompt": "In Kiyosaki’s simple definition, what is an asset?",
+        "promptUz": "Kiyosakining sodda ta’rifiga ko‘ra aktiv nima?",
         "options": [
-          "Is it more expensive than my friend's?",
-          "Is it creating financial capacity or adding a recurring obligation?",
-          "Can I pay for it in installments?"
+          "Anything expensive you own",
+          "Something that brings money into your pocket",
+          "A big salary"
         ],
         "optionsUz": [
-          "Bu do‘stimnikidan qimmatroqmi?",
-          "Bu moliyaviy imkoniyat yaratyaptimi yoki takrorlanuvchi majburiyat qo‘shyaptimi?",
-          "Buni bo‘lib to‘lay olamanmi?"
+          "Sizdagi har qanday qimmat narsa",
+          "Cho‘ntagingizga pul olib kiradigan narsa",
+          "Katta maosh"
         ],
         "answer": 1,
-        "explanationUz": "Kiyosaki g‘oyasining amaliy mazmuni — pul oqimini ko‘rish: xarid cho‘ntakka pul olib keladimi yoki doimiy to‘lov talab qiladimi."
+        "explanationUz": "Kiyosaki aktivni pul oqimi bilan belgilaydi: aktiv pul olib kiradi, majburiyat esa olib chiqadi."
       },
       {
         "id": "q2",
-        "prompt": "Why does Jamshid decline the property his friend recommends?",
-        "promptUz": "Nega Jamshid do‘sti tavsiya qilgan mulkdan voz kechadi?",
+        "prompt": "What did the comic book library teach Robert and Mike?",
+        "promptUz": "Komiks kutubxonasi Robert va Maykka nimani o‘rgatdi?",
         "options": [
-          "Real estate always goes down",
-          "He doesn't like his friend",
-          "He checked rates, costs, demand and vacancy, and the numbers didn't work"
+          "That comics are valuable collectibles",
+          "That a system can earn money without their constant presence",
+          "That stores waste too much"
         ],
         "optionsUz": [
-          "Ko‘chmas mulk doim arzonlashadi",
-          "U do‘stini yoqtirmaydi",
-          "U stavkalar, xarajatlar, talab va bo‘sh turishni tekshirdi — raqamlar mos kelmadi"
+          "Komikslar qimmatli kolleksiya ekanini",
+          "Tizim ularning doimiy ishtirokisiz ham pul topishi mumkinligini",
+          "Do‘konlar juda ko‘p narsani isrof qilishini"
         ],
-        "answer": 2,
-        "explanationUz": "Hech bir aktivning qimmatlashishi kafolatlanmagan. Rad etish — intilish yo‘qligi emas, moliyaviy aql-idrok."
+        "answer": 1,
+        "explanationUz": "Ular soatbay haq olish bilan o‘zi daromad keltiradigan tizim yaratish o‘rtasidagi farqni ko‘rishdi."
       },
       {
         "id": "q3",
-        "prompt": "What is the main lesson about the property deal at the networking event?",
-        "promptUz": "Tanishuv tadbiridagi mulk bitimidan asosiy saboq nima?",
+        "prompt": "What does “mind your own business” mean in the book?",
+        "promptUz": "Kitobda «o‘z biznesingiz haqida o‘ylang» nimani anglatadi?",
         "options": [
-          "Money entering an account isn't the same as money left after obligations",
-          "Impressive revenue always means profit",
-          "Never invest in property"
+          "Quit your job and start a company",
+          "Build your own collection of assets while keeping your profession",
+          "Never talk about money with others"
         ],
         "optionsUz": [
-          "Hisobga tushgan pul majburiyatlardan keyin qolgan pul bilan bir xil emas",
-          "Katta tushum har doim foyda degani",
-          "Hech qachon mulkka sarmoya kiritmang"
+          "Ishni tashlab, kompaniya ochish",
+          "Kasbingizni saqlagan holda o‘z aktivlaringizni to‘plash",
+          "Boshqalar bilan pul haqida hech qachon gaplashmaslik"
         ],
-        "answer": 0,
-        "explanationUz": "Ijara tushumi ta’sirli ko‘rinadi, ammo kredit, ta’mir, soliq va bo‘sh davrlarni hisoblaganda foyda ancha kichrayadi."
+        "answer": 1,
+        "explanationUz": "Kasb maosh beradi, aktivlar esa boylik yaratadi. Ikkalasini bir vaqtda rivojlantirish mumkin."
       }
     ],
     "takeaway": {
-      "en": "Choose one financial commitment and list what it brings in, what it costs and what could go wrong.",
-      "uz": "Bitta moliyaviy majburiyatingizni tanlang va u nima keltirishini, qanchaga tushishini va nima noto‘g‘ri ketishi mumkinligini yozib chiqing."
+      "en": "Write down last month’s income and expenses, and mark which ones built your future and which only created obligations.",
+      "uz": "O‘tgan oydagi daromad va xarajatlaringizni yozing hamda qaysilari kelajagingizni qurganini, qaysilari faqat majburiyat yaratganini belgilang."
     },
     "audio": {
       "url": "/audio/rich-dad-poor-dad.mp3",
-      "voice": "AI narrator (ElevenLabs)",
-      "durationSec": 361.64
+      "voice": "AI narrator",
+      "durationSec": 571.01
+    },
+    "audioAlt": {
+      "uz": {
+        "url": "/audio/rich-dad-poor-dad.uz.mp3",
+        "voice": "AI narrator",
+        "durationSec": 573.07,
+        "timings": {
+          "s1-1": [
+            0,
+            5.89
+          ],
+          "s1-2": [
+            6.03,
+            17.45
+          ],
+          "s1-3": [
+            17.77,
+            23.73
+          ],
+          "s1-4": [
+            23.71,
+            27.91
+          ],
+          "s1-5": [
+            27.89,
+            36.56
+          ],
+          "s1-6": [
+            36.64,
+            43.52
+          ],
+          "s1-7": [
+            43.56,
+            48.1
+          ],
+          "s1-8": [
+            48.11,
+            52.73
+          ],
+          "s1-9": [
+            52.76,
+            58.01
+          ],
+          "s1-10": [
+            58.03,
+            62.23
+          ],
+          "s2-1": [
+            62.5,
+            69.87
+          ],
+          "s2-2": [
+            69.82,
+            75.41
+          ],
+          "s2-3": [
+            75.4,
+            78.49
+          ],
+          "s2-4": [
+            78.47,
+            86.77
+          ],
+          "s2-5": [
+            86.8,
+            90.63
+          ],
+          "s2-6": [
+            90.64,
+            94.15
+          ],
+          "s2-7": [
+            94.16,
+            102.28
+          ],
+          "s2-8": [
+            102.29,
+            109.21
+          ],
+          "s2-9": [
+            109.2,
+            113.16
+          ],
+          "s2-10": [
+            113.28,
+            121.21
+          ],
+          "s2-11": [
+            121.19,
+            128.81
+          ],
+          "s2-12": [
+            128.79,
+            133.33
+          ],
+          "s2-13": [
+            133.27,
+            145.81
+          ],
+          "s2-14": [
+            145.78,
+            150.68
+          ],
+          "s2-15": [
+            150.77,
+            157.75
+          ],
+          "s3-1": [
+            157.93,
+            160.57
+          ],
+          "s3-2": [
+            160.65,
+            164.41
+          ],
+          "s3-3": [
+            164.37,
+            170.72
+          ],
+          "s3-4": [
+            170.75,
+            176.03
+          ],
+          "s3-5": [
+            176.02,
+            182.59
+          ],
+          "s3-6": [
+            182.64,
+            187.81
+          ],
+          "s3-7": [
+            187.84,
+            192.69
+          ],
+          "s3-8": [
+            192.71,
+            196.8
+          ],
+          "s3-9": [
+            196.83,
+            200.09
+          ],
+          "s3-10": [
+            200.07,
+            208.37
+          ],
+          "s3-11": [
+            208.34,
+            214.1
+          ],
+          "s3-12": [
+            214.07,
+            222.5
+          ],
+          "s3-13": [
+            222.46,
+            226.45
+          ],
+          "s3-14": [
+            226.48,
+            234.46
+          ],
+          "s3-15": [
+            234.42,
+            237.05
+          ],
+          "s3-16": [
+            237.05,
+            241.54
+          ],
+          "s3-17": [
+            241.51,
+            248.35
+          ],
+          "s3-18": [
+            248.28,
+            251.5
+          ],
+          "s3-19": [
+            251.47,
+            259.7
+          ],
+          "s3-20": [
+            259.7,
+            266.14
+          ],
+          "s4-1": [
+            266.33,
+            269.33
+          ],
+          "s4-2": [
+            269.41,
+            273.11
+          ],
+          "s4-3": [
+            273.11,
+            276.84
+          ],
+          "s4-4": [
+            276.8,
+            281.43
+          ],
+          "s4-5": [
+            281.4,
+            286.58
+          ],
+          "s4-6": [
+            286.55,
+            289.99
+          ],
+          "s4-7": [
+            289.97,
+            296.76
+          ],
+          "s4-8": [
+            296.89,
+            302.65
+          ],
+          "s4-9": [
+            302.65,
+            313.58
+          ],
+          "s4-10": [
+            313.51,
+            317.58
+          ],
+          "s4-11": [
+            317.57,
+            324.65
+          ],
+          "s4-12": [
+            324.58,
+            330.94
+          ],
+          "s5-1": [
+            331.13,
+            334.32
+          ],
+          "s5-2": [
+            334.54,
+            339.4
+          ],
+          "s5-3": [
+            339.42,
+            343.04
+          ],
+          "s5-4": [
+            343,
+            347.16
+          ],
+          "s5-5": [
+            347.12,
+            351.53
+          ],
+          "s5-6": [
+            351.5,
+            354.8
+          ],
+          "s6-1": [
+            354.94,
+            359.39
+          ],
+          "s6-2": [
+            359.37,
+            366.48
+          ],
+          "s6-3": [
+            366.46,
+            376.87
+          ],
+          "s6-4": [
+            376.84,
+            383.61
+          ],
+          "s6-5": [
+            383.63,
+            390.2
+          ],
+          "s6-6": [
+            390.21,
+            394.99
+          ],
+          "s6-7": [
+            394.93,
+            397.91
+          ],
+          "s6-8": [
+            397.89,
+            401.53
+          ],
+          "s6-9": [
+            401.46,
+            407.01
+          ],
+          "s6-10": [
+            406.99,
+            411.44
+          ],
+          "s6-11": [
+            411.38,
+            413.8
+          ],
+          "s6-12": [
+            413.75,
+            419.44
+          ],
+          "s7-1": [
+            419.58,
+            423.48
+          ],
+          "s7-2": [
+            423.52,
+            430.55
+          ],
+          "s7-3": [
+            430.51,
+            439.47
+          ],
+          "s7-4": [
+            439.53,
+            447.02
+          ],
+          "s7-5": [
+            446.98,
+            453.59
+          ],
+          "s7-6": [
+            453.58,
+            457.59
+          ],
+          "s8-1": [
+            457.69,
+            463.52
+          ],
+          "s8-2": [
+            463.57,
+            469.4
+          ],
+          "s8-3": [
+            469.42,
+            475.44
+          ],
+          "s8-4": [
+            475.43,
+            484.24
+          ],
+          "s8-5": [
+            484.24,
+            489.73
+          ],
+          "s8-6": [
+            489.65,
+            494.99
+          ],
+          "s8-7": [
+            495.08,
+            501.06
+          ],
+          "s8-8": [
+            501.02,
+            504.38
+          ],
+          "s8-9": [
+            504.34,
+            508.32
+          ],
+          "s8-10": [
+            508.37,
+            514.02
+          ],
+          "s8-11": [
+            513.96,
+            519.33
+          ],
+          "s9-1": [
+            519.27,
+            525.38
+          ],
+          "s9-2": [
+            525.35,
+            529.78
+          ],
+          "s9-3": [
+            529.78,
+            538.02
+          ],
+          "s9-4": [
+            537.97,
+            542.63
+          ],
+          "s9-5": [
+            542.6,
+            548.64
+          ],
+          "s9-6": [
+            548.65,
+            553.47
+          ],
+          "s9-7": [
+            553.47,
+            558.1
+          ],
+          "s9-8": [
+            558.09,
+            562.9
+          ],
+          "s9-9": [
+            562.9,
+            573.05
+          ]
+        }
+      }
     }
   }
 }

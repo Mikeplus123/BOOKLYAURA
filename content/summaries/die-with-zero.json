@@ -1,0 +1,3077 @@
+{
+  "slug": "die-with-zero",
+  "title": "Die with Zero",
+  "titleUz": "Nol bilan yakunlash",
+  "author": "Bill Perkins",
+  "topic": "practical",
+  "durationMin": 9,
+  "level": "upper-intermediate",
+  "languages": [
+    "en",
+    "uz"
+  ],
+  "isFree": true,
+  "isPublished": true,
+  "coverColor": "#6B3A12",
+  "coverImage": "/covers/die-with-zero.webp",
+  "tagline": "Pulni maqsadsiz yig‘ish o‘rniga, uni o‘z vaqtida mazmunli tajribalarga aylantirishni o‘rganing.",
+  "intro": "Orzu qilgan hayotga pul yetganda, undan zavqlanish imkoni qolmasa-chi? Bu darsda Bill Perkinsning xotiralar dividendi, vaqt savatlari va boylik cho‘qqisi haqidagi g‘oyalarini ko‘rib chiqasiz va pulni hayotingizning eng to‘g‘ri davrida ishlatishni o‘rganasiz.",
+  "learnPoints": [
+    "Nega tajribalar o‘z «imkoniyat oynasi»ga ega",
+    "Xotiralar dividendi: erta tajriba nega ko‘proq qaytaradi",
+    "Vaqt savatlari bilan hayotingizni rejalash",
+    "Merosni va yordamni o‘z vaqtida berish"
+  ],
+  "attribution": "Independent Bookly summary and commentary on “Die with Zero” by Bill Perkins. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
+  "sortOrder": 7,
+  "content": {
+    "sections": [
+      {
+        "id": "s1",
+        "heading": {
+          "en": "The cost of waiting",
+          "uz": "Kutishning narxi"
+        },
+        "sentences": [
+          {
+            "id": "s1-1",
+            "en": "What are you postponing today that you might never get the chance to do again?",
+            "uz": "Bugun ortga surayotgan qaysi ishingizni kelajakda bajarishga imkon topolmasligingiz mumkin?",
+            "start": 0,
+            "end": 4.09,
+            "words": [
+              0,
+              0.23,
+              0.27,
+              0.45,
+              1.07,
+              1.7,
+              1.8,
+              1.94,
+              2.17,
+              2.61,
+              2.78,
+              2.86,
+              3.21,
+              3.32,
+              3.51
+            ]
+          },
+          {
+            "id": "s1-2",
+            "en": "Discover more about today’s book, Die with Zero by Bill Perkins, on the Bookly app.",
+            "uz": "Bill Perkinsning «Die with Zero», ya’ni «Nol bilan hayotni yakunlash» kitobini o‘rganamiz. Ushbu kitob haqida ko‘proq ma’lumotni Bookly ilovasidan olishingiz mumkin.",
+            "start": 4.62,
+            "end": 9.91,
+            "words": [
+              4.74,
+              5.16,
+              5.42,
+              5.67,
+              6.06,
+              6.64,
+              6.91,
+              7.12,
+              7.61,
+              7.84,
+              8.13,
+              8.87,
+              9.01,
+              9.07,
+              9.44
+            ]
+          },
+          {
+            "id": "s1-3",
+            "en": "We’re taught to work hard, save money, and delay gratification.",
+            "uz": "Bizga pul yig‘ish va bugungi zavqdan kelajak uchun voz kechish o‘rgatiladi.",
+            "start": 10.46,
+            "end": 14.52,
+            "words": [
+              10.58,
+              10.69,
+              10.97,
+              11.07,
+              11.42,
+              12.03,
+              12.36,
+              12.93,
+              13.05,
+              13.41
+            ]
+          },
+          {
+            "id": "s1-4",
+            "en": "But what if, by the time we can afford the life we’ve been dreaming about, we’re no longer capable of enjoying it?",
+            "uz": "Ammo orzu qilgan hayotimizga pul yetganida undan zavqlanish imkonimiz qolmasa-chi?",
+            "start": 14.56,
+            "end": 20.51,
+            "words": [
+              14.68,
+              14.82,
+              15.09,
+              15.59,
+              15.71,
+              15.81,
+              16.12,
+              16.22,
+              16.37,
+              16.8,
+              16.86,
+              17.2,
+              17.32,
+              17.47,
+              17.86,
+              18.45,
+              18.56,
+              18.71,
+              19.07,
+              19.66,
+              19.74,
+              20.23
+            ]
+          },
+          {
+            "id": "s1-5",
+            "en": "In his early twenties, Perkins shared a tiny New York apartment with his friend Jason.",
+            "uz": "Yigirma yoshlarida Bill Perkins do‘sti Jeyson bilan Nyu-Yorkdagi kichik kvartirada yashagan.",
+            "start": 21.26,
+            "end": 26,
+            "words": [
+              21.38,
+              21.47,
+              21.66,
+              21.91,
+              22.47,
+              22.96,
+              23.27,
+              23.33,
+              23.78,
+              23.96,
+              24.2,
+              24.67,
+              24.82,
+              24.98,
+              25.26
+            ]
+          },
+          {
+            "id": "s1-6",
+            "en": "Both earned around eighteen thousand dollars a year.",
+            "uz": "Ikkalasi ham yiliga o‘n sakkiz ming dollar atrofida pul topardi.",
+            "start": 25.94,
+            "end": 28.77,
+            "words": [
+              26.06,
+              26.33,
+              26.63,
+              26.97,
+              27.42,
+              27.79,
+              28.15,
+              28.2
+            ]
+          },
+          {
+            "id": "s1-7",
+            "en": "Jason borrowed money at high interest to spend several months traveling across Europe.",
+            "uz": "Bir kuni Jeyson yuqori foizli qarz olib, bir necha oy Yevropa bo‘ylab sayohat qilishga qaror qildi.",
+            "start": 28.82,
+            "end": 33.29,
+            "words": [
+              28.94,
+              29.32,
+              29.62,
+              29.91,
+              30.01,
+              30.28,
+              30.8,
+              30.88,
+              31.17,
+              31.55,
+              31.86,
+              32.31,
+              32.71
+            ]
+          },
+          {
+            "id": "s1-8",
+            "en": "Perkins thought this was irresponsible and stayed behind.",
+            "uz": "Perkins buni mas’uliyatsizlik deb hisoblab, uyda qoldi.",
+            "start": 33.29,
+            "end": 36.56,
+            "words": [
+              33.41,
+              33.84,
+              34.05,
+              34.22,
+              34.39,
+              35.43,
+              35.53,
+              35.8
+            ]
+          },
+          {
+            "id": "s1-9",
+            "en": "Jason returned with stories, friendships, and memories that Perkins envied.",
+            "uz": "Do‘sti esa yangi tanishlar, qiziqarli voqealar va unutilmas xotiralar bilan qaytdi.",
+            "start": 36.58,
+            "end": 41.3,
+            "words": [
+              36.7,
+              37.05,
+              37.52,
+              37.67,
+              38.41,
+              39.17,
+              39.38,
+              39.95,
+              40.11,
+              40.6
+            ]
+          },
+          {
+            "id": "s1-10",
+            "en": "When Perkins finally visited Europe at thirty, he had more responsibilities and less interest in the backpacking lifestyle. He could afford a better trip, but he couldn’t buy back that particular experience at that particular age.",
+            "uz": "Perkins o‘ttiz yoshida Yevropaga borganida ko‘proq pulga ega edi, ammo majburiyatlari ham ko‘paygan, yoshlikdagi ryukzak bilan kezish istagi esa susaygan edi.",
+            "start": 41.39,
+            "end": 54.28,
+            "words": [
+              41.51,
+              41.65,
+              42.08,
+              42.5,
+              42.92,
+              43.24,
+              43.32,
+              44.06,
+              44.17,
+              44.34,
+              44.56,
+              45.62,
+              45.76,
+              46.07,
+              46.59,
+              46.68,
+              46.75,
+              47.37,
+              48.38,
+              48.47,
+              48.61,
+              48.95,
+              48.99,
+              49.26,
+              49.92,
+              50.05,
+              50.12,
+              50.47,
+              50.71,
+              51.04,
+              51.22,
+              51.87,
+              52.6,
+              52.79,
+              53.03,
+              53.58
+            ]
+          },
+          {
+            "id": "s1-11",
+            "en": "The lesson isn’t to borrow recklessly for a vacation.",
+            "uz": "Bu sayohat uchun o‘ylamasdan qarz olish kerak degani emas.",
+            "start": 54.31,
+            "end": 57.5,
+            "words": [
+              54.43,
+              54.49,
+              54.89,
+              55.27,
+              55.38,
+              55.75,
+              56.36,
+              56.56,
+              56.59
+            ]
+          },
+          {
+            "id": "s1-12",
+            "en": "It’s that experiences have windows of opportunity, and money alone cannot reopen them.",
+            "uz": "Ayrim tajribalar uchun muayyan vaqt bor, o‘tgan yoshni pul bilan qaytarib bo‘lmaydi.",
+            "start": 57.44,
+            "end": 62.77,
+            "words": [
+              57.56,
+              57.71,
+              57.84,
+              58.69,
+              58.89,
+              59.39,
+              59.47,
+              60.49,
+              60.62,
+              60.94,
+              61.44,
+              61.87,
+              62.34
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": {
+          "en": "Money is life energy",
+          "uz": "Pul — hayot energiyasi"
+        },
+        "sentences": [
+          {
+            "id": "s2-1",
+            "en": "Drawing on the book Your Money or Your Life, Perkins describes money earned through work as a representation of life energy.",
+            "uz": "Perkins «Pulingiz yoki hayotingiz» kitobidagi fikrga tayanib, ishlab topilgan pulni hayotimiz vaqtining ifodasi deb tushuntiradi.",
+            "start": 63.19,
+            "end": 70.41,
+            "words": [
+              63.31,
+              63.65,
+              63.76,
+              63.83,
+              64.3,
+              64.46,
+              64.85,
+              65.01,
+              65.12,
+              65.79,
+              66.21,
+              66.73,
+              67.06,
+              67.33,
+              67.55,
+              67.89,
+              68.12,
+              68.16,
+              69.09,
+              69.25,
+              69.63
+            ]
+          },
+          {
+            "id": "s2-2",
+            "en": "If you earn twenty dollars an hour after taxes, a two-hundred-dollar purchase represents ten hours of your working life.",
+            "uz": "Agar soliqlardan keyin bir soatda yigirma dollar topsangiz, ikki yuz dollarlik xarid hayotingizning o‘n soatiga teng bo‘ladi.",
+            "start": 70.41,
+            "end": 77.22,
+            "words": [
+              70.53,
+              70.64,
+              70.81,
+              71.04,
+              71.38,
+              71.71,
+              71.81,
+              72.06,
+              72.36,
+              73.23,
+              73.3,
+              74.1,
+              74.61,
+              75.22,
+              75.6,
+              76.03,
+              76.13,
+              76.23,
+              76.6
+            ]
+          },
+          {
+            "id": "s2-3",
+            "en": "Imagine someone who dies with a hundred thousand dollars they never intended to leave to anyone.",
+            "uz": "Endi hech kimga qoldirishni rejalashtirmagan yuz ming dollar bilan dunyodan o‘tgan insonni tasavvur qiling.",
+            "start": 77.27,
+            "end": 82.47,
+            "words": [
+              77.39,
+              77.81,
+              78.11,
+              78.26,
+              78.72,
+              78.83,
+              78.88,
+              79.37,
+              79.75,
+              80.19,
+              80.3,
+              80.73,
+              81.2,
+              81.29,
+              81.58,
+              81.68
+            ]
+          },
+          {
+            "id": "s2-4",
+            "en": "At twenty dollars an hour, that represents five thousand hours of work.",
+            "uz": "Shu hisobda bu besh ming soatlik mehnatdir.",
+            "start": 82.52,
+            "end": 86.81,
+            "words": [
+              82.64,
+              82.72,
+              83.05,
+              83.39,
+              83.49,
+              84.06,
+              84.22,
+              84.76,
+              85.18,
+              85.72,
+              86.07,
+              86.2
+            ]
+          },
+          {
+            "id": "s2-5",
+            "en": "Those hours might have contained afternoons with family, learning an instrument, or simply resting.",
+            "uz": "U soatlarning bir qismi oila bilan vaqt o‘tkazish, yangi hunar o‘rganish yoki shunchaki dam olish uchun sarflanishi mumkin edi.",
+            "start": 86.82,
+            "end": 92.1,
+            "words": [
+              86.94,
+              87.17,
+              87.49,
+              87.68,
+              87.78,
+              88.22,
+              88.81,
+              88.96,
+              89.72,
+              90.03,
+              90.12,
+              90.92,
+              91.03,
+              91.38
+            ]
+          },
+          {
+            "id": "s2-6",
+            "en": "Nobody knows exactly how much money they will need, but excessive saving has a cost, just as excessive spending does.",
+            "uz": "Albatta, umrimiz davomida qancha pul kerak bo‘lishini aniq bilmaymiz. Haddan tashqari xarajat qilish xavfli bo‘lgani kabi, zaruratdan ortiq jamg‘arish ham o‘z narxiga ega.",
+            "start": 92.16,
+            "end": 99.17,
+            "words": [
+              92.28,
+              92.62,
+              92.88,
+              93.46,
+              93.61,
+              93.82,
+              94.09,
+              94.21,
+              94.39,
+              95,
+              95.13,
+              95.67,
+              96.13,
+              96.34,
+              96.38,
+              97.18,
+              97.48,
+              97.63,
+              98.08,
+              98.59
+            ]
+          },
+          {
+            "id": "s2-7",
+            "en": "This is the idea behind Die with Zero. It isn’t a demand to empty your bank account or become dependent on others.",
+            "uz": "Kitob nomidagi nol raqami bank hisobini bo‘shatib, boshqalarga qaram bo‘lib qolish degani emas.",
+            "start": 99.24,
+            "end": 106.1,
+            "words": [
+              99.36,
+              99.53,
+              99.65,
+              99.8,
+              100.19,
+              100.84,
+              101.13,
+              101.34,
+              102.17,
+              102.29,
+              102.57,
+              102.62,
+              103.06,
+              103.13,
+              103.49,
+              103.62,
+              103.91,
+              104.32,
+              104.45,
+              104.78,
+              105.3,
+              105.44
+            ]
+          },
+          {
+            "id": "s2-8",
+            "en": "It’s an ideal: use your resources deliberately rather than accumulating them without a purpose. Money is valuable because of what it makes possible.",
+            "uz": "Muallifning maqsadi pulni hech qanday maqsadsiz ko‘paytirish o‘rniga, uning imkoniyatlaridan ongli foydalanishdir.",
+            "start": 106.03,
+            "end": 115.06,
+            "words": [
+              106.15,
+              106.33,
+              106.42,
+              107.37,
+              107.65,
+              107.81,
+              108.45,
+              109.34,
+              109.62,
+              109.78,
+              110.52,
+              110.69,
+              110.98,
+              111.01,
+              111.96,
+              112.31,
+              112.52,
+              113.11,
+              113.44,
+              113.57,
+              113.76,
+              113.84,
+              114.12
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": {
+          "en": "Smoothing your spending",
+          "uz": "Xarajatni umr bo‘yi muvozanatlash"
+        },
+        "sentences": [
+          {
+            "id": "s3-1",
+            "en": "Perkins learned another lesson when his boss questioned why he was saving so aggressively on a modest salary, despite expecting his income to rise.",
+            "uz": "Perkins yoshligida nisbatan kam maosh olganiga qaramay, daromadining katta qismini jamg‘arardi. Rahbari undan kelajakda ko‘proq pul topishni kutayotgan bo‘lsa, nega aynan hozir o‘zini buncha cheklayotganini so‘radi.",
+            "start": 115.19,
+            "end": 123.49,
+            "words": [
+              115.31,
+              115.72,
+              115.98,
+              116.33,
+              116.73,
+              116.87,
+              117.04,
+              117.36,
+              117.85,
+              118.15,
+              118.3,
+              118.45,
+              118.85,
+              119.21,
+              119.85,
+              120,
+              120.03,
+              120.49,
+              121.17,
+              121.62,
+              122.12,
+              122.29,
+              122.64,
+              122.75
+            ]
+          },
+          {
+            "id": "s3-2",
+            "en": "Economists call the underlying idea consumption smoothing: spreading spending across your lifetime rather than making your quality of life follow every rise and fall in income.",
+            "uz": "Iqtisodiyotda bunga yaqin fikr iste’molni umr davomida muvozanatlash deb ataladi. Ya’ni turmush sifati daromadning har bir ko‘tarilishi va pasayishiga bog‘liq bo‘lib qolmasligi kerak.",
+            "start": 123.53,
+            "end": 133.62,
+            "words": [
+              123.65,
+              124.2,
+              124.45,
+              124.58,
+              125.13,
+              125.59,
+              126.37,
+              127.18,
+              127.64,
+              128.1,
+              128.52,
+              128.63,
+              129.28,
+              129.64,
+              129.8,
+              130.11,
+              130.24,
+              130.73,
+              130.85,
+              131.19,
+              131.56,
+              131.92,
+              132.34,
+              132.45,
+              132.82,
+              132.93
+            ]
+          },
+          {
+            "id": "s3-3",
+            "en": "Future earnings are never certain, but a rigid savings rule can sometimes transfer money from a younger self who needs it to an older self who already has enough.",
+            "uz": "Kelajakdagi daromad kafolatlanmagan, biroq ba’zan haddan tashqari qat’iy jamg‘arish bugun pulga muhtoj insonning mablag‘ini kelajakda allaqachon yetarli puli bo‘ladigan o‘ziga o‘tkazadi.",
+            "start": 133.68,
+            "end": 142.83,
+            "words": [
+              133.8,
+              134.19,
+              134.59,
+              134.69,
+              135.11,
+              135.72,
+              135.87,
+              135.9,
+              136.32,
+              136.82,
+              137.09,
+              137.26,
+              137.85,
+              138.3,
+              138.59,
+              138.81,
+              138.84,
+              139.25,
+              139.59,
+              139.72,
+              140.04,
+              140.36,
+              140.53,
+              140.61,
+              141.01,
+              141.38,
+              141.56,
+              141.96,
+              142.2
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "heading": {
+          "en": "The memory dividend",
+          "uz": "Xotiralar dividendi"
+        },
+        "sentences": [
+          {
+            "id": "s4-1",
+            "en": "One of the book’s most important concepts is the memory dividend.",
+            "uz": "Kitobning eng qiziqarli g‘oyalaridan biri xotiralar dividendi deb ataladi.",
+            "start": 142.76,
+            "end": 146.62,
+            "words": [
+              142.88,
+              143,
+              143.11,
+              143.2,
+              143.5,
+              143.8,
+              144.37,
+              145.04,
+              145.25,
+              145.36,
+              145.86
+            ]
+          },
+          {
+            "id": "s4-2",
+            "en": "Think about a wonderful weekend with friends.",
+            "uz": "Do‘stlaringiz bilan ajoyib dam olish kunini tasavvur qiling.",
+            "start": 146.63,
+            "end": 149.21,
+            "words": [
+              146.75,
+              146.95,
+              147.19,
+              147.22,
+              147.86,
+              148.3,
+              148.45
+            ]
+          },
+          {
+            "id": "s4-3",
+            "en": "Years later, a photograph or an old joke can bring some of that happiness back.",
+            "uz": "Oradan yillar o‘tgach, suratga qaraysiz yoki o‘sha kundagi kulgili voqeani eslaysiz. Yana quvonasiz.",
+            "start": 149.2,
+            "end": 153.96,
+            "words": [
+              149.32,
+              149.63,
+              150.27,
+              150.31,
+              151.11,
+              151.3,
+              151.36,
+              151.61,
+              152.11,
+              152.29,
+              152.55,
+              152.77,
+              152.86,
+              153.02,
+              153.52
+            ]
+          },
+          {
+            "id": "s4-4",
+            "en": "When you get together and tell stories about that weekend, remembering becomes another enjoyable experience.",
+            "uz": "Do‘stlar bilan uchrashganingizda eski xotiralar yangi suhbatga sabab bo‘ladi. Demak, tajribaning foydasi faqat u sodir bo‘lgan kun bilan tugamaydi.",
+            "start": 154.12,
+            "end": 160.18,
+            "words": [
+              154.24,
+              154.35,
+              154.43,
+              154.62,
+              155.1,
+              155.24,
+              155.43,
+              155.97,
+              156.23,
+              156.39,
+              157.12,
+              157.78,
+              158.2,
+              158.68,
+              159.22
+            ]
+          },
+          {
+            "id": "s4-5",
+            "en": "Perkins saw this with his father, who had played college football.",
+            "uz": "Muallif buni otasi misolida ko‘rgan. Otasi yoshligida kollejda Amerika futboli bilan shug‘ullangan edi.",
+            "start": 160.13,
+            "end": 163.68,
+            "words": [
+              160.25,
+              160.68,
+              160.94,
+              161.14,
+              161.31,
+              161.48,
+              162.04,
+              162.16,
+              162.28,
+              162.55,
+              162.93
+            ]
+          },
+          {
+            "id": "s4-6",
+            "en": "Near the end of his life, his father was no longer healthy enough to travel.",
+            "uz": "Umrining oxiriga kelib, sog‘ligi sayohat qilishga imkon bermay qo‘ydi.",
+            "start": 163.62,
+            "end": 167.65,
+            "words": [
+              163.74,
+              163.87,
+              164.04,
+              164.2,
+              164.26,
+              164.41,
+              165.01,
+              165.19,
+              165.49,
+              165.66,
+              165.82,
+              166.16,
+              166.53,
+              166.81,
+              166.92
+            ]
+          },
+          {
+            "id": "s4-7",
+            "en": "Perkins digitized footage from his father’s football days and gave him an iPad to watch it.",
+            "uz": "Perkins otasining eski o‘yinlari tasvirlangan videolarni raqamlashtirib, ularni tomosha qilish uchun planshet sovg‘a qildi.",
+            "start": 167.58,
+            "end": 172.72,
+            "words": [
+              167.7,
+              168.15,
+              168.8,
+              169.22,
+              169.39,
+              169.56,
+              169.94,
+              170.36,
+              170.81,
+              170.96,
+              171.2,
+              171.33,
+              171.46,
+              171.99,
+              172.09,
+              172.41
+            ]
+          },
+          {
+            "id": "s4-8",
+            "en": "His father laughed, cried, and relived experiences from decades earlier.",
+            "uz": "Otasi kuldi, yig‘ladi va o‘nlab yillar avvalgi hislarini qayta boshdan kechirdi. Yoshligidagi bir tajriba keksalikda ham unga quvonch olib keldi.",
+            "start": 172.73,
+            "end": 177.8,
+            "words": [
+              172.85,
+              173.01,
+              173.3,
+              174.12,
+              174.88,
+              174.99,
+              175.49,
+              176.3,
+              176.51,
+              177.08
+            ]
+          },
+          {
+            "id": "s4-9",
+            "en": "This is why Perkins encourages investing in experiences early.",
+            "uz": "Shu sababli Perkins hayotiy tajribalarga ertaroq mablag‘ ajratishning afzalligini ta’kidlaydi.",
+            "start": 177.8,
+            "end": 181.75,
+            "words": [
+              177.92,
+              178.09,
+              178.23,
+              178.4,
+              178.88,
+              179.48,
+              180.06,
+              180.13,
+              181.06
+            ]
+          },
+          {
+            "id": "s4-10",
+            "en": "An experience at twenty-five can generate memories for the next fifty years.",
+            "uz": "Yigirma besh yoshda boshlangan qiziqish keyingi ellik yilga tatigulik xotiralar yaratishi mumkin.",
+            "start": 181.68,
+            "end": 186.39,
+            "words": [
+              181.8,
+              181.89,
+              182.5,
+              182.59,
+              183.41,
+              183.6,
+              184,
+              184.53,
+              184.63,
+              184.73,
+              185.07,
+              185.54
+            ]
+          },
+          {
+            "id": "s4-11",
+            "en": "It may introduce you to people and interests that change your future.",
+            "uz": "U sizni yangi insonlar bilan tanishtiradi yoki butunlay boshqa kasbga qiziqtiradi.",
+            "start": 186.33,
+            "end": 190.14,
+            "words": [
+              186.45,
+              186.58,
+              186.77,
+              187.25,
+              187.36,
+              187.44,
+              187.98,
+              188.16,
+              188.77,
+              188.93,
+              189.32,
+              189.41
+            ]
+          },
+          {
+            "id": "s4-12",
+            "en": "A hike with friends or learning a new skill can produce memories that outlast a costly purchase.",
+            "uz": "Har bir qimmatbaho buyum bunday natija bermaydi.",
+            "start": 190.09,
+            "end": 195.94,
+            "words": [
+              190.21,
+              190.27,
+              190.56,
+              190.7,
+              191.32,
+              191.57,
+              191.9,
+              191.93,
+              192.12,
+              192.66,
+              192.88,
+              193.23,
+              193.73,
+              193.94,
+              194.58,
+              194.62,
+              195.14
+            ]
+          },
+          {
+            "id": "s4-13",
+            "en": "Of course, delaying gratification sometimes makes sense.",
+            "uz": "Shu bilan birga, har qanday zavqni hozir olish shart emas. Ba’zida kutish ko‘proq imkoniyat yaratadi.",
+            "start": 195.93,
+            "end": 199.4,
+            "words": [
+              196.05,
+              196.16,
+              196.61,
+              197.09,
+              197.9,
+              198.51,
+              198.76
+            ]
+          },
+          {
+            "id": "s4-14",
+            "en": "Would you rather take a particular trip this year or wait ten years and afford two similar trips? The answer depends on whether those trips will still be possible, whether you will enjoy them as much, and what memories you could create in the meantime.",
+            "uz": "Savol shuki, kutish tufayli tajribaning sifati oshadimi yoki uning eng yaxshi davri o‘tib ketadimi?",
+            "start": 199.37,
+            "end": 212.78,
+            "words": [
+              199.49,
+              199.62,
+              199.74,
+              200.01,
+              200.24,
+              200.29,
+              200.88,
+              201.17,
+              201.5,
+              202.03,
+              202.15,
+              202.44,
+              202.76,
+              203.19,
+              203.3,
+              203.71,
+              204,
+              204.43,
+              205.21,
+              205.38,
+              205.62,
+              206.11,
+              206.2,
+              206.49,
+              206.74,
+              207.08,
+              207.21,
+              207.52,
+              207.66,
+              208.56,
+              208.77,
+              208.92,
+              209.06,
+              209.41,
+              209.57,
+              209.7,
+              210.31,
+              210.4,
+              210.62,
+              211.16,
+              211.24,
+              211.39,
+              211.8,
+              211.9,
+              211.97
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "heading": {
+          "en": "Health, money and time",
+          "uz": "Sog‘liq, pul va vaqt"
+        },
+        "sentences": [
+          {
+            "id": "s5-1",
+            "en": "To make these decisions, Perkins identifies three resources that shape our ability to enjoy life: health, money, and free time.",
+            "uz": "Perkins hayotdan zavqlanish uchun zarur uchta asosiy resursni ajratadi. Bular sog‘liq, pul va bo‘sh vaqt.",
+            "start": 212.74,
+            "end": 221.1,
+            "words": [
+              212.86,
+              212.97,
+              213.2,
+              213.42,
+              214.06,
+              214.59,
+              215.26,
+              215.63,
+              216.34,
+              216.49,
+              216.84,
+              216.99,
+              217.43,
+              217.62,
+              217.96,
+              218.73,
+              219.44,
+              220.09,
+              220.22,
+              220.49
+            ]
+          },
+          {
+            "id": "s5-2",
+            "en": "The difficulty is that they rarely reach their highest levels together.",
+            "uz": "Qiyinchilik shundaki, ular kamdan-kam hollarda bir paytda eng yuqori darajaga yetadi.",
+            "start": 221.07,
+            "end": 225,
+            "words": [
+              221.19,
+              221.27,
+              221.99,
+              222.12,
+              222.29,
+              222.42,
+              222.93,
+              223.24,
+              223.38,
+              223.88,
+              224.25
+            ]
+          },
+          {
+            "id": "s5-3",
+            "en": "When you’re young, you may have energy and flexibility but little money.",
+            "uz": "Yoshlikda kuch-quvvat va erkinlik ko‘proq, pul esa kamroq bo‘lishi mumkin.",
+            "start": 224.96,
+            "end": 229.07,
+            "words": [
+              225.08,
+              225.2,
+              225.32,
+              225.93,
+              226.06,
+              226.22,
+              226.43,
+              226.94,
+              227.05,
+              227.9,
+              228.16,
+              228.44
+            ]
+          },
+          {
+            "id": "s5-4",
+            "en": "In middle age, you may earn more, yet find your days consumed by work and family responsibilities.",
+            "uz": "O‘rta yoshda daromad oshadi, lekin ish va oilaviy mas’uliyatlar vaqtni egallaydi.",
+            "start": 229.01,
+            "end": 235.08,
+            "words": [
+              229.13,
+              229.25,
+              229.55,
+              229.89,
+              230.14,
+              230.33,
+              230.56,
+              231.18,
+              231.32,
+              231.61,
+              231.73,
+              232.03,
+              232.65,
+              232.79,
+              233.27,
+              233.43,
+              233.84
+            ]
+          },
+          {
+            "id": "s5-5",
+            "en": "In retirement, you may finally have both money and free time, but your physical abilities may be more limited.",
+            "uz": "Pensiyaga chiqqanda pul ham, bo‘sh vaqt ham topilishi mumkin, jismoniy imkoniyatlar esa kamaygan bo‘ladi.",
+            "start": 235.05,
+            "end": 241.54,
+            "words": [
+              235.17,
+              235.27,
+              236.09,
+              236.23,
+              236.36,
+              236.86,
+              237.19,
+              237.46,
+              237.92,
+              238.2,
+              238.48,
+              239.07,
+              239.22,
+              239.33,
+              239.8,
+              240.32,
+              240.49,
+              240.62,
+              240.81
+            ]
+          },
+          {
+            "id": "s5-6",
+            "en": "These are general patterns, not everyone’s reality, but they reveal why postponing everything until retirement can be a mistake.",
+            "uz": "Bu hammaning hayotiga bir xil tegishli emas, ammo barcha orzularni keksalikka qoldirishning xavfini tushuntiradi.",
+            "start": 241.49,
+            "end": 248.99,
+            "words": [
+              241.61,
+              241.82,
+              241.91,
+              242.37,
+              243.17,
+              243.43,
+              243.93,
+              244.73,
+              244.89,
+              245.02,
+              245.48,
+              245.63,
+              246.33,
+              246.92,
+              247.18,
+              247.83,
+              248.01,
+              248.15,
+              248.18
+            ]
+          },
+          {
+            "id": "s5-7",
+            "en": "Consider which resource you actually lack.",
+            "uz": "O‘zingizda aynan qaysi resurs yetishmasligini aniqlang.",
+            "start": 248.98,
+            "end": 251.81,
+            "words": [
+              249.1,
+              249.54,
+              249.87,
+              250.42,
+              250.58,
+              251.14
+            ]
+          },
+          {
+            "id": "s5-8",
+            "en": "For a busy professional, paying someone to handle household chores might create more happiness than buying a luxury item.",
+            "uz": "Vaqti juda kam inson uchun uy yumushlarida yordam olish qimmatbaho buyum sotib olishdan ko‘ra ko‘proq naf keltirishi mumkin.",
+            "start": 251.84,
+            "end": 258.42,
+            "words": [
+              251.96,
+              252.1,
+              252.13,
+              252.42,
+              253.33,
+              253.65,
+              253.98,
+              254.04,
+              254.4,
+              254.92,
+              255.45,
+              255.69,
+              256.05,
+              256.28,
+              256.9,
+              257.06,
+              257.36,
+              257.39,
+              257.9
+            ]
+          },
+          {
+            "id": "s5-9",
+            "en": "The purchase returns something more valuable at that stage of life: time.",
+            "uz": "Chunki u o‘z hayotining bir qismini qaytarib oladi.",
+            "start": 258.39,
+            "end": 262.88,
+            "words": [
+              258.51,
+              258.59,
+              259.01,
+              259.48,
+              259.84,
+              260.14,
+              260.72,
+              260.81,
+              261,
+              261.31,
+              261.43,
+              262.14
+            ]
+          },
+          {
+            "id": "s5-10",
+            "en": "Exercise and preventive care, meanwhile, help protect your ability to participate in life today and tomorrow.",
+            "uz": "Sog‘liqni saqlash, muntazam harakat va oldini olish mumkin bo‘lgan kasalliklarga e’tibor berish esa bugungi va kelajakdagi tajribalardan foydalanish imkoniyatini asraydi.",
+            "start": 262.87,
+            "end": 269.29,
+            "words": [
+              262.99,
+              263.64,
+              263.74,
+              264.2,
+              264.55,
+              265.3,
+              265.5,
+              265.92,
+              266.05,
+              266.48,
+              266.59,
+              267.26,
+              267.37,
+              267.64,
+              268.26,
+              268.51
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "heading": {
+          "en": "Time buckets",
+          "uz": "Vaqt savatlari"
+        },
+        "sentences": [
+          {
+            "id": "s6-1",
+            "en": "So how do you plan experiences around the changing circumstances of your life? Perkins suggests replacing the traditional bucket list with time buckets.",
+            "uz": "Muallif odatdagi orzular ro‘yxatini vaqt bo‘yicha tuzilgan rejaga almashtirishni taklif qiladi.",
+            "start": 269.26,
+            "end": 278.18,
+            "words": [
+              269.38,
+              269.69,
+              269.92,
+              270,
+              270.14,
+              270.45,
+              271.31,
+              271.57,
+              271.64,
+              272.14,
+              272.96,
+              273.04,
+              273.16,
+              273.9,
+              274.28,
+              274.86,
+              275.45,
+              275.53,
+              276.11,
+              276.46,
+              276.83,
+              277.06,
+              277.46
+            ]
+          },
+          {
+            "id": "s6-2",
+            "en": "Divide your remaining years into periods of five or ten years.",
+            "uz": "Qolgan umringizni besh yoki o‘n yillik davrlarga ajratib tasavvur qiling.",
+            "start": 278.16,
+            "end": 282.13,
+            "words": [
+              278.28,
+              278.7,
+              278.82,
+              279.27,
+              279.66,
+              279.84,
+              280.36,
+              280.44,
+              280.95,
+              281.07,
+              281.4
+            ]
+          },
+          {
+            "id": "s6-3",
+            "en": "Write down the experiences you genuinely want to have.",
+            "uz": "Qanday tajribalarni boshdan kechirishni istaysiz?",
+            "start": 282.06,
+            "end": 285.27,
+            "words": [
+              282.18,
+              282.41,
+              282.64,
+              282.74,
+              283.55,
+              283.67,
+              284.34,
+              284.6,
+              284.68
+            ]
+          },
+          {
+            "id": "s6-4",
+            "en": "At first, don’t worry about their cost. Decide when each would be most meaningful: learning to surf, starting a business, traveling with your parents, or taking your future children camping.",
+            "uz": "Hozircha ularning narxi haqida emas, qaysi davrga mos kelishi haqida o‘ylang. Ota-onangiz bilan sayohat qilish, biznes boshlash, bolalaringiz bilan tabiat qo‘ynida dam olish yoki yangi sport turini o‘rganish.",
+            "start": 285.31,
+            "end": 296.39,
+            "words": [
+              285.43,
+              285.56,
+              286.12,
+              286.34,
+              286.62,
+              286.87,
+              286.99,
+              287.74,
+              288.19,
+              288.37,
+              288.71,
+              288.88,
+              289.01,
+              289.43,
+              290.42,
+              290.69,
+              290.79,
+              291.56,
+              291.89,
+              291.93,
+              292.78,
+              293.19,
+              293.32,
+              293.42,
+              294.09,
+              294.41,
+              294.78,
+              294.9,
+              295.27,
+              295.66
+            ]
+          },
+          {
+            "id": "s6-5",
+            "en": "Some things can wait. Others depend on relationships and physical abilities that may not last forever.",
+            "uz": "Bularning ayrimlari uchun kutish mumkin, boshqalari esa muayyan sog‘liq va munosabatlarga bog‘liq.",
+            "start": 296.37,
+            "end": 302.47,
+            "words": [
+              296.49,
+              296.73,
+              297.02,
+              297.18,
+              297.83,
+              298.22,
+              298.56,
+              298.68,
+              299.53,
+              299.69,
+              300.15,
+              300.75,
+              300.9,
+              301.14,
+              301.35,
+              301.69
+            ]
+          },
+          {
+            "id": "s6-6",
+            "en": "Perkins remembers watching a favorite Winnie-the-Pooh movie with his daughters.",
+            "uz": "Perkins qizlari bilan Vinni Pux haqidagi sevimli filmni tomosha qilishni yaxshi ko‘rganini eslaydi.",
+            "start": 302.42,
+            "end": 306.35,
+            "words": [
+              302.54,
+              302.93,
+              303.39,
+              303.75,
+              303.8,
+              304.34,
+              304.99,
+              305.3,
+              305.46,
+              305.62
+            ]
+          },
+          {
+            "id": "s6-7",
+            "en": "One day, when his younger daughter was ten, he suggested watching it again.",
+            "uz": "Bir kuni kichik qizi o‘n yoshga to‘lganida, yana shu filmni ko‘rishni taklif qildi.",
+            "start": 306.36,
+            "end": 310.5,
+            "words": [
+              306.48,
+              306.7,
+              307.02,
+              307.24,
+              307.42,
+              307.68,
+              307.96,
+              308.16,
+              308.81,
+              308.92,
+              309.42,
+              309.79,
+              309.87
+            ]
+          },
+          {
+            "id": "s6-8",
+            "en": "She had already outgrown it.",
+            "uz": "Lekin qizi endi unga qiziqmas edi.",
+            "start": 310.45,
+            "end": 312.39,
+            "words": [
+              310.57,
+              310.73,
+              310.9,
+              311.47,
+              311.96
+            ]
+          },
+          {
+            "id": "s6-9",
+            "en": "He could still spend time with her, but that small tradition had quietly ended.",
+            "uz": "Otasi hali ham qizi bilan vaqt o‘tkazishi mumkin edi, biroq birgalikdagi o‘sha kichik an’ana tugagandi.",
+            "start": 312.34,
+            "end": 316.91,
+            "words": [
+              312.46,
+              312.57,
+              312.72,
+              312.98,
+              313.27,
+              313.55,
+              313.71,
+              314.12,
+              314.34,
+              314.58,
+              314.95,
+              315.53,
+              315.71,
+              316.34
+            ]
+          },
+          {
+            "id": "s6-10",
+            "en": "Had he known when it would disappear, he would have enjoyed it more often.",
+            "uz": "Agar bu uning oxirgi marta filmni birga tomosha qilishi ekanini oldindan bilganida, ehtimol, bundan ko‘proq zavqlangan bo‘lardi.",
+            "start": 316.95,
+            "end": 320.51,
+            "words": [
+              317.07,
+              317.18,
+              317.3,
+              317.62,
+              317.77,
+              317.84,
+              317.97,
+              318.88,
+              318.97,
+              319.12,
+              319.23,
+              319.58,
+              319.67,
+              319.89
+            ]
+          },
+          {
+            "id": "s6-11",
+            "en": "There is a last time you play a childhood game, a last summer before your closest friends move away, and a last opportunity to enjoy certain activities with your parents. Usually, these moments don’t announce themselves as the last.",
+            "uz": "Bunday imkoniyatlar odatda oxirgi marta yuz berayotganini bildirmaydi.",
+            "start": 320.58,
+            "end": 333.75,
+            "words": [
+              320.7,
+              320.83,
+              320.95,
+              320.99,
+              321.42,
+              321.74,
+              321.85,
+              322.09,
+              322.14,
+              322.67,
+              323.44,
+              323.48,
+              323.86,
+              324.18,
+              324.53,
+              324.64,
+              325.18,
+              325.5,
+              325.69,
+              326.45,
+              326.56,
+              326.6,
+              327.04,
+              327.69,
+              327.88,
+              328.19,
+              328.59,
+              329.22,
+              329.34,
+              329.44,
+              330.32,
+              330.93,
+              331.22,
+              331.6,
+              331.84,
+              332.21,
+              332.77,
+              332.91,
+              333
+            ]
+          },
+          {
+            "id": "s6-12",
+            "en": "Time bucketing helps you notice them before it’s too late.",
+            "uz": "Vaqt bo‘yicha rejalash ularni o‘tkazib yubormaslikka yordam beradi.",
+            "start": 333.75,
+            "end": 336.88,
+            "words": [
+              333.87,
+              334.16,
+              334.57,
+              334.88,
+              334.98,
+              335.37,
+              335.58,
+              336.01,
+              336.17,
+              336.37
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "heading": {
+          "en": "Not running out of money",
+          "uz": "Pulsiz qolmaslik"
+        },
+        "sentences": [
+          {
+            "id": "s7-1",
+            "en": "But how can you avoid running out of money?",
+            "uz": "Ammo hayotdan bahramand bo‘lish uchun pulni sarflab, keyinchalik mablag‘siz qolmaslik kerak.",
+            "start": 336.89,
+            "end": 339.28,
+            "words": [
+              337.01,
+              337.28,
+              337.51,
+              337.67,
+              337.8,
+              338.22,
+              338.49,
+              338.6,
+              338.68
+            ]
+          },
+          {
+            "id": "s7-2",
+            "en": "Perkins distinguishes between mortality risk, the possibility of dying early, and longevity risk, the possibility of outliving your savings.",
+            "uz": "Muallif ikki xil xavfni ajratadi. Birinchisi, kutilganidan erta vafot etish. Ikkinchisi, jamg‘armalar tugaganidan keyin ham uzoq umr ko‘rish.",
+            "start": 339.24,
+            "end": 347.89,
+            "words": [
+              339.36,
+              339.81,
+              340.49,
+              340.83,
+              341.48,
+              342.12,
+              342.19,
+              342.84,
+              342.93,
+              343.26,
+              344,
+              344.13,
+              344.75,
+              345.4,
+              345.48,
+              346.22,
+              346.44,
+              346.94,
+              347.07
+            ]
+          },
+          {
+            "id": "s7-3",
+            "en": "Life insurance can protect dependents against the first risk.",
+            "uz": "Hayot sug‘urtasi ayrim hollarda oilani birinchi xavfdan himoya qiladi.",
+            "start": 347.89,
+            "end": 351.31,
+            "words": [
+              348.01,
+              348.27,
+              348.75,
+              348.93,
+              349.3,
+              349.88,
+              350.25,
+              350.31,
+              350.73
+            ]
+          },
+          {
+            "id": "s7-4",
+            "en": "Lifetime income annuities are one possible tool for the second, exchanging a sum of money for regular lifelong payments.",
+            "uz": "Umrbod to‘lov beruvchi annuitet ikkinchi xavfni boshqarish vositalaridan biri hisoblanadi.",
+            "start": 351.31,
+            "end": 358.4,
+            "words": [
+              351.43,
+              351.92,
+              352.29,
+              352.82,
+              353.04,
+              353.3,
+              353.78,
+              354.08,
+              354.2,
+              354.29,
+              355.05,
+              355.59,
+              355.63,
+              355.89,
+              355.98,
+              356.29,
+              356.47,
+              357.04,
+              357.63
+            ]
+          },
+          {
+            "id": "s7-5",
+            "en": "They involve trade-offs, including reduced access to the original capital.",
+            "uz": "Bunday shartnomalarda ma’lum mablag‘ evaziga muntazam daromad olinadi, lekin boshlang‘ich puldan erkin foydalanish cheklanishi mumkin.",
+            "start": 358.35,
+            "end": 362.5,
+            "words": [
+              358.47,
+              358.59,
+              358.94,
+              359.73,
+              360.14,
+              360.59,
+              361.05,
+              361.17,
+              361.31,
+              361.7
+            ]
+          },
+          {
+            "id": "s7-6",
+            "en": "The broader principle is to plan for uncertainty rather than ignore it.",
+            "uz": "Asosiy tamoyil noaniqlikni inkor etish emas, uni rejaga kiritishdir.",
+            "start": 362.45,
+            "end": 366.5,
+            "words": [
+              362.57,
+              362.64,
+              363.02,
+              363.58,
+              363.71,
+              363.81,
+              364.22,
+              364.4,
+              365.25,
+              365.54,
+              365.7,
+              366.15
+            ]
+          },
+          {
+            "id": "s7-7",
+            "en": "Perkins introduces a survival threshold: an estimate of the resources needed for basic living expenses throughout your remaining years.",
+            "uz": "Perkins qolgan umr uchun zarur asosiy xarajatlarni qoplaydigan mablag‘ miqdorini aniqlashni taklif qiladi.",
+            "start": 366.48,
+            "end": 374.37,
+            "words": [
+              366.6,
+              367.06,
+              367.72,
+              367.78,
+              368.44,
+              369.37,
+              369.46,
+              369.99,
+              370.08,
+              370.16,
+              370.79,
+              371.09,
+              371.24,
+              371.75,
+              372.03,
+              372.65,
+              373.1,
+              373.22,
+              373.68
+            ]
+          },
+          {
+            "id": "s7-8",
+            "en": "His calculations are illustrative, not guarantees. Actual planning must account for inflation, uncertain returns, healthcare, dependents, and unexpected events.",
+            "uz": "Bunda inflyatsiya, tibbiy xarajatlar, oilaviy majburiyatlar, investitsiyalarning noma’lum daromadi va favqulodda hodisalar hisobga olinishi kerak. Muallifning hisob-kitoblari kafolat emas.",
+            "start": 374.36,
+            "end": 384.74,
+            "words": [
+              374.48,
+              374.6,
+              375.32,
+              375.46,
+              376.38,
+              376.66,
+              377.8,
+              378.22,
+              378.64,
+              378.99,
+              379.33,
+              379.48,
+              380.41,
+              380.83,
+              381.72,
+              382.45,
+              383.15,
+              383.43,
+              384.05
+            ]
+          },
+          {
+            "id": "s7-9",
+            "en": "His book is primarily for people who have enough resources to make meaningful spending choices.",
+            "uz": "Kitob, avvalo, asosiy ehtiyojlarini qoplagandan keyin pulni qanday ishlatish borasida tanlovga ega insonlarga qaratilgan.",
+            "start": 384.77,
+            "end": 389.96,
+            "words": [
+              384.89,
+              385.03,
+              385.27,
+              385.39,
+              386.06,
+              386.21,
+              386.59,
+              386.74,
+              386.9,
+              387.29,
+              387.88,
+              388,
+              388.2,
+              388.76,
+              389.19
+            ]
+          },
+          {
+            "id": "s7-10",
+            "en": "The book cites a 2018 study in which retirees who began retirement with at least five hundred thousand dollars in assets had drawn down a median of only about twelve percent over twenty years or until death.",
+            "uz": "Kitobda 2018-yilda o‘tkazilgan bir tadqiqot keltiriladi. Pensiya boshida kamida besh yuz ming dollarlik aktivga ega bo‘lgan kishilar yigirma yil davomida yoki vafot etguniga qadar aktivlarining median hisobda atigi o‘n ikki foizini sarflagan.",
+            "start": 389.93,
+            "end": 402.58,
+            "words": [
+              390.05,
+              390.15,
+              390.41,
+              390.72,
+              390.78,
+              391.58,
+              392.09,
+              392.2,
+              392.43,
+              393.14,
+              393.23,
+              393.58,
+              394.18,
+              394.36,
+              394.43,
+              394.72,
+              395.08,
+              395.39,
+              395.75,
+              396.11,
+              396.21,
+              396.93,
+              397.04,
+              397.37,
+              397.6,
+              397.63,
+              398.13,
+              398.27,
+              398.63,
+              398.91,
+              399.31,
+              399.87,
+              400.12,
+              400.47,
+              401.14,
+              401.59,
+              401.93
+            ]
+          },
+          {
+            "id": "s7-11",
+            "en": "That finding does not prove every retiree saved too much, but it illustrates how reluctant some people are to spend what they have accumulated.",
+            "uz": "Bu ularning barchasi keragidan ortiq pul jamg‘arganini isbotlamaydi. Lekin uzoq yillar yig‘ishga o‘rgangan odamga sarflashga o‘tish ham qiyin bo‘lishi mumkinligini ko‘rsatadi.",
+            "start": 402.59,
+            "end": 410.46,
+            "words": [
+              402.71,
+              402.88,
+              403.29,
+              403.47,
+              403.75,
+              404.08,
+              404.43,
+              405.02,
+              405.36,
+              405.55,
+              406.19,
+              406.3,
+              406.41,
+              406.97,
+              407.12,
+              407.75,
+              407.99,
+              408.33,
+              408.51,
+              408.64,
+              409.08,
+              409.23,
+              409.35,
+              409.49
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "heading": {
+          "en": "Your net worth peak",
+          "uz": "Boylik cho‘qqisi"
+        },
+        "sentences": [
+          {
+            "id": "s8-1",
+            "en": "Once financial security is established, Perkins suggests identifying your net worth peak. Rather than choosing an arbitrary sum and promising to stop accumulating when you reach it, consider the stage of life when building more wealth may no longer be the best use of your resources.",
+            "uz": "Moliyaviy xavfsizlikka erishilgach, sof boylik qaysi yoshda eng yuqori nuqtaga yetishi haqida o‘ylash mumkin.",
+            "start": 410.45,
+            "end": 425.8,
+            "words": [
+              410.57,
+              410.83,
+              411.28,
+              411.77,
+              411.92,
+              412.67,
+              413.2,
+              413.81,
+              414.52,
+              414.64,
+              414.92,
+              415.25,
+              416,
+              416.25,
+              416.43,
+              416.81,
+              416.89,
+              417.56,
+              417.96,
+              418.1,
+              418.59,
+              418.68,
+              419.04,
+              419.7,
+              419.82,
+              419.97,
+              420.24,
+              420.56,
+              421.01,
+              421.12,
+              421.46,
+              421.59,
+              421.85,
+              422.09,
+              422.42,
+              422.77,
+              423.13,
+              423.28,
+              423.49,
+              423.87,
+              424.01,
+              424.11,
+              424.51,
+              424.73,
+              424.82,
+              424.94
+            ]
+          },
+          {
+            "id": "s8-2",
+            "en": "In his simulations, this often occurs between forty-five and sixty, although circumstances differ.",
+            "uz": "Perkinsning ayrim hisoblash modellarida bu nuqta qirq besh yoshdan oltmish yoshgacha bo‘lgan davrga to‘g‘ri keladi. Har kimning sharoiti turlicha.",
+            "start": 425.73,
+            "end": 431.68,
+            "words": [
+              425.85,
+              425.95,
+              426.15,
+              427.18,
+              427.36,
+              427.67,
+              428.05,
+              428.41,
+              429.1,
+              429.25,
+              430.04,
+              430.29,
+              431.06
+            ]
+          },
+          {
+            "id": "s8-3",
+            "en": "It doesn’t mean quitting a job you love; it means reconsidering whether your wealth needs to keep growing.",
+            "uz": "Bu ishni tashlash kerak degani emas. Faqat yana ko‘proq boylik yig‘ish qolgan vaqt va kuchingizdan foydalanishning eng yaxshi usulimi, degan savolni o‘rtaga qo‘yadi.",
+            "start": 431.67,
+            "end": 437.44,
+            "words": [
+              431.79,
+              431.88,
+              432.13,
+              432.37,
+              432.74,
+              432.78,
+              433.14,
+              433.25,
+              434.01,
+              434.12,
+              434.38,
+              435.26,
+              435.51,
+              435.62,
+              436.13,
+              436.38,
+              436.46,
+              436.78
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "heading": {
+          "en": "Giving at the right time",
+          "uz": "O‘z vaqtida berish"
+        },
+        "sentences": [
+          {
+            "id": "s9-1",
+            "en": "And what about leaving money to your children? Perkins argues that giving money at the right time can matter more than giving the largest possible amount.",
+            "uz": "Farzandlarga meros qoldirish masalasida ham vaqt muhim.",
+            "start": 437.49,
+            "end": 445.64,
+            "words": [
+              437.61,
+              437.71,
+              437.88,
+              438.12,
+              438.46,
+              438.72,
+              438.85,
+              438.98,
+              439.83,
+              440.23,
+              440.66,
+              440.78,
+              441.17,
+              441.42,
+              441.54,
+              441.63,
+              442,
+              442.47,
+              442.67,
+              442.94,
+              443.38,
+              443.56,
+              443.85,
+              443.91,
+              444.49,
+              444.99
+            ]
+          },
+          {
+            "id": "s9-2",
+            "en": "The American inheritance data he cites shows that receiving an inheritance is most common around age sixty.",
+            "uz": "Muallif keltirgan Amerika ma’lumotlarida meros olish eng ko‘p oltmish yosh atrofida uchraydi.",
+            "start": 445.62,
+            "end": 451.83,
+            "words": [
+              445.74,
+              445.86,
+              446.29,
+              446.88,
+              447.13,
+              447.29,
+              447.81,
+              448.13,
+              448.27,
+              448.78,
+              448.85,
+              449.49,
+              449.67,
+              450.02,
+              450.43,
+              450.8,
+              451.06
+            ]
+          },
+          {
+            "id": "s9-3",
+            "en": "By then, many of the financial challenges of early adulthood have already passed. Imagine helping your child buy a home at thirty rather than leaving them the same money at sixty.",
+            "uz": "Lekin uy olish yoki farzandlarni tarbiyalash bilan bog‘liq katta ehtiyojlar ko‘pincha undan oldin paydo bo‘ladi.",
+            "start": 451.77,
+            "end": 461.73,
+            "words": [
+              451.89,
+              452.03,
+              452.6,
+              452.87,
+              452.97,
+              453.04,
+              453.53,
+              454.07,
+              454.16,
+              454.47,
+              455.03,
+              455.19,
+              455.59,
+              456.51,
+              456.9,
+              457.25,
+              457.36,
+              457.72,
+              457.91,
+              457.96,
+              458.3,
+              458.41,
+              459.09,
+              459.37,
+              459.57,
+              459.87,
+              460.05,
+              460.11,
+              460.47,
+              460.8,
+              460.93
+            ]
+          },
+          {
+            "id": "s9-4",
+            "en": "Perkins describes Virginia Colin, who struggled to raise four children after a divorce.",
+            "uz": "Virjiniya Kolin ajrashganidan so‘ng to‘rt nafar farzandini katta qilishda qiynalgan.",
+            "start": 461.7,
+            "end": 466.85,
+            "words": [
+              461.82,
+              462.21,
+              462.78,
+              463.26,
+              463.92,
+              464.02,
+              464.44,
+              464.55,
+              464.89,
+              465.18,
+              465.67,
+              466,
+              466.03
+            ]
+          },
+          {
+            "id": "s9-5",
+            "en": "At forty-nine, once financially stable, she inherited a hundred and thirty thousand dollars.",
+            "uz": "Moliyaviy holatini yaxshilab olgan qirq to‘qqiz yoshida unga yuz o‘ttiz ming dollar meros tegdi.",
+            "start": 466.84,
+            "end": 472.48,
+            "words": [
+              466.96,
+              467.08,
+              468,
+              468.25,
+              468.78,
+              469.52,
+              469.67,
+              470.25,
+              470.31,
+              470.71,
+              470.87,
+              471.19,
+              471.71
+            ]
+          },
+          {
+            "id": "s9-6",
+            "en": "It was welcome, but would have made a much greater difference earlier.",
+            "uz": "Pul foydali edi, ammo ancha oldin kelganida hayotidagi qiyinchiliklarni yengillashtirishga ko‘proq yordam bergan bo‘lardi.",
+            "start": 472.44,
+            "end": 476.04,
+            "words": [
+              472.56,
+              472.66,
+              472.83,
+              473.39,
+              473.62,
+              473.79,
+              473.9,
+              474.09,
+              474.13,
+              474.51,
+              474.83,
+              475.26
+            ]
+          },
+          {
+            "id": "s9-7",
+            "en": "The same applies to charity.",
+            "uz": "Xayriya ham shunday.",
+            "start": 476.03,
+            "end": 477.89,
+            "words": [
+              476.15,
+              476.23,
+              476.56,
+              476.96,
+              477.07
+            ]
+          },
+          {
+            "id": "s9-8",
+            "en": "Funding education or relieving suffering today can create benefits for years.",
+            "uz": "Bugun ta’lim olishga ko‘maklashish yoki muhtoj insonning azobini kamaytirish kelajakdagi ko‘p yillarga ta’sir qilishi mumkin.",
+            "start": 477.82,
+            "end": 482.75,
+            "words": [
+              477.94,
+              478.3,
+              478.96,
+              479.15,
+              479.59,
+              480.05,
+              480.57,
+              480.77,
+              481.16,
+              481.68,
+              481.84
+            ]
+          },
+          {
+            "id": "s9-9",
+            "en": "Perkins suggests deliberately allocating what you want to give, while protecting your own financial security, rather than leaving the amount and timing to chance.",
+            "uz": "O‘z moliyaviy xavfsizligingizni saqlagan holda qancha va qachon yordam berishni ongli belgilash muhim.",
+            "start": 482.69,
+            "end": 491.53,
+            "words": [
+              482.81,
+              483.21,
+              483.88,
+              484.56,
+              485.16,
+              485.28,
+              485.4,
+              485.62,
+              485.71,
+              486.16,
+              486.41,
+              486.94,
+              487.13,
+              487.4,
+              487.87,
+              488.68,
+              488.96,
+              489.1,
+              489.44,
+              489.56,
+              490,
+              490.17,
+              490.63,
+              490.75
+            ]
+          },
+          {
+            "id": "s9-10",
+            "en": "And your children can inherit more than money.",
+            "uz": "Farzandlaringizga faqat pul emas, birgalikda o‘tkazilgan vaqtni ham qoldirasiz.",
+            "start": 491.55,
+            "end": 494.13,
+            "words": [
+              491.67,
+              491.8,
+              491.91,
+              492.4,
+              492.58,
+              492.99,
+              493.32,
+              493.48
+            ]
+          },
+          {
+            "id": "s9-11",
+            "en": "Time with you is something no future financial gift can recreate.",
+            "uz": "Bunday xotiralarni hech qanday meros qayta yaratib bera olmaydi.",
+            "start": 494.08,
+            "end": 498.04,
+            "words": [
+              494.2,
+              494.51,
+              494.69,
+              494.92,
+              495.04,
+              495.47,
+              495.72,
+              496.13,
+              496.64,
+              496.99,
+              497.14
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s10",
+        "heading": {
+          "en": "Bold, not foolish",
+          "uz": "Dadil, lekin ehtiyotkor"
+        },
+        "sentences": [
+          {
+            "id": "s10-1",
+            "en": "The final principle is to be bold without being foolish.",
+            "uz": "Muallifning oxirgi tamoyili ehtiyotkorlikni yo‘qotmasdan dadil bo‘lishdir.",
+            "start": 498.07,
+            "end": 501.81,
+            "words": [
+              498.19,
+              498.26,
+              498.63,
+              499.2,
+              499.33,
+              499.44,
+              499.58,
+              500.18,
+              500.71,
+              501.01
+            ]
+          },
+          {
+            "id": "s10-2",
+            "en": "Look for opportunities with large potential benefits and manageable downsides. Changing careers when you have few obligations and time to recover may be less risky than doing so decades later.",
+            "uz": "Hali majburiyatlari kam va xatodan keyin tiklanish uchun vaqti ko‘p insonning kasbini o‘zgartirishi keyingi davrga qaraganda osonroq bo‘lishi mumkin.",
+            "start": 501.81,
+            "end": 513.2,
+            "words": [
+              501.93,
+              502.11,
+              502.28,
+              503.03,
+              503.19,
+              503.62,
+              504.05,
+              504.65,
+              504.86,
+              505.43,
+              506.5,
+              506.93,
+              507.46,
+              507.57,
+              507.69,
+              507.87,
+              508.23,
+              509.02,
+              509.15,
+              509.41,
+              509.52,
+              510.25,
+              510.41,
+              510.55,
+              510.88,
+              511.33,
+              511.5,
+              511.76,
+              511.98,
+              512.56
+            ]
+          },
+          {
+            "id": "s10-3",
+            "en": "Even a failed attempt can provide lessons and the satisfaction of having tried.",
+            "uz": "Muvaffaqiyatsiz urinishdan olingan saboqning ham qiymati bor.",
+            "start": 513.13,
+            "end": 517.72,
+            "words": [
+              513.25,
+              513.49,
+              513.54,
+              513.99,
+              514.5,
+              514.65,
+              515.02,
+              515.62,
+              515.74,
+              515.8,
+              516.66,
+              516.75,
+              517.05
+            ]
+          },
+          {
+            "id": "s10-4",
+            "en": "But risking financial ruin is different from accepting a temporary setback.",
+            "uz": "Biroq moliyaviy halokat xavfi bilan vaqtinchalik noqulaylik bir narsa emas.",
+            "start": 517.73,
+            "end": 522.11,
+            "words": [
+              517.85,
+              517.97,
+              518.4,
+              518.89,
+              519.32,
+              519.54,
+              519.97,
+              520.14,
+              520.64,
+              520.68,
+              521.27
+            ]
+          },
+          {
+            "id": "s10-5",
+            "en": "Consider both the cost of failure and the cost of never trying.",
+            "uz": "Qaror qabul qilayotganda nafaqat urinishning, balki hech qachon urinib ko‘rmaslikning ham narxini o‘ylang.",
+            "start": 522.08,
+            "end": 526.17,
+            "words": [
+              522.2,
+              522.62,
+              522.92,
+              523,
+              523.45,
+              523.53,
+              524.23,
+              524.47,
+              524.54,
+              524.98,
+              525.07,
+              525.44
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s11",
+        "heading": {
+          "en": "Your next step",
+          "uz": "Keyingi qadam"
+        },
+        "sentences": [
+          {
+            "id": "s11-1",
+            "en": "Today, think of one experience you’ve been putting off.",
+            "uz": "Bugun ortga surib yurgan bitta orzuingizni eslang.",
+            "start": 526.17,
+            "end": 529.38,
+            "words": [
+              526.29,
+              526.96,
+              527.17,
+              527.31,
+              527.55,
+              528.22,
+              528.34,
+              528.5,
+              528.8
+            ]
+          },
+          {
+            "id": "s11-2",
+            "en": "Ask yourself why you’re waiting, what waiting will actually improve, and whether the opportunity will still exist when you’re ready.",
+            "uz": "Nega kutyapsiz? Kutish natijani yaxshilaydimi? Tayyor bo‘lgan paytingizda imkoniyat hali mavjud bo‘ladimi?",
+            "start": 529.38,
+            "end": 536.53,
+            "words": [
+              529.5,
+              529.77,
+              530.18,
+              530.53,
+              530.67,
+              531.42,
+              531.58,
+              531.97,
+              532.17,
+              532.64,
+              533.47,
+              533.58,
+              533.83,
+              533.97,
+              534.61,
+              534.76,
+              535.12,
+              535.62,
+              535.77,
+              535.91
+            ]
+          },
+          {
+            "id": "s11-3",
+            "en": "If it’s financially realistic, give it a place in your calendar rather than leaving it in an imaginary future.",
+            "uz": "Agar moliyaviy jihatdan imkoningiz bo‘lsa, ushbu tajribaga taqvimingizdan haqiqiy joy ajrating.",
+            "start": 536.52,
+            "end": 542.5,
+            "words": [
+              536.64,
+              536.75,
+              536.91,
+              537.49,
+              538.38,
+              538.53,
+              538.59,
+              538.64,
+              538.99,
+              539.05,
+              539.17,
+              539.89,
+              540.17,
+              540.37,
+              540.7,
+              540.84,
+              540.99,
+              541.09,
+              541.74
+            ]
+          },
+          {
+            "id": "s11-4",
+            "en": "Die with Zero isn’t really about reaching a balance of exactly zero.",
+            "uz": "Die with Zero kitobining maqsadi umr oxirida hisobingizda aynan nol dollar qolishi emas.",
+            "start": 542.48,
+            "end": 546.78,
+            "words": [
+              542.6,
+              542.82,
+              543.02,
+              543.52,
+              543.8,
+              544.16,
+              544.42,
+              544.77,
+              544.82,
+              545.27,
+              545.39,
+              546.06
+            ]
+          },
+          {
+            "id": "s11-5",
+            "en": "It’s about reaching the end of your life knowing that the time you spent earning money helped you create a life worth remembering.",
+            "uz": "Maqsad pul topishga sarflagan vaqtingiz mazmunli va eslashga arzigulik hayot yaratganini anglashdir.",
+            "start": 546.73,
+            "end": 553.32,
+            "words": [
+              546.85,
+              546.99,
+              547.21,
+              547.63,
+              547.77,
+              547.98,
+              548.08,
+              548.2,
+              548.7,
+              549.05,
+              549.17,
+              549.26,
+              549.65,
+              549.76,
+              550.12,
+              550.39,
+              550.93,
+              551.17,
+              551.26,
+              551.63,
+              551.7,
+              552.14,
+              552.46
+            ]
+          },
+          {
+            "id": "s11-6",
+            "en": "The goal is not to leave the world with the least money. It’s to leave it with the fewest missed opportunities that were within your power to pursue.",
+            "uz": "Boyligingizning qiymati siz to‘play olgan raqamlardagina emas, ular yordamida amalga oshirgan imkoniyatlaringizda namoyon bo‘ladi.",
+            "start": 553.31,
+            "end": 561.23,
+            "words": [
+              553.43,
+              553.51,
+              553.89,
+              554.05,
+              554.34,
+              554.46,
+              554.7,
+              554.79,
+              555.16,
+              555.31,
+              555.39,
+              555.84,
+              556.57,
+              556.72,
+              556.84,
+              557.11,
+              557.22,
+              557.39,
+              557.47,
+              558.06,
+              558.38,
+              559.23,
+              559.35,
+              559.48,
+              559.89,
+              560.04,
+              560.45,
+              560.58
+            ]
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "term": "gratification",
+        "uz": "zavq, qoniqish",
+        "definition": "the pleasure of getting what you want",
+        "example": "Saving money often means delaying gratification.",
+        "exampleUz": "Pul yig‘ish ko‘pincha zavqni keyinga surishni anglatadi."
+      },
+      {
+        "term": "postpone",
+        "forms": [
+          "postponing"
+        ],
+        "uz": "ortga surmoq",
+        "definition": "to move something to a later time",
+        "example": "Don’t postpone the trip forever.",
+        "exampleUz": "Sayohatni abadiy ortga surmang."
+      },
+      {
+        "term": "experience",
+        "forms": [
+          "experiences"
+        ],
+        "uz": "tajriba, kechinma",
+        "definition": "something that happens to you and that you remember",
+        "example": "A good experience can bring joy for years.",
+        "exampleUz": "Yaxshi tajriba yillar davomida quvonch keltirishi mumkin."
+      },
+      {
+        "term": "memory dividend",
+        "uz": "xotiralar dividendi",
+        "definition": "the extra joy you get later from remembering an experience",
+        "example": "Old photos pay a memory dividend.",
+        "exampleUz": "Eski suratlar xotiralar dividendini beradi."
+      },
+      {
+        "term": "inheritance",
+        "uz": "meros",
+        "definition": "money or property you receive after someone dies",
+        "example": "She received an inheritance at forty-nine.",
+        "exampleUz": "U qirq to‘qqiz yoshida meros oldi."
+      },
+      {
+        "term": "annuity",
+        "forms": [
+          "annuities"
+        ],
+        "uz": "annuitet (umrbod to‘lov)",
+        "definition": "a contract that pays you regular money for life",
+        "example": "An annuity can protect you from outliving your savings.",
+        "exampleUz": "Annuitet jamg‘armangiz tugab qolishidan himoya qilishi mumkin."
+      },
+      {
+        "term": "net worth",
+        "uz": "sof boylik",
+        "definition": "what you own minus what you owe",
+        "example": "His net worth peaked at fifty-five.",
+        "exampleUz": "Uning sof boyligi ellik besh yoshda eng yuqori nuqtaga yetdi."
+      },
+      {
+        "term": "recklessly",
+        "uz": "o‘ylamasdan, betavakkal",
+        "definition": "without thinking about the danger or results",
+        "example": "Don’t borrow money recklessly.",
+        "exampleUz": "O‘ylamasdan qarz olmang."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What is the memory dividend?",
+        "promptUz": "Xotiralar dividendi nima?",
+        "options": [
+          "Interest that a bank pays on savings",
+          "The joy we keep getting from remembering an experience",
+          "Money that parents leave to their children"
+        ],
+        "optionsUz": [
+          "Bank jamg‘armaga to‘laydigan foiz",
+          "Tajribani eslash orqali qayta-qayta olinadigan quvonch",
+          "Ota-onalar farzandlariga qoldiradigan pul"
+        ],
+        "answer": 1,
+        "explanationUz": "Tajriba sodir bo‘lgan kun bilan tugamaydi: suratlar va suhbatlar orqali u yillar davomida quvonch keltiradi."
+      },
+      {
+        "id": "q2",
+        "prompt": "Why does Perkins suggest giving money to children earlier?",
+        "promptUz": "Nega Perkins farzandlarga pulni ertaroq berishni taklif qiladi?",
+        "options": [
+          "Because it is a legal rule",
+          "Because money helps most when the big needs appear, often before sixty",
+          "Because older people should not have money"
+        ],
+        "optionsUz": [
+          "Chunki bu qonun talabi",
+          "Chunki pul katta ehtiyojlar paydo bo‘lganda — ko‘pincha oltmish yoshdan oldin — eng ko‘p foyda beradi",
+          "Chunki keksalarda pul bo‘lmasligi kerak"
+        ],
+        "answer": 1,
+        "explanationUz": "Meros ko‘pincha oltmish yosh atrofida keladi, uy olish va bola tarbiyalash kabi ehtiyojlar esa undan ancha oldin paydo bo‘ladi."
+      },
+      {
+        "id": "q3",
+        "prompt": "What are time buckets?",
+        "promptUz": "Vaqt savatlari nima?",
+        "options": [
+          "Five- or ten-year periods with the experiences that fit each one",
+          "A special savings account",
+          "A list of things to buy before retirement"
+        ],
+        "optionsUz": [
+          "Har biriga mos tajribalar yozilgan besh yoki o‘n yillik davrlar",
+          "Maxsus jamg‘arma hisobi",
+          "Pensiyadan oldin sotib olinadigan narsalar ro‘yxati"
+        ],
+        "answer": 0,
+        "explanationUz": "Qolgan umringizni davrlarga bo‘lib, har bir tajribani eng mazmunli bo‘ladigan davrga joylaysiz."
+      }
+    ],
+    "takeaway": {
+      "en": "Choose one experience you keep postponing and give it a real date in your calendar.",
+      "uz": "Doimo ortga surayotgan bitta tajribani tanlang va unga taqvimingizdan aniq sana ajrating."
+    },
+    "audio": {
+      "url": "/audio/die-with-zero.mp3",
+      "voice": "AI narrator",
+      "durationSec": 561.24
+    },
+    "audioAlt": {
+      "uz": {
+        "url": "/audio/die-with-zero.uz.mp3",
+        "voice": "AI narrator",
+        "durationSec": 577.57,
+        "timings": {
+          "s1-1": [
+            0,
+            5.31
+          ],
+          "s1-2": [
+            5.43,
+            15.3
+          ],
+          "s1-3": [
+            15.34,
+            19.81
+          ],
+          "s1-4": [
+            19.81,
+            24.9
+          ],
+          "s1-5": [
+            25.05,
+            30.25
+          ],
+          "s1-6": [
+            30.27,
+            33.81
+          ],
+          "s1-7": [
+            33.8,
+            39.53
+          ],
+          "s1-8": [
+            39.55,
+            42.82
+          ],
+          "s1-9": [
+            42.8,
+            48.26
+          ],
+          "s1-10": [
+            48.29,
+            57.78
+          ],
+          "s1-11": [
+            57.79,
+            61.36
+          ],
+          "s1-12": [
+            61.33,
+            66.46
+          ],
+          "s2-1": [
+            66.48,
+            74.23
+          ],
+          "s2-2": [
+            74.22,
+            81.71
+          ],
+          "s2-3": [
+            81.67,
+            87.67
+          ],
+          "s2-4": [
+            87.64,
+            90.55
+          ],
+          "s2-5": [
+            90.55,
+            98.19
+          ],
+          "s2-6": [
+            98.15,
+            108.13
+          ],
+          "s2-7": [
+            108.16,
+            113.7
+          ],
+          "s2-8": [
+            113.64,
+            120.3
+          ],
+          "s3-1": [
+            120.36,
+            132.9
+          ],
+          "s3-2": [
+            132.87,
+            144.01
+          ],
+          "s3-3": [
+            144.06,
+            155.18
+          ],
+          "s4-1": [
+            155.25,
+            159.77
+          ],
+          "s4-2": [
+            159.78,
+            162.89
+          ],
+          "s4-3": [
+            162.91,
+            169.4
+          ],
+          "s4-4": [
+            169.39,
+            177.98
+          ],
+          "s4-5": [
+            177.99,
+            183.96
+          ],
+          "s4-6": [
+            183.93,
+            187.96
+          ],
+          "s4-7": [
+            187.93,
+            194.62
+          ],
+          "s4-8": [
+            194.58,
+            203.46
+          ],
+          "s4-9": [
+            203.43,
+            208.99
+          ],
+          "s4-10": [
+            208.99,
+            214.51
+          ],
+          "s4-11": [
+            214.46,
+            219.33
+          ],
+          "s4-12": [
+            219.28,
+            222.14
+          ],
+          "s4-13": [
+            222.12,
+            228.08
+          ],
+          "s4-14": [
+            228.05,
+            234.04
+          ],
+          "s5-1": [
+            234.03,
+            240.98
+          ],
+          "s5-2": [
+            241.07,
+            246.26
+          ],
+          "s5-3": [
+            246.23,
+            250.72
+          ],
+          "s5-4": [
+            250.7,
+            255.65
+          ],
+          "s5-5": [
+            255.62,
+            261.51
+          ],
+          "s5-6": [
+            261.48,
+            267.92
+          ],
+          "s5-7": [
+            267.9,
+            271.16
+          ],
+          "s5-8": [
+            271.16,
+            278.04
+          ],
+          "s5-9": [
+            277.98,
+            281.21
+          ],
+          "s5-10": [
+            281.18,
+            291.04
+          ],
+          "s6-1": [
+            291.14,
+            296.4
+          ],
+          "s6-2": [
+            296.44,
+            300.68
+          ],
+          "s6-3": [
+            300.69,
+            303.24
+          ],
+          "s6-4": [
+            303.25,
+            315.38
+          ],
+          "s6-5": [
+            315.34,
+            320.98
+          ],
+          "s6-6": [
+            321.04,
+            326.31
+          ],
+          "s6-7": [
+            326.32,
+            330.8
+          ],
+          "s6-8": [
+            330.83,
+            332.96
+          ],
+          "s6-9": [
+            332.98,
+            338.79
+          ],
+          "s6-10": [
+            338.83,
+            346.13
+          ],
+          "s6-11": [
+            346.15,
+            350.2
+          ],
+          "s6-12": [
+            350.2,
+            354.17
+          ],
+          "s7-1": [
+            354.23,
+            359.31
+          ],
+          "s7-2": [
+            359.38,
+            368.36
+          ],
+          "s7-3": [
+            368.34,
+            372.54
+          ],
+          "s7-4": [
+            372.57,
+            377.59
+          ],
+          "s7-5": [
+            377.59,
+            385.23
+          ],
+          "s7-6": [
+            385.28,
+            389.85
+          ],
+          "s7-7": [
+            389.85,
+            395.8
+          ],
+          "s7-8": [
+            395.79,
+            407.33
+          ],
+          "s7-9": [
+            407.31,
+            414.59
+          ],
+          "s7-10": [
+            414.6,
+            429.43
+          ],
+          "s7-11": [
+            429.4,
+            439.21
+          ],
+          "s8-1": [
+            439.26,
+            445.28
+          ],
+          "s8-2": [
+            445.28,
+            453.26
+          ],
+          "s8-3": [
+            453.24,
+            462.37
+          ],
+          "s9-1": [
+            462.4,
+            465.56
+          ],
+          "s9-2": [
+            465.56,
+            471.05
+          ],
+          "s9-3": [
+            471.01,
+            477.56
+          ],
+          "s9-4": [
+            477.57,
+            482.29
+          ],
+          "s9-5": [
+            482.26,
+            487.51
+          ],
+          "s9-6": [
+            487.53,
+            494.48
+          ],
+          "s9-7": [
+            494.47,
+            495.68
+          ],
+          "s9-8": [
+            495.65,
+            502.55
+          ],
+          "s9-9": [
+            502.53,
+            508.5
+          ],
+          "s9-10": [
+            508.47,
+            512.85
+          ],
+          "s9-11": [
+            512.83,
+            516.61
+          ],
+          "s10-1": [
+            516.6,
+            521.08
+          ],
+          "s10-2": [
+            521.09,
+            529.23
+          ],
+          "s10-3": [
+            529.16,
+            532.52
+          ],
+          "s10-4": [
+            532.49,
+            536.94
+          ],
+          "s10-5": [
+            536.9,
+            542.85
+          ],
+          "s11-1": [
+            542.85,
+            545.8
+          ],
+          "s11-2": [
+            545.81,
+            551.89
+          ],
+          "s11-3": [
+            551.85,
+            557.73
+          ],
+          "s11-4": [
+            557.71,
+            563.47
+          ],
+          "s11-5": [
+            563.47,
+            570.02
+          ],
+          "s11-6": [
+            570.02,
+            577.54
+          ]
+        }
+      }
+    }
+  }
+}

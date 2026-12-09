@@ -1,0 +1,3003 @@
+{
+  "slug": "the-intelligent-investor",
+  "title": "The Intelligent Investor",
+  "titleUz": "Aqlli investor",
+  "author": "Benjamin Graham",
+  "topic": "practical",
+  "durationMin": 10,
+  "level": "advanced",
+  "languages": [
+    "en",
+    "uz"
+  ],
+  "isFree": true,
+  "isPublished": true,
+  "coverColor": "#1F4A3A",
+  "coverImage": "/covers/the-intelligent-investor.webp",
+  "tagline": "Janob Bozor, xavfsizlik zaxirasi va sabr: olomonga ergashmasdan investitsiya qilish.",
+  "intro": "Hatto Isaak Nyuton ham bozor hayajoniga berilib katta pul yo‘qotgan. Bu darsda Benjamin Gremning investitsiya va spekulyatsiya farqi, «Janob Bozor» timsoli va xavfsizlik zaxirasi tamoyilini o‘rganasiz — kelajakni bashorat qilishga muhtoj bo‘lmagan yondashuv.",
+  "learnPoints": [
+    "Investitsiya va spekulyatsiya o‘rtasidagi farq",
+    "Janob Bozor: narx tebranishlariga qanday qarash kerak",
+    "Xavfsizlik zaxirasi va diversifikatsiya",
+    "Himoyaviy investor uchun oddiy, barqaror reja"
+  ],
+  "attribution": "Independent Bookly summary and commentary on “The Intelligent Investor” by Benjamin Graham. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
+  "sortOrder": 9,
+  "content": {
+    "sections": [
+      {
+        "id": "s1",
+        "heading": {
+          "en": "Even Newton lost",
+          "uz": "Hatto Nyuton ham yutqazdi"
+        },
+        "sentences": [
+          {
+            "id": "s1-1",
+            "en": "When everyone around you is convinced of something, how do you know whether they’re right or simply following one another?",
+            "uz": "Atrofingizdagi hamma bir fikrga ishonsa, ular haq ekanini yoki shunchaki bir-biriga ergashayotganini qanday bilasiz?",
+            "start": 0,
+            "end": 6.28,
+            "words": [
+              0,
+              0.2,
+              0.62,
+              1.01,
+              1.17,
+              1.29,
+              1.86,
+              1.94,
+              2.7,
+              2.89,
+              2.97,
+              3.11,
+              3.3,
+              3.58,
+              3.76,
+              4.36,
+              4.6,
+              4.96,
+              5.5,
+              5.63
+            ]
+          },
+          {
+            "id": "s1-2",
+            "en": "Discover more about today’s book, The Intelligent Investor by Benjamin Graham, on the Bookly app.",
+            "uz": "Bugun Benjamin Gremning «Aqlli investor», ya’ni The Intelligent Investor kitobini o‘rganamiz. Ushbu asar haqida ko‘proq ma’lumotni Bookly ilovasidan olishingiz mumkin.",
+            "start": 6.39,
+            "end": 12.17,
+            "words": [
+              6.51,
+              6.94,
+              7.24,
+              7.47,
+              7.89,
+              8.46,
+              8.57,
+              9.18,
+              9.84,
+              10.02,
+              10.53,
+              11.09,
+              11.28,
+              11.34,
+              11.7
+            ]
+          },
+          {
+            "id": "s1-3",
+            "en": "In 1720, Isaac Newton invested in the South Sea Company and sold his shares at a substantial profit.",
+            "uz": "1720-yilda Isaak Nyuton Janubiy dengiz kompaniyasining aksiyalariga sarmoya kiritib, ularni katta foyda bilan sotdi.",
+            "start": 12.43,
+            "end": 19.28,
+            "words": [
+              12.55,
+              12.65,
+              13.86,
+              14.21,
+              14.6,
+              15.16,
+              15.26,
+              15.32,
+              15.72,
+              15.96,
+              16.61,
+              16.72,
+              17.05,
+              17.19,
+              17.66,
+              17.77,
+              17.81,
+              18.57
+            ]
+          },
+          {
+            "id": "s1-4",
+            "en": "According to the account included in Jason Zweig’s commentary on Graham’s book, Newton later returned to the market as excitement intensified, bought at a much higher price, and suffered an enormous loss.",
+            "uz": "Jeyson Zvaygning kitobga qo‘shgan sharhida aytilishicha, keyinchalik bozor atrofidagi hayajon kuchayganda Nyuton yana aksiyalar sotib olgan. Bu safar ancha yuqori narxda xarid qilgan va katta zarar ko‘rgan.",
+            "start": 19.39,
+            "end": 31.14,
+            "words": [
+              19.51,
+              19.88,
+              19.98,
+              20.11,
+              20.52,
+              20.99,
+              21.11,
+              21.51,
+              21.97,
+              22.63,
+              22.77,
+              23.18,
+              23.74,
+              24.07,
+              24.42,
+              24.9,
+              24.99,
+              25.07,
+              25.55,
+              25.71,
+              26.23,
+              27.24,
+              27.51,
+              27.6,
+              27.64,
+              28.01,
+              28.3,
+              29,
+              29.15,
+              29.62,
+              29.77,
+              30.42
+            ]
+          },
+          {
+            "id": "s1-5",
+            "en": "A man capable of transforming our understanding of the universe had fallen victim to the same emotions as ordinary investors.",
+            "uz": "Olam haqidagi bilimlarimizni o‘zgartirgan buyuk olim ham oddiy investorlar kabi olomon kayfiyatining ta’siriga tushib qolgan edi.",
+            "start": 31.22,
+            "end": 38.81,
+            "words": [
+              31.34,
+              31.39,
+              31.75,
+              32.29,
+              32.38,
+              33.18,
+              33.35,
+              34,
+              34.09,
+              34.2,
+              35.03,
+              35.13,
+              35.57,
+              35.97,
+              36.08,
+              36.18,
+              36.56,
+              37.17,
+              37.37,
+              37.9
+            ]
+          },
+          {
+            "id": "s1-6",
+            "en": "For Benjamin Graham, intelligence in investing has surprisingly little to do with academic brilliance. It has much more to do with patience, independent judgment, and the ability to resist the temptation to act when everyone else is acting.",
+            "uz": "Benjamin Grem uchun investitsiyadagi aql akademik iste’doddan ko‘ra ko‘proq sabr, mustaqil fikrlash va boshqalar shoshilayotganida o‘zini tuta bilish bilan bog‘liq.",
+            "start": 39,
+            "end": 52.91,
+            "words": [
+              39.12,
+              39.24,
+              39.68,
+              40.33,
+              40.99,
+              41.12,
+              41.7,
+              41.92,
+              42.71,
+              43.08,
+              43.21,
+              43.46,
+              43.63,
+              44.18,
+              45.09,
+              45.2,
+              45.37,
+              45.7,
+              45.95,
+              46.07,
+              46.26,
+              46.44,
+              47.32,
+              47.86,
+              48.6,
+              48.71,
+              48.81,
+              49.26,
+              49.4,
+              49.84,
+              49.94,
+              50.56,
+              50.64,
+              51.18,
+              51.37,
+              51.86,
+              52.1,
+              52.23
+            ]
+          },
+          {
+            "id": "s1-7",
+            "en": "The Intelligent Investor, first published in 1949, is not a formula for getting rich quickly.",
+            "uz": "Ilk bor 1949-yilda nashr etilgan «Aqlli investor» tez boyish formulasi emas.",
+            "start": 53.12,
+            "end": 59.12,
+            "words": [
+              53.24,
+              53.34,
+              53.89,
+              54.72,
+              54.97,
+              55.41,
+              55.49,
+              56.77,
+              56.91,
+              57.16,
+              57.2,
+              57.74,
+              57.9,
+              58.18,
+              58.4
+            ]
+          },
+          {
+            "id": "s1-8",
+            "en": "It is a framework for making decisions under uncertainty while protecting yourself from serious and unnecessary losses.",
+            "uz": "U noaniqlik sharoitida qaror qabul qilish va jiddiy, oldini olish mumkin bo‘lgan moliyaviy yo‘qotishlardan himoyalanish tizimidir.",
+            "start": 59.08,
+            "end": 66.1,
+            "words": [
+              59.2,
+              59.29,
+              59.42,
+              59.45,
+              60.12,
+              60.26,
+              60.6,
+              61.17,
+              61.46,
+              62.43,
+              62.52,
+              63.06,
+              63.54,
+              63.68,
+              64.32,
+              64.55,
+              65.3
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": {
+          "en": "Investment or speculation?",
+          "uz": "Investitsiyami yoki spekulyatsiya?"
+        },
+        "sentences": [
+          {
+            "id": "s2-1",
+            "en": "Graham begins by distinguishing investment from speculation.",
+            "uz": "Grem avval investitsiya bilan spekulyatsiyani ajratadi.",
+            "start": 66.35,
+            "end": 69.99,
+            "words": [
+              66.47,
+              66.73,
+              67.21,
+              67.35,
+              68.01,
+              68.71,
+              68.9
+            ]
+          },
+          {
+            "id": "s2-2",
+            "en": "An investment requires careful analysis, reasonable protection of the original capital, and the prospect of an adequate return.",
+            "uz": "Investitsiya puxta tahlilga, boshlang‘ich kapitalni oqilona himoya qilishga va yetarli daromad olish imkoniyatiga asoslanadi.",
+            "start": 70.11,
+            "end": 77.34,
+            "words": [
+              70.23,
+              70.34,
+              70.94,
+              71.44,
+              71.88,
+              72.78,
+              73.29,
+              73.83,
+              73.93,
+              74.05,
+              74.44,
+              75.16,
+              75.27,
+              75.33,
+              75.98,
+              76.09,
+              76.18,
+              76.66
+            ]
+          },
+          {
+            "id": "s2-3",
+            "en": "Speculation falls outside those requirements.",
+            "uz": "Bu talablarga javob bermaydigan operatsiya spekulyativ hisoblanadi.",
+            "start": 77.53,
+            "end": 80.57,
+            "words": [
+              77.65,
+              78.49,
+              78.9,
+              79.47,
+              79.64
+            ]
+          },
+          {
+            "id": "s2-4",
+            "en": "Buying a share because you believe the underlying business is worth more than its current price is different from buying it because you expect someone else to pay more tomorrow.",
+            "uz": "Kompaniyaning haqiqiy qiymati bugungi narxidan yuqori deb hisoblab aksiya sotib olish bilan ertaga uni boshqa inson qimmatroqqa oladi degan umidda xarid qilish o‘rtasida katta farq bor.",
+            "start": 80.62,
+            "end": 89.59,
+            "words": [
+              80.74,
+              81.04,
+              81.08,
+              81.48,
+              81.78,
+              81.87,
+              82.27,
+              82.42,
+              82.98,
+              83.43,
+              83.55,
+              83.84,
+              84.13,
+              84.27,
+              84.42,
+              84.76,
+              85.39,
+              85.57,
+              86.02,
+              86.21,
+              86.57,
+              86.74,
+              87.04,
+              87.14,
+              87.55,
+              87.86,
+              88.23,
+              88.33,
+              88.52,
+              88.77
+            ]
+          },
+          {
+            "id": "s2-5",
+            "en": "Both can make money, but a profitable outcome does not prove that the original decision was sound.",
+            "uz": "Ikkala usul ham ba’zida foyda keltirishi mumkin, ammo foydaning o‘zi boshlang‘ich qaror oqilona bo‘lganini isbotlamaydi.",
+            "start": 89.62,
+            "end": 95.28,
+            "words": [
+              89.74,
+              89.99,
+              90.14,
+              90.36,
+              90.97,
+              91.07,
+              91.11,
+              91.76,
+              92.24,
+              92.42,
+              92.73,
+              93.16,
+              93.3,
+              93.44,
+              93.89,
+              94.35,
+              94.55
+            ]
+          },
+          {
+            "id": "s2-6",
+            "en": "A stock represents partial ownership of a business.",
+            "uz": "Aksiya haqiqiy biznesdagi egalik ulushidir.",
+            "start": 95.47,
+            "end": 98.6,
+            "words": [
+              95.59,
+              95.64,
+              96.18,
+              96.65,
+              97.16,
+              97.64,
+              97.76,
+              97.81
+            ]
+          },
+          {
+            "id": "s2-7",
+            "en": "Before buying a share of a bakery, you would examine its sales, costs, debts, equipment, and prospects.",
+            "uz": "Nonvoyxonaning ulushini sotib olishdan oldin uning savdosi, xarajati, qarzlari va kelajagini tekshirardingiz.",
+            "start": 98.65,
+            "end": 105.46,
+            "words": [
+              98.77,
+              99.09,
+              99.42,
+              99.45,
+              99.75,
+              99.84,
+              99.9,
+              100.64,
+              100.74,
+              100.83,
+              101.26,
+              101.46,
+              102.19,
+              103.02,
+              103.67,
+              104.39,
+              104.52
+            ]
+          },
+          {
+            "id": "s2-8",
+            "en": "Graham argues that publicly traded companies deserve the same reasoning. A convenient trading screen doesn’t change what you are purchasing.",
+            "uz": "Grem birjada sotiladigan kompaniyalarni ham shunday o‘rganishni taklif qiladi.",
+            "start": 105.47,
+            "end": 113.08,
+            "words": [
+              105.59,
+              105.88,
+              106.35,
+              106.49,
+              106.98,
+              107.36,
+              107.88,
+              108.37,
+              108.46,
+              108.83,
+              109.74,
+              109.8,
+              110.35,
+              110.71,
+              111.13,
+              111.53,
+              111.93,
+              112.07,
+              112.18,
+              112.27
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": {
+          "en": "Mr. Market",
+          "uz": "Janob Bozor"
+        },
+        "sentences": [
+          {
+            "id": "s3-1",
+            "en": "This brings us to the book’s most famous illustration: Mr. Market.",
+            "uz": "Kitobning eng mashhur timsoli janob Bozor deb ataladi.",
+            "start": 113.31,
+            "end": 117.65,
+            "words": [
+              113.43,
+              113.62,
+              113.91,
+              114.06,
+              114.17,
+              114.26,
+              114.59,
+              114.87,
+              115.35,
+              116.54,
+              116.91
+            ]
+          },
+          {
+            "id": "s3-2",
+            "en": "Imagine owning part of a business alongside a partner who visits you every day and offers either to buy your share or sell you his.",
+            "uz": "Tasavvur qiling, siz bir kompaniyaga hamkoringiz bilan birga egalik qilasiz. U har kuni oldingizga kelib, o‘z ulushini sotishni yoki siznikini sotib olishni taklif qiladi.",
+            "start": 117.78,
+            "end": 125.51,
+            "words": [
+              117.9,
+              118.35,
+              118.69,
+              118.94,
+              119.03,
+              119.09,
+              119.57,
+              120.19,
+              120.23,
+              120.7,
+              120.87,
+              121.27,
+              121.48,
+              121.77,
+              122.25,
+              122.39,
+              122.81,
+              123.06,
+              123.18,
+              123.49,
+              123.7,
+              124.28,
+              124.41,
+              124.67,
+              124.85
+            ]
+          },
+          {
+            "id": "s3-3",
+            "en": "Some days, he is enormously optimistic and names a high price.",
+            "uz": "Ayrim kunlarda u kelajakka juda ishonadi va baland narx aytadi.",
+            "start": 125.53,
+            "end": 129.48,
+            "words": [
+              125.65,
+              125.92,
+              126.3,
+              126.45,
+              126.59,
+              127.25,
+              128.04,
+              128.19,
+              128.45,
+              128.48,
+              128.76
+            ]
+          },
+          {
+            "id": "s3-4",
+            "en": "Other days, he is frightened and offers to sell at a deep discount.",
+            "uz": "Boshqa kunlarda qo‘rquvga tushib, o‘z ulushini juda arzon narxda taklif qiladi.",
+            "start": 129.53,
+            "end": 133.49,
+            "words": [
+              129.65,
+              129.86,
+              130.28,
+              130.45,
+              130.58,
+              131.24,
+              131.34,
+              131.7,
+              131.81,
+              132.21,
+              132.3,
+              132.36,
+              132.71
+            ]
+          },
+          {
+            "id": "s3-5",
+            "en": "The business itself may have changed very little between those visits.",
+            "uz": "Asl biznes esa ikki uchrashuv orasida deyarli o‘zgarmagan bo‘lishi mumkin.",
+            "start": 133.49,
+            "end": 137.33,
+            "words": [
+              133.61,
+              133.71,
+              134.12,
+              134.67,
+              134.83,
+              134.94,
+              135.37,
+              135.69,
+              136.02,
+              136.38,
+              136.61
+            ]
+          },
+          {
+            "id": "s3-6",
+            "en": "The important feature of this arrangement is that you are not obliged to accept any offer.",
+            "uz": "Bu kelishuvning muhim jihati shundaki, har kuni hamkoringizning taklifiga javob berishga majbur emassiz.",
+            "start": 137.28,
+            "end": 142.31,
+            "words": [
+              137.4,
+              137.5,
+              137.97,
+              138.36,
+              138.43,
+              138.63,
+              139.34,
+              139.46,
+              139.59,
+              139.7,
+              139.79,
+              140.09,
+              140.61,
+              140.73,
+              141.32,
+              141.62
+            ]
+          },
+          {
+            "id": "s3-7",
+            "en": "You can ignore your partner for weeks or months.",
+            "uz": "Uni haftalab yoki oylab e’tiborsiz qoldirishingiz mumkin.",
+            "start": 142.26,
+            "end": 145.14,
+            "words": [
+              142.38,
+              142.49,
+              142.61,
+              142.98,
+              143.11,
+              143.49,
+              143.67,
+              144.24,
+              144.43
+            ]
+          },
+          {
+            "id": "s3-8",
+            "en": "His changing opinions are useful only when they present terms that make sense to you.",
+            "uz": "Uning o‘zgaruvchan kayfiyati faqat sizga maqbul shartlarni taklif qilganida foydali.",
+            "start": 145.15,
+            "end": 149.91,
+            "words": [
+              145.27,
+              145.46,
+              145.85,
+              146.46,
+              146.55,
+              147.16,
+              147.47,
+              147.65,
+              147.75,
+              148.17,
+              148.62,
+              148.73,
+              148.97,
+              149.34,
+              149.5
+            ]
+          },
+          {
+            "id": "s3-9",
+            "en": "Graham wants investors to treat the stock market the same way.",
+            "uz": "Grem investorlar fond bozoriga ham shunday qarashini istaydi.",
+            "start": 149.94,
+            "end": 153.25,
+            "words": [
+              150.06,
+              150.34,
+              150.58,
+              151.16,
+              151.28,
+              151.56,
+              151.65,
+              152,
+              152.36,
+              152.45,
+              152.82
+            ]
+          },
+          {
+            "id": "s3-10",
+            "en": "A falling price might reveal a genuine deterioration in a company, or it might reflect temporary pessimism.",
+            "uz": "Narxning tushishi kompaniyaning holati haqiqatan yomonlashganini yoki vaqtinchalik tushkun kayfiyatni aks ettirishi mumkin.",
+            "start": 153.47,
+            "end": 160.33,
+            "words": [
+              153.59,
+              153.64,
+              154.06,
+              154.52,
+              154.75,
+              155.19,
+              155.26,
+              155.84,
+              156.75,
+              156.84,
+              156.88,
+              157.63,
+              158.05,
+              158.21,
+              158.43,
+              158.91,
+              159.46
+            ]
+          },
+          {
+            "id": "s3-11",
+            "en": "You cannot determine which simply by observing the price.",
+            "uz": "Qaysi holat yuz berayotganini faqat narxga qarab aniqlab bo‘lmaydi.",
+            "start": 160.34,
+            "end": 163.82,
+            "words": [
+              160.46,
+              160.55,
+              160.98,
+              161.41,
+              161.91,
+              162.33,
+              162.53,
+              163.03,
+              163.1
+            ]
+          },
+          {
+            "id": "s3-12",
+            "en": "You must examine the business behind it.",
+            "uz": "Buning uchun uning ortidagi biznesni o‘rganish zarur.",
+            "start": 163.82,
+            "end": 166.44,
+            "words": [
+              163.94,
+              164.06,
+              164.47,
+              164.99,
+              165.06,
+              165.55,
+              166.03
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "heading": {
+          "en": "The margin of safety",
+          "uz": "Xavfsizlik zaxirasi"
+        },
+        "sentences": [
+          {
+            "id": "s4-1",
+            "en": "Graham’s second major principle is the margin of safety.",
+            "uz": "Gremning ikkinchi asosiy tamoyili xavfsizlik zaxirasi deb ataladi.",
+            "start": 166.49,
+            "end": 169.97,
+            "words": [
+              166.61,
+              166.92,
+              167.33,
+              167.61,
+              168.28,
+              168.38,
+              168.46,
+              168.97,
+              169.09
+            ]
+          },
+          {
+            "id": "s4-2",
+            "en": "Suppose careful research suggests that a business is worth about a hundred dollars per share.",
+            "uz": "Tahlil natijasida kompaniyaning bir aksiyasi taxminan yuz dollarga arziydi degan xulosaga keldingiz deylik.",
+            "start": 169.98,
+            "end": 175.13,
+            "words": [
+              170.1,
+              170.54,
+              170.94,
+              171.46,
+              172.13,
+              172.28,
+              172.31,
+              172.77,
+              172.91,
+              173.22,
+              173.47,
+              173.5,
+              173.92,
+              174.3,
+              174.46
+            ]
+          },
+          {
+            "id": "s4-3",
+            "en": "Buying it for a hundred leaves little room for error in your estimate.",
+            "uz": "Uni yuz dollarga sotib olsangiz, hisobingizda xato bo‘lsa, himoya uchun deyarli joy qolmaydi.",
+            "start": 175.13,
+            "end": 178.8,
+            "words": [
+              175.25,
+              175.53,
+              175.64,
+              175.8,
+              175.85,
+              176.48,
+              176.77,
+              177.07,
+              177.35,
+              177.53,
+              177.92,
+              178,
+              178.15
+            ]
+          },
+          {
+            "id": "s4-4",
+            "en": "Buying it for sixty-five leaves a larger cushion if the business turns out to be worth less than expected.",
+            "uz": "Oltmish besh dollarga sotib olsangiz, haqiqiy qiymat kutganingizdan past chiqsa ham, kattaroq zaxira mavjud bo‘ladi.",
+            "start": 178.83,
+            "end": 184.62,
+            "words": [
+              178.95,
+              179.24,
+              179.35,
+              179.49,
+              180.42,
+              180.72,
+              180.75,
+              181.24,
+              181.79,
+              181.93,
+              182.02,
+              182.38,
+              182.66,
+              182.82,
+              182.91,
+              183.02,
+              183.34,
+              183.67,
+              183.79
+            ]
+          },
+          {
+            "id": "s4-5",
+            "en": "That cushion is not a guarantee; the estimate itself could be badly wrong.",
+            "uz": "Bu foydani kafolatlamaydi. Chunki qiymat haqidagi dastlabki baho ham jiddiy xato bo‘lishi mumkin.",
+            "start": 184.64,
+            "end": 189.37,
+            "words": [
+              184.76,
+              184.94,
+              185.35,
+              185.52,
+              185.9,
+              185.93,
+              186.98,
+              187.09,
+              187.44,
+              187.98,
+              188.19,
+              188.31,
+              188.74
+            ]
+          },
+          {
+            "id": "s4-6",
+            "en": "But it acknowledges that you cannot know the future precisely.",
+            "uz": "Ammo ushbu tamoyil kelajakni aniq bilolmasligimizni tan olishdan boshlanadi.",
+            "start": 189.3,
+            "end": 192.96,
+            "words": [
+              189.42,
+              189.75,
+              189.86,
+              190.54,
+              190.66,
+              190.78,
+              191.26,
+              191.46,
+              191.55,
+              191.95
+            ]
+          },
+          {
+            "id": "s4-7",
+            "en": "The same principle applies to debt: a company whose earnings comfortably cover its interest payments has more room for setbacks.",
+            "uz": "Qarz masalasida ham shunga o‘xshash tamoyil ishlaydi. Daromadi foiz to‘lovlarini katta farq bilan qoplaydigan kompaniyaning vaqtinchalik qiyinchiliklarga chidash imkoniyati ko‘proq.",
+            "start": 192.98,
+            "end": 200.05,
+            "words": [
+              193.1,
+              193.17,
+              193.45,
+              193.97,
+              194.37,
+              194.48,
+              195.21,
+              195.27,
+              195.68,
+              195.92,
+              196.32,
+              196.91,
+              197.26,
+              197.39,
+              197.74,
+              198.2,
+              198.45,
+              198.74,
+              199.04,
+              199.18
+            ]
+          },
+          {
+            "id": "s4-8",
+            "en": "Diversification further reduces dependence on any single judgment.",
+            "uz": "Sarmoyani turli aktivlar orasida taqsimlash esa bitta xato qarorga haddan tashqari bog‘lanish xavfini kamaytiradi.",
+            "start": 200.08,
+            "end": 204.19,
+            "words": [
+              200.2,
+              201.11,
+              201.55,
+              202.02,
+              202.56,
+              202.71,
+              203.07,
+              203.44
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "heading": {
+          "en": "Defensive and enterprising investors",
+          "uz": "Himoyaviy va faol investor"
+        },
+        "sentences": [
+          {
+            "id": "s5-1",
+            "en": "One of Graham’s most important distinctions is between defensive and enterprising investors.",
+            "uz": "Grem investorlarning ikki turini ajratadi.",
+            "start": 204.2,
+            "end": 209.48,
+            "words": [
+              204.32,
+              204.47,
+              204.58,
+              204.93,
+              205.21,
+              205.72,
+              206.42,
+              206.56,
+              206.94,
+              207.64,
+              207.92,
+              208.61
+            ]
+          },
+          {
+            "id": "s5-2",
+            "en": "The defensive investor wants reasonable results without spending large amounts of time researching securities or making frequent decisions.",
+            "uz": "Himoyaviy investor ko‘p vaqtini qimmatli qog‘ozlarni tahlil qilishga yoki har kuni yangi qarorlar qabul qilishga sarflamasdan, oqilona natija olishni istaydi.",
+            "start": 209.49,
+            "end": 217.02,
+            "words": [
+              209.61,
+              209.68,
+              210.19,
+              210.69,
+              210.98,
+              211.53,
+              212.03,
+              212.46,
+              212.86,
+              213.22,
+              213.53,
+              213.6,
+              214.05,
+              214.56,
+              215.28,
+              215.49,
+              215.81,
+              216.2
+            ]
+          },
+          {
+            "id": "s5-3",
+            "en": "The enterprising investor is willing to devote considerable time, effort, and knowledge to identifying opportunities that may be overlooked.",
+            "uz": "Faol investor esa boshqalar payqamagan imkoniyatlarni topishga ko‘proq vaqt, bilim va mehnat ajratishga tayyor.",
+            "start": 216.98,
+            "end": 224.99,
+            "words": [
+              217.1,
+              217.28,
+              217.97,
+              218.53,
+              218.7,
+              218.98,
+              219.1,
+              219.44,
+              220.22,
+              220.94,
+              221.31,
+              221.52,
+              222.07,
+              222.22,
+              222.85,
+              223.61,
+              223.76,
+              223.99,
+              224.15
+            ]
+          },
+          {
+            "id": "s5-4",
+            "en": "Graham does not assume that the second type is superior.",
+            "uz": "Ikkinchi tur birinchisidan albatta yaxshiroq emas.",
+            "start": 225.01,
+            "end": 228.08,
+            "words": [
+              225.13,
+              225.38,
+              225.56,
+              225.78,
+              226.19,
+              226.31,
+              226.39,
+              226.8,
+              227.06,
+              227.16
+            ]
+          },
+          {
+            "id": "s5-5",
+            "en": "A poorly prepared active investor can work much harder than a passive investor and achieve worse results.",
+            "uz": "Yetarli tayyorgarliksiz faol investor ancha ko‘p mehnat qilib, passiv investordan yomonroq natija olishi mumkin.",
+            "start": 228.06,
+            "end": 234.1,
+            "words": [
+              228.18,
+              228.22,
+              228.62,
+              229.07,
+              229.49,
+              230,
+              230.16,
+              230.45,
+              230.79,
+              231.16,
+              231.3,
+              231.35,
+              231.79,
+              232.44,
+              232.59,
+              233,
+              233.3
+            ]
+          },
+          {
+            "id": "s5-6",
+            "en": "For the defensive investor, Graham proposes a diversified combination of high-quality bonds and common stocks.",
+            "uz": "Himoyaviy investor uchun Grem sifatli obligatsiyalar va turli kompaniyalarning aksiyalaridan iborat portfelni taklif qiladi.",
+            "start": 234.15,
+            "end": 240.66,
+            "words": [
+              234.27,
+              234.38,
+              234.48,
+              234.99,
+              235.75,
+              236,
+              236.59,
+              236.66,
+              237.37,
+              238.08,
+              238.2,
+              238.89,
+              239.41,
+              239.56,
+              239.91
+            ]
+          },
+          {
+            "id": "s5-7",
+            "en": "In his historical framework, a simple starting point is an equal division between the two, with either category generally kept between twenty-five and seventy-five percent.",
+            "uz": "Uning tarixiy yondashuvida oddiy boshlang‘ich nisbat ellikka ellik. Har bir toifa odatda yigirma besh foizdan yetmish besh foizgacha bo‘lgan oraliqda saqlanadi.",
+            "start": 240.66,
+            "end": 250.01,
+            "words": [
+              240.78,
+              240.89,
+              241.09,
+              241.63,
+              242.37,
+              242.41,
+              242.8,
+              243.21,
+              243.51,
+              243.67,
+              243.75,
+              244.16,
+              244.58,
+              244.93,
+              245,
+              245.59,
+              245.78,
+              246.04,
+              246.61,
+              247.1,
+              247.44,
+              247.79,
+              248.53,
+              248.67,
+              249.3
+            ]
+          },
+          {
+            "id": "s5-8",
+            "en": "These proportions are his illustrative policy, not a universal prescription.",
+            "uz": "Bu hamma uchun majburiy tavsiya emas, Grem davridagi namuna.",
+            "start": 249.99,
+            "end": 254.52,
+            "words": [
+              250.11,
+              250.32,
+              250.97,
+              251.09,
+              251.31,
+              251.9,
+              252.74,
+              253.08,
+              253.11,
+              253.66
+            ]
+          },
+          {
+            "id": "s5-9",
+            "en": "Bonds and stocks have different risks, and an appropriate allocation depends on an investor’s circumstances, time horizon, and ability to endure losses.",
+            "uz": "Aksiya va obligatsiyalar xavfi turlicha. Maqbul nisbat insonning moliyaviy sharoiti, vaqt ufqi va yo‘qotishlarga bardosh bera olishiga bog‘liq.",
+            "start": 254.54,
+            "end": 263.35,
+            "words": [
+              254.66,
+              255,
+              255.09,
+              255.52,
+              255.7,
+              256.08,
+              256.75,
+              256.86,
+              256.95,
+              257.47,
+              258.17,
+              258.65,
+              258.81,
+              258.91,
+              259.43,
+              260.34,
+              260.75,
+              261.46,
+              261.56,
+              262.01,
+              262.2,
+              262.52
+            ]
+          },
+          {
+            "id": "s5-10",
+            "en": "Periodic rebalancing restores the intended allocation.",
+            "uz": "Portfel nisbatlarini vaqti-vaqti bilan tiklash oldindan belgilangan rejani saqlashga yordam beradi.",
+            "start": 263.31,
+            "end": 266.78,
+            "words": [
+              263.43,
+              263.98,
+              264.69,
+              265.31,
+              265.41,
+              265.86
+            ]
+          },
+          {
+            "id": "s5-11",
+            "en": "If a stock-market boom pushes the stock portion from fifty to sixty percent, rebalancing returns it toward its original target.",
+            "uz": "Aksiyalar narxi oshib, ularning ulushi ellik foizdan oltmish foizga ko‘tarilsa, qayta muvozanatlash orqali dastlabki maqsadga yaqinlashtiriladi.",
+            "start": 266.76,
+            "end": 274.02,
+            "words": [
+              266.88,
+              267.01,
+              267.05,
+              267.69,
+              268.15,
+              268.55,
+              268.65,
+              268.99,
+              269.37,
+              269.57,
+              270.04,
+              270.16,
+              270.57,
+              271.25,
+              271.94,
+              272.43,
+              272.55,
+              272.79,
+              272.93,
+              273.36
+            ]
+          },
+          {
+            "id": "s5-12",
+            "en": "A predetermined policy replaces emotional decisions.",
+            "uz": "Shunday qilib, qaror bozor hayajoniga emas, oldindan tanlangan siyosatga asoslanadi.",
+            "start": 274.04,
+            "end": 277.64,
+            "words": [
+              274.16,
+              274.21,
+              274.92,
+              275.46,
+              276.19,
+              276.77
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "heading": {
+          "en": "Regular investing and index funds",
+          "uz": "Muntazam investitsiya va indeks fondlari"
+        },
+        "sentences": [
+          {
+            "id": "s6-1",
+            "en": "Graham favors regular purchases as another way to reduce the pressure to predict markets.",
+            "uz": "Bozorni bashorat qilish bosimini kamaytiradigan yana bir usul muntazam xariddir.",
+            "start": 277.64,
+            "end": 282.62,
+            "words": [
+              277.76,
+              278.06,
+              278.48,
+              278.92,
+              279.6,
+              279.77,
+              280.11,
+              280.33,
+              280.47,
+              280.89,
+              280.98,
+              281.37,
+              281.5,
+              281.89
+            ]
+          },
+          {
+            "id": "s6-2",
+            "en": "Investing a fixed amount at regular intervals buys more shares when their prices are lower and fewer when they are higher.",
+            "uz": "Har oy bir xil miqdorda sarmoya kiritilsa, narx past bo‘lganida ko‘proq, yuqori bo‘lganida kamroq aksiya olinadi.",
+            "start": 282.55,
+            "end": 289.61,
+            "words": [
+              282.67,
+              283.2,
+              283.25,
+              283.68,
+              284.05,
+              284.19,
+              284.67,
+              285.32,
+              285.65,
+              285.97,
+              286.38,
+              286.51,
+              286.62,
+              287.06,
+              287.15,
+              287.83,
+              287.96,
+              288.48,
+              288.69,
+              288.82,
+              288.9
+            ]
+          },
+          {
+            "id": "s6-3",
+            "en": "This is called dollar-cost averaging.",
+            "uz": "Bu davriy bir xil summada investitsiya qilish deb ataladi.",
+            "start": 289.55,
+            "end": 292.1,
+            "words": [
+              289.67,
+              289.84,
+              289.97,
+              290.46,
+              291.26
+            ]
+          },
+          {
+            "id": "s6-4",
+            "en": "It doesn’t prevent a loss or guarantee a better result than investing a lump sum.",
+            "uz": "U zarar ehtimolini yo‘qotmaydi va barcha pulni bir martada kiritishdan yaxshiroq natija berishi kafolatlanmagan.",
+            "start": 292.13,
+            "end": 296.74,
+            "words": [
+              292.25,
+              292.35,
+              292.64,
+              293.05,
+              293.09,
+              293.65,
+              293.9,
+              294.46,
+              294.51,
+              294.78,
+              295.26,
+              295.41,
+              295.86,
+              295.89,
+              296.19
+            ]
+          },
+          {
+            "id": "s6-5",
+            "en": "Its value lies partly in discipline: you do not need to guess the perfect moment to begin every time you have money available.",
+            "uz": "Uning muhim foydasi intizom yaratishida. Har safar pulingiz bo‘lganda investitsiya uchun eng mukammal kunni topishingiz shart emas.",
+            "start": 296.73,
+            "end": 304,
+            "words": [
+              296.85,
+              297.02,
+              297.45,
+              297.73,
+              298.28,
+              298.44,
+              299.37,
+              299.46,
+              299.57,
+              299.88,
+              300.06,
+              300.15,
+              300.47,
+              300.57,
+              301.11,
+              301.42,
+              301.51,
+              302.1,
+              302.39,
+              302.67,
+              302.77,
+              302.94,
+              303.21
+            ]
+          },
+          {
+            "id": "s6-6",
+            "en": "In the updated commentary, Jason Zweig explains how low-cost index funds can make diversification easier.",
+            "uz": "Kitobning yangilangan sharhlarida Jeyson Zvayg xarajatlari kam indeks fondlari yordamida diversifikatsiyani osonlashtirish mumkinligini tushuntiradi.",
+            "start": 304.14,
+            "end": 310.91,
+            "words": [
+              304.26,
+              304.35,
+              304.47,
+              304.9,
+              305.82,
+              306.17,
+              306.55,
+              307.09,
+              307.21,
+              307.97,
+              308.4,
+              308.76,
+              308.92,
+              309.1,
+              310.06
+            ]
+          },
+          {
+            "id": "s6-7",
+            "en": "Instead of selecting individual companies, an investor can hold a fund that follows a broad market index.",
+            "uz": "Investor alohida kompaniyalarni tanlash o‘rniga butun bozorning muayyan indeksini kuzatadigan fond orqali ko‘plab kompaniyalarga bir paytda ulush olishi mumkin.",
+            "start": 310.86,
+            "end": 317.05,
+            "words": [
+              310.98,
+              311.33,
+              311.4,
+              311.92,
+              312.49,
+              313.33,
+              313.44,
+              313.88,
+              314.03,
+              314.3,
+              314.33,
+              314.75,
+              314.88,
+              315.35,
+              315.4,
+              315.9,
+              316.29
+            ]
+          },
+          {
+            "id": "s6-8",
+            "en": "The fund doesn’t try to identify tomorrow’s winners.",
+            "uz": "Fond ertangi g‘oliblarni topishga urinmaydi.",
+            "start": 317.07,
+            "end": 320.16,
+            "words": [
+              317.19,
+              317.26,
+              317.62,
+              317.94,
+              318.19,
+              318.32,
+              318.87,
+              319.42
+            ]
+          },
+          {
+            "id": "s6-9",
+            "en": "It aims to deliver the performance of the market it tracks, less its costs.",
+            "uz": "U kuzatayotgan bozor natijasiga xarajatlari chegirilgan holda yaqinlashishni maqsad qiladi.",
+            "start": 320.09,
+            "end": 324.55,
+            "words": [
+              320.21,
+              320.37,
+              320.66,
+              320.77,
+              321.13,
+              321.24,
+              321.86,
+              321.96,
+              322.03,
+              322.39,
+              322.49,
+              323.31,
+              323.61,
+              323.75
+            ]
+          },
+          {
+            "id": "s6-10",
+            "en": "A broad index fund can still experience a large decline, but it reduces the risk of depending on a few individual businesses.",
+            "uz": "Bunday fond ham katta pasayishga uchrashi mumkin, biroq natijani bir nechta kompaniyaga bog‘lab qo‘yish xavfini kamaytiradi.",
+            "start": 324.61,
+            "end": 331.9,
+            "words": [
+              324.73,
+              324.78,
+              325.12,
+              325.53,
+              325.79,
+              325.98,
+              326.33,
+              326.92,
+              326.95,
+              327.37,
+              328.12,
+              328.26,
+              328.33,
+              328.87,
+              328.97,
+              329.3,
+              329.39,
+              329.89,
+              330,
+              330.04,
+              330.47,
+              331.02
+            ]
+          },
+          {
+            "id": "s6-11",
+            "en": "Graham doubts that professional fund managers can consistently achieve extraordinary returns. A graph in Zweig’s commentary on chapter one, showing the early results of four James O’Shaughnessy funds, illustrates how strategies with impressive historical simulations can disappoint in practice.",
+            "uz": "Zvayg birinchi bob sharhidagi grafikda Jeyms O‘Shonessining to‘rtta fondini taqqoslaydi. Tarixiy hisoblarda muvaffaqiyatli ko‘ringan strategiyalar amalda bozor indeksidan ortda qolgan.",
+            "start": 332.04,
+            "end": 349.16,
+            "words": [
+              332.16,
+              332.52,
+              332.96,
+              333.09,
+              333.65,
+              333.97,
+              334.47,
+              334.65,
+              335.43,
+              335.87,
+              336.76,
+              337.77,
+              337.84,
+              338.23,
+              338.34,
+              338.77,
+              339.4,
+              339.53,
+              339.89,
+              340.49,
+              340.8,
+              340.92,
+              341.19,
+              341.64,
+              341.8,
+              342.22,
+              342.63,
+              343.18,
+              343.84,
+              344.38,
+              344.51,
+              345.18,
+              345.32,
+              345.91,
+              346.46,
+              347.32,
+              347.52,
+              348.24,
+              348.35
+            ]
+          },
+          {
+            "id": "s6-12",
+            "en": "Costs, competition, and coincidence can undermine their promise.",
+            "uz": "Komissiya, raqobat va tasodiflar nazariy ustunlikni yo‘qotishi mumkin.",
+            "start": 349.14,
+            "end": 353.36,
+            "words": [
+              349.26,
+              349.83,
+              350.74,
+              350.93,
+              351.66,
+              351.97,
+              352.46,
+              352.57
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "heading": {
+          "en": "Choosing individual stocks",
+          "uz": "Alohida aksiyalarni tanlash"
+        },
+        "sentences": [
+          {
+            "id": "s7-1",
+            "en": "For investors who do want to research individual stocks, Graham offers several tests.",
+            "uz": "Alohida aksiyalarni o‘rganishni istagan investorlar uchun Grem bir nechta mezonni taklif qiladi.",
+            "start": 353.54,
+            "end": 358.66,
+            "words": [
+              353.66,
+              353.83,
+              354.34,
+              354.45,
+              354.78,
+              354.99,
+              355.08,
+              355.55,
+              356.06,
+              356.79,
+              357.08,
+              357.48,
+              357.9
+            ]
+          },
+          {
+            "id": "s7-2",
+            "en": "He looks for companies of adequate size, strong finances, a history of profitable operations and dividends, and evidence of earnings growth. He also insists on reasonable prices in relation to earnings and assets.",
+            "uz": "U kompaniyaning yetarli hajmi, mustahkam moliyaviy holati, foyda va dividend to‘lash tarixi, daromad o‘sishi hamda maqbul narxiga e’tibor beradi.",
+            "start": 358.67,
+            "end": 371.62,
+            "words": [
+              358.79,
+              358.89,
+              359.1,
+              359.21,
+              359.73,
+              359.82,
+              360.27,
+              360.99,
+              361.41,
+              362.37,
+              362.43,
+              362.86,
+              362.97,
+              363.51,
+              364.2,
+              364.33,
+              365.18,
+              365.29,
+              365.8,
+              365.96,
+              366.38,
+              367.06,
+              367.23,
+              367.57,
+              368.08,
+              368.26,
+              368.84,
+              369.38,
+              369.48,
+              369.95,
+              370.16,
+              370.61,
+              370.75
+            ]
+          },
+          {
+            "id": "s7-3",
+            "en": "His historical defensive criteria included a price of no more than fifteen times average earnings over the preceding three years, and generally no more than one and a half times book value, with some flexibility in their combination.",
+            "uz": "Himoyaviy investor uchun tarixiy mezonlar orasida aksiyaning narxi oxirgi uch yillik o‘rtacha foydaning o‘n besh baravaridan oshmasligi, odatda balans qiymatining bir yarim baravaridan yuqori bo‘lmasligi ham bor edi. Ikki mezonni birlashtirishda ayrim moslashuvga ruxsat berilgan.",
+            "start": 371.66,
+            "end": 384.71,
+            "words": [
+              371.78,
+              371.92,
+              372.48,
+              372.95,
+              373.62,
+              374.09,
+              374.13,
+              374.54,
+              374.69,
+              374.96,
+              375.23,
+              375.41,
+              376.04,
+              376.46,
+              376.86,
+              377.32,
+              377.5,
+              377.59,
+              378.13,
+              378.4,
+              379.16,
+              379.31,
+              379.86,
+              380.15,
+              380.37,
+              380.52,
+              380.81,
+              380.91,
+              380.96,
+              381.22,
+              381.61,
+              381.85,
+              382.46,
+              382.61,
+              382.85,
+              383.55,
+              383.65,
+              383.78
+            ]
+          },
+          {
+            "id": "s7-4",
+            "en": "The numbers reflect the businesses and markets of his era.",
+            "uz": "Bu raqamlar o‘sha davr kompaniyalari va bozoriga tegishli.",
+            "start": 384.74,
+            "end": 387.97,
+            "words": [
+              384.86,
+              384.93,
+              385.31,
+              385.72,
+              385.82,
+              386.51,
+              386.62,
+              387.09,
+              387.21,
+              387.47
+            ]
+          },
+          {
+            "id": "s7-5",
+            "en": "Their underlying purpose is to prevent enthusiasm from replacing financial evidence.",
+            "uz": "Ularning maqsadi hayajon moliyaviy dalillarning o‘rnini egallashiga yo‘l qo‘ymaslikdir.",
+            "start": 388.04,
+            "end": 393.07,
+            "words": [
+              388.16,
+              388.32,
+              388.83,
+              389.37,
+              389.52,
+              389.62,
+              390.03,
+              390.94,
+              391.13,
+              391.71,
+              392.3
+            ]
+          },
+          {
+            "id": "s7-6",
+            "en": "Graham also cautions against relying too heavily on a single year’s earnings.",
+            "uz": "Bitta yil foydasiga haddan tashqari ishonmang.",
+            "start": 393.22,
+            "end": 397.9,
+            "words": [
+              393.34,
+              393.67,
+              394.05,
+              394.56,
+              394.87,
+              395.31,
+              395.61,
+              396.11,
+              396.25,
+              396.28,
+              396.74,
+              397.13
+            ]
+          },
+          {
+            "id": "s7-7",
+            "en": "A business might report an unusually successful year because of temporary conditions. Accounting adjustments can make profits look better or worse than the underlying operations.",
+            "uz": "Vaqtinchalik sharoit va buxgalteriya o‘zgarishlari natijani chalg‘itishi mumkin.",
+            "start": 397.89,
+            "end": 407.68,
+            "words": [
+              398.01,
+              398.06,
+              398.47,
+              398.65,
+              399.1,
+              399.2,
+              399.85,
+              400.44,
+              400.81,
+              401.13,
+              401.22,
+              401.76,
+              402.79,
+              403.26,
+              403.79,
+              403.95,
+              404.15,
+              404.6,
+              404.77,
+              405.2,
+              405.48,
+              405.91,
+              406.05,
+              406.18,
+              406.68
+            ]
+          },
+          {
+            "id": "s7-8",
+            "en": "An intelligent analysis looks at several years of results, examines debt and financial strength, and asks whether reported profits represent sustainable earning power. Investors should also understand management’s decisions, including how it distributes dividends or reinvests retained earnings.",
+            "uz": "Puxta tahlil bir necha yillik foyda, qarzlar, moliyaviy barqarorlik hamda rahbariyat dividendlarni qanday to‘lashi yoki foydani qayta ishlatishini tekshiradi.",
+            "start": 407.69,
+            "end": 424.78,
+            "words": [
+              407.81,
+              407.92,
+              408.51,
+              409.15,
+              409.41,
+              409.52,
+              409.98,
+              410.32,
+              410.43,
+              411.19,
+              411.73,
+              412.06,
+              412.18,
+              412.66,
+              413.34,
+              413.44,
+              413.89,
+              414.17,
+              414.68,
+              415.17,
+              415.71,
+              416.51,
+              416.81,
+              417.55,
+              418.04,
+              418.24,
+              418.66,
+              419.22,
+              419.79,
+              420.65,
+              421.15,
+              421.36,
+              421.44,
+              422.01,
+              422.67,
+              422.87,
+              423.64,
+              424.1
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "heading": {
+          "en": "Bargains and growth traps",
+          "uz": "Arzon aksiyalar va o‘sish tuzog‘i"
+        },
+        "sentences": [
+          {
+            "id": "s8-1",
+            "en": "The enterprising investor searches for opportunities beyond the conventional portfolio.",
+            "uz": "Faol investor odatiy portfel doirasidan tashqarida imkoniyat izlaydi.",
+            "start": 424.71,
+            "end": 429.94,
+            "words": [
+              424.83,
+              425.03,
+              425.69,
+              426.3,
+              426.79,
+              426.94,
+              427.7,
+              428.24,
+              428.34,
+              428.93
+            ]
+          },
+          {
+            "id": "s8-2",
+            "en": "Graham describes established companies that have temporarily fallen out of favor, genuine bargain securities, and certain specialized corporate situations.",
+            "uz": "Grem vaqtinchalik ommabopligini yo‘qotgan yirik kompaniyalar, haqiqiy qiymatidan ancha past narxda sotilayotgan qimmatli qog‘ozlar va ayrim maxsus korporativ vaziyatlarni ko‘rib chiqadi.",
+            "start": 429.92,
+            "end": 438.75,
+            "words": [
+              430.04,
+              430.3,
+              430.85,
+              431.48,
+              431.97,
+              432.11,
+              432.25,
+              433,
+              433.42,
+              433.59,
+              433.66,
+              434.35,
+              434.8,
+              435.17,
+              436.02,
+              436.17,
+              436.54,
+              437.27,
+              437.66
+            ]
+          },
+          {
+            "id": "s8-3",
+            "en": "In his own career, he sometimes purchased stocks trading for less than their share of net current assets after deducting liabilities.",
+            "uz": "O‘z faoliyatida u ba’zan barcha majburiyatlar ayirilgan joriy aktivlar qiymatidan ham arzon sotilayotgan aksiyalarni olgan.",
+            "start": 438.76,
+            "end": 446.36,
+            "words": [
+              438.88,
+              438.99,
+              439.18,
+              439.35,
+              439.96,
+              440.06,
+              440.54,
+              441.01,
+              441.49,
+              441.83,
+              441.98,
+              442.37,
+              442.58,
+              442.79,
+              443.19,
+              443.31,
+              443.61,
+              443.96,
+              444.51,
+              444.87,
+              445.34
+            ]
+          },
+          {
+            "id": "s8-4",
+            "en": "He regarded these as especially compelling discrepancies between price and value.",
+            "uz": "Bu narx va qiymat orasidagi katta farqqa misol bo‘lgan.",
+            "start": 446.3,
+            "end": 451.04,
+            "words": [
+              446.42,
+              446.58,
+              447.04,
+              447.34,
+              447.5,
+              448.14,
+              448.68,
+              449.5,
+              449.85,
+              450.33,
+              450.55
+            ]
+          },
+          {
+            "id": "s8-5",
+            "en": "But such bargains can disappear as markets change.",
+            "uz": "Biroq bozor o‘zgargani sari bunday imkoniyatlar kamayishi mumkin.",
+            "start": 451.04,
+            "end": 454.46,
+            "words": [
+              451.04,
+              451.5,
+              451.8,
+              452.24,
+              452.42,
+              453.14,
+              453.31,
+              453.73
+            ]
+          },
+          {
+            "id": "s8-6",
+            "en": "And an unpopular company may be unpopular for an excellent reason.",
+            "uz": "Kompaniya juda yaxshi sabab bilan ham ommabopligini yo‘qotgan bo‘lishi mumkin.",
+            "start": 454.39,
+            "end": 458.49,
+            "words": [
+              454.51,
+              454.65,
+              454.76,
+              455.37,
+              455.84,
+              456.1,
+              456.28,
+              456.96,
+              457.18,
+              457.39,
+              457.81
+            ]
+          },
+          {
+            "id": "s8-7",
+            "en": "Finding a cheap stock is not the same as finding a valuable business at a cheap price.",
+            "uz": "Arzon aksiya topish qimmatli biznesni arzon narxda topish bilan bir narsa emas.",
+            "start": 458.44,
+            "end": 463.66,
+            "words": [
+              458.56,
+              458.93,
+              458.98,
+              459.31,
+              459.78,
+              459.97,
+              460.27,
+              460.36,
+              460.74,
+              460.9,
+              461.22,
+              461.28,
+              461.86,
+              462.39,
+              462.53,
+              462.6,
+              462.93
+            ]
+          },
+          {
+            "id": "s8-8",
+            "en": "One of the most revealing examples concerns the airline industry.",
+            "uz": "Aviatsiya sanoati haqidagi misol buni aniqroq tushuntiradi.",
+            "start": 463.75,
+            "end": 467.46,
+            "words": [
+              463.87,
+              464,
+              464.09,
+              464.16,
+              464.45,
+              464.98,
+              465.61,
+              466.13,
+              466.27,
+              466.7
+            ]
+          },
+          {
+            "id": "s8-9",
+            "en": "Graham explains that investors correctly anticipated enormous growth in air travel, yet many airline investments disappointed because costs, competition, and excess capacity damaged profitability.",
+            "uz": "Investorlar havo sayohatiga talab keskin oshishini to‘g‘ri bashorat qilgan edi. Lekin katta xarajatlar, raqobat va ortiqcha quvvat sababli ko‘plab aviakompaniyalar aksiyadorlariga kutilgan foydani bera olmadi.",
+            "start": 467.44,
+            "end": 479.44,
+            "words": [
+              467.56,
+              467.8,
+              468.38,
+              468.52,
+              469.07,
+              469.66,
+              470.4,
+              471.01,
+              471.4,
+              471.5,
+              471.7,
+              472.4,
+              472.55,
+              472.89,
+              473.28,
+              473.83,
+              474.62,
+              474.95,
+              475.7,
+              476.6,
+              476.77,
+              477.16,
+              477.83,
+              478.37
+            ]
+          },
+          {
+            "id": "s8-10",
+            "en": "Identifying a growing industry is only the beginning.",
+            "uz": "O‘sayotgan sanoatni aniqlash faqat boshlanishdir.",
+            "start": 479.46,
+            "end": 482.69,
+            "words": [
+              479.58,
+              480.25,
+              480.31,
+              480.74,
+              481.35,
+              481.53,
+              481.88,
+              481.98
+            ]
+          },
+          {
+            "id": "s8-11",
+            "en": "A company can expand dramatically and still fail to earn an attractive return for its shareholders.",
+            "uz": "Kompaniya tez kengayib, baribir aksiyadorlar uchun maqbul daromad yaratmasligi mumkin.",
+            "start": 482.71,
+            "end": 488.3,
+            "words": [
+              482.83,
+              482.91,
+              483.29,
+              483.43,
+              483.89,
+              484.71,
+              484.85,
+              485.23,
+              485.62,
+              485.75,
+              485.97,
+              486.07,
+              486.6,
+              487.04,
+              487.19,
+              487.31
+            ]
+          },
+          {
+            "id": "s8-12",
+            "en": "And even an excellent business can become a disappointing investment if its purchase price assumes an impossibly successful future.",
+            "uz": "Hatto ajoyib biznes ham xarid narxi amalga oshishi qiyin bo‘lgan kelajakni nazarda tutsa, yomon investitsiyaga aylanishi mumkin.",
+            "start": 488.24,
+            "end": 495.58,
+            "words": [
+              488.36,
+              488.5,
+              488.84,
+              488.95,
+              489.57,
+              490.03,
+              490.19,
+              490.49,
+              490.53,
+              491.21,
+              491.9,
+              492.04,
+              492.17,
+              492.59,
+              492.99,
+              493.43,
+              493.52,
+              494.27,
+              494.84
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "heading": {
+          "en": "Inflation and patience",
+          "uz": "Inflyatsiya va sabr"
+        },
+        "sentences": [
+          {
+            "id": "s9-1",
+            "en": "Inflation creates another challenge.",
+            "uz": "Inflyatsiya yana bir sinovdir.",
+            "start": 495.6,
+            "end": 497.99,
+            "words": [
+              495.72,
+              496.41,
+              496.81,
+              497.23
+            ]
+          },
+          {
+            "id": "s9-2",
+            "en": "Graham warns that fixed payments can lose purchasing power as the cost of living increases.",
+            "uz": "Doimiy miqdorda to‘lanadigan daromad yashash xarajatlari oshganda xarid qobiliyatini yo‘qotishi mumkin.",
+            "start": 498.06,
+            "end": 503.27,
+            "words": [
+              498.18,
+              498.51,
+              498.86,
+              499,
+              499.4,
+              499.83,
+              500.01,
+              500.38,
+              500.9,
+              501.29,
+              501.44,
+              501.52,
+              501.9,
+              501.99,
+              502.32
+            ]
+          },
+          {
+            "id": "s9-3",
+            "en": "Stocks offer some potential protection, but not a reliable shield against every inflationary period.",
+            "uz": "Aksiyalar ayrim hollarda himoya beradi, lekin har qanday inflyatsion davrda ishonchli qalqon bo‘la olmaydi.",
+            "start": 503.29,
+            "end": 509.25,
+            "words": [
+              503.41,
+              503.85,
+              504.16,
+              504.45,
+              504.87,
+              505.65,
+              505.79,
+              506.05,
+              506.08,
+              506.7,
+              507.16,
+              507.51,
+              507.85,
+              508.53
+            ]
+          },
+          {
+            "id": "s9-4",
+            "en": "Zweig’s updated commentary includes inflation-protected government bonds as another possible tool.",
+            "uz": "Zvayg sharhida inflyatsiyaga moslashtirilgan davlat obligatsiyalari ham muhokama qilinadi.",
+            "start": 509.3,
+            "end": 515.05,
+            "words": [
+              509.42,
+              509.89,
+              510.34,
+              511.05,
+              511.48,
+              512.58,
+              513.01,
+              513.47,
+              513.63,
+              513.97,
+              514.45
+            ]
+          },
+          {
+            "id": "s9-5",
+            "en": "The broader lesson is that a return should be measured in terms of what the money can actually buy, not just the number printed on an account statement.",
+            "uz": "Asosiy fikr daromadni hisobdagi raqam bilan emas, u pulga haqiqatan nimalar sotib olish mumkinligi bilan o‘lchashdir.",
+            "start": 515.07,
+            "end": 522.79,
+            "words": [
+              515.19,
+              515.26,
+              515.63,
+              516.11,
+              516.29,
+              516.42,
+              516.45,
+              516.95,
+              517.12,
+              517.23,
+              517.64,
+              517.76,
+              518.11,
+              518.23,
+              518.39,
+              518.49,
+              518.8,
+              518.96,
+              519.52,
+              520.18,
+              520.38,
+              520.6,
+              520.68,
+              521,
+              521.49,
+              521.63,
+              521.71,
+              522.06
+            ]
+          },
+          {
+            "id": "s9-6",
+            "en": "Markets can disappoint for years.",
+            "uz": "Bozor yillar davomida kutilgan natijani bermasligi mumkin.",
+            "start": 522.85,
+            "end": 525.33,
+            "words": [
+              522.97,
+              523.42,
+              523.63,
+              524.25,
+              524.42
+            ]
+          },
+          {
+            "id": "s9-7",
+            "en": "If a portfolio must be sold to cover immediate living expenses, temporary declines can become permanent setbacks.",
+            "uz": "Ehtiyojlar uchun aynan pasayish davrida aktiv sotish vaqtinchalik zararni doimiy yo‘qotishga aylantiradi.",
+            "start": 525.34,
+            "end": 532.24,
+            "words": [
+              525.46,
+              525.58,
+              525.64,
+              526.29,
+              526.63,
+              526.76,
+              527.13,
+              527.22,
+              527.53,
+              528.02,
+              528.32,
+              529.21,
+              529.77,
+              530.33,
+              530.48,
+              530.8,
+              531.32
+            ]
+          },
+          {
+            "id": "s9-8",
+            "en": "Graham’s framework emphasizes a sustainable policy rather than the most attractive theoretical return.",
+            "uz": "Barqaror reja nazariy maksimal daromaddan muhimroq.",
+            "start": 532.23,
+            "end": 538.31,
+            "words": [
+              532.35,
+              532.69,
+              533.18,
+              534,
+              534.03,
+              534.7,
+              535.47,
+              535.75,
+              535.92,
+              535.98,
+              536.25,
+              536.88,
+              537.54
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s10",
+        "heading": {
+          "en": "Your next step",
+          "uz": "Keyingi qadam"
+        },
+        "sentences": [
+          {
+            "id": "s10-1",
+            "en": "Before making a decision, ask what you are buying, how its value is supported by evidence, and what could go wrong.",
+            "uz": "Qaror qabul qilishdan avval nimani sotib olayotganingizni, uning qiymati qanday dalillarga asoslanishini va nimalar xato ketishi mumkinligini o‘ylang.",
+            "start": 538.29,
+            "end": 544.95,
+            "words": [
+              538.41,
+              538.78,
+              539.12,
+              539.15,
+              539.92,
+              540.25,
+              540.5,
+              540.65,
+              540.76,
+              541.43,
+              541.62,
+              541.77,
+              542.15,
+              542.22,
+              542.69,
+              542.84,
+              543.6,
+              543.71,
+              543.99,
+              544.13,
+              544.3
+            ]
+          },
+          {
+            "id": "s10-2",
+            "en": "Would your plan still make sense if you could no longer check its price every day?",
+            "uz": "Agar har kuni narxni tekshirish imkoningiz bo‘lmasa ham, rejangiz mantiqli bo‘lib qolarmidi?",
+            "start": 544.96,
+            "end": 549.03,
+            "words": [
+              545.08,
+              545.2,
+              545.32,
+              545.67,
+              546,
+              546.23,
+              546.62,
+              546.73,
+              546.82,
+              547,
+              547.17,
+              547.52,
+              547.79,
+              547.92,
+              548.31,
+              548.52
+            ]
+          },
+          {
+            "id": "s10-3",
+            "en": "Ultimately, The Intelligent Investor is a book about managing yourself in an environment you cannot control.",
+            "uz": "Aqlli investor aslida boshqara olmaydigan muhitda o‘zingizni boshqarish haqida.",
+            "start": 549.14,
+            "end": 555.35,
+            "words": [
+              549.26,
+              550,
+              550.1,
+              550.67,
+              551.19,
+              551.36,
+              551.4,
+              551.67,
+              551.93,
+              552.44,
+              553.06,
+              553.2,
+              553.31,
+              553.92,
+              554.06,
+              554.55
+            ]
+          },
+          {
+            "id": "s10-4",
+            "en": "Markets will fluctuate, forecasts will fail, and even carefully researched investments will sometimes disappoint.",
+            "uz": "Bozor o‘zgaradi, bashoratlar xato chiqadi, hatto puxta o‘rganilgan investitsiyalar ham ba’zan zarar keltiradi.",
+            "start": 555.4,
+            "end": 561.99,
+            "words": [
+              555.52,
+              555.88,
+              556.01,
+              556.89,
+              557.53,
+              557.68,
+              558.31,
+              558.43,
+              558.73,
+              559.29,
+              559.82,
+              560.44,
+              560.58,
+              561.13
+            ]
+          },
+          {
+            "id": "s10-5",
+            "en": "Graham’s framework does not remove those uncertainties. It gives you a way to live with them.",
+            "uz": "Grem bu noaniqliklarni yo‘qotmaydi, ular bilan yashash uchun fikrlash tizimini beradi.",
+            "start": 561.96,
+            "end": 567.05,
+            "words": [
+              562.08,
+              562.44,
+              562.91,
+              563.11,
+              563.39,
+              563.83,
+              564.05,
+              565.08,
+              565.19,
+              565.47,
+              565.65,
+              565.68,
+              565.94,
+              566.08,
+              566.41,
+              566.58
+            ]
+          },
+          {
+            "id": "s10-6",
+            "en": "The goal is not to prove that you can predict the future.",
+            "uz": "Maqsad kelajakni bashorat qila olishingizni isbotlash emas.",
+            "start": 566.98,
+            "end": 570.22,
+            "words": [
+              567.1,
+              567.19,
+              567.55,
+              567.73,
+              567.97,
+              568.09,
+              568.54,
+              568.64,
+              568.78,
+              568.93,
+              569.33,
+              569.41
+            ]
+          },
+          {
+            "id": "s10-7",
+            "en": "It is to build a financial approach that doesn’t depend on your ability to do so.",
+            "uz": "Maqsad kelajakni aniq bashorat qilishga muhtoj bo‘lmagan moliyaviy tizim yaratishdir.",
+            "start": 570.15,
+            "end": 574.58,
+            "words": [
+              570.27,
+              570.39,
+              570.51,
+              570.62,
+              570.97,
+              571,
+              571.6,
+              572.08,
+              572.26,
+              572.62,
+              573.11,
+              573.22,
+              573.37,
+              573.79,
+              573.92,
+              574.15
+            ]
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "term": "speculation",
+        "uz": "spekulyatsiya",
+        "definition": "buying something only because you hope someone will pay more later",
+        "example": "Buying a hot stock without research is speculation.",
+        "exampleUz": "Tahlilsiz mashhur aksiyani sotib olish spekulyatsiyadir."
+      },
+      {
+        "term": "share",
+        "forms": [
+          "shares"
+        ],
+        "uz": "aksiya, ulush",
+        "definition": "a small part of ownership in a company",
+        "example": "Newton sold his shares at a profit.",
+        "exampleUz": "Nyuton aksiyalarini foyda bilan sotdi."
+      },
+      {
+        "term": "Mr. Market",
+        "uz": "Janob Bozor",
+        "definition": "Graham’s moody partner who offers a new price every day",
+        "example": "You don’t have to accept Mr. Market’s offer.",
+        "exampleUz": "Janob Bozorning taklifini qabul qilishingiz shart emas."
+      },
+      {
+        "term": "margin of safety",
+        "uz": "xavfsizlik zaxirasi",
+        "definition": "the gap between a business’s value and the lower price you pay",
+        "example": "A margin of safety protects you from mistakes.",
+        "exampleUz": "Xavfsizlik zaxirasi sizni xatolardan himoya qiladi."
+      },
+      {
+        "term": "diversification",
+        "uz": "diversifikatsiya",
+        "definition": "spreading money across many investments",
+        "example": "Diversification reduces the risk of one bad choice.",
+        "exampleUz": "Diversifikatsiya bitta yomon tanlov xavfini kamaytiradi."
+      },
+      {
+        "term": "dollar-cost averaging",
+        "uz": "davriy bir xil summada investitsiya",
+        "definition": "investing the same amount at regular times",
+        "example": "Dollar-cost averaging builds discipline.",
+        "exampleUz": "Davriy bir xil summada investitsiya intizomni shakllantiradi."
+      },
+      {
+        "term": "dividend",
+        "forms": [
+          "dividends"
+        ],
+        "uz": "dividend",
+        "definition": "a part of a company’s profit paid to shareholders",
+        "example": "The company has paid dividends for twenty years.",
+        "exampleUz": "Kompaniya yigirma yildan beri dividend to‘laydi."
+      },
+      {
+        "term": "inflation",
+        "uz": "inflyatsiya",
+        "definition": "the rise of prices over time",
+        "example": "Inflation reduces what your money can buy.",
+        "exampleUz": "Inflyatsiya pulingizning xarid qobiliyatini kamaytiradi."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "How should you treat Mr. Market’s daily offers?",
+        "promptUz": "Janob Bozorning kundalik takliflariga qanday munosabatda bo‘lish kerak?",
+        "options": [
+          "Accept every offer quickly",
+          "Use them only when the price makes sense to you",
+          "Always do the opposite of what he says"
+        ],
+        "optionsUz": [
+          "Har bir taklifni tezda qabul qilish",
+          "Faqat narx sizga maqbul bo‘lganda foydalanish",
+          "Doim uning aytganining teskarisini qilish"
+        ],
+        "answer": 1,
+        "explanationUz": "Hech bir taklifni qabul qilishga majbur emassiz. Janob Bozorning kayfiyati faqat maqbul narx taklif qilganda foydali."
+      },
+      {
+        "id": "q2",
+        "prompt": "A business is worth about $100 per share. Which price gives a bigger margin of safety?",
+        "promptUz": "Kompaniya aksiyasi taxminan 100 dollarga arziydi. Qaysi narx kattaroq xavfsizlik zaxirasini beradi?",
+        "options": [
+          "$100",
+          "$120",
+          "$65"
+        ],
+        "optionsUz": [
+          "100 dollar",
+          "120 dollar",
+          "65 dollar"
+        ],
+        "answer": 2,
+        "explanationUz": "Qiymatdan ancha past narxda sotib olish bahoyingiz xato bo‘lsa ham himoya uchun joy qoldiradi."
+      },
+      {
+        "id": "q3",
+        "prompt": "What does the airline example show?",
+        "promptUz": "Aviatsiya misoli nimani ko‘rsatadi?",
+        "options": [
+          "A growing industry does not guarantee good returns for shareholders",
+          "Air travel never grew",
+          "Airlines are always the best investment"
+        ],
+        "optionsUz": [
+          "O‘sayotgan sanoat aksiyadorlar uchun yaxshi daromadni kafolatlamaydi",
+          "Havo sayohati hech qachon o‘smagan",
+          "Aviakompaniyalar doim eng yaxshi investitsiya"
+        ],
+        "answer": 0,
+        "explanationUz": "Talab o‘sgan bo‘lsa ham, xarajat, raqobat va ortiqcha quvvat foydani yo‘qqa chiqargan."
+      }
+    ],
+    "takeaway": {
+      "en": "Before your next investment, write down what you are buying, what evidence supports its value, and what could go wrong.",
+      "uz": "Keyingi investitsiyangizdan oldin nimani sotib olayotganingizni, qiymatini qanday dalillar tasdiqlashini va nima xato ketishi mumkinligini yozib qo‘ying."
+    },
+    "audio": {
+      "url": "/audio/the-intelligent-investor.mp3",
+      "voice": "AI narrator",
+      "durationSec": 574.59
+    },
+    "audioAlt": {
+      "uz": {
+        "url": "/audio/the-intelligent-investor.uz.mp3",
+        "voice": "AI narrator",
+        "durationSec": 578.43,
+        "timings": {
+          "s1-1": [
+            0,
+            7.19
+          ],
+          "s1-2": [
+            7.21,
+            17.26
+          ],
+          "s1-3": [
+            17.45,
+            25.1
+          ],
+          "s1-4": [
+            25.09,
+            36.96
+          ],
+          "s1-5": [
+            36.97,
+            44.34
+          ],
+          "s1-6": [
+            44.36,
+            53.8
+          ],
+          "s1-7": [
+            53.92,
+            58.23
+          ],
+          "s1-8": [
+            58.2,
+            67.74
+          ],
+          "s2-1": [
+            67.76,
+            70.97
+          ],
+          "s2-2": [
+            70.95,
+            78.61
+          ],
+          "s2-3": [
+            78.52,
+            82.45
+          ],
+          "s2-4": [
+            82.48,
+            93.03
+          ],
+          "s2-5": [
+            93.07,
+            100.04
+          ],
+          "s2-6": [
+            100.03,
+            102.91
+          ],
+          "s2-7": [
+            102.89,
+            109.82
+          ],
+          "s2-8": [
+            109.8,
+            114.07
+          ],
+          "s3-1": [
+            114.08,
+            117.57
+          ],
+          "s3-2": [
+            117.62,
+            127.49
+          ],
+          "s3-3": [
+            127.46,
+            131.54
+          ],
+          "s3-4": [
+            131.52,
+            136.05
+          ],
+          "s3-5": [
+            136.06,
+            140.49
+          ],
+          "s3-6": [
+            140.44,
+            146.33
+          ],
+          "s3-7": [
+            146.28,
+            149.74
+          ],
+          "s3-8": [
+            149.87,
+            154.55
+          ],
+          "s3-9": [
+            154.6,
+            158.1
+          ],
+          "s3-10": [
+            158.14,
+            165.31
+          ],
+          "s3-11": [
+            165.31,
+            169.23
+          ],
+          "s3-12": [
+            169.22,
+            172.22
+          ],
+          "s4-1": [
+            172.31,
+            176.31
+          ],
+          "s4-2": [
+            176.33,
+            182.51
+          ],
+          "s4-3": [
+            182.57,
+            188.17
+          ],
+          "s4-4": [
+            188.17,
+            194.54
+          ],
+          "s4-5": [
+            194.52,
+            200.2
+          ],
+          "s4-6": [
+            200.18,
+            204.67
+          ],
+          "s4-7": [
+            204.7,
+            214.41
+          ],
+          "s4-8": [
+            214.47,
+            221.05
+          ],
+          "s5-1": [
+            221.08,
+            223.66
+          ],
+          "s5-2": [
+            223.67,
+            233.1
+          ],
+          "s5-3": [
+            233.13,
+            239.91
+          ],
+          "s5-4": [
+            239.9,
+            242.8
+          ],
+          "s5-5": [
+            242.77,
+            249.3
+          ],
+          "s5-6": [
+            249.36,
+            256.46
+          ],
+          "s5-7": [
+            256.47,
+            265.96
+          ],
+          "s5-8": [
+            265.94,
+            269.85
+          ],
+          "s5-9": [
+            269.92,
+            278.58
+          ],
+          "s5-10": [
+            278.64,
+            284.14
+          ],
+          "s5-11": [
+            284.11,
+            292.5
+          ],
+          "s5-12": [
+            292.5,
+            297.78
+          ],
+          "s6-1": [
+            297.91,
+            302.58
+          ],
+          "s6-2": [
+            302.55,
+            309.35
+          ],
+          "s6-3": [
+            309.28,
+            312.71
+          ],
+          "s6-4": [
+            312.65,
+            318.99
+          ],
+          "s6-5": [
+            318.96,
+            326.59
+          ],
+          "s6-6": [
+            326.68,
+            334.87
+          ],
+          "s6-7": [
+            334.83,
+            344.08
+          ],
+          "s6-8": [
+            344.06,
+            346.79
+          ],
+          "s6-9": [
+            346.75,
+            351.97
+          ],
+          "s6-10": [
+            351.89,
+            358.72
+          ],
+          "s6-11": [
+            358.69,
+            369.35
+          ],
+          "s6-12": [
+            369.35,
+            373.77
+          ],
+          "s7-1": [
+            373.83,
+            379.35
+          ],
+          "s7-2": [
+            379.3,
+            388.69
+          ],
+          "s7-3": [
+            388.67,
+            404.49
+          ],
+          "s7-4": [
+            404.43,
+            408.01
+          ],
+          "s7-5": [
+            408,
+            412.89
+          ],
+          "s7-6": [
+            412.93,
+            415.71
+          ],
+          "s7-7": [
+            415.72,
+            420.27
+          ],
+          "s7-8": [
+            420.28,
+            429.93
+          ],
+          "s8-1": [
+            429.94,
+            434
+          ],
+          "s8-2": [
+            433.96,
+            444.77
+          ],
+          "s8-3": [
+            444.75,
+            452.14
+          ],
+          "s8-4": [
+            452.11,
+            455.44
+          ],
+          "s8-5": [
+            455.42,
+            459.18
+          ],
+          "s8-6": [
+            459.19,
+            463.25
+          ],
+          "s8-7": [
+            463.37,
+            468.09
+          ],
+          "s8-8": [
+            468.08,
+            471.43
+          ],
+          "s8-9": [
+            471.45,
+            483.84
+          ],
+          "s8-10": [
+            483.84,
+            486.73
+          ],
+          "s8-11": [
+            486.76,
+            491.69
+          ],
+          "s8-12": [
+            491.69,
+            499.12
+          ],
+          "s9-1": [
+            499.28,
+            501.28
+          ],
+          "s9-2": [
+            501.32,
+            507
+          ],
+          "s9-3": [
+            506.99,
+            513.46
+          ],
+          "s9-4": [
+            513.49,
+            518.41
+          ],
+          "s9-5": [
+            518.42,
+            525.35
+          ],
+          "s9-6": [
+            525.42,
+            528.93
+          ],
+          "s9-7": [
+            528.93,
+            535.21
+          ],
+          "s9-8": [
+            535.31,
+            538.74
+          ],
+          "s10-1": [
+            538.73,
+            547.29
+          ],
+          "s10-2": [
+            547.31,
+            552.48
+          ],
+          "s10-3": [
+            552.61,
+            557.43
+          ],
+          "s10-4": [
+            557.45,
+            564.21
+          ],
+          "s10-5": [
+            564.2,
+            569.35
+          ],
+          "s10-6": [
+            569.38,
+            572.98
+          ],
+          "s10-7": [
+            572.98,
+            578.39
+          ]
+        }
+      }
+    }
+  }
+}
