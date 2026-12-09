@@ -1,0 +1,3019 @@
+{
+  "slug": "the-millionaire-fastlane",
+  "title": "The Millionaire Fastlane",
+  "titleUz": "Millionerlikka tezkor yo‘l",
+  "author": "M. J. DeMarco",
+  "topic": "business",
+  "durationMin": 10,
+  "level": "upper-intermediate",
+  "languages": [
+    "en",
+    "uz"
+  ],
+  "isFree": true,
+  "isPublished": true,
+  "coverColor": "#1E2E4A",
+  "coverImage": "/covers/the-millionaire-fastlane.webp",
+  "tagline": "Vaqtingizga bog‘liq bo‘lmagan, qiymat yaratadigan tizim quring: piyodalar yo‘lagi, sekin yo‘l va tezkor yo‘l.",
+  "intro": "Nega bir soatlik mehnat evaziga boyish qiyin? Bu darsda M. J. DeMarkoning uch moliyaviy yo‘li, ta’sir qonuni va biznes g‘oyasini tekshirish uchun CENTS mezonlari — nazorat, bozorga kirish, ehtiyoj, vaqt va ko‘lam — bilan tanishasiz.",
+  "learnPoints": [
+    "Piyodalar yo‘lagi, sekin yo‘l va tezkor yo‘l farqi",
+    "Iste’molchi emas, yaratuvchi nigohi bilan qarash",
+    "Ta’sir qonuni: ko‘proq insonga qiymat yetkazish",
+    "CENTS: biznes g‘oyasini beshta mezon bilan baholash"
+  ],
+  "attribution": "Independent Bookly summary and commentary on “The Millionaire Fastlane” by M. J. DeMarco. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
+  "sortOrder": 10,
+  "content": {
+    "sections": [
+      {
+        "id": "s1",
+        "heading": {
+          "en": "A Lamborghini and an inventor",
+          "uz": "Lamborghini va ixtirochi"
+        },
+        "sentences": [
+          {
+            "id": "s1-1",
+            "en": "If you keep living exactly as you do today, where will you be ten years from now?",
+            "uz": "Agar bugungidek yashashda davom etsangiz, o‘n yildan keyin qayerda bo‘lasiz?",
+            "start": 0,
+            "end": 4.96,
+            "words": [
+              0,
+              0.18,
+              0.33,
+              0.6,
+              0.96,
+              1.65,
+              1.81,
+              1.9,
+              2.07,
+              2.92,
+              3.08,
+              3.2,
+              3.4,
+              3.63,
+              3.97,
+              4.31,
+              4.46
+            ]
+          },
+          {
+            "id": "s1-2",
+            "en": "Explore more of today’s book, The Millionaire Fastlane by M. J. DeMarco, on the Bookly app.",
+            "uz": "Bugungi kitobimiz M. J. DeMarkoning «The Millionaire Fastlane», ya’ni «Millionerlikka tezkor yo‘l» asari. Kitob haqida batafsil ma’lumotni Bookly ilovasidan topishingiz mumkin.",
+            "start": 5.29,
+            "end": 10.91,
+            "words": [
+              5.41,
+              5.83,
+              6.1,
+              6.2,
+              6.58,
+              7.04,
+              7.12,
+              7.66,
+              8.41,
+              8.57,
+              8.86,
+              9.06,
+              9.78,
+              9.95,
+              10.02,
+              10.41
+            ]
+          },
+          {
+            "id": "s1-3",
+            "en": "As a teenager, DeMarco spotted his dream car outside an ice cream shop: a Lamborghini Countach.",
+            "uz": "DeMarko o‘smirligida muzqaymoq do‘koni oldida orzusidagi Lamborghini Countach avtomobilini ko‘rdi.",
+            "start": 11.23,
+            "end": 17.61,
+            "words": [
+              11.35,
+              11.5,
+              11.55,
+              12.35,
+              12.79,
+              13.25,
+              13.45,
+              13.79,
+              14.1,
+              14.53,
+              14.66,
+              14.89,
+              15.13,
+              15.86,
+              15.91,
+              16.66
+            ]
+          },
+          {
+            "id": "s1-4",
+            "en": "Its owner was surprisingly young.",
+            "uz": "Mashinadan u tasavvur qilganidek keksa millioner emas, ancha yosh inson tushdi.",
+            "start": 17.74,
+            "end": 19.88,
+            "words": [
+              17.86,
+              18.01,
+              18.39,
+              18.56,
+              19.31
+            ]
+          },
+          {
+            "id": "s1-5",
+            "en": "DeMarco asked what he did for a living.",
+            "uz": "DeMarko uning nima ish bilan shug‘ullanishini so‘radi.",
+            "start": 20.03,
+            "end": 22.14,
+            "words": [
+              20.15,
+              20.6,
+              20.91,
+              21.05,
+              21.14,
+              21.35,
+              21.52,
+              21.56
+            ]
+          },
+          {
+            "id": "s1-6",
+            "en": "He was an inventor.",
+            "uz": "U ixtirochi ekanini aytdi.",
+            "start": 22.23,
+            "end": 23.6,
+            "words": [
+              22.35,
+              22.5,
+              22.67,
+              22.77
+            ]
+          },
+          {
+            "id": "s1-7",
+            "en": "That brief encounter challenged DeMarco’s belief that extraordinary wealth at a young age required fame or inheritance.",
+            "uz": "Shu qisqa suhbat muallifning yoshligida boy bo‘lish uchun albatta mashhur inson yoki badavlat oilaning farzandi bo‘lish kerak degan tasavvurini o‘zgartirdi.",
+            "start": 23.75,
+            "end": 30.93,
+            "words": [
+              23.87,
+              24.08,
+              24.45,
+              24.97,
+              25.54,
+              26.03,
+              26.51,
+              26.67,
+              27.46,
+              27.87,
+              27.97,
+              28.01,
+              28.32,
+              28.71,
+              29.21,
+              29.76,
+              29.96
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": {
+          "en": "The limousine directory",
+          "uz": "Limuzin ma’lumotnomasi"
+        },
+        "sentences": [
+          {
+            "id": "s2-1",
+            "en": "After college, DeMarco tried numerous businesses, accumulated debt, and worked a series of jobs.",
+            "uz": "O‘qishni bitirgach, DeMarko bir nechta biznesni sinab ko‘rdi, qarzga botdi va turli ishlarda ishladi.",
+            "start": 31.14,
+            "end": 37.22,
+            "words": [
+              31.26,
+              31.53,
+              32.06,
+              32.62,
+              32.95,
+              33.45,
+              34.31,
+              34.97,
+              35.5,
+              35.59,
+              35.87,
+              35.9,
+              36.39,
+              36.46
+            ]
+          },
+          {
+            "id": "s2-2",
+            "en": "One night, while driving a limousine during a Chicago blizzard, he decided to change his circumstances.",
+            "uz": "Chikagoda qor bo‘roni paytida limuzin haydab yurgan kunlaridan birida hayotini o‘zgartirishga qat’iy qaror qildi.",
+            "start": 37.33,
+            "end": 43.16,
+            "words": [
+              37.45,
+              37.67,
+              38.09,
+              38.26,
+              38.64,
+              38.67,
+              39.24,
+              39.5,
+              39.54,
+              40.04,
+              40.77,
+              40.88,
+              41.35,
+              41.45,
+              41.91,
+              42.04
+            ]
+          },
+          {
+            "id": "s2-3",
+            "en": "He moved to Phoenix with nine hundred dollars and concentrated on an online business.",
+            "uz": "To‘qqiz yuz dollar bilan Feniks shahriga ko‘chib, internet orqali biznes qurishga kirishdi.",
+            "start": 43.27,
+            "end": 48.12,
+            "words": [
+              43.39,
+              43.52,
+              43.79,
+              43.88,
+              44.34,
+              44.52,
+              44.84,
+              45.13,
+              45.75,
+              45.86,
+              46.62,
+              46.75,
+              46.86,
+              47.34
+            ]
+          },
+          {
+            "id": "s2-4",
+            "en": "His opportunity came from an ordinary question. A limousine passenger had asked whether he knew a good limousine company in New York.",
+            "uz": "Bir yo‘lovchi undan Nyu-Yorkdagi ishonchli limuzin xizmatini bilish-bilmasligini so‘ragandi.",
+            "start": 48.28,
+            "end": 55.63,
+            "words": [
+              48.4,
+              48.52,
+              49.19,
+              49.49,
+              49.65,
+              49.75,
+              50.28,
+              51.32,
+              51.36,
+              51.88,
+              52.42,
+              52.57,
+              52.91,
+              53.17,
+              53.29,
+              53.54,
+              53.59,
+              53.9,
+              54.4,
+              54.84,
+              54.92,
+              55.05
+            ]
+          },
+          {
+            "id": "s2-5",
+            "en": "Finding transportation in another city wasn’t easy at the time.",
+            "uz": "O‘sha davrda boshqa shahardagi transport xizmatini topish oson emas edi.",
+            "start": 55.79,
+            "end": 59.45,
+            "words": [
+              55.91,
+              56.22,
+              57.04,
+              57.16,
+              57.48,
+              57.84,
+              58.32,
+              58.67,
+              58.77,
+              58.85
+            ]
+          },
+          {
+            "id": "s2-6",
+            "en": "DeMarco built an online directory to connect travelers with limousine services.",
+            "uz": "DeMarko mijozlarni transport kompaniyalari bilan bog‘laydigan internet ma’lumotnomasini yaratdi.",
+            "start": 59.59,
+            "end": 64.17,
+            "words": [
+              59.71,
+              60.19,
+              60.45,
+              60.56,
+              61.02,
+              61.61,
+              61.75,
+              62.08,
+              62.68,
+              62.84,
+              63.31
+            ]
+          },
+          {
+            "id": "s2-7",
+            "en": "Eventually, he found a way to earn money by connecting businesses with potential customers.",
+            "uz": "U kompaniyalarga yangi mijozlar topishda yordam berib, daromad olish yo‘lini o‘rgandi.",
+            "start": 64.26,
+            "end": 69.23,
+            "words": [
+              64.38,
+              65.15,
+              65.26,
+              65.53,
+              65.57,
+              65.76,
+              65.88,
+              66.09,
+              66.42,
+              66.58,
+              67.11,
+              67.71,
+              67.85,
+              68.32
+            ]
+          },
+          {
+            "id": "s2-8",
+            "en": "He improved the service, automated much of its operation, and developed an asset that could produce income without requiring him to personally handle every transaction.",
+            "uz": "Xizmatni rivojlantirib, ko‘plab jarayonlarni avtomatlashtirdi.",
+            "start": 69.29,
+            "end": 78.78,
+            "words": [
+              69.41,
+              69.55,
+              69.98,
+              70.07,
+              70.65,
+              71.32,
+              71.56,
+              71.65,
+              71.79,
+              72.73,
+              72.84,
+              73.29,
+              73.38,
+              73.91,
+              74.03,
+              74.19,
+              74.58,
+              75.13,
+              75.52,
+              76.06,
+              76.25,
+              76.36,
+              77.01,
+              77.55,
+              77.82
+            ]
+          },
+          {
+            "id": "s2-9",
+            "en": "He sold the company, bought it back when its new owners were struggling, rebuilt it, and sold it again in 2007.",
+            "uz": "Kompaniyasini sotdi, yangi egalari qiynalganida uni qayta sotib olib, tikladi va 2007-yilda yana sotdi.",
+            "start": 78.89,
+            "end": 85.82,
+            "words": [
+              79.01,
+              79.13,
+              79.44,
+              79.51,
+              80.24,
+              80.46,
+              80.57,
+              80.88,
+              80.99,
+              81.15,
+              81.36,
+              81.67,
+              81.77,
+              82.64,
+              83.12,
+              83.48,
+              83.63,
+              83.94,
+              84.01,
+              84.4,
+              84.57
+            ]
+          },
+          {
+            "id": "s2-10",
+            "en": "The final sale took little time. Building something worth buying took years.",
+            "uz": "Sotuv bitimi qisqa vaqtda amalga oshdi, ammo xaridor pul to‘lashga tayyor bo‘lgan biznesni yaratish uchun yillar kerak bo‘ldi.",
+            "start": 85.95,
+            "end": 91.01,
+            "words": [
+              86.07,
+              86.14,
+              86.51,
+              86.94,
+              87.19,
+              87.5,
+              88.3,
+              88.64,
+              89.02,
+              89.25,
+              89.94,
+              90.16
+            ]
+          },
+          {
+            "id": "s2-11",
+            "en": "DeMarco uses his experience to distinguish the visible event of becoming wealthy from the largely invisible process that made it possible.",
+            "uz": "Biz boshqalarning muvaffaqiyatini ko‘pincha yakuniy voqea orqali bilamiz, uning ortidagi jarayonni esa ko‘rmaymiz.",
+            "start": 91.15,
+            "end": 99.2,
+            "words": [
+              91.27,
+              91.68,
+              92.11,
+              92.25,
+              92.89,
+              93.01,
+              93.63,
+              93.75,
+              94.3,
+              94.68,
+              94.78,
+              95.19,
+              95.9,
+              96.06,
+              96.12,
+              96.77,
+              97.35,
+              97.93,
+              98.07,
+              98.28,
+              98.37
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": {
+          "en": "The Sidewalk",
+          "uz": "Piyodalar yo‘lagi"
+        },
+        "sentences": [
+          {
+            "id": "s3-1",
+            "en": "The book describes three financial roadmaps: the Sidewalk, the Slowlane, and the Fastlane.",
+            "uz": "Kitob uch xil moliyaviy yo‘lni tasvirlaydi: piyodalar yo‘lagi, sekin yo‘l va tezkor yo‘l.",
+            "start": 99.38,
+            "end": 105.42,
+            "words": [
+              99.5,
+              99.56,
+              99.8,
+              100.36,
+              100.72,
+              101.28,
+              102.32,
+              102.39,
+              103.29,
+              103.37,
+              104.33,
+              104.44,
+              104.51
+            ]
+          },
+          {
+            "id": "s3-2",
+            "en": "These are not simply income brackets. They’re different ways of thinking about money, responsibility, and time.",
+            "uz": "Farq maoshda emas, vaqt va pul haqidagi qarashlarda.",
+            "start": 105.54,
+            "end": 111.96,
+            "words": [
+              105.66,
+              105.83,
+              105.9,
+              106.13,
+              106.57,
+              106.97,
+              107.82,
+              107.93,
+              108.38,
+              108.66,
+              108.73,
+              109.14,
+              109.38,
+              109.99,
+              111.13,
+              111.27
+            ]
+          },
+          {
+            "id": "s3-3",
+            "en": "On the Sidewalk, immediate consumption comes first.",
+            "uz": "Piyodalar yo‘lagidagi odam avvalo hozirgi istaklarini qondirish haqida o‘ylaydi.",
+            "start": 112.21,
+            "end": 115.44,
+            "words": [
+              112.33,
+              112.44,
+              112.51,
+              113.32,
+              113.84,
+              114.46,
+              114.77
+            ]
+          },
+          {
+            "id": "s3-4",
+            "en": "Someone earns more, buys a nicer car, and takes on bigger monthly payments.",
+            "uz": "Daromadi oshsa, yaxshiroq mashina oladi, qimmatroq uyga ko‘chadi va to‘lovlari ko‘payadi.",
+            "start": 115.45,
+            "end": 120.1,
+            "words": [
+              115.57,
+              115.92,
+              116.27,
+              116.79,
+              117.05,
+              117.09,
+              117.43,
+              118.06,
+              118.18,
+              118.46,
+              118.65,
+              118.95,
+              119.31
+            ]
+          },
+          {
+            "id": "s3-5",
+            "en": "Even a high earner can be financially vulnerable if every paycheck is already committed.",
+            "uz": "Hatto katta maosh oladigan inson ham har bir keyingi maoshini oldindan sarflab qo‘ygan bo‘lsa, moliyaviy jihatdan zaif bo‘lishi mumkin.",
+            "start": 120.19,
+            "end": 125.28,
+            "words": [
+              120.31,
+              120.55,
+              120.62,
+              120.98,
+              121.3,
+              121.47,
+              121.58,
+              122.2,
+              122.87,
+              123.17,
+              123.45,
+              123.98,
+              124.13,
+              124.55
+            ]
+          },
+          {
+            "id": "s3-6",
+            "en": "DeMarco calls this lifestyle servitude: possessions intended to represent freedom instead make continued employment necessary.",
+            "uz": "Erkinlik belgisi sifatida olingan buyumlar uni o‘zi istamagan ishda qolishga majbur qilsa, ularning asl narxi reklamadagi narxdan ancha yuqori bo‘ladi.",
+            "start": 125.37,
+            "end": 133.47,
+            "words": [
+              125.49,
+              125.93,
+              126.27,
+              126.46,
+              127.14,
+              128.3,
+              128.93,
+              129.41,
+              129.5,
+              130.02,
+              130.7,
+              131.27,
+              131.47,
+              132.01,
+              132.54
+            ]
+          },
+          {
+            "id": "s3-7",
+            "en": "Real wealth, in his framework, has three components: relationships, health, and freedom.",
+            "uz": "DeMarko haqiqiy boylikni uch narsa bilan bog‘laydi: yaqin insonlar bilan munosabat, sog‘liq va erkinlik.",
+            "start": 133.62,
+            "end": 139.57,
+            "words": [
+              133.74,
+              134.07,
+              134.52,
+              134.62,
+              134.86,
+              135.52,
+              135.73,
+              135.99,
+              137.03,
+              138.1,
+              138.7,
+              138.84
+            ]
+          },
+          {
+            "id": "s3-8",
+            "en": "An expensive lifestyle that destroys these things contradicts its own purpose. A luxury car may be enjoyable, but financing it at the cost of years of unwanted work changes what that car actually costs.",
+            "uz": "Mashina sotib olishning o‘zi yomon emas. Lekin uni saqlash uchun oilangizga vaqt ajratolmayotgan, sog‘lig‘ingizni yo‘qotayotgan bo‘lsangiz, boylik nimaga xizmat qilayotganini qayta o‘ylab ko‘rish kerak.",
+            "start": 139.73,
+            "end": 152.42,
+            "words": [
+              139.85,
+              139.92,
+              140.53,
+              141.1,
+              141.24,
+              141.86,
+              142.12,
+              142.47,
+              143.16,
+              143.35,
+              143.61,
+              144.65,
+              144.69,
+              145.15,
+              145.45,
+              145.65,
+              145.79,
+              146.65,
+              146.8,
+              147.47,
+              147.59,
+              147.69,
+              147.77,
+              148.19,
+              148.29,
+              148.78,
+              148.87,
+              149.46,
+              149.94,
+              150.49,
+              150.65,
+              150.82,
+              151.09,
+              151.66
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "heading": {
+          "en": "The Slowlane",
+          "uz": "Sekin yo‘l"
+        },
+        "sentences": [
+          {
+            "id": "s4-1",
+            "en": "The Slowlane is more disciplined.",
+            "uz": "Sekin yo‘l boshqacharoq.",
+            "start": 152.35,
+            "end": 154.5,
+            "words": [
+              152.47,
+              152.55,
+              153.22,
+              153.41,
+              153.61
+            ]
+          },
+          {
+            "id": "s4-2",
+            "en": "Get an education, find a stable job, save part of your salary, and invest over several decades.",
+            "uz": "Ta’lim olish, barqaror ish topish, daromadning bir qismini jamg‘arish va o‘nlab yillar davomida investitsiya qilish.",
+            "start": 154.43,
+            "end": 160.78,
+            "words": [
+              154.55,
+              154.71,
+              154.82,
+              155.76,
+              156.03,
+              156.06,
+              156.45,
+              157.11,
+              157.45,
+              157.69,
+              157.78,
+              157.89,
+              158.62,
+              158.73,
+              159.26,
+              159.51,
+              159.98
+            ]
+          },
+          {
+            "id": "s4-3",
+            "en": "DeMarco objects to this approach as a route to rapid wealth because its two major engines are restricted by time. Your salary depends on the market value of your labor, while investment compounding generally requires years. You cannot independently dictate your next raise or the stock market’s return. Employment and long-term investing can provide stability, skills, and capital. But DeMarco is interested in creating financial freedom earlier by changing the wealth equation itself.",
+            "uz": "Bu yo‘l moliyaviy xavfsizlik, bilim va kapital yaratishi mumkin. DeMarkoning e’tirozi uning tez boyish imkoniyatlari cheklanganidadir. Maosh ko‘p jihatdan bir soatlik mehnatingizning bozor qiymatiga bog‘liq. Murakkab foiz orqali mablag‘ ko‘payishi esa vaqt talab qiladi. Siz navbatdagi maoshingizni yoki bozorning kelgusi daromadini mustaqil belgilay olmaysiz.",
+            "start": 160.78,
+            "end": 188.72,
+            "words": [
+              160.9,
+              161.44,
+              161.9,
+              162.02,
+              162.22,
+              162.68,
+              162.84,
+              162.87,
+              163.22,
+              163.34,
+              163.77,
+              164.28,
+              164.63,
+              164.81,
+              165.11,
+              165.46,
+              165.98,
+              166.1,
+              166.66,
+              166.83,
+              167.57,
+              167.68,
+              168.17,
+              168.6,
+              168.71,
+              168.77,
+              169.19,
+              169.61,
+              169.7,
+              169.82,
+              170.45,
+              170.62,
+              171.1,
+              171.77,
+              172.27,
+              172.87,
+              173.7,
+              173.83,
+              174.26,
+              174.99,
+              175.43,
+              175.55,
+              175.87,
+              176.41,
+              176.67,
+              176.78,
+              177.1,
+              177.43,
+              178.21,
+              178.86,
+              178.99,
+              179.5,
+              180.08,
+              180.25,
+              180.63,
+              181.41,
+              182.02,
+              182.17,
+              182.91,
+              183.05,
+              183.56,
+              183.69,
+              184.14,
+              184.23,
+              184.68,
+              185.18,
+              185.56,
+              186.29,
+              186.4,
+              186.91,
+              186.98,
+              187.32,
+              187.81
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "heading": {
+          "en": "The Fastlane",
+          "uz": "Tezkor yo‘l"
+        },
+        "sentences": [
+          {
+            "id": "s5-1",
+            "en": "Imagine a consultant charging fifty dollars an hour.",
+            "uz": "Tasavvur qiling, maslahatchi bir soatlik xizmati uchun ellik dollar oladi.",
+            "start": 188.68,
+            "end": 191.7,
+            "words": [
+              188.8,
+              189.2,
+              189.24,
+              189.88,
+              190.26,
+              190.69,
+              191.07,
+              191.16
+            ]
+          },
+          {
+            "id": "s5-2",
+            "en": "Working two thousand billable hours generates a hundred thousand dollars in revenue.",
+            "uz": "Yiliga ikki ming soat xizmat ko‘rsatsa, yuz ming dollar tushum qiladi.",
+            "start": 191.63,
+            "end": 196.23,
+            "words": [
+              191.75,
+              192.07,
+              192.33,
+              192.78,
+              193.2,
+              193.65,
+              194.09,
+              194.18,
+              194.67,
+              195.05,
+              195.42,
+              195.49
+            ]
+          },
+          {
+            "id": "s5-3",
+            "en": "Now imagine the same consultant develops software that could serve ten thousand customers without requiring a separate hour of work for each.",
+            "uz": "Endi shu maslahatchi o‘n ming mijoz bir vaqtda ishlata oladigan dastur yaratdi deylik. Har bir yangi mijozga alohida bir soat sarflash shart emas.",
+            "start": 196.17,
+            "end": 203.94,
+            "words": [
+              196.29,
+              196.55,
+              196.97,
+              197.03,
+              197.41,
+              198.02,
+              198.45,
+              198.97,
+              199.13,
+              199.28,
+              199.61,
+              199.98,
+              200.38,
+              201.05,
+              201.39,
+              201.97,
+              202.02,
+              202.52,
+              202.81,
+              202.92,
+              203.19,
+              203.37
+            ]
+          },
+          {
+            "id": "s5-4",
+            "en": "Its potential is governed by a different relationship between time and income.",
+            "uz": "Bu yerda daromad va vaqt o‘rtasidagi munosabat o‘zgardi.",
+            "start": 203.87,
+            "end": 208.42,
+            "words": [
+              203.99,
+              204.14,
+              204.76,
+              204.9,
+              205.3,
+              205.48,
+              205.52,
+              205.95,
+              206.65,
+              207.02,
+              207.51,
+              207.73
+            ]
+          },
+          {
+            "id": "s5-5",
+            "en": "This is the Fastlane: creating and owning systems that deliver value beyond the limits of your individual working hours.",
+            "uz": "Tezkor yo‘lning mohiyati shaxsiy ish vaqtingiz bilan cheklanib qolmaydigan, boshqalarga qiymat yetkazib beruvchi tizimga egalik qilishdir.",
+            "start": 208.35,
+            "end": 215.75,
+            "words": [
+              208.47,
+              209.06,
+              209.19,
+              209.29,
+              210.23,
+              210.8,
+              210.99,
+              211.32,
+              211.87,
+              212.01,
+              212.38,
+              212.87,
+              213.33,
+              213.39,
+              213.79,
+              213.93,
+              214.06,
+              214.74,
+              215.12
+            ]
+          },
+          {
+            "id": "s5-6",
+            "en": "DeMarco distinguishes between consumers, who buy products, and producers, who create and distribute them.",
+            "uz": "Muallif iste’molchi va yaratuvchi nuqtayi nazarini ajratadi.",
+            "start": 215.68,
+            "end": 221.98,
+            "words": [
+              215.8,
+              216.25,
+              216.94,
+              217.31,
+              218.21,
+              218.33,
+              218.52,
+              219.33,
+              219.47,
+              220.31,
+              220.42,
+              220.96,
+              221.09,
+              221.57
+            ]
+          },
+          {
+            "id": "s5-7",
+            "en": "He wants aspiring entrepreneurs to look at the world from the producer’s perspective. Instead of merely enjoying an application, ask what problem it solves, how it reaches customers, and why people pay for it.",
+            "uz": "Iste’molchi ilovadan foydalanib, uning qulayligidan zavqlanadi. Yaratuvchi esa ilova qanday muammoni hal qilayotganini, mijozlar uni qanday topishini va nega buning uchun pul to‘lashini o‘rganadi. Atrofingizdagi mahsulotlarga mana shu ikkinchi nuqtayi nazardan qarash biznes imkoniyatlarini ko‘rishga yordam beradi.",
+            "start": 221.91,
+            "end": 233.66,
+            "words": [
+              222.03,
+              222.14,
+              222.42,
+              223.05,
+              223.79,
+              223.9,
+              224.15,
+              224.24,
+              224.31,
+              224.69,
+              224.88,
+              224.96,
+              225.58,
+              226.49,
+              226.83,
+              226.94,
+              227.29,
+              227.85,
+              227.92,
+              228.88,
+              229.17,
+              229.35,
+              229.81,
+              229.91,
+              230.59,
+              230.79,
+              230.86,
+              231.21,
+              232.04,
+              232.15,
+              232.48,
+              232.82,
+              233.08,
+              233.34
+            ]
+          },
+          {
+            "id": "s5-8",
+            "en": "The financial mechanics are straightforward.",
+            "uz": "Biznes foydasini tushunish uchun oddiy misol yetarli.",
+            "start": 233.59,
+            "end": 235.96,
+            "words": [
+              233.71,
+              233.82,
+              234.29,
+              234.86,
+              235
+            ]
+          },
+          {
+            "id": "s5-9",
+            "en": "Business profit depends on the number of sales and the profit earned per sale. A product generating ten dollars in profit across a hundred thousand sales produces a million dollars in profit.",
+            "uz": "Har bir sotuvdan o‘n dollar sof foyda qolsa va yuz mingta mahsulot sotilsa, jami bir million dollar foyda hosil bo‘ladi.",
+            "start": 235.89,
+            "end": 246.56,
+            "words": [
+              236.01,
+              236.37,
+              236.78,
+              237.22,
+              237.32,
+              237.38,
+              237.73,
+              237.8,
+              238.38,
+              238.53,
+              238.59,
+              239.1,
+              239.39,
+              239.6,
+              240.31,
+              240.35,
+              240.83,
+              241.32,
+              241.64,
+              242,
+              242.1,
+              242.57,
+              242.92,
+              242.96,
+              243.4,
+              243.77,
+              244.29,
+              244.85,
+              244.92,
+              245.42,
+              245.8,
+              245.9
+            ]
+          },
+          {
+            "id": "s5-10",
+            "en": "Neither the price nor the number of customers is guaranteed, but these variables offer room for growth that a fixed hourly wage does not.",
+            "uz": "Bunday sotuvlar bo‘lishi kafolatlanmagan, biroq daromadni oshirish uchun faqat ish soatlarini ko‘paytirishga to‘g‘ri kelmaydi.",
+            "start": 246.49,
+            "end": 254.42,
+            "words": [
+              246.61,
+              246.89,
+              247,
+              247.57,
+              247.85,
+              247.95,
+              248.25,
+              248.34,
+              248.93,
+              249.04,
+              249.88,
+              250.05,
+              250.28,
+              250.81,
+              251.13,
+              251.44,
+              251.59,
+              252.06,
+              252.26,
+              252.31,
+              252.78,
+              253.14,
+              253.62,
+              253.82
+            ]
+          },
+          {
+            "id": "s5-11",
+            "en": "A business can also be a valuable asset.",
+            "uz": "Biznesning o‘zi ham qiymatga ega aktiv bo‘lishi mumkin.",
+            "start": 254.35,
+            "end": 256.92,
+            "words": [
+              254.47,
+              254.52,
+              254.97,
+              255.14,
+              255.55,
+              255.73,
+              255.77,
+              256.25
+            ]
+          },
+          {
+            "id": "s5-12",
+            "en": "If it earns two hundred thousand dollars annually and a buyer values it at three times annual profit, its illustrative sale value is six hundred thousand dollars.",
+            "uz": "Yiliga ikki yuz ming dollar foyda keltiradigan kompaniyani xaridor yillik foydaning uch baravariga baholasa, sotuv qiymati olti yuz ming dollar bo‘ladi.",
+            "start": 256.85,
+            "end": 265.91,
+            "words": [
+              256.97,
+              257.12,
+              257.23,
+              257.53,
+              257.78,
+              258.09,
+              258.42,
+              258.78,
+              259.52,
+              259.61,
+              259.65,
+              260.02,
+              260.47,
+              260.59,
+              260.73,
+              261.08,
+              261.47,
+              261.82,
+              262.52,
+              262.68,
+              263.27,
+              263.6,
+              264.02,
+              264.17,
+              264.51,
+              264.82,
+              265.18
+            ]
+          },
+          {
+            "id": "s5-13",
+            "en": "Actual valuations vary, but ownership can create both income and a saleable asset.",
+            "uz": "Haqiqiy baho biznesning holati va xaridor talabiga bog‘liq.",
+            "start": 265.84,
+            "end": 271.17,
+            "words": [
+              265.96,
+              266.4,
+              267.1,
+              267.61,
+              267.79,
+              268.26,
+              268.45,
+              268.82,
+              269.05,
+              269.6,
+              269.98,
+              270.01,
+              270.52
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "heading": {
+          "en": "The Law of Effection",
+          "uz": "Ta’sir qonuni"
+        },
+        "sentences": [
+          {
+            "id": "s6-1",
+            "en": "DeMarco calls the underlying principle the Law of Effection.",
+            "uz": "DeMarko buni ta’sir qonuni orqali tushuntiradi.",
+            "start": 271.1,
+            "end": 274.96,
+            "words": [
+              271.22,
+              271.69,
+              272.02,
+              272.16,
+              272.68,
+              273.44,
+              273.5,
+              274.02,
+              274.14
+            ]
+          },
+          {
+            "id": "s6-2",
+            "en": "The greater the number of people you affect, or the greater the value of your impact, through a system you own, the greater your potential for wealth.",
+            "uz": "Sizning tizimingiz qanchalik ko‘p insonning muammosini hal qilsa yoki hal qilayotgan muammo qanchalik katta ahamiyatga ega bo‘lsa, boylik yaratish imkoniyati shunchalik kengayadi.",
+            "start": 274.89,
+            "end": 282.61,
+            "words": [
+              275.01,
+              275.08,
+              275.46,
+              275.57,
+              275.87,
+              275.95,
+              276.26,
+              276.43,
+              277.17,
+              277.31,
+              277.39,
+              277.71,
+              277.82,
+              278.23,
+              278.33,
+              278.48,
+              279.25,
+              279.41,
+              279.46,
+              279.85,
+              280.05,
+              280.63,
+              280.7,
+              281.13,
+              281.28,
+              281.8,
+              281.95
+            ]
+          },
+          {
+            "id": "s6-3",
+            "en": "A company serving a million customers can achieve scale through reach.",
+            "uz": "Million mijozga kichik xizmat ko‘rsatish mumkin.",
+            "start": 282.58,
+            "end": 286.65,
+            "words": [
+              282.7,
+              282.76,
+              283.18,
+              283.56,
+              283.63,
+              284.08,
+              284.69,
+              284.85,
+              285.22,
+              285.73,
+              286.01
+            ]
+          },
+          {
+            "id": "s6-4",
+            "en": "A company solving expensive problems for a smaller number of organizations can achieve it through magnitude.",
+            "uz": "Yoki sanoqli tashkilotning juda qimmat muammosini hal qilish mumkin.",
+            "start": 286.6,
+            "end": 292.32,
+            "words": [
+              286.72,
+              286.77,
+              287.17,
+              287.57,
+              288.14,
+              288.69,
+              288.83,
+              288.87,
+              289.33,
+              289.61,
+              289.69,
+              290.57,
+              290.75,
+              291.13,
+              291.25,
+              291.45
+            ]
+          },
+          {
+            "id": "s6-5",
+            "en": "In either case, the focus is on delivering value, not merely wanting money.",
+            "uz": "Har ikkala holatda ham pul istashning o‘zi emas, qiymat yaratish muhim.",
+            "start": 292.25,
+            "end": 297.14,
+            "words": [
+              292.37,
+              292.51,
+              292.79,
+              293.34,
+              293.44,
+              293.89,
+              294.07,
+              294.2,
+              294.73,
+              295.52,
+              295.73,
+              296.08,
+              296.53
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "heading": {
+          "en": "CENTS: Control and Entry",
+          "uz": "CENTS: nazorat va bozorga kirish"
+        },
+        "sentences": [
+          {
+            "id": "s7-1",
+            "en": "Not every business offers this leverage.",
+            "uz": "Lekin har qanday biznes tezkor yo‘lga mos kelavermaydi.",
+            "start": 297.07,
+            "end": 299.59,
+            "words": [
+              297.19,
+              297.48,
+              297.79,
+              298.22,
+              298.68,
+              298.84
+            ]
+          },
+          {
+            "id": "s7-2",
+            "en": "An owner who must be present for every appointment may simply have replaced an employer with customers.",
+            "uz": "Agar egasi har bir buyurtmani shaxsan bajarishi shart bo‘lsa, u bitta rahbar o‘rniga ko‘plab mijozlarga bo‘ysunadigan ish yaratgan bo‘lishi mumkin.",
+            "start": 299.52,
+            "end": 305.2,
+            "words": [
+              299.64,
+              299.78,
+              300.08,
+              300.21,
+              300.59,
+              300.71,
+              301.14,
+              301.35,
+              301.66,
+              302.29,
+              302.42,
+              302.84,
+              303.02,
+              303.5,
+              303.59,
+              304.13,
+              304.29
+            ]
+          },
+          {
+            "id": "s7-3",
+            "en": "To evaluate opportunities, DeMarco proposes five Fastlane commandments, collectively known as CENTS: Control, Entry, Need, Time, and Scale.",
+            "uz": "Imkoniyatlarni tahlil qilish uchun muallif beshta mezon beradi. Inglizcha nomlarining bosh harflari CENTS so‘zini hosil qiladi. Ular nazorat, bozorga kirish, ehtiyoj, vaqt va ko‘lamdir.",
+            "start": 305.25,
+            "end": 316.1,
+            "words": [
+              305.37,
+              305.58,
+              306.11,
+              307.07,
+              307.53,
+              308.11,
+              308.57,
+              309.17,
+              309.97,
+              310.53,
+              310.86,
+              311.08,
+              311.99,
+              312.94,
+              313.71,
+              314.46,
+              315.16,
+              315.31
+            ]
+          },
+          {
+            "id": "s7-4",
+            "en": "Control means retaining meaningful authority over the business.",
+            "uz": "Birinchi mezon nazorat.",
+            "start": 316.06,
+            "end": 319.84,
+            "words": [
+              316.18,
+              316.83,
+              317.11,
+              317.71,
+              318.24,
+              318.77,
+              318.98,
+              319.07
+            ]
+          },
+          {
+            "id": "s7-5",
+            "en": "Imagine building your entire income on another company’s affiliate program.",
+            "uz": "Barcha daromadingiz boshqa kompaniyaning hamkorlik dasturiga bog‘liq deylik.",
+            "start": 319.86,
+            "end": 324.14,
+            "words": [
+              319.98,
+              320.44,
+              320.77,
+              320.92,
+              321.47,
+              321.94,
+              322.11,
+              322.46,
+              322.95,
+              323.41
+            ]
+          },
+          {
+            "id": "s7-6",
+            "en": "If that company changes its commissions or removes your access, your income can disappear overnight.",
+            "uz": "U komissiyalarni o‘zgartirsa yoki hisobingizni yopsa, biznesingiz bir kunda daromadsiz qolishi mumkin.",
+            "start": 324.07,
+            "end": 329.77,
+            "words": [
+              324.19,
+              324.32,
+              324.51,
+              324.88,
+              325.35,
+              325.49,
+              326.15,
+              326.31,
+              326.74,
+              326.86,
+              327.61,
+              327.75,
+              328.17,
+              328.33,
+              328.94
+            ]
+          },
+          {
+            "id": "s7-7",
+            "en": "No business is independent of outside forces, but owning your product, brand, and customer relationships can reduce dependence on any single gatekeeper.",
+            "uz": "Hech qaysi biznes tashqi omillardan butunlay mustaqil emas. Ammo mahsulot, brend va mijozlar bilan aloqalarga egalik qilish qaramlikni kamaytiradi. Bitta hamkorga yoki bitta tarqatish kanaliga haddan tashqari bog‘lanish xavf tug‘diradi.",
+            "start": 329.7,
+            "end": 338.87,
+            "words": [
+              329.82,
+              330.1,
+              330.56,
+              330.7,
+              331.36,
+              331.47,
+              331.88,
+              332.49,
+              332.77,
+              333.06,
+              333.19,
+              333.91,
+              334.36,
+              334.53,
+              335.02,
+              335.84,
+              336.03,
+              336.47,
+              337.05,
+              337.34,
+              337.61,
+              338
+            ]
+          },
+          {
+            "id": "s7-8",
+            "en": "Entry concerns the difficulty of entering a market.",
+            "uz": "Ikkinchi mezon bozorga kirish qiyinligi.",
+            "start": 338.92,
+            "end": 341.81,
+            "words": [
+              339.04,
+              339.43,
+              339.93,
+              340.01,
+              340.7,
+              340.8,
+              341.18,
+              341.22
+            ]
+          },
+          {
+            "id": "s7-9",
+            "en": "If everyone can duplicate a business in an afternoon, competition can quickly erode its advantage.",
+            "uz": "Agar istalgan kishi bir necha soat ichida siznikiga aynan o‘xshash biznesni yaratishi mumkin bo‘lsa, raqobat kuchayadi va foyda qisqaradi.",
+            "start": 341.84,
+            "end": 347.46,
+            "words": [
+              341.96,
+              342.1,
+              342.59,
+              342.77,
+              343.24,
+              343.29,
+              343.75,
+              343.85,
+              343.95,
+              344.78,
+              345.45,
+              345.65,
+              346.1,
+              346.5,
+              346.66
+            ]
+          },
+          {
+            "id": "s7-10",
+            "en": "A meaningful barrier might be specialized knowledge, trusted distribution, difficult technology, or a reputation earned over years.",
+            "uz": "Maxsus bilim, yillar davomida orttirilgan obro‘, murakkab texnologiya yoki ishonchli tarqatish tarmog‘i raqobatchilar uchun to‘siq bo‘la oladi.",
+            "start": 347.43,
+            "end": 355.39,
+            "words": [
+              347.55,
+              347.6,
+              348.11,
+              348.54,
+              348.79,
+              348.92,
+              349.61,
+              350.3,
+              350.69,
+              351.65,
+              352.09,
+              352.98,
+              353.31,
+              353.34,
+              354.07,
+              354.39,
+              354.6
+            ]
+          },
+          {
+            "id": "s7-11",
+            "en": "An easy start is not necessarily a problem if you subsequently build something difficult to copy.",
+            "uz": "Biznesni oson boshlashning o‘zi yomon emas, lekin keyinchalik nusxalash qiyin bo‘lgan afzallik yaratish zarur.",
+            "start": 355.32,
+            "end": 360.84,
+            "words": [
+              355.44,
+              355.56,
+              355.9,
+              356.32,
+              356.45,
+              356.7,
+              357.35,
+              357.4,
+              357.98,
+              358.15,
+              358.25,
+              358.91,
+              359.18,
+              359.54,
+              360.06,
+              360.15
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "heading": {
+          "en": "Need, Time and Scale",
+          "uz": "Ehtiyoj, vaqt va ko‘lam"
+        },
+        "sentences": [
+          {
+            "id": "s8-1",
+            "en": "Need is the foundation.",
+            "uz": "Uchinchi mezon ehtiyoj.",
+            "start": 360.87,
+            "end": 362.74,
+            "words": [
+              360.99,
+              361.55,
+              361.68,
+              361.76
+            ]
+          },
+          {
+            "id": "s8-2",
+            "en": "Customers are not responsible for financing your personal ambitions.",
+            "uz": "Mijozlar sizning boy bo‘lish orzuingizni amalga oshirish uchun pul to‘lamaydi.",
+            "start": 362.71,
+            "end": 366.56,
+            "words": [
+              362.83,
+              363.4,
+              363.48,
+              363.77,
+              364.42,
+              364.56,
+              365.17,
+              365.29,
+              365.79
+            ]
+          },
+          {
+            "id": "s8-3",
+            "en": "They pay because a product saves them time, solves a frustration, improves their lives, or provides something they want.",
+            "uz": "Ular o‘z vaqtini tejash, noqulaylikdan qutulish yoki istagan natijaga erishish uchun to‘laydi.",
+            "start": 366.49,
+            "end": 373.42,
+            "words": [
+              366.61,
+              366.77,
+              367.17,
+              367.46,
+              367.51,
+              367.94,
+              368.27,
+              368.43,
+              369.08,
+              369.43,
+              369.47,
+              370.4,
+              370.87,
+              371,
+              371.66,
+              371.89,
+              372.33,
+              372.66,
+              372.76
+            ]
+          },
+          {
+            "id": "s8-4",
+            "en": "DeMarco warns against starting businesses solely because they match your passion or promise attractive profits.",
+            "uz": "Shuning uchun faqat shaxsiy qiziqishingiz yoki katta foyda haqidagi tasavvur bilan ish boshlash yetarli emas.",
+            "start": 373.35,
+            "end": 379.5,
+            "words": [
+              373.47,
+              373.92,
+              374.33,
+              374.62,
+              374.98,
+              375.51,
+              376.05,
+              376.37,
+              376.48,
+              376.84,
+              376.93,
+              377.5,
+              377.7,
+              378.19,
+              378.7
+            ]
+          },
+          {
+            "id": "s8-5",
+            "en": "Listen for complaints and inefficiencies.",
+            "uz": "Odamlarning nimadan shikoyat qilishiga, qayerda ko‘p vaqt yo‘qotishiga va nimani topishda qiynalishiga quloq tuting.",
+            "start": 379.48,
+            "end": 382.03,
+            "words": [
+              379.6,
+              379.93,
+              380.08,
+              380.76,
+              380.93
+            ]
+          },
+          {
+            "id": "s8-6",
+            "en": "They may be clues to problems worth solving.",
+            "uz": "Muammo ichida yangi xizmat uchun imkoniyat yashiringan bo‘lishi mumkin.",
+            "start": 382.01,
+            "end": 384.59,
+            "words": [
+              382.13,
+              382.24,
+              382.43,
+              382.57,
+              383.03,
+              383.12,
+              383.64,
+              383.85
+            ]
+          },
+          {
+            "id": "s8-7",
+            "en": "Time asks whether the business can eventually function without your constant involvement.",
+            "uz": "To‘rtinchi mezon vaqt. Biznes sizning doimiy ishtirokingizsiz ham ishlash darajasiga yeta oladimi?",
+            "start": 384.58,
+            "end": 389.41,
+            "words": [
+              384.7,
+              385.14,
+              385.53,
+              385.77,
+              385.89,
+              386.29,
+              386.46,
+              386.98,
+              387.45,
+              387.9,
+              388.04,
+              388.57
+            ]
+          },
+          {
+            "id": "s8-8",
+            "en": "That requires systems: software that processes orders, documented procedures, capable employees, licensing arrangements, or distribution networks.",
+            "uz": "Buyurtmalarni qabul qiluvchi dastur, yozib qo‘yilgan ish tartibi, malakali xodimlar yoki tarqatish tizimi bu maqsadga xizmat qiladi.",
+            "start": 389.34,
+            "end": 398.32,
+            "words": [
+              389.46,
+              389.61,
+              390.1,
+              390.99,
+              391.48,
+              391.64,
+              392.21,
+              392.78,
+              393.4,
+              394.14,
+              394.7,
+              395.48,
+              396.04,
+              396.66,
+              396.91,
+              397.56
+            ]
+          },
+          {
+            "id": "s8-9",
+            "en": "Building those systems may initially demand more work than a conventional job.",
+            "uz": "Bularni yaratish avvaliga oddiy ishga qaraganda ko‘proq mehnat talab qilishi mumkin.",
+            "start": 398.29,
+            "end": 402.54,
+            "words": [
+              398.41,
+              398.76,
+              398.93,
+              399.44,
+              399.59,
+              400.08,
+              400.51,
+              400.79,
+              401.16,
+              401.29,
+              401.33,
+              401.92
+            ]
+          },
+          {
+            "id": "s8-10",
+            "en": "Their purpose is to make your future presence less essential, not to eliminate effort from the beginning.",
+            "uz": "Maqsad birinchi kundanoq hech narsa qilmaslik emas, kelajakda sizning har daqiqalik ishtirokingiz shart bo‘lmaydigan tizim qurishdir.",
+            "start": 402.47,
+            "end": 407.96,
+            "words": [
+              402.59,
+              402.72,
+              403.22,
+              403.37,
+              403.48,
+              403.71,
+              403.81,
+              404.24,
+              404.72,
+              405.07,
+              405.78,
+              405.99,
+              406.13,
+              406.66,
+              407,
+              407.17,
+              407.24
+            ]
+          },
+          {
+            "id": "s8-11",
+            "en": "Scale asks how much value you can deliver and how large your potential market is.",
+            "uz": "Beshinchi mezon ko‘lam.",
+            "start": 407.95,
+            "end": 412.88,
+            "words": [
+              408.07,
+              408.63,
+              408.98,
+              409.18,
+              409.43,
+              409.81,
+              409.93,
+              410.08,
+              410.65,
+              410.8,
+              410.99,
+              411.46,
+              411.56,
+              412.01,
+              412.38
+            ]
+          },
+          {
+            "id": "s8-12",
+            "en": "A single neighborhood shop has physical limits.",
+            "uz": "Bir mahalladagi do‘konning mijozlar soni joylashuv va maydon bilan cheklangan.",
+            "start": 412.83,
+            "end": 415.56,
+            "words": [
+              412.95,
+              412.99,
+              413.41,
+              413.83,
+              414.21,
+              414.46,
+              414.88
+            ]
+          },
+          {
+            "id": "s8-13",
+            "en": "A product distributed nationally or a service delivered through software may reach many more people.",
+            "uz": "Internetdagi mahsulot yoki mamlakat bo‘ylab tarqatiladigan tovar ko‘proq insonlarga yetib borishi mumkin.",
+            "start": 415.5,
+            "end": 420.96,
+            "words": [
+              415.62,
+              415.67,
+              416.08,
+              416.63,
+              417.32,
+              417.52,
+              417.55,
+              417.99,
+              418.38,
+              418.54,
+              419.17,
+              419.45,
+              419.75,
+              420.08,
+              420.29
+            ]
+          },
+          {
+            "id": "s8-14",
+            "en": "A local business can also grow through additional locations and repeatable operations.",
+            "uz": "Mahalliy biznes ham yangi filiallar ochib, bir xil sifatda ishlaydigan jarayonlar yaratish orqali kengayadi.",
+            "start": 420.89,
+            "end": 425.74,
+            "words": [
+              421.01,
+              421.05,
+              421.4,
+              421.78,
+              421.93,
+              422.35,
+              422.64,
+              422.86,
+              423.33,
+              424.05,
+              424.17,
+              424.71
+            ]
+          },
+          {
+            "id": "s8-15",
+            "en": "Scale is a possibility to design for, not a promise that customers will appear.",
+            "uz": "Katta bozor mavjudligi mijozlar o‘z-o‘zidan kelishini bildirmaydi. Ko‘lam oldindan ko‘zda tutiladigan imkoniyat, ammo natija mahsulotga talab va ijroga bog‘liq.",
+            "start": 425.7,
+            "end": 430.63,
+            "words": [
+              425.82,
+              426.33,
+              426.46,
+              426.5,
+              427.29,
+              427.42,
+              427.9,
+              428.42,
+              428.59,
+              428.64,
+              429.14,
+              429.29,
+              429.81,
+              429.97
+            ]
+          },
+          {
+            "id": "s8-16",
+            "en": "The commandments work together.",
+            "uz": "Mezonlar bir-birini to‘ldiradi.",
+            "start": 430.58,
+            "end": 432.45,
+            "words": [
+              430.7,
+              430.78,
+              431.39,
+              431.7
+            ]
+          },
+          {
+            "id": "s8-17",
+            "en": "A product can be scalable but irrelevant.",
+            "uz": "Keng tarqaladigan mahsulot hech kimga kerak bo‘lmasa, ko‘lam yordam bermaydi.",
+            "start": 432.41,
+            "end": 435.12,
+            "words": [
+              432.53,
+              432.58,
+              433.02,
+              433.19,
+              433.3,
+              434.1,
+              434.29
+            ]
+          },
+          {
+            "id": "s8-18",
+            "en": "DeMarco identifies rental, computer, content, distribution, and human resource systems as ways to create income less directly tied to personal labor.",
+            "uz": "Ijara, dastur, kontent, tarqatish va xodimlar tizimi daromadni shaxsiy mehnat soatlaridan ajratishi mumkin.",
+            "start": 435.05,
+            "end": 444.96,
+            "words": [
+              435.17,
+              435.68,
+              436.31,
+              436.98,
+              437.81,
+              438.58,
+              439.54,
+              439.68,
+              440.01,
+              440.52,
+              441.04,
+              441.22,
+              441.5,
+              441.61,
+              442.02,
+              442.43,
+              442.83,
+              443.36,
+              443.72,
+              443.81,
+              444.31
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "heading": {
+          "en": "Execution beats planning",
+          "uz": "Harakat rejadan ustun"
+        },
+        "sentences": [
+          {
+            "id": "s9-1",
+            "en": "DeMarco compares wealth creation to a road trip: beliefs determine your route, you are the vehicle, the business is the road, and execution determines your speed.",
+            "uz": "DeMarko boylik yaratishni uzoq safarga o‘xshatadi. Qarashlaringiz yo‘nalishni belgilaydi, o‘zingiz transport vositasisiz, biznes yo‘l, amaliy harakat esa tezlikdir.",
+            "start": 444.96,
+            "end": 455.33,
+            "words": [
+              445.08,
+              445.52,
+              445.99,
+              446.27,
+              446.83,
+              447,
+              447.03,
+              447.37,
+              448.05,
+              448.52,
+              448.96,
+              449.1,
+              449.8,
+              450.2,
+              450.33,
+              450.44,
+              451.27,
+              451.35,
+              451.92,
+              452.11,
+              452.2,
+              452.95,
+              453.09,
+              453.92,
+              454.48,
+              454.59
+            ]
+          },
+          {
+            "id": "s9-2",
+            "en": "Another month of planning cannot substitute for discovering whether someone will pay for your product.",
+            "uz": "Bir oy davomida yana reja tuzish mijozning mahsulotingizga pul to‘lashini tekshirish o‘rnini bosmaydi.",
+            "start": 455.4,
+            "end": 460.78,
+            "words": [
+              455.52,
+              455.88,
+              456.15,
+              456.25,
+              456.72,
+              457.24,
+              457.9,
+              458.04,
+              458.65,
+              458.91,
+              459.24,
+              459.4,
+              459.74,
+              459.9,
+              460.02
+            ]
+          },
+          {
+            "id": "s9-3",
+            "en": "Listen to the marketplace rather than becoming attached to a business plan.",
+            "uz": "Bozorga chiqqaningizda odamlarning fikrlariga e’tibor bering.",
+            "start": 460.84,
+            "end": 464.93,
+            "words": [
+              460.96,
+              461.29,
+              461.4,
+              461.48,
+              462.36,
+              462.71,
+              462.87,
+              463.27,
+              463.8,
+              463.94,
+              463.98,
+              464.4
+            ]
+          },
+          {
+            "id": "s9-4",
+            "en": "A complaint about late delivery exposes an operational weakness.",
+            "uz": "Kechikkan buyurtma haqidagi shikoyat jarayonning qaysi joyi zaifligini ko‘rsatadi.",
+            "start": 465.04,
+            "end": 469.09,
+            "words": [
+              465.16,
+              465.23,
+              465.72,
+              465.96,
+              466.21,
+              466.82,
+              467.46,
+              467.56,
+              468.29
+            ]
+          },
+          {
+            "id": "s9-5",
+            "en": "Requests for missing features may reveal unmet needs.",
+            "uz": "Yetishmayotgan funksiya haqida savol yangi imkoniyatni ochishi mumkin.",
+            "start": 469.16,
+            "end": 472.82,
+            "words": [
+              469.28,
+              469.81,
+              469.95,
+              470.31,
+              470.9,
+              471.15,
+              471.68,
+              472.11
+            ]
+          },
+          {
+            "id": "s9-6",
+            "en": "Excellent service can turn satisfied customers into repeat buyers and advocates.",
+            "uz": "Mamnun mijoz xizmatga yana qaytadi va boshqalarga ham tavsiya qiladi.",
+            "start": 472.91,
+            "end": 477.86,
+            "words": [
+              473.03,
+              473.5,
+              473.96,
+              474.13,
+              474.36,
+              475.01,
+              475.61,
+              475.82,
+              476.28,
+              476.8,
+              476.95
+            ]
+          },
+          {
+            "id": "s9-7",
+            "en": "A strong brand communicates a distinctive benefit.",
+            "uz": "Kuchli brend mijozga sizni tanlash uchun aniq sabab beradi.",
+            "start": 477.93,
+            "end": 481.15,
+            "words": [
+              478.05,
+              478.1,
+              478.6,
+              478.98,
+              479.65,
+              479.74,
+              480.41
+            ]
+          },
+          {
+            "id": "s9-8",
+            "en": "If customers see no difference between competing products, price becomes one of the few reasons to choose.",
+            "uz": "Ikki mahsulot o‘rtasida farq ko‘rinmasa, narx asosiy tanlov mezoniga aylanadi.",
+            "start": 481.21,
+            "end": 487.32,
+            "words": [
+              481.33,
+              481.46,
+              481.94,
+              482.13,
+              482.44,
+              482.9,
+              483.26,
+              483.72,
+              484.48,
+              484.93,
+              485.33,
+              485.46,
+              485.56,
+              485.64,
+              486,
+              486.45,
+              486.56
+            ]
+          },
+          {
+            "id": "s9-9",
+            "en": "Explain what your software helps people accomplish, not just how sophisticated it is.",
+            "uz": "Dasturingiz qanchalik zamonaviy ekanini aytishdan oldin u insonning qaysi ishini yengillashtirishini tushuntiring.",
+            "start": 487.35,
+            "end": 492.45,
+            "words": [
+              487.47,
+              487.97,
+              488.13,
+              488.25,
+              488.76,
+              489.14,
+              489.47,
+              490.34,
+              490.53,
+              490.78,
+              490.9,
+              491.79,
+              491.9
+            ]
+          },
+          {
+            "id": "s9-10",
+            "en": "And avoid constantly abandoning one venture for the next exciting opportunity.",
+            "uz": "Har safar yangi va qiziqarli g‘oya paydo bo‘lganda oldingi ishni tashlab ketishdan ham ehtiyot bo‘ling. Bir yo‘nalishda tajriba to‘planishi vaqt talab qiladi.",
+            "start": 492.47,
+            "end": 497.03,
+            "words": [
+              492.59,
+              492.7,
+              493.07,
+              493.74,
+              494.29,
+              494.62,
+              494.99,
+              495.13,
+              495.23,
+              495.63,
+              496.07
+            ]
+          },
+          {
+            "id": "s9-11",
+            "en": "Markets change, businesses fail, and luck matters.",
+            "uz": "Bozor o‘zgaradi, bizneslar muvaffaqiyatsizlikka uchraydi va omad ham rol o‘ynaydi.",
+            "start": 497.04,
+            "end": 500.98,
+            "words": [
+              497.16,
+              497.57,
+              498.35,
+              498.89,
+              499.59,
+              499.71,
+              500.14
+            ]
+          },
+          {
+            "id": "s9-12",
+            "en": "But what you learn, where you direct your time, and how you respond to feedback influence your opportunities. The shortcut DeMarco describes is a different structure for creating wealth, not an exemption from difficulty.",
+            "uz": "Tezkor yo‘l qiyinchiliklardan ozod qiladigan kafolat emas, boylik yaratishning boshqa tuzilmasidir.",
+            "start": 500.95,
+            "end": 513.38,
+            "words": [
+              501.07,
+              501.22,
+              501.38,
+              501.56,
+              502.27,
+              502.42,
+              502.57,
+              502.92,
+              503.02,
+              503.74,
+              503.84,
+              504.05,
+              504.21,
+              504.62,
+              504.7,
+              505.39,
+              505.95,
+              506.1,
+              507.29,
+              507.38,
+              507.86,
+              508.29,
+              508.93,
+              509.08,
+              509.14,
+              509.57,
+              510.03,
+              510.19,
+              510.64,
+              511.3,
+              511.64,
+              511.74,
+              512.34,
+              512.5
+            ]
+          },
+          {
+            "id": "s9-13",
+            "en": "Financial discipline remains important even after success.",
+            "uz": "Muvaffaqiyatga erishgandan keyin ham moliyaviy intizom kerak.",
+            "start": 513.41,
+            "end": 517.16,
+            "words": [
+              513.53,
+              513.99,
+              514.48,
+              514.88,
+              515.47,
+              515.94,
+              516.32
+            ]
+          },
+          {
+            "id": "s9-14",
+            "en": "DeMarco treats accumulated money as a resource that can generate further income and support freedom. Spending less than you earn still matters; his emphasis is on expanding your earning capacity rather than relying exclusively on reducing expenses. Becoming wealthy and remaining free are different challenges.",
+            "uz": "Daromadingizdan kamroq sarflash, yig‘ilgan kapitalni asrash va undan erkinlik yaratish birinchi millionni topishdan farqli vazifalardir.",
+            "start": 517.19,
+            "end": 535.78,
+            "words": [
+              517.31,
+              517.75,
+              518.09,
+              518.83,
+              519.14,
+              519.32,
+              519.36,
+              520.02,
+              520.15,
+              520.3,
+              520.74,
+              521.17,
+              521.66,
+              521.83,
+              522.27,
+              523.08,
+              523.51,
+              523.85,
+              523.99,
+              524.16,
+              524.48,
+              524.87,
+              525.75,
+              525.96,
+              526.51,
+              526.68,
+              526.78,
+              527.41,
+              527.55,
+              527.89,
+              528.57,
+              528.93,
+              529.08,
+              529.54,
+              530.44,
+              530.57,
+              531.08,
+              532.15,
+              532.59,
+              533.12,
+              533.24,
+              533.7,
+              534.22,
+              534.39,
+              534.85
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s10",
+        "heading": {
+          "en": "Your next step",
+          "uz": "Keyingi qadam"
+        },
+        "sentences": [
+          {
+            "id": "s10-1",
+            "en": "Think of one frustration you encounter regularly.",
+            "uz": "Bugun doim duch keladigan bir noqulaylikni eslang.",
+            "start": 535.81,
+            "end": 538.74,
+            "words": [
+              535.93,
+              536.14,
+              536.31,
+              536.58,
+              537.25,
+              537.39,
+              537.83
+            ]
+          },
+          {
+            "id": "s10-2",
+            "en": "Who else experiences it?",
+            "uz": "Yana kimlar shu muammoga duch keladi?",
+            "start": 538.72,
+            "end": 540.3,
+            "words": [
+              538.84,
+              539.01,
+              539.23,
+              539.94
+            ]
+          },
+          {
+            "id": "s10-3",
+            "en": "Can you offer something better?",
+            "uz": "Ularga yaxshiroq yechim bera olasizmi?",
+            "start": 540.34,
+            "end": 541.94,
+            "words": [
+              540.46,
+              540.59,
+              540.72,
+              540.99,
+              541.34
+            ]
+          },
+          {
+            "id": "s10-4",
+            "en": "Find a small way to test the possibility before committing substantial money.",
+            "uz": "Katta pul sarflashdan oldin kichik tajriba bilan g‘oyangizni tekshirib ko‘rish mumkin.",
+            "start": 541.98,
+            "end": 546.51,
+            "words": [
+              542.1,
+              542.37,
+              542.42,
+              542.9,
+              543.11,
+              543.25,
+              543.59,
+              543.67,
+              544.39,
+              544.87,
+              545.29,
+              545.9
+            ]
+          },
+          {
+            "id": "s10-5",
+            "en": "If people respond, consider how to deliver the solution repeatedly.",
+            "uz": "Odamlar qiziqish bildirsa, keyingi savol yechimni sifatli va takroran qanday yetkazish haqida bo‘ladi.",
+            "start": 546.5,
+            "end": 550.68,
+            "words": [
+              546.62,
+              546.74,
+              547.03,
+              547.88,
+              548.33,
+              548.59,
+              548.72,
+              549.09,
+              549.19,
+              549.71
+            ]
+          },
+          {
+            "id": "s10-6",
+            "en": "The central message of The Millionaire Fastlane is not that everyone must become an entrepreneur or that a business guarantees millions.",
+            "uz": "Millionerlikka tezkor yo‘l kitobi hamma biznes egasi bo‘lishi yoki albatta millionerga aylanishi haqida emas.",
+            "start": 550.71,
+            "end": 558.26,
+            "words": [
+              550.83,
+              550.9,
+              551.29,
+              551.73,
+              551.9,
+              551.98,
+              552.5,
+              553.17,
+              553.39,
+              553.65,
+              553.87,
+              554.34,
+              554.58,
+              554.88,
+              554.95,
+              555.91,
+              556.12,
+              556.27,
+              556.31,
+              556.79,
+              557.38
+            ]
+          },
+          {
+            "id": "s10-7",
+            "en": "It is that the structure through which you earn money influences the freedom it can eventually provide.",
+            "uz": "U daromad olish usulingiz kelajakdagi erkinligingizga qanday ta’sir qilishini ko‘rsatadi.",
+            "start": 558.25,
+            "end": 563.74,
+            "words": [
+              558.37,
+              558.49,
+              558.62,
+              558.77,
+              558.85,
+              559.43,
+              559.68,
+              559.91,
+              560.08,
+              560.33,
+              560.83,
+              561.5,
+              561.59,
+              562.1,
+              562.23,
+              562.38,
+              562.94
+            ]
+          },
+          {
+            "id": "s10-8",
+            "en": "DeMarco challenges you to stop measuring success only by the size of your next paycheck and to start thinking about what you could build that keeps creating value after the work is done.",
+            "uz": "Muvaffaqiyatni faqat navbatdagi maoshingiz bilan o‘lchamang. Siz ishlashdan to‘xtaganingizdan keyin ham odamlarga foyda keltiradigan nimani yarata olishingiz haqida o‘ylang.",
+            "start": 563.78,
+            "end": 573.83,
+            "words": [
+              563.9,
+              564.34,
+              564.95,
+              565.08,
+              565.19,
+              565.61,
+              566.06,
+              566.75,
+              567.06,
+              567.22,
+              567.31,
+              567.7,
+              567.76,
+              567.88,
+              568.19,
+              568.98,
+              569.1,
+              569.17,
+              569.48,
+              569.83,
+              570.09,
+              570.27,
+              570.41,
+              570.62,
+              571,
+              571.13,
+              571.49,
+              571.96,
+              572.45,
+              572.86,
+              572.95,
+              573.21,
+              573.36
+            ]
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "term": "lifestyle servitude",
+        "uz": "turmush tarzi qulligi",
+        "definition": "being forced to keep working to pay for the things you bought",
+        "example": "Big monthly payments can lead to lifestyle servitude.",
+        "exampleUz": "Katta oylik to‘lovlar turmush tarzi qulligiga olib kelishi mumkin."
+      },
+      {
+        "term": "consumer",
+        "forms": [
+          "consumers"
+        ],
+        "uz": "iste’molchi",
+        "definition": "a person who buys and uses products",
+        "example": "A consumer enjoys the app; a producer builds it.",
+        "exampleUz": "Iste’molchi ilovadan zavqlanadi, yaratuvchi esa uni quradi."
+      },
+      {
+        "term": "producer",
+        "forms": [
+          "producers"
+        ],
+        "uz": "yaratuvchi, ishlab chiqaruvchi",
+        "definition": "a person who creates and sells products",
+        "example": "Think like a producer, not only a consumer.",
+        "exampleUz": "Faqat iste’molchi kabi emas, yaratuvchi kabi fikrlang."
+      },
+      {
+        "term": "revenue",
+        "uz": "tushum",
+        "definition": "all the money a business receives from sales",
+        "example": "Two thousand hours brought one hundred thousand dollars in revenue.",
+        "exampleUz": "Ikki ming soat yuz ming dollar tushum keltirdi."
+      },
+      {
+        "term": "compounding",
+        "uz": "murakkab foiz",
+        "definition": "growth where earnings also start to earn",
+        "example": "Compounding needs many years to work.",
+        "exampleUz": "Murakkab foiz ishlashi uchun ko‘p yillar kerak."
+      },
+      {
+        "term": "entrepreneur",
+        "forms": [
+          "entrepreneurs"
+        ],
+        "uz": "tadbirkor",
+        "definition": "a person who starts and runs a business",
+        "example": "Every entrepreneur should listen to customers.",
+        "exampleUz": "Har bir tadbirkor mijozlarni tinglashi kerak."
+      },
+      {
+        "term": "scale",
+        "forms": [
+          "scalable"
+        ],
+        "uz": "ko‘lam",
+        "definition": "how many people a business can reach and serve",
+        "example": "Software can reach a huge scale.",
+        "exampleUz": "Dastur juda katta ko‘lamga yetishi mumkin."
+      },
+      {
+        "term": "barrier",
+        "uz": "to‘siq",
+        "definition": "something that makes it hard for others to enter",
+        "example": "Special knowledge can be a barrier for competitors.",
+        "exampleUz": "Maxsus bilim raqobatchilar uchun to‘siq bo‘lishi mumkin."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Why does DeMarco say the Slowlane is slow?",
+        "promptUz": "Nega DeMarko sekin yo‘lni sekin deydi?",
+        "options": [
+          "Because salaries and compounding are both limited by time",
+          "Because saving money is illegal",
+          "Because jobs never pay well"
+        ],
+        "optionsUz": [
+          "Chunki maosh ham, murakkab foiz ham vaqt bilan cheklangan",
+          "Chunki pul jamg‘arish taqiqlangan",
+          "Chunki ish hech qachon yaxshi haq to‘lamaydi"
+        ],
+        "answer": 0,
+        "explanationUz": "Maosh mehnat soatining bozor qiymatiga, murakkab foiz esa ko‘p yillarga bog‘liq — ikkalasini ham o‘zingiz tezlashtira olmaysiz."
+      },
+      {
+        "id": "q2",
+        "prompt": "What does the “N” in CENTS stand for?",
+        "promptUz": "CENTS dagi «N» harfi nimani anglatadi?",
+        "options": [
+          "Network",
+          "Need",
+          "Now"
+        ],
+        "optionsUz": [
+          "Tarmoq",
+          "Ehtiyoj",
+          "Hozir"
+        ],
+        "answer": 1,
+        "explanationUz": "Need — ehtiyoj. Mijozlar sizning orzuingiz uchun emas, o‘z muammosini hal qilish uchun pul to‘laydi."
+      },
+      {
+        "id": "q3",
+        "prompt": "What risk does the Control commandment warn about?",
+        "promptUz": "Nazorat mezoni qanday xavf haqida ogohlantiradi?",
+        "options": [
+          "Working too many hours",
+          "Building all your income on another company’s rules",
+          "Hiring too many employees"
+        ],
+        "optionsUz": [
+          "Juda ko‘p soat ishlash",
+          "Butun daromadni boshqa kompaniyaning qoidalariga bog‘lash",
+          "Juda ko‘p xodim yollash"
+        ],
+        "answer": 1,
+        "explanationUz": "Hamkor kompaniya komissiyani o‘zgartirsa yoki hisobingizni yopsa, daromad bir kunda yo‘qolishi mumkin."
+      }
+    ],
+    "takeaway": {
+      "en": "Write down one frustration you face often, ask who else has it, and test a small solution before spending real money.",
+      "uz": "Tez-tez duch keladigan bitta noqulaylikni yozing, yana kimda borligini so‘rang va katta pul sarflashdan oldin kichik yechimni sinab ko‘ring."
+    },
+    "audio": {
+      "url": "/audio/the-millionaire-fastlane.mp3",
+      "voice": "AI narrator",
+      "durationSec": 573.88
+    },
+    "audioAlt": {
+      "uz": {
+        "url": "/audio/the-millionaire-fastlane.uz.mp3",
+        "voice": "AI narrator",
+        "durationSec": 585.25,
+        "timings": {
+          "s1-1": [
+            0,
+            4.37
+          ],
+          "s1-2": [
+            4.51,
+            15.13
+          ],
+          "s1-3": [
+            15.28,
+            21.01
+          ],
+          "s1-4": [
+            20.98,
+            25.75
+          ],
+          "s1-5": [
+            25.75,
+            28.41
+          ],
+          "s1-6": [
+            28.39,
+            30.18
+          ],
+          "s1-7": [
+            30.23,
+            39.16
+          ],
+          "s2-1": [
+            39.16,
+            45.06
+          ],
+          "s2-2": [
+            45.06,
+            51.57
+          ],
+          "s2-3": [
+            51.56,
+            56.44
+          ],
+          "s2-4": [
+            56.38,
+            61.11
+          ],
+          "s2-5": [
+            61.09,
+            64.94
+          ],
+          "s2-6": [
+            64.92,
+            70.23
+          ],
+          "s2-7": [
+            70.19,
+            75.03
+          ],
+          "s2-8": [
+            75.01,
+            79.81
+          ],
+          "s2-9": [
+            79.84,
+            85.73
+          ],
+          "s2-10": [
+            85.72,
+            93.17
+          ],
+          "s2-11": [
+            93.15,
+            99.58
+          ],
+          "s3-1": [
+            99.59,
+            105.33
+          ],
+          "s3-2": [
+            105.33,
+            109.02
+          ],
+          "s3-3": [
+            109.04,
+            113.49
+          ],
+          "s3-4": [
+            113.45,
+            118.89
+          ],
+          "s3-5": [
+            118.85,
+            126.8
+          ],
+          "s3-6": [
+            126.78,
+            135.94
+          ],
+          "s3-7": [
+            135.89,
+            142.84
+          ],
+          "s3-8": [
+            142.76,
+            154.3
+          ],
+          "s4-1": [
+            154.34,
+            156.25
+          ],
+          "s4-2": [
+            156.32,
+            163.47
+          ],
+          "s4-3": [
+            163.4,
+            185.02
+          ],
+          "s5-1": [
+            184.97,
+            189.26
+          ],
+          "s5-2": [
+            189.23,
+            193.2
+          ],
+          "s5-3": [
+            193.19,
+            201.84
+          ],
+          "s5-4": [
+            201.8,
+            205.63
+          ],
+          "s5-5": [
+            205.59,
+            213.31
+          ],
+          "s5-6": [
+            213.33,
+            217.05
+          ],
+          "s5-7": [
+            217.02,
+            235.29
+          ],
+          "s5-8": [
+            235.29,
+            238.36
+          ],
+          "s5-9": [
+            238.36,
+            245.76
+          ],
+          "s5-10": [
+            245.72,
+            252.62
+          ],
+          "s5-11": [
+            252.57,
+            255.92
+          ],
+          "s5-12": [
+            255.88,
+            264.42
+          ],
+          "s5-13": [
+            264.39,
+            268.45
+          ],
+          "s6-1": [
+            268.43,
+            271.42
+          ],
+          "s6-2": [
+            271.4,
+            282.05
+          ],
+          "s6-3": [
+            282.03,
+            284.76
+          ],
+          "s6-4": [
+            284.67,
+            288.97
+          ],
+          "s6-5": [
+            289,
+            293.26
+          ],
+          "s7-1": [
+            293.28,
+            296.74
+          ],
+          "s7-2": [
+            296.75,
+            304.88
+          ],
+          "s7-3": [
+            304.98,
+            319.17
+          ],
+          "s7-4": [
+            319.31,
+            321.21
+          ],
+          "s7-5": [
+            321.26,
+            325.49
+          ],
+          "s7-6": [
+            325.46,
+            331.49
+          ],
+          "s7-7": [
+            331.5,
+            345.44
+          ],
+          "s7-8": [
+            345.54,
+            348.23
+          ],
+          "s7-9": [
+            348.32,
+            356.38
+          ],
+          "s7-10": [
+            356.35,
+            364.72
+          ],
+          "s7-11": [
+            364.72,
+            371.09
+          ],
+          "s8-1": [
+            371.21,
+            373.13
+          ],
+          "s8-2": [
+            373.21,
+            377.55
+          ],
+          "s8-3": [
+            377.55,
+            383.17
+          ],
+          "s8-4": [
+            383.15,
+            389.15
+          ],
+          "s8-5": [
+            389.11,
+            395.5
+          ],
+          "s8-6": [
+            395.47,
+            399.37
+          ],
+          "s8-7": [
+            399.51,
+            405.74
+          ],
+          "s8-8": [
+            405.73,
+            413.54
+          ],
+          "s8-9": [
+            413.51,
+            418.29
+          ],
+          "s8-10": [
+            418.29,
+            425.78
+          ],
+          "s8-11": [
+            425.92,
+            427.68
+          ],
+          "s8-12": [
+            427.75,
+            432.3
+          ],
+          "s8-13": [
+            432.33,
+            438.22
+          ],
+          "s8-14": [
+            438.2,
+            444.43
+          ],
+          "s8-15": [
+            444.51,
+            454.61
+          ],
+          "s8-16": [
+            454.59,
+            456.46
+          ],
+          "s8-17": [
+            456.51,
+            460.89
+          ],
+          "s8-18": [
+            460.97,
+            468.04
+          ],
+          "s9-1": [
+            468.06,
+            478.1
+          ],
+          "s9-2": [
+            478.1,
+            483.85
+          ],
+          "s9-3": [
+            483.83,
+            487.2
+          ],
+          "s9-4": [
+            487.2,
+            491.78
+          ],
+          "s9-5": [
+            491.75,
+            495.71
+          ],
+          "s9-6": [
+            495.67,
+            499.74
+          ],
+          "s9-7": [
+            499.72,
+            503.24
+          ],
+          "s9-8": [
+            503.24,
+            508.19
+          ],
+          "s9-9": [
+            508.13,
+            514.46
+          ],
+          "s9-10": [
+            514.39,
+            523.26
+          ],
+          "s9-11": [
+            523.23,
+            528.54
+          ],
+          "s9-12": [
+            528.52,
+            534.29
+          ],
+          "s9-13": [
+            534.24,
+            537.75
+          ],
+          "s9-14": [
+            537.71,
+            545.78
+          ],
+          "s10-1": [
+            545.74,
+            548.86
+          ],
+          "s10-2": [
+            548.85,
+            550.99
+          ],
+          "s10-3": [
+            550.98,
+            553.13
+          ],
+          "s10-4": [
+            553.13,
+            557.65
+          ],
+          "s10-5": [
+            557.62,
+            563.68
+          ],
+          "s10-6": [
+            563.68,
+            570.43
+          ],
+          "s10-7": [
+            570.39,
+            575.62
+          ],
+          "s10-8": [
+            575.57,
+            585.2
+          ]
+        }
+      }
+    }
+  }
+}

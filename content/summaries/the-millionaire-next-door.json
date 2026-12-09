@@ -1,0 +1,2936 @@
+{
+  "slug": "the-millionaire-next-door",
+  "title": "The Millionaire Next Door",
+  "titleUz": "Yon qo‘shnidagi millioner",
+  "author": "Thomas J. Stanley & William D. Danko",
+  "topic": "practical",
+  "durationMin": 9,
+  "level": "upper-intermediate",
+  "languages": [
+    "en",
+    "uz"
+  ],
+  "isFree": true,
+  "isPublished": true,
+  "coverColor": "#2F4A2A",
+  "coverImage": "/covers/the-millionaire-next-door.webp",
+  "tagline": "Haqiqiy millionerlar ko‘pincha boy ko‘rinmaydi: daromad va boylik o‘rtasidagi farqni tushuning.",
+  "intro": "Boy ko‘rinish va boy bo‘lish bir narsa emas. Bu darsda Tomas Stenli va Uilyam Dankoning minglab badavlat oilalar ustidagi tadqiqoti natijalari — imkoniyatdan past yashash, mavqe o‘rniga mustaqillik va farzandlarga to‘g‘ri yordam berish — bilan tanishasiz.",
+  "learnPoints": [
+    "Daromad va sof boylik o‘rtasidagi farq",
+    "Kutilgan sof boylik formulasi bilan o‘zingizni tekshirish",
+    "Boylikdagi «hujum» va «himoya»",
+    "Farzandlarga mustaqillik o‘rgatadigan yordam"
+  ],
+  "attribution": "Independent Bookly summary and commentary on “The Millionaire Next Door” by Thomas J. Stanley & William D. Danko. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
+  "sortOrder": 11,
+  "content": {
+    "sections": [
+      {
+        "id": "s1",
+        "heading": {
+          "en": "Who looks rich?",
+          "uz": "Kim boy ko‘rinadi?"
+        },
+        "sentences": [
+          {
+            "id": "s1-1",
+            "en": "If nobody could see the things you own, would you still want to buy them?",
+            "uz": "Agar hech kim sizning buyumlaringizni ko‘ra olmasa, ularni baribir sotib olarmidingiz?",
+            "start": 0,
+            "end": 3.7,
+            "words": [
+              0,
+              0.2,
+              0.56,
+              0.75,
+              1.09,
+              1.2,
+              1.53,
+              1.68,
+              2.24,
+              2.38,
+              2.46,
+              2.77,
+              2.95,
+              3.02,
+              3.27
+            ]
+          },
+          {
+            "id": "s1-2",
+            "en": "Discover more about today’s book, The Millionaire Next Door by Thomas J. Stanley and William D. Danko, on the Bookly app.",
+            "uz": "Tomas Stenli va Uilyam Dankoning «Yon qo‘shnidagi millioner», ya’ni The Millionaire Next Door kitobi haqida gaplashamiz. Kitob haqida yanada ko‘proq ma’lumot Bookly ilovasida mavjud.",
+            "start": 4.11,
+            "end": 11.26,
+            "words": [
+              4.23,
+              4.65,
+              4.96,
+              5.19,
+              5.58,
+              6.13,
+              6.22,
+              6.73,
+              7.02,
+              7.45,
+              7.6,
+              8.02,
+              8.22,
+              8.8,
+              8.92,
+              9.33,
+              9.52,
+              10.23,
+              10.36,
+              10.42,
+              10.8
+            ]
+          },
+          {
+            "id": "s1-3",
+            "en": "When the authors arranged an interview with a group of people worth at least ten million dollars each, they rented an elegant Manhattan penthouse and served expensive wines and caviar.",
+            "uz": "Mualliflar har birining boyligi kamida o‘n million dollar bo‘lgan insonlar bilan suhbat o‘tkazish uchun Manxettenda hashamatli joy ijaraga oldi. Qimmat vinolar, ikra va nafis taomlar tayyorlandi.",
+            "start": 11.93,
+            "end": 22.24,
+            "words": [
+              12.05,
+              12.15,
+              12.26,
+              12.65,
+              13.06,
+              13.16,
+              13.65,
+              13.8,
+              13.85,
+              14.13,
+              14.26,
+              14.65,
+              14.98,
+              15.11,
+              15.41,
+              15.77,
+              16.14,
+              16.54,
+              17.3,
+              17.42,
+              17.79,
+              17.9,
+              18.43,
+              18.94,
+              19.6,
+              19.77,
+              20.12,
+              20.8,
+              21.26,
+              21.36
+            ]
+          },
+          {
+            "id": "s1-4",
+            "en": "Surely, they thought, this was the kind of hospitality wealthy people expected.",
+            "uz": "Ular badavlat mehmonlar aynan shunday dasturxon kutishadi deb o‘ylashgan edi.",
+            "start": 22.36,
+            "end": 27.1,
+            "words": [
+              22.48,
+              23.09,
+              23.26,
+              23.87,
+              24.2,
+              24.36,
+              24.44,
+              24.69,
+              24.77,
+              25.49,
+              25.95,
+              26.27
+            ]
+          },
+          {
+            "id": "s1-5",
+            "en": "But the guests barely touched the elaborate food.",
+            "uz": "Ammo mehmonlar taomlarga deyarli qo‘l tekkizmadi.",
+            "start": 27.3,
+            "end": 30.32,
+            "words": [
+              27.42,
+              27.58,
+              27.66,
+              28.1,
+              28.66,
+              29.14,
+              29.22,
+              29.68
+            ]
+          },
+          {
+            "id": "s1-6",
+            "en": "One preferred ordinary beer.",
+            "uz": "Ulardan biri oddiy pivoni afzal ko‘rishini aytdi.",
+            "start": 30.45,
+            "end": 32.5,
+            "words": [
+              30.57,
+              30.89,
+              31.29,
+              31.83
+            ]
+          },
+          {
+            "id": "s1-7",
+            "en": "In the end, much of the expensive buffet was enjoyed by the researchers and trust officers, none of whom belonged to the group they were studying.",
+            "uz": "Oxirida hashamatli dasturxondan asosan tadqiqotchilar va bank xodimlari bahramand bo‘ldi. Ularning hech biri o‘rganilayotgan o‘n millionerlardan emas edi.",
+            "start": 32.7,
+            "end": 40.46,
+            "words": [
+              32.82,
+              32.91,
+              33.07,
+              33.56,
+              33.85,
+              33.91,
+              34.04,
+              34.57,
+              35.06,
+              35.26,
+              35.67,
+              35.8,
+              35.9,
+              36.64,
+              36.76,
+              37.13,
+              38,
+              38.26,
+              38.37,
+              38.61,
+              38.98,
+              39.07,
+              39.15,
+              39.45,
+              39.55,
+              39.68
+            ]
+          },
+          {
+            "id": "s1-8",
+            "en": "We tend to recognize the people who spend money, not the people who have it.",
+            "uz": "Biz ko‘pincha puli ko‘p insonlarni emas, ko‘p pul sarflaydigan insonlarni boy deb tasavvur qilamiz.",
+            "start": 40.63,
+            "end": 45,
+            "words": [
+              40.75,
+              40.86,
+              41.12,
+              41.19,
+              41.79,
+              41.88,
+              42.24,
+              42.37,
+              42.91,
+              43.56,
+              43.88,
+              43.97,
+              44.31,
+              44.45,
+              44.73
+            ]
+          },
+          {
+            "id": "s1-9",
+            "en": "Stanley and Danko spent years studying affluent American households, interviewing more than five hundred millionaires and surveying more than eleven thousand people with high incomes or substantial wealth.",
+            "uz": "Stenli va Danko yillar davomida badavlat Amerika oilalarini o‘rgandi. Besh yuzdan ortiq millioner bilan suhbatlashdi, yuqori daromad yoki katta boylikka ega o‘n bir mingdan ortiq kishining so‘rovnomalarini tahlil qildi.",
+            "start": 45.72,
+            "end": 57.1,
+            "words": [
+              45.84,
+              46.28,
+              46.39,
+              46.77,
+              47.12,
+              47.62,
+              48.1,
+              48.63,
+              49.06,
+              49.99,
+              50.53,
+              50.68,
+              50.84,
+              51.24,
+              51.58,
+              52.31,
+              52.46,
+              52.96,
+              53.11,
+              53.27,
+              53.75,
+              54.27,
+              54.66,
+              54.8,
+              55.08,
+              55.7,
+              55.82,
+              56.47
+            ]
+          },
+          {
+            "id": "s1-10",
+            "en": "Their findings largely reflect the decades before the book’s original publication in 1996.",
+            "uz": "Natijalar, asosan, kitob 1996-yilda nashr etilishidan oldingi davrga tegishli. Shu sababli undagi dollar miqdorlarini hozirgi davr bilan to‘g‘ridan-to‘g‘ri taqqoslab bo‘lmaydi.",
+            "start": 57.18,
+            "end": 62.93,
+            "words": [
+              57.3,
+              57.43,
+              57.92,
+              58.38,
+              58.81,
+              58.89,
+              59.39,
+              59.88,
+              59.98,
+              60.27,
+              60.66,
+              61.43,
+              61.58
+            ]
+          },
+          {
+            "id": "s1-11",
+            "en": "Many of the households they studied lived in ordinary neighborhoods, drove practical cars, and owned businesses that would never attract attention at a glamorous party.",
+            "uz": "O‘rganilgan ko‘plab oilalar oddiy mahallalarda yashar, qulay avtomobillardan foydalanar va tashqaridan qaraganda unchalik e’tibor tortmaydigan bizneslarga egalik qilardi.",
+            "start": 63.21,
+            "end": 72.09,
+            "words": [
+              63.33,
+              63.58,
+              63.67,
+              63.75,
+              64.27,
+              64.4,
+              64.91,
+              65.21,
+              65.31,
+              65.81,
+              66.68,
+              66.92,
+              67.45,
+              68.19,
+              68.35,
+              68.59,
+              69.19,
+              69.3,
+              69.5,
+              69.89,
+              70.28,
+              70.75,
+              70.85,
+              70.89,
+              71.4
+            ]
+          },
+          {
+            "id": "s1-12",
+            "en": "Roughly eight out of ten of the millionaires in their research had accumulated their fortunes in their own generation.",
+            "uz": "Tadqiqotdagi millionerlarning taxminan o‘ndan sakkiz qismi boyligini o‘z avlodida yaratgan edi.",
+            "start": 72.24,
+            "end": 78.42,
+            "words": [
+              72.36,
+              72.82,
+              73.09,
+              73.23,
+              73.35,
+              73.71,
+              73.81,
+              73.88,
+              74.45,
+              74.54,
+              74.69,
+              75.23,
+              75.43,
+              76.12,
+              76.24,
+              76.83,
+              76.98,
+              77.19,
+              77.49
+            ]
+          },
+          {
+            "id": "s1-13",
+            "en": "This does not mean everyone has the same opportunities to become wealthy.",
+            "uz": "Bu hamma uchun imkoniyatlar teng degani emas.",
+            "start": 78.65,
+            "end": 82.53,
+            "words": [
+              78.77,
+              78.91,
+              79.11,
+              79.32,
+              79.54,
+              80.08,
+              80.28,
+              80.37,
+              80.66,
+              81.37,
+              81.48,
+              81.84
+            ]
+          },
+          {
+            "id": "s1-14",
+            "en": "It does show that inherited fortunes and extraordinary careers were not the only routes represented in their studies.",
+            "uz": "Lekin katta meros yoki g‘ayrioddiy kasbiy muvaffaqiyat boylik yaratishning yagona yo‘li emasligini ko‘rsatadi.",
+            "start": 82.63,
+            "end": 89.37,
+            "words": [
+              82.75,
+              82.94,
+              83.22,
+              83.56,
+              83.71,
+              84.29,
+              84.93,
+              85.04,
+              85.82,
+              86.43,
+              86.6,
+              86.83,
+              86.99,
+              87.38,
+              87.69,
+              88.33,
+              88.43,
+              88.56
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": {
+          "en": "Income is not wealth",
+          "uz": "Daromad — boylik emas"
+        },
+        "sentences": [
+          {
+            "id": "s2-1",
+            "en": "The most important distinction in the book is between income and wealth.",
+            "uz": "Kitobning markaziy farqi daromad va boylik o‘rtasidadir.",
+            "start": 89.92,
+            "end": 94.04,
+            "words": [
+              90.04,
+              90.1,
+              90.37,
+              90.86,
+              91.36,
+              91.45,
+              91.52,
+              91.86,
+              92.04,
+              92.53,
+              93.09,
+              93.29
+            ]
+          },
+          {
+            "id": "s2-2",
+            "en": "Income is the money flowing into your household.",
+            "uz": "Daromad oilangizga kirib keladigan pul.",
+            "start": 94.2,
+            "end": 97.1,
+            "words": [
+              94.32,
+              94.83,
+              94.99,
+              95.07,
+              95.35,
+              95.83,
+              96.18,
+              96.33
+            ]
+          },
+          {
+            "id": "s2-3",
+            "en": "Wealth is what remains accumulated after subtracting what you owe from the value of what you own.",
+            "uz": "Sof boylik esa egalik qilgan narsalaringiz qiymatidan qarzlaringiz ayirilganda qoladigan mablag‘dir.",
+            "start": 97.25,
+            "end": 102.93,
+            "words": [
+              97.37,
+              97.86,
+              97.99,
+              98.15,
+              98.62,
+              99.33,
+              99.64,
+              100.35,
+              100.47,
+              100.7,
+              101.09,
+              101.31,
+              101.4,
+              101.9,
+              102.03,
+              102.16,
+              102.34
+            ]
+          },
+          {
+            "id": "s2-4",
+            "en": "A person earning two hundred thousand dollars a year and spending virtually all of it may have less financial security than someone earning half as much and regularly saving the difference.",
+            "uz": "Yiliga ikki yuz ming dollar topib, deyarli barchasini sarflaydigan inson buning yarmicha pul topib, muntazam jamg‘aradigan odamdan moliyaviy jihatdan zaifroq bo‘lishi mumkin.",
+            "start": 103.14,
+            "end": 113.15,
+            "words": [
+              103.26,
+              103.32,
+              103.7,
+              104.01,
+              104.29,
+              104.56,
+              104.9,
+              105.25,
+              105.28,
+              105.74,
+              105.9,
+              106.3,
+              106.86,
+              107.13,
+              107.23,
+              107.64,
+              107.82,
+              108.04,
+              108.38,
+              108.83,
+              109.4,
+              109.54,
+              109.91,
+              110.18,
+              110.55,
+              110.69,
+              111.03,
+              111.25,
+              111.89,
+              112.29,
+              112.36
+            ]
+          },
+          {
+            "id": "s2-5",
+            "en": "Consider two people from the book, a mobile-home dealer named Miller Richards and an attorney named James Ford.",
+            "uz": "Kitobdagi ikki insonni taqqoslaylik. Miller Richards ko‘chma uylar savdosi bilan shug‘ullangan, Jeyms Ford esa huquqshunos bo‘lgan.",
+            "start": 113.52,
+            "end": 119.93,
+            "words": [
+              113.64,
+              114.06,
+              114.35,
+              114.68,
+              114.88,
+              114.94,
+              115.68,
+              115.73,
+              116.33,
+              116.64,
+              116.95,
+              117.25,
+              117.93,
+              118.06,
+              118.17,
+              118.63,
+              118.89,
+              119.29
+            ]
+          },
+          {
+            "id": "s2-6",
+            "en": "Both were around fifty years old, and both earned roughly ninety thousand dollars a year.",
+            "uz": "Ikkalasi ham ellik yosh atrofida va yiliga to‘qson ming dollarga yaqin daromad olardi.",
+            "start": 120.05,
+            "end": 125.08,
+            "words": [
+              120.17,
+              120.46,
+              120.68,
+              120.94,
+              121.35,
+              121.61,
+              122.14,
+              122.31,
+              122.61,
+              122.88,
+              123.24,
+              123.66,
+              124.05,
+              124.4,
+              124.45
+            ]
+          },
+          {
+            "id": "s2-7",
+            "en": "Yet Richards had a net worth of about one point one million dollars, while Ford had approximately two hundred and twenty-seven thousand.",
+            "uz": "Ammo Richardsning sof boyligi bir million yuz ming dollar, Fordniki esa taxminan ikki yuz yigirma yetti ming dollar edi.",
+            "start": 125.21,
+            "end": 132.79,
+            "words": [
+              125.33,
+              125.48,
+              125.99,
+              126.14,
+              126.19,
+              126.43,
+              126.78,
+              126.86,
+              127.17,
+              127.45,
+              127.74,
+              128.04,
+              128.5,
+              129.24,
+              129.39,
+              129.84,
+              129.99,
+              130.68,
+              131,
+              131.31,
+              131.41,
+              132.08
+            ]
+          },
+          {
+            "id": "s2-8",
+            "en": "The lawyer’s professional status brought expectations about clothing, cars, housing, and social life.",
+            "uz": "Huquqshunosning kasbiy mavqeyi kiyim-kechak, mashina, uy-joy va ijtimoiy hayot borasida o‘ziga xos kutishlarni yuzaga keltirgan.",
+            "start": 132.97,
+            "end": 139.01,
+            "words": [
+              133.09,
+              133.15,
+              133.54,
+              134.11,
+              134.58,
+              134.85,
+              135.71,
+              135.96,
+              136.61,
+              137.26,
+              137.89,
+              138.03,
+              138.44
+            ]
+          },
+          {
+            "id": "s2-9",
+            "en": "The dealer did not feel the same pressure to maintain those appearances.",
+            "uz": "Savdogar esa bunday ko‘rinishni saqlab turishga kamroq ehtiyoj sezgan.",
+            "start": 139.1,
+            "end": 142.88,
+            "words": [
+              139.22,
+              139.3,
+              139.63,
+              139.82,
+              140.11,
+              140.36,
+              140.43,
+              140.7,
+              141.09,
+              141.21,
+              141.73,
+              141.92
+            ]
+          },
+          {
+            "id": "s2-10",
+            "en": "Their incomes were similar, but the amount they retained was dramatically different.",
+            "uz": "Ularning maoshi deyarli bir xil, lekin saqlab qolgan mablag‘i keskin farq qilgan.",
+            "start": 142.88,
+            "end": 147.38,
+            "words": [
+              143,
+              143.19,
+              143.66,
+              143.78,
+              144.51,
+              144.67,
+              144.79,
+              145.11,
+              145.21,
+              145.8,
+              146,
+              146.71
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": {
+          "en": "Strong and weak accumulators",
+          "uz": "Kuchli va sust jamg‘aruvchilar"
+        },
+        "sentences": [
+          {
+            "id": "s3-1",
+            "en": "The authors distinguish between prodigious accumulators of wealth, or PAWs, and under accumulators of wealth, or UAWs. To illustrate the difference, they propose a rough benchmark.",
+            "uz": "Mualliflar kuchli va sust boylik jamg‘aruvchilarni farqlash uchun taxminiy mezon ishlab chiqqan.",
+            "start": 147.43,
+            "end": 159.43,
+            "words": [
+              147.55,
+              147.69,
+              148.08,
+              148.66,
+              149.05,
+              149.65,
+              150.37,
+              150.48,
+              151.04,
+              151.34,
+              151.61,
+              151.81,
+              151.99,
+              152.92,
+              153.6,
+              153.77,
+              154.83,
+              155.18,
+              156.26,
+              156.79,
+              156.88,
+              157.56,
+              157.67,
+              158.18,
+              158.21,
+              158.61
+            ]
+          },
+          {
+            "id": "s3-2",
+            "en": "Multiply your age by your annual realized pretax household income, excluding inheritances, divide by ten, and subtract inherited wealth.",
+            "uz": "Yoshingizni soliqlardan oldingi yillik oilaviy daromadga ko‘paytiring, merosni daromadga kiritmang. Natijani o‘nga bo‘ling va meros orqali olingan boylikni ayiring.",
+            "start": 159.52,
+            "end": 168.73,
+            "words": [
+              159.64,
+              160.13,
+              160.3,
+              160.69,
+              160.85,
+              161.04,
+              161.53,
+              162.17,
+              162.75,
+              163.26,
+              163.99,
+              164.52,
+              165.62,
+              166.01,
+              166.16,
+              166.85,
+              166.99,
+              167.6,
+              168.11
+            ]
+          },
+          {
+            "id": "s3-3",
+            "en": "A forty-year-old earning seventy-five thousand dollars with no inheritance would have an expected net worth of three hundred thousand dollars under this formula.",
+            "uz": "Masalan, qirq yoshda yiliga yetmish besh ming dollar topadigan, meros olmagan inson uchun kutilgan sof boylik uch yuz ming dollar bo‘ladi.",
+            "start": 168.8,
+            "end": 177.2,
+            "words": [
+              168.92,
+              168.95,
+              169.81,
+              170.06,
+              170.74,
+              171.13,
+              171.55,
+              171.72,
+              172.02,
+              172.86,
+              172.97,
+              173.15,
+              173.22,
+              173.82,
+              174.02,
+              174.4,
+              174.52,
+              174.92,
+              175.37,
+              175.7,
+              176.13,
+              176.34,
+              176.54
+            ]
+          },
+          {
+            "id": "s3-4",
+            "en": "Roughly twice the benchmark represents exceptional accumulation, while half or less indicates underaccumulation.",
+            "uz": "Bu ko‘rsatkichdan ikki baravar yuqori natija kuchli, yarmi yoki undan past natija sust jamg‘arishga misol qilib olinadi.",
+            "start": 177.28,
+            "end": 184.41,
+            "words": [
+              177.4,
+              177.75,
+              178.24,
+              178.33,
+              178.91,
+              179.43,
+              180.16,
+              181.2,
+              181.38,
+              181.79,
+              181.91,
+              182.41,
+              183.13
+            ]
+          },
+          {
+            "id": "s3-5",
+            "en": "It is a historical rule of thumb, not a universal financial target.",
+            "uz": "Bu tarixiy taxminiy formula, umumiy moliyaviy me’yor emas.",
+            "start": 184.45,
+            "end": 188.7,
+            "words": [
+              184.57,
+              184.67,
+              184.8,
+              184.84,
+              185.56,
+              185.83,
+              185.91,
+              186.57,
+              186.95,
+              187,
+              187.58,
+              188.09
+            ]
+          },
+          {
+            "id": "s3-6",
+            "en": "It can be misleading for someone who has only recently entered the workforce, changed careers, or faced substantial unavoidable expenses.",
+            "uz": "Yaqinda ish boshlagan yoki katta muqarrar xarajatlarga duch kelgan inson uchun u chalg‘itishi mumkin.",
+            "start": 188.71,
+            "end": 196.67,
+            "words": [
+              188.83,
+              188.93,
+              189.05,
+              189.16,
+              189.78,
+              189.91,
+              190.27,
+              190.43,
+              190.57,
+              190.85,
+              191.41,
+              191.68,
+              191.75,
+              192.63,
+              192.99,
+              193.77,
+              193.89,
+              194.27,
+              195.07,
+              195.76
+            ]
+          },
+          {
+            "id": "s3-7",
+            "en": "Its usefulness lies in the question it raises: given the resources and time you’ve had, how much have you managed to retain?",
+            "uz": "Muhim savol: shu paytgacha daromadimning qancha qismini saqladim?",
+            "start": 196.68,
+            "end": 203.67,
+            "words": [
+              196.8,
+              196.98,
+              197.62,
+              197.98,
+              198.06,
+              198.14,
+              198.64,
+              198.73,
+              199.67,
+              199.91,
+              199.99,
+              200.63,
+              200.75,
+              201.06,
+              201.2,
+              201.75,
+              201.93,
+              202.23,
+              202.33,
+              202.46,
+              202.86,
+              202.94
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "heading": {
+          "en": "Living below your means",
+          "uz": "Imkoniyatdan past yashash"
+        },
+        "sentences": [
+          {
+            "id": "s4-1",
+            "en": "The first habit of the millionaires studied is living below their means.",
+            "uz": "Mualliflar badavlat oilalarga xos yettita xususiyatni aniqlagan. Birinchisi o‘z imkoniyatidan ancha past darajada yashash.",
+            "start": 203.88,
+            "end": 207.9,
+            "words": [
+              204,
+              204.07,
+              204.46,
+              204.74,
+              204.85,
+              204.91,
+              205.44,
+              205.97,
+              206.11,
+              206.52,
+              206.95,
+              207.11
+            ]
+          },
+          {
+            "id": "s4-2",
+            "en": "The authors describe wealth building as a combination of offense and defense.",
+            "uz": "Boylik yaratish sportdagi hujum va himoyaga o‘xshaydi.",
+            "start": 207.93,
+            "end": 212.59,
+            "words": [
+              208.05,
+              208.17,
+              208.52,
+              209.03,
+              209.31,
+              209.72,
+              209.86,
+              209.9,
+              210.64,
+              210.98,
+              211.49,
+              211.74
+            ]
+          },
+          {
+            "id": "s4-3",
+            "en": "Offense is earning money. Defense is controlling how much leaves your household.",
+            "uz": "Hujum daromad topish, himoya esa qancha pul chiqib ketayotganini boshqarishdir.",
+            "start": 212.71,
+            "end": 217.5,
+            "words": [
+              212.83,
+              213.3,
+              213.52,
+              213.82,
+              214.54,
+              215.11,
+              215.23,
+              215.83,
+              216.07,
+              216.37,
+              216.62,
+              216.73
+            ]
+          },
+          {
+            "id": "s4-4",
+            "en": "A strong offense cannot always compensate for a weak defense.",
+            "uz": "Kuchli hujum har doim zaif himoyaning o‘rnini to‘ldira olmaydi.",
+            "start": 217.59,
+            "end": 221.56,
+            "words": [
+              217.71,
+              217.76,
+              218.31,
+              218.77,
+              219.23,
+              219.55,
+              220.18,
+              220.38,
+              220.41,
+              220.73
+            ]
+          },
+          {
+            "id": "s4-5",
+            "en": "Mrs. Rule, an auctioneer profiled in the book, earned an average of about ninety thousand dollars a year over a five-year period, yet accumulated more than two million dollars.",
+            "uz": "Kitobda auksion tashkilotchisi Rule xonim haqida hikoya qilinadi. U besh yil davomida yiliga o‘rtacha to‘qson ming dollar topgan, ammo ikki million dollardan ortiq boylik yig‘gan edi.",
+            "start": 221.65,
+            "end": 231.8,
+            "words": [
+              221.77,
+              222.08,
+              222.63,
+              222.77,
+              223.35,
+              223.89,
+              223.97,
+              224.04,
+              224.63,
+              224.83,
+              224.95,
+              225.35,
+              225.44,
+              225.72,
+              226.13,
+              226.52,
+              226.89,
+              226.93,
+              227.34,
+              227.61,
+              227.64,
+              228.12,
+              228.85,
+              229.02,
+              229.74,
+              229.92,
+              230.1,
+              230.54,
+              231
+            ]
+          },
+          {
+            "id": "s4-6",
+            "en": "Her family lived in a modest house, drove an ordinary sedan, and sat down to plan its annual expenses.",
+            "uz": "Oilasi kamtarona uyda yashagan, oddiy avtomobil haydagan va yillik xarajatlarini birga rejalashtirgan.",
+            "start": 231.82,
+            "end": 238,
+            "words": [
+              231.94,
+              232.05,
+              232.44,
+              232.72,
+              232.8,
+              232.83,
+              233.28,
+              233.89,
+              234.11,
+              234.21,
+              234.71,
+              235.45,
+              235.57,
+              235.86,
+              236.12,
+              236.21,
+              236.54,
+              236.69,
+              237.09
+            ]
+          },
+          {
+            "id": "s4-7",
+            "en": "That routine was not particularly exciting.",
+            "uz": "Bunday odatlar unchalik hayajonli tuyulmasligi mumkin.",
+            "start": 238.03,
+            "end": 240.79,
+            "words": [
+              238.15,
+              238.31,
+              238.77,
+              238.98,
+              239.26,
+              239.94
+            ]
+          },
+          {
+            "id": "s4-8",
+            "en": "But she understood what it purchased: the ability to eventually live without depending on her next paycheck.",
+            "uz": "Lekin u buning evaziga nima olayotganini bilar edi. Kelajakda navbatdagi maoshga qaram bo‘lmasdan yashash imkoniyati.",
+            "start": 240.72,
+            "end": 246.81,
+            "words": [
+              240.84,
+              240.99,
+              241.19,
+              241.81,
+              241.97,
+              242.05,
+              243.03,
+              243.16,
+              243.61,
+              243.82,
+              244.38,
+              244.75,
+              245.16,
+              245.66,
+              245.78,
+              245.9,
+              246.22
+            ]
+          },
+          {
+            "id": "s4-9",
+            "en": "Not every millionaire in the research maintained a detailed budget.",
+            "uz": "Tadqiqotdagi barcha millionerlar batafsil budjet tuzmagan.",
+            "start": 247.06,
+            "end": 250.62,
+            "words": [
+              247.18,
+              247.43,
+              247.75,
+              248.27,
+              248.36,
+              248.44,
+              248.96,
+              249.51,
+              249.56,
+              250.04
+            ]
+          },
+          {
+            "id": "s4-10",
+            "en": "Many achieved a similar result by investing a portion of their income first and living on the remainder.",
+            "uz": "Ayrimlari avval daromadning ma’lum qismini investitsiya qilib, qolganiga yashash orqali o‘xshash natijaga erishgan.",
+            "start": 250.64,
+            "end": 256.28,
+            "words": [
+              250.76,
+              251.08,
+              251.46,
+              251.49,
+              251.96,
+              252.4,
+              252.54,
+              253.02,
+              253.07,
+              253.53,
+              253.63,
+              253.78,
+              254.16,
+              254.86,
+              254.97,
+              255.32,
+              255.42,
+              255.49
+            ]
+          },
+          {
+            "id": "s4-11",
+            "en": "The authors found that their millionaire respondents invested nearly twenty percent of their realized household income on average.",
+            "uz": "Mualliflar o‘rgangan millioner oilalar o‘rtacha daromadlarining qariyb yigirma foizini investitsiyaga yo‘naltirgan. Bu raqam hamma uchun majburiy emas.",
+            "start": 256.28,
+            "end": 263.12,
+            "words": [
+              256.4,
+              256.53,
+              256.93,
+              257.21,
+              257.33,
+              257.46,
+              257.98,
+              258.65,
+              259.18,
+              259.47,
+              259.92,
+              260.47,
+              260.56,
+              260.72,
+              261.23,
+              261.73,
+              262.15,
+              262.35
+            ]
+          },
+          {
+            "id": "s4-12",
+            "en": "The essential point is to make accumulating assets a priority, rather than hoping something will be left after spending.",
+            "uz": "Muhim fikr shuki, aktiv to‘plashni barcha xarajatlardan keyin pul ortib qolishiga bog‘lab qo‘ymaslik kerak.",
+            "start": 263.07,
+            "end": 269.59,
+            "words": [
+              263.19,
+              263.31,
+              263.75,
+              264.11,
+              264.21,
+              264.31,
+              264.53,
+              265.26,
+              265.71,
+              265.79,
+              266.79,
+              267.05,
+              267.22,
+              267.6,
+              267.95,
+              268.06,
+              268.18,
+              268.6,
+              268.84
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "heading": {
+          "en": "Time, energy and money",
+          "uz": "Vaqt, kuch va pul"
+        },
+        "sentences": [
+          {
+            "id": "s5-1",
+            "en": "The second habit concerns the allocation of time and energy.",
+            "uz": "Ikkinchi xususiyat vaqt, kuch va puldan samarali foydalanish.",
+            "start": 269.71,
+            "end": 273.58,
+            "words": [
+              269.83,
+              269.9,
+              270.33,
+              270.69,
+              271.19,
+              271.33,
+              272.01,
+              272.16,
+              272.65,
+              272.81
+            ]
+          },
+          {
+            "id": "s5-2",
+            "en": "The authors compare two surgeons, whom they call Dr. North and Dr. South.",
+            "uz": "Mualliflar Nort va Saut deb nomlagan ikki jarrohni taqqoslaydi.",
+            "start": 273.59,
+            "end": 278.48,
+            "words": [
+              273.71,
+              273.83,
+              274.2,
+              274.56,
+              274.89,
+              275.66,
+              275.84,
+              275.98,
+              276.32,
+              276.71,
+              277.33,
+              277.46,
+              277.78
+            ]
+          },
+          {
+            "id": "s5-3",
+            "en": "Both had substantial incomes and similar family circumstances.",
+            "uz": "Ularning daromadi katta va oilaviy sharoiti o‘xshash edi.",
+            "start": 278.47,
+            "end": 282.38,
+            "words": [
+              278.59,
+              278.9,
+              279.08,
+              279.77,
+              280.34,
+              280.47,
+              280.89,
+              281.24
+            ]
+          },
+          {
+            "id": "s5-4",
+            "en": "Yet North’s household had more than eighteen times the wealth of South’s.",
+            "uz": "Lekin Nort oilasining boyligi Saut oilasinikidan o‘n sakkiz baravardan ham ko‘p bo‘lgan.",
+            "start": 282.36,
+            "end": 286.57,
+            "words": [
+              282.48,
+              282.67,
+              283.09,
+              283.61,
+              283.8,
+              283.98,
+              284.28,
+              284.87,
+              285.4,
+              285.49,
+              285.76,
+              285.86
+            ]
+          },
+          {
+            "id": "s5-5",
+            "en": "South worried about maintaining his family’s standard of living, even after earning over seven hundred thousand dollars in the year before his interview.",
+            "uz": "Saut suhbatdan oldingi yil yetti yuz ming dollardan ortiq daromad olgan bo‘lishiga qaramay, turmush darajasini qanday saqlab qolishidan xavotirlangan.",
+            "start": 286.5,
+            "end": 294.61,
+            "words": [
+              286.62,
+              286.97,
+              287.36,
+              287.59,
+              288.14,
+              288.33,
+              288.75,
+              289.14,
+              289.24,
+              289.87,
+              290.18,
+              290.61,
+              290.86,
+              291.12,
+              291.54,
+              291.96,
+              292.48,
+              292.96,
+              293.05,
+              293.17,
+              293.39,
+              293.77,
+              293.93
+            ]
+          },
+          {
+            "id": "s5-6",
+            "en": "North and his wife coordinated their spending, reviewed their expenses, and devoted time to planning their financial future.",
+            "uz": "Nort va uning turmush o‘rtog‘i xarajatlarni birga muhokama qilgan, hisoblarini tekshirgan va moliyaviy kelajakni rejalashtirishga vaqt ajratgan.",
+            "start": 294.63,
+            "end": 301.6,
+            "words": [
+              294.75,
+              295.09,
+              295.19,
+              295.39,
+              295.67,
+              296.42,
+              296.54,
+              297.32,
+              297.7,
+              297.85,
+              298.77,
+              298.88,
+              299.3,
+              299.67,
+              299.78,
+              300.24,
+              300.35,
+              300.85
+            ]
+          },
+          {
+            "id": "s5-7",
+            "en": "South spent considerable time shopping for expensive cars, but much less planning his finances.",
+            "uz": "Saut esa qimmat avtomobillarni izlashga ancha vaqt sarflab, moliyaviy rejalariga kamroq e’tibor bergan.",
+            "start": 301.59,
+            "end": 307.59,
+            "words": [
+              301.71,
+              302.02,
+              302.31,
+              303.05,
+              303.36,
+              303.81,
+              303.96,
+              304.43,
+              305.13,
+              305.35,
+              305.73,
+              306.11,
+              306.47,
+              306.66
+            ]
+          },
+          {
+            "id": "s5-8",
+            "en": "The authors found a similar pattern among middle-income participants: their stronger accumulators spent an average of eight point four hours per month planning investments, compared with four point six hours among weaker accumulators.",
+            "uz": "O‘rta daromadli ishtirokchilarda ham shunga o‘xshash bog‘liqlik kuzatilgan. Kuchli jamg‘aruvchilar oyiga o‘rtacha sakkiz soatdan ko‘proq vaqtini investitsiyalarni rejalashga, sust jamg‘aruvchilar esa besh soatdan kamroq vaqtini shu ishga sarflagan.",
+            "start": 307.59,
+            "end": 320.37,
+            "words": [
+              307.71,
+              307.85,
+              308.23,
+              308.49,
+              308.52,
+              309.01,
+              309.42,
+              309.69,
+              310.38,
+              311.48,
+              311.62,
+              312.15,
+              312.85,
+              313.16,
+              313.25,
+              313.66,
+              313.88,
+              314.1,
+              314.39,
+              314.71,
+              315.06,
+              315.25,
+              315.68,
+              316.04,
+              316.9,
+              317.28,
+              317.41,
+              317.7,
+              317.99,
+              318.31,
+              318.73,
+              319,
+              319.38
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "heading": {
+          "en": "Independence over status",
+          "uz": "Mavqe emas, mustaqillik"
+        },
+        "sentences": [
+          {
+            "id": "s6-1",
+            "en": "The third characteristic is valuing financial independence above social status.",
+            "uz": "Uchinchi xususiyat moliyaviy mustaqillikni ijtimoiy mavqeni namoyish qilishdan ustun qo‘yish.",
+            "start": 320.37,
+            "end": 325.46,
+            "words": [
+              320.49,
+              320.63,
+              320.97,
+              321.75,
+              322.02,
+              322.53,
+              323.09,
+              323.88,
+              324.32,
+              324.7
+            ]
+          },
+          {
+            "id": "s6-2",
+            "en": "Cars are particularly revealing.",
+            "uz": "Mashina tanlash bunga yaxshi misol.",
+            "start": 325.49,
+            "end": 327.74,
+            "words": [
+              325.61,
+              326.07,
+              326.17,
+              326.96
+            ]
+          },
+          {
+            "id": "s6-3",
+            "en": "Many of the millionaires surveyed did not own the latest model, and only a minority leased their vehicles.",
+            "uz": "Ko‘plab millionerlar eng yangi modelni haydamagan, ozchilik esa mashinani lizing asosida olgan.",
+            "start": 327.72,
+            "end": 333.64,
+            "words": [
+              327.84,
+              328.12,
+              328.21,
+              328.3,
+              328.82,
+              329.32,
+              329.51,
+              329.84,
+              330.11,
+              330.18,
+              330.57,
+              331.17,
+              331.29,
+              331.57,
+              331.62,
+              332.27,
+              332.67,
+              332.81
+            ]
+          },
+          {
+            "id": "s6-4",
+            "en": "Some purchased used cars, while others bought new vehicles and kept them.",
+            "uz": "Ba’zilari ishlatilgan avtomobil sotib olgan, boshqalari yangi avtomobilni ko‘p yil haydagan.",
+            "start": 333.58,
+            "end": 337.86,
+            "words": [
+              333.7,
+              334.01,
+              334.45,
+              334.77,
+              335.45,
+              335.68,
+              336.02,
+              336.26,
+              336.5,
+              337.03,
+              337.14,
+              337.41
+            ]
+          },
+          {
+            "id": "s6-5",
+            "en": "What mattered was not a particular brand, but refusing to let a depreciating possession dictate their financial lives.",
+            "uz": "Muhimi muayyan marka emas, qiymati vaqt o‘tishi bilan kamayadigan buyum butun moliyaviy hayotingizni belgilab qo‘ymasligidir.",
+            "start": 337.85,
+            "end": 344.73,
+            "words": [
+              337.97,
+              338.11,
+              338.53,
+              338.71,
+              338.96,
+              338.99,
+              339.52,
+              340.25,
+              340.4,
+              341,
+              341.11,
+              341.36,
+              341.41,
+              342.21,
+              342.82,
+              343.36,
+              343.49,
+              344.02
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "heading": {
+          "en": "Economic outpatient care",
+          "uz": "Iqtisodiy patronaj"
+        },
+        "sentences": [
+          {
+            "id": "s7-1",
+            "en": "The book then moves from individual spending to a more complicated subject: what happens when wealth is passed to children.",
+            "uz": "Keyingi ikki xususiyat boylikning avloddan avlodga o‘tishi bilan bog‘liq.",
+            "start": 344.72,
+            "end": 351.69,
+            "words": [
+              344.84,
+              344.95,
+              345.22,
+              345.48,
+              345.83,
+              345.98,
+              346.56,
+              347.1,
+              347.27,
+              347.31,
+              347.52,
+              348.22,
+              349.02,
+              349.23,
+              349.75,
+              349.88,
+              350.35,
+              350.52,
+              350.87,
+              350.96
+            ]
+          },
+          {
+            "id": "s7-2",
+            "en": "The authors call recurring financial subsidies for adult children economic outpatient care.",
+            "uz": "Mualliflar voyaga yetgan farzandlarga muntazam moliyaviy yordam berishni iqtisodiy patronaj deb ataydi.",
+            "start": 351.69,
+            "end": 357.2,
+            "words": [
+              351.81,
+              351.93,
+              352.31,
+              352.6,
+              353.15,
+              353.64,
+              354.28,
+              354.44,
+              354.78,
+              355.42,
+              356.07,
+              356.63
+            ]
+          },
+          {
+            "id": "s7-3",
+            "en": "Parents may buy a house, cover tuition for grandchildren, or regularly supplement an adult child’s income.",
+            "uz": "Ota-onalar uy sotib berishi, nevaralarining o‘qishini to‘lashi yoki farzandining daromadiga har oy qo‘shimcha pul berishi mumkin.",
+            "start": 357.15,
+            "end": 363.41,
+            "words": [
+              357.27,
+              357.64,
+              357.79,
+              358.04,
+              358.08,
+              358.82,
+              359.05,
+              359.49,
+              359.61,
+              360.61,
+              360.73,
+              361.29,
+              361.92,
+              362.02,
+              362.36,
+              362.74
+            ]
+          },
+          {
+            "id": "s7-4",
+            "en": "Their intention is often loving, but the arrangement can create a lifestyle the recipient cannot afford independently.",
+            "uz": "Maqsad ko‘pincha mehr va g‘amxo‘rlikdan kelib chiqadi, lekin bunday yordam ba’zan farzandning mustaqil saqlab turolmaydigan turmush tarzini yaratadi.",
+            "start": 363.43,
+            "end": 369.87,
+            "words": [
+              363.55,
+              363.68,
+              364.22,
+              364.33,
+              364.64,
+              365.25,
+              365.39,
+              365.52,
+              366.03,
+              366.2,
+              366.52,
+              366.57,
+              367.26,
+              367.33,
+              367.91,
+              368.39,
+              368.89
+            ]
+          },
+          {
+            "id": "s7-5",
+            "en": "Mary and Lamar, a couple described in the book, lived in a fine neighborhood, drove imported luxury cars, and sent their children to private schools.",
+            "uz": "Kitobdagi Meri va Lamar yaxshi mahallada yashagan, chet elda ishlab chiqarilgan hashamatli mashinalarni haydagan va farzandlarini xususiy maktabga bergan.",
+            "start": 369.9,
+            "end": 378.3,
+            "words": [
+              370.02,
+              370.37,
+              370.48,
+              371.12,
+              371.2,
+              371.52,
+              371.95,
+              372.04,
+              372.1,
+              372.67,
+              372.95,
+              373.05,
+              373.09,
+              373.52,
+              374.27,
+              374.55,
+              375.09,
+              375.51,
+              376.18,
+              376.29,
+              376.52,
+              376.64,
+              377.05,
+              377.15,
+              377.54
+            ]
+          },
+          {
+            "id": "s7-6",
+            "en": "Their earned annual household income had never exceeded sixty thousand dollars.",
+            "uz": "Ularning oilaviy yillik mehnat daromadi hech qachon oltmish ming dollardan oshmagan.",
+            "start": 378.33,
+            "end": 383,
+            "words": [
+              378.45,
+              378.61,
+              378.98,
+              379.42,
+              379.91,
+              380.32,
+              380.54,
+              380.9,
+              381.42,
+              381.86,
+              382.28
+            ]
+          },
+          {
+            "id": "s7-7",
+            "en": "Mary’s parents made their lifestyle possible through repeated gifts.",
+            "uz": "Bunday hayot Merining ota-onasi muntazam pul berib turgani tufayli mumkin edi.",
+            "start": 383.04,
+            "end": 386.98,
+            "words": [
+              383.16,
+              383.52,
+              383.95,
+              384.16,
+              384.28,
+              384.83,
+              385.43,
+              385.67,
+              386.23
+            ]
+          },
+          {
+            "id": "s7-8",
+            "en": "Because the couple spent both their earnings and the subsidies, those gifts did not build meaningful independence.",
+            "uz": "Oila topgan pulini ham, yordam sifatida kelgan pulni ham sarflardi.",
+            "start": 386.98,
+            "end": 393.18,
+            "words": [
+              387.1,
+              387.4,
+              387.48,
+              387.81,
+              388.16,
+              388.47,
+              388.63,
+              389.1,
+              389.36,
+              389.42,
+              390.31,
+              390.54,
+              390.9,
+              391.09,
+              391.39,
+              391.72,
+              392.22
+            ]
+          },
+          {
+            "id": "s7-9",
+            "en": "They made a higher level of consumption feel normal.",
+            "uz": "Sovg‘alar mustaqillik yaratish o‘rniga yuqori xarajatlarni odatiy holga aylantirgan edi.",
+            "start": 393.15,
+            "end": 396.13,
+            "words": [
+              393.27,
+              393.38,
+              393.56,
+              393.61,
+              394,
+              394.32,
+              394.42,
+              395.13,
+              395.45
+            ]
+          },
+          {
+            "id": "s7-10",
+            "en": "The authors observed that adult recipients of certain types of financial support often accumulated less wealth than comparable nonrecipients.",
+            "uz": "Tadqiqotda ayrim moliyaviy yordam turlarini oladigan voyaga yetgan farzandlar yordam olmaydigan o‘xshash kishilarga qaraganda kamroq boylik jamg‘argan.",
+            "start": 396.08,
+            "end": 403.94,
+            "words": [
+              396.2,
+              396.31,
+              396.69,
+              397.17,
+              397.34,
+              397.69,
+              398.32,
+              398.39,
+              398.78,
+              399.11,
+              399.18,
+              399.65,
+              400.32,
+              400.64,
+              401.32,
+              401.67,
+              402.09,
+              402.24,
+              402.81
+            ]
+          },
+          {
+            "id": "s7-11",
+            "en": "That association does not establish that gifts alone caused the difference.",
+            "uz": "Bu farqning yagona sababi sovg‘alar ekanini isbotlamaydi.",
+            "start": 403.95,
+            "end": 408.21,
+            "words": [
+              404.07,
+              404.24,
+              404.95,
+              405.14,
+              405.4,
+              405.96,
+              406.11,
+              406.47,
+              407.04,
+              407.37,
+              407.45
+            ]
+          },
+          {
+            "id": "s7-12",
+            "en": "People facing financial problems may also be more likely to receive assistance.",
+            "uz": "Moliyaviy qiyinchilikka uchragan insonlar tabiiy ravishda ko‘proq yordamga muhtoj bo‘lishi mumkin.",
+            "start": 408.14,
+            "end": 412.54,
+            "words": [
+              408.26,
+              408.56,
+              408.94,
+              409.43,
+              409.96,
+              410.11,
+              410.49,
+              410.63,
+              410.83,
+              411.21,
+              411.34,
+              411.7
+            ]
+          },
+          {
+            "id": "s7-13",
+            "en": "The book’s practical warning is that help designed to maintain an expensive lifestyle can perpetuate the very dependence parents hoped to prevent.",
+            "uz": "Kitobdagi ogohlantirish shundan iboratki, qimmat turmush tarzini moliyalashtirish uchun beriladigan yordam ota-ona bartaraf etmoqchi bo‘lgan qaramlikni davom ettirishi mumkin.",
+            "start": 412.6,
+            "end": 420.54,
+            "words": [
+              412.72,
+              412.79,
+              413.09,
+              413.64,
+              414.05,
+              414.21,
+              414.34,
+              414.68,
+              415.13,
+              415.23,
+              415.75,
+              415.84,
+              416.41,
+              417.04,
+              417.26,
+              418,
+              418.08,
+              418.48,
+              419.07,
+              419.49,
+              419.74,
+              419.83
+            ]
+          },
+          {
+            "id": "s7-14",
+            "en": "This leads to another characteristic: encouraging adult children to become economically self-sufficient. Stanley and Danko distinguish support that develops capabilities from support that simply finances consumption.",
+            "uz": "Beshinchi xususiyat farzandlarning iqtisodiy mustaqilligini rivojlantirishdir.",
+            "start": 420.52,
+            "end": 433.05,
+            "words": [
+              420.64,
+              420.85,
+              421.15,
+              421.31,
+              421.66,
+              422.81,
+              423.42,
+              423.74,
+              424.16,
+              424.26,
+              424.63,
+              425.4,
+              426.54,
+              427.01,
+              427.15,
+              427.57,
+              428.11,
+              428.62,
+              428.76,
+              429.22,
+              430.25,
+              430.42,
+              430.88,
+              431.04,
+              431.39,
+              432.14
+            ]
+          },
+          {
+            "id": "s7-15",
+            "en": "Education, training, and a carefully considered business opportunity may help someone develop the ability to earn.",
+            "uz": "Ta’lim, malaka va puxta o‘ylangan biznes imkoniyati o‘zini ta’minlash qobiliyatini oshiradi.",
+            "start": 433.09,
+            "end": 439.77,
+            "words": [
+              433.21,
+              433.98,
+              434.67,
+              434.82,
+              434.86,
+              435.36,
+              435.87,
+              436.28,
+              437.07,
+              437.27,
+              437.54,
+              437.9,
+              438.36,
+              438.49,
+              438.94,
+              439.19
+            ]
+          },
+          {
+            "id": "s7-16",
+            "en": "Paying indefinitely for a lifestyle beyond that person’s means may do the opposite.",
+            "uz": "Qimmat turmush tarzini doimiy moliyalashtirish esa qaramlikni kuchaytirishi mumkin.",
+            "start": 439.76,
+            "end": 444.78,
+            "words": [
+              439.88,
+              440.26,
+              441.01,
+              441.22,
+              441.25,
+              441.85,
+              442.27,
+              442.44,
+              442.88,
+              443.42,
+              443.72,
+              443.88,
+              444.02
+            ]
+          },
+          {
+            "id": "s7-17",
+            "en": "The authors also warn that unequal gifts to siblings can create a pattern in which independence is overlooked and dependence repeatedly rewarded.",
+            "uz": "Farzandlarning ehtiyojlari turlicha bo‘lsa ham, mustaqillik jazolanayotgandek tuyuladigan yordam tizimi nizolarga sabab bo‘ladi.",
+            "start": 444.84,
+            "end": 453.21,
+            "words": [
+              444.96,
+              445.08,
+              445.45,
+              445.88,
+              446.26,
+              446.48,
+              446.94,
+              447.23,
+              447.35,
+              447.95,
+              448.12,
+              448.45,
+              448.5,
+              449.02,
+              449.13,
+              449.35,
+              450.06,
+              450.21,
+              451.02,
+              451.13,
+              451.74,
+              452.41
+            ]
+          },
+          {
+            "id": "s7-18",
+            "en": "Sometimes the difference reflects genuine need, but parents can teach financial responsibility through their own example rather than using the promise of inheritance to direct their children’s lives.",
+            "uz": "Ota-onalar mas’uliyatni o‘z namunasi orqali o‘rgata oladi.",
+            "start": 453.25,
+            "end": 463.69,
+            "words": [
+              453.37,
+              453.95,
+              454.06,
+              454.44,
+              454.93,
+              455.43,
+              456.01,
+              456.16,
+              456.53,
+              456.7,
+              456.99,
+              457.45,
+              458.36,
+              458.58,
+              458.81,
+              459.03,
+              459.75,
+              460.04,
+              460.21,
+              460.51,
+              460.58,
+              461.05,
+              461.14,
+              461.81,
+              461.94,
+              462.35,
+              462.47,
+              462.96
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "heading": {
+          "en": "Spotting opportunities",
+          "uz": "Imkoniyatlarni payqash"
+        },
+        "sentences": [
+          {
+            "id": "s8-1",
+            "en": "The last two characteristics involve recognizing market opportunities and selecting an occupation.",
+            "uz": "Oltinchi va yettinchi xususiyat bozor imkoniyatlarini payqash va mos kasb tanlash bilan bog‘liq.",
+            "start": 463.76,
+            "end": 469.42,
+            "words": [
+              463.88,
+              463.95,
+              464.28,
+              464.45,
+              465.3,
+              465.72,
+              466.37,
+              466.74,
+              467.56,
+              467.72,
+              468.33,
+              468.41
+            ]
+          },
+          {
+            "id": "s8-2",
+            "en": "Many working millionaires in the authors’ sample were self-employed.",
+            "uz": "O‘rganilgan millionerlarning ko‘plari o‘z biznesida ishlagan.",
+            "start": 469.41,
+            "end": 473.05,
+            "words": [
+              469.53,
+              469.8,
+              470.17,
+              470.76,
+              470.84,
+              470.95,
+              471.33,
+              471.78,
+              471.94
+            ]
+          },
+          {
+            "id": "s8-3",
+            "en": "Their businesses included activities such as welding, farming, auctioneering, and pest control.",
+            "uz": "Ular payvandlash, qishloq xo‘jaligi, auksion o‘tkazish yoki zararkunandalarga qarshi xizmat ko‘rsatish kabi sohalarda faoliyat yuritgan.",
+            "start": 473.06,
+            "end": 478.61,
+            "words": [
+              473.18,
+              473.3,
+              473.86,
+              474.27,
+              474.87,
+              475.11,
+              475.23,
+              475.96,
+              476.66,
+              477.45,
+              477.64,
+              477.92
+            ]
+          },
+          {
+            "id": "s8-4",
+            "en": "These were not necessarily prestigious occupations, but they addressed real needs and could produce substantial profits for capable owners.",
+            "uz": "Bu kasblarning hammasi obro‘li davralarda e’tibor tortmasligi mumkin, biroq ular odamlarning haqiqiy ehtiyojini qondiradi va malakali egalariga daromad keltirishi mumkin.",
+            "start": 478.59,
+            "end": 486.26,
+            "words": [
+              478.71,
+              478.92,
+              479.02,
+              479.23,
+              479.86,
+              480.55,
+              481.38,
+              481.62,
+              481.76,
+              482.18,
+              482.58,
+              483.12,
+              483.27,
+              483.42,
+              483.75,
+              484.43,
+              484.96,
+              485.09,
+              485.58
+            ]
+          },
+          {
+            "id": "s8-5",
+            "en": "The authors also explore opportunities to serve affluent households, including accounting, estate planning, and specialized professional services.",
+            "uz": "Mualliflar badavlat oilalarga buxgalteriya, merosni rejalashtirish va maxsus xizmatlar ko‘rsatish imkoniyatlarini ham o‘rganadi.",
+            "start": 486.27,
+            "end": 494.5,
+            "words": [
+              486.39,
+              486.5,
+              486.86,
+              487.26,
+              487.67,
+              488.37,
+              488.49,
+              488.82,
+              489.36,
+              490.21,
+              490.63,
+              491.36,
+              491.72,
+              492.23,
+              492.41,
+              493.07,
+              493.61
+            ]
+          },
+          {
+            "id": "s8-6",
+            "en": "The specific market forecasts belong to the era in which the book was written.",
+            "uz": "Aniq bashoratlar o‘z davriga tegishli.",
+            "start": 494.51,
+            "end": 498.62,
+            "words": [
+              494.63,
+              494.71,
+              495.23,
+              495.59,
+              496.21,
+              496.61,
+              496.71,
+              496.87,
+              497.14,
+              497.26,
+              497.52,
+              497.6,
+              497.86,
+              498.01
+            ]
+          },
+          {
+            "id": "s8-7",
+            "en": "The enduring principle is to study what customers actually need and where your abilities can create value, rather than chasing a profession solely for its reputation.",
+            "uz": "Asosiy tamoyil kasbni faqat obro‘siga qarab emas, mijoz ehtiyoji va yaratadigan qiymatingizga qarab tanlashdir.",
+            "start": 498.63,
+            "end": 507.83,
+            "words": [
+              498.75,
+              498.85,
+              499.26,
+              499.81,
+              499.95,
+              500.06,
+              500.44,
+              500.64,
+              501.21,
+              501.72,
+              502.34,
+              502.43,
+              502.69,
+              502.87,
+              503.37,
+              503.53,
+              503.91,
+              504.59,
+              504.85,
+              505.03,
+              505.41,
+              505.46,
+              506.06,
+              506.55,
+              506.75,
+              506.87
+            ]
+          },
+          {
+            "id": "s8-8",
+            "en": "Business ownership offers opportunities, but it also exposes people to losses and uncertainty.",
+            "uz": "Biznes egaligi katta imkoniyat yaratadi, ammo zarar va noaniqlik xavfini ham oshiradi.",
+            "start": 507.83,
+            "end": 513.61,
+            "words": [
+              507.95,
+              508.36,
+              508.85,
+              509.25,
+              510.19,
+              510.4,
+              510.5,
+              510.89,
+              511.42,
+              511.76,
+              511.87,
+              512.54,
+              512.65
+            ]
+          },
+          {
+            "id": "s8-9",
+            "en": "The book itself acknowledges that many self-employed people never become wealthy.",
+            "uz": "Mualliflarning o‘zi mustaqil ishlaydigan ko‘plab odamlar boyib ketmasligini tan oladi.",
+            "start": 513.61,
+            "end": 518.14,
+            "words": [
+              513.73,
+              513.8,
+              514.01,
+              514.53,
+              515.13,
+              515.28,
+              515.63,
+              516.32,
+              516.7,
+              517.08,
+              517.46
+            ]
+          },
+          {
+            "id": "s8-10",
+            "en": "Successful owners are more visible in a study of millionaires precisely because they succeeded.",
+            "uz": "Millionerlar haqidagi tadqiqotda muvaffaqiyatli tadbirkorlar tabiiy ravishda ko‘proq ko‘rinadi.",
+            "start": 518.15,
+            "end": 523.36,
+            "words": [
+              518.27,
+              518.86,
+              519.22,
+              519.31,
+              519.58,
+              520.03,
+              520.12,
+              520.15,
+              520.52,
+              520.61,
+              521.23,
+              521.96,
+              522.36,
+              522.48
+            ]
+          },
+          {
+            "id": "s8-11",
+            "en": "A salaried career, combined with disciplined saving and sensible long-term decisions, is another path consistent with the authors’ central observations.",
+            "uz": "Doimiy ish, izchil jamg‘arish va uzoq muddatli oqilona qarorlar ham kitobning asosiy kuzatuvlariga mos keladi.",
+            "start": 523.37,
+            "end": 531.92,
+            "words": [
+              523.49,
+              523.54,
+              524.06,
+              524.72,
+              525.13,
+              525.3,
+              525.8,
+              526.31,
+              526.46,
+              527,
+              527.49,
+              528.3,
+              528.45,
+              528.79,
+              529.13,
+              529.71,
+              529.85,
+              529.98,
+              530.39,
+              530.78
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "heading": {
+          "en": "Your next step",
+          "uz": "Keyingi qadam"
+        },
+        "sentences": [
+          {
+            "id": "s9-1",
+            "en": "Start by looking at your own financial life without the labels attached to your job or possessions.",
+            "uz": "Bugun o‘zingizni kasbingiz nomi, kiyimingiz yoki avtomobilingiz orqali emas, haqiqiy moliyaviy holatingiz orqali baholab ko‘ring.",
+            "start": 531.93,
+            "end": 537.34,
+            "words": [
+              532.05,
+              532.39,
+              532.51,
+              532.86,
+              532.93,
+              533.13,
+              533.37,
+              533.91,
+              534.23,
+              534.65,
+              534.72,
+              535.16,
+              535.59,
+              535.68,
+              535.82,
+              536.24,
+              536.39
+            ]
+          },
+          {
+            "id": "s9-2",
+            "en": "Calculate what you own minus what you owe.",
+            "uz": "Egalik qilgan narsalaringizdan qarzlaringizni ayiring.",
+            "start": 537.29,
+            "end": 540.27,
+            "words": [
+              537.41,
+              537.93,
+              538.13,
+              538.32,
+              538.87,
+              539.28,
+              539.47,
+              539.7
+            ]
+          },
+          {
+            "id": "s9-3",
+            "en": "Examine how much of your income you retained last year.",
+            "uz": "O‘tgan yili daromadingizning qancha qismini saqlab qolganingizni aniqlang.",
+            "start": 540.2,
+            "end": 543.31,
+            "words": [
+              540.32,
+              540.76,
+              541,
+              541.24,
+              541.32,
+              541.45,
+              541.89,
+              542.01,
+              542.48,
+              542.81
+            ]
+          },
+          {
+            "id": "s9-4",
+            "en": "Identify an expense that adds little to your life and consider redirecting it toward a meaningful goal.",
+            "uz": "Hayotingizga kam foyda keltiradigan bir xarajatni muhimroq maqsadga yo‘naltirish imkonini izlang.",
+            "start": 543.32,
+            "end": 549.08,
+            "words": [
+              543.44,
+              543.98,
+              544.06,
+              544.6,
+              544.76,
+              545.04,
+              545.41,
+              545.53,
+              545.66,
+              546.2,
+              546.33,
+              546.77,
+              547.43,
+              547.57,
+              547.82,
+              547.85,
+              548.42
+            ]
+          },
+          {
+            "id": "s9-5",
+            "en": "If income barely covers essentials, increasing earning capacity may matter more than cutting further.",
+            "uz": "Agar daromad asosiy ehtiyojlarga zo‘rg‘a yetsa, xarajatlarni yanada qisqartirishdan ko‘ra daromad topish imkonini kengaytirish muhimroq bo‘lishi mumkin.",
+            "start": 549.01,
+            "end": 554.88,
+            "words": [
+              549.13,
+              549.26,
+              549.72,
+              550.1,
+              550.5,
+              551.31,
+              551.86,
+              552.17,
+              552.76,
+              553,
+              553.32,
+              553.69,
+              553.87,
+              554.19
+            ]
+          },
+          {
+            "id": "s9-6",
+            "en": "The millionaire next door may not be the person whose lifestyle you envy.",
+            "uz": "Yon qo‘shnidagi millioner siz havas qilayotgan hashamatli hayot egasi bo‘lmasligi mumkin.",
+            "start": 554.85,
+            "end": 559.01,
+            "words": [
+              554.97,
+              555.05,
+              555.55,
+              555.86,
+              556.16,
+              556.43,
+              556.72,
+              556.83,
+              556.91,
+              557.3,
+              557.52,
+              558.13,
+              558.33
+            ]
+          },
+          {
+            "id": "s9-7",
+            "en": "It may be the person who no longer needs to impress anyone, because the most valuable thing their money has bought is the freedom to make their own choices.",
+            "uz": "Balki u atrofdagilarni hayratga solishga ehtiyoj sezmaydigan oddiy insondir. Chunki u puliga eng qimmatli narsalardan birini, o‘z qarorlarini mustaqil qabul qilish erkinligini sotib olgan.",
+            "start": 558.98,
+            "end": 567.2,
+            "words": [
+              559.1,
+              559.24,
+              559.42,
+              559.56,
+              559.67,
+              560.08,
+              560.25,
+              560.48,
+              560.84,
+              561.13,
+              561.25,
+              561.73,
+              562.32,
+              562.62,
+              562.69,
+              562.98,
+              563.51,
+              563.8,
+              563.92,
+              564.21,
+              564.39,
+              564.87,
+              565.01,
+              565.1,
+              565.6,
+              565.73,
+              565.99,
+              566.18,
+              566.47
+            ]
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "term": "income",
+        "uz": "daromad",
+        "definition": "the money that comes into your household",
+        "example": "A high income does not always mean wealth.",
+        "exampleUz": "Yuqori daromad har doim boylikni anglatmaydi."
+      },
+      {
+        "term": "wealth",
+        "uz": "boylik",
+        "definition": "what you keep after subtracting debts from what you own",
+        "example": "Wealth is what you don’t see.",
+        "exampleUz": "Boylik — ko‘zga ko‘rinmaydigan narsa."
+      },
+      {
+        "term": "net worth",
+        "uz": "sof boylik",
+        "definition": "the value of what you own minus what you owe",
+        "example": "His net worth was over one million dollars.",
+        "exampleUz": "Uning sof boyligi bir million dollardan oshardi."
+      },
+      {
+        "term": "accumulator",
+        "forms": [
+          "accumulators"
+        ],
+        "uz": "jamg‘aruvchi",
+        "definition": "a person who collects and keeps money over time",
+        "example": "Strong accumulators plan their investments.",
+        "exampleUz": "Kuchli jamg‘aruvchilar investitsiyalarini rejalashtiradi."
+      },
+      {
+        "term": "budget",
+        "uz": "budjet",
+        "definition": "a plan for how you will spend your money",
+        "example": "Not every millionaire keeps a detailed budget.",
+        "exampleUz": "Har bir millioner batafsil budjet tutmaydi."
+      },
+      {
+        "term": "defense",
+        "uz": "himoya",
+        "definition": "in money, controlling how much leaves your household",
+        "example": "A strong offense needs a good defense.",
+        "exampleUz": "Kuchli hujumga yaxshi himoya kerak."
+      },
+      {
+        "term": "depreciating",
+        "uz": "qadrsizlanuvchi",
+        "definition": "losing value over time",
+        "example": "A car is a depreciating possession.",
+        "exampleUz": "Mashina — qadrsizlanuvchi buyum."
+      },
+      {
+        "term": "self-employed",
+        "uz": "o‘zini o‘zi band qilgan",
+        "definition": "working for your own business, not for an employer",
+        "example": "Many millionaires in the study were self-employed.",
+        "exampleUz": "Tadqiqotdagi ko‘plab millionerlar o‘z biznesida ishlagan."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Richards and Ford earned about the same. Why was Richards much wealthier?",
+        "promptUz": "Richards va Ford deyarli bir xil daromad olgan. Nega Richards ancha boy edi?",
+        "options": [
+          "He inherited a fortune",
+          "He felt less pressure to spend on appearances and kept more of his income",
+          "He worked many more hours"
+        ],
+        "optionsUz": [
+          "U katta meros olgan",
+          "U ko‘rinish uchun sarflashga kamroq bosim sezgan va daromadining ko‘proq qismini saqlagan",
+          "U ancha ko‘p soat ishlagan"
+        ],
+        "answer": 1,
+        "explanationUz": "Huquqshunosning mavqei kiyim, mashina va uy-joyga katta xarajat talab qilgan; savdogar esa bunday bosimni sezmagan."
+      },
+      {
+        "id": "q2",
+        "prompt": "Using the book’s formula, what is the expected net worth of a 40-year-old earning $75,000 with no inheritance?",
+        "promptUz": "Kitob formulasiga ko‘ra, yiliga 75 ming dollar topadigan, meros olmagan 40 yoshli inson uchun kutilgan sof boylik qancha?",
+        "options": [
+          "$75,000",
+          "$300,000",
+          "$3,000,000"
+        ],
+        "optionsUz": [
+          "75 ming dollar",
+          "300 ming dollar",
+          "3 million dollar"
+        ],
+        "answer": 1,
+        "explanationUz": "40 × 75 000 = 3 000 000; o‘nga bo‘linsa 300 000 dollar bo‘ladi."
+      },
+      {
+        "id": "q3",
+        "prompt": "What is “economic outpatient care”?",
+        "promptUz": "«Iqtisodiy patronaj» nima?",
+        "options": [
+          "Free medical care for the poor",
+          "Regular financial support from parents to adult children",
+          "A type of insurance"
+        ],
+        "optionsUz": [
+          "Kambag‘allar uchun bepul tibbiy yordam",
+          "Ota-onalarning voyaga yetgan farzandlariga muntazam moliyaviy yordami",
+          "Sug‘urta turi"
+        ],
+        "answer": 1,
+        "explanationUz": "Bu yordam ko‘pincha mehrdan kelib chiqadi, lekin farzand mustaqil saqlab turolmaydigan turmush tarzini yaratishi mumkin."
+      }
+    ],
+    "takeaway": {
+      "en": "Calculate your net worth today, and find one expense that adds little to your life to redirect toward a real goal.",
+      "uz": "Bugun sof boyligingizni hisoblang va hayotingizga kam foyda beradigan bitta xarajatni haqiqiy maqsadga yo‘naltiring."
+    },
+    "audio": {
+      "url": "/audio/the-millionaire-next-door.mp3",
+      "voice": "AI narrator",
+      "durationSec": 567.25
+    },
+    "audioAlt": {
+      "uz": {
+        "url": "/audio/the-millionaire-next-door.uz.mp3",
+        "voice": "AI narrator",
+        "durationSec": 578.27,
+        "timings": {
+          "s1-1": [
+            0,
+            5.02
+          ],
+          "s1-2": [
+            5.13,
+            16.14
+          ],
+          "s1-3": [
+            16.27,
+            28.07
+          ],
+          "s1-4": [
+            28.04,
+            32.24
+          ],
+          "s1-5": [
+            32.23,
+            35.55
+          ],
+          "s1-6": [
+            35.56,
+            38.43
+          ],
+          "s1-7": [
+            38.44,
+            47.78
+          ],
+          "s1-8": [
+            47.8,
+            53.77
+          ],
+          "s1-9": [
+            53.78,
+            66.53
+          ],
+          "s1-10": [
+            66.55,
+            77.39
+          ],
+          "s1-11": [
+            77.36,
+            87.18
+          ],
+          "s1-12": [
+            87.16,
+            92.83
+          ],
+          "s1-13": [
+            92.76,
+            95.61
+          ],
+          "s1-14": [
+            95.52,
+            102.24
+          ],
+          "s2-1": [
+            102.24,
+            105.94
+          ],
+          "s2-2": [
+            105.95,
+            108.47
+          ],
+          "s2-3": [
+            108.51,
+            114.63
+          ],
+          "s2-4": [
+            114.61,
+            124.49
+          ],
+          "s2-5": [
+            124.5,
+            132.17
+          ],
+          "s2-6": [
+            132.16,
+            137.12
+          ],
+          "s2-7": [
+            137.1,
+            144.19
+          ],
+          "s2-8": [
+            144.23,
+            152.4
+          ],
+          "s2-9": [
+            152.41,
+            156.43
+          ],
+          "s2-10": [
+            156.43,
+            161.36
+          ],
+          "s3-1": [
+            161.4,
+            166.86
+          ],
+          "s3-2": [
+            166.88,
+            176.83
+          ],
+          "s3-3": [
+            176.8,
+            184.68
+          ],
+          "s3-4": [
+            184.66,
+            192.13
+          ],
+          "s3-5": [
+            192.12,
+            196.08
+          ],
+          "s3-6": [
+            196.06,
+            201.81
+          ],
+          "s3-7": [
+            201.86,
+            205.75
+          ],
+          "s4-1": [
+            205.84,
+            213.57
+          ],
+          "s4-2": [
+            213.58,
+            216.99
+          ],
+          "s4-3": [
+            217.03,
+            221.86
+          ],
+          "s4-4": [
+            221.87,
+            225.68
+          ],
+          "s4-5": [
+            225.71,
+            236.63
+          ],
+          "s4-6": [
+            236.62,
+            242.95
+          ],
+          "s4-7": [
+            242.92,
+            246.19
+          ],
+          "s4-8": [
+            246.13,
+            253.34
+          ],
+          "s4-9": [
+            253.38,
+            256.97
+          ],
+          "s4-10": [
+            256.95,
+            263.46
+          ],
+          "s4-11": [
+            263.46,
+            272.22
+          ],
+          "s4-12": [
+            272.19,
+            278.34
+          ],
+          "s5-1": [
+            278.47,
+            282.9
+          ],
+          "s5-2": [
+            282.96,
+            287.24
+          ],
+          "s5-3": [
+            287.21,
+            290.86
+          ],
+          "s5-4": [
+            290.82,
+            296.31
+          ],
+          "s5-5": [
+            296.3,
+            304.4
+          ],
+          "s5-6": [
+            304.41,
+            312.51
+          ],
+          "s5-7": [
+            312.47,
+            318.67
+          ],
+          "s5-8": [
+            318.66,
+            332.51
+          ],
+          "s6-1": [
+            332.5,
+            337.89
+          ],
+          "s6-2": [
+            337.9,
+            339.92
+          ],
+          "s6-3": [
+            339.92,
+            345.71
+          ],
+          "s6-4": [
+            345.66,
+            351.08
+          ],
+          "s6-5": [
+            351.07,
+            358.79
+          ],
+          "s7-1": [
+            358.8,
+            363.05
+          ],
+          "s7-2": [
+            363.04,
+            369.25
+          ],
+          "s7-3": [
+            369.2,
+            376.47
+          ],
+          "s7-4": [
+            376.47,
+            384.85
+          ],
+          "s7-5": [
+            384.84,
+            393.58
+          ],
+          "s7-6": [
+            393.57,
+            398.43
+          ],
+          "s7-7": [
+            398.4,
+            402.81
+          ],
+          "s7-8": [
+            402.79,
+            406.7
+          ],
+          "s7-9": [
+            406.7,
+            411.9
+          ],
+          "s7-10": [
+            411.9,
+            420.58
+          ],
+          "s7-11": [
+            420.56,
+            424.05
+          ],
+          "s7-12": [
+            424.06,
+            429.34
+          ],
+          "s7-13": [
+            429.34,
+            438.74
+          ],
+          "s7-14": [
+            438.91,
+            443.29
+          ],
+          "s7-15": [
+            443.33,
+            449.12
+          ],
+          "s7-16": [
+            449.09,
+            453.51
+          ],
+          "s7-17": [
+            453.48,
+            460.54
+          ],
+          "s7-18": [
+            460.49,
+            464.12
+          ],
+          "s8-1": [
+            464.34,
+            470.25
+          ],
+          "s8-2": [
+            470.22,
+            473.57
+          ],
+          "s8-3": [
+            473.53,
+            481.66
+          ],
+          "s8-4": [
+            481.64,
+            491.73
+          ],
+          "s8-5": [
+            491.73,
+            499.39
+          ],
+          "s8-6": [
+            499.59,
+            502.06
+          ],
+          "s8-7": [
+            502.05,
+            509.07
+          ],
+          "s8-8": [
+            509.05,
+            514.67
+          ],
+          "s8-9": [
+            514.62,
+            519.4
+          ],
+          "s8-10": [
+            519.36,
+            524.7
+          ],
+          "s8-11": [
+            524.67,
+            531.88
+          ],
+          "s9-1": [
+            531.97,
+            540.09
+          ],
+          "s9-2": [
+            540.05,
+            543.18
+          ],
+          "s9-3": [
+            543.16,
+            547.13
+          ],
+          "s9-4": [
+            547.12,
+            552.62
+          ],
+          "s9-5": [
+            552.6,
+            561.18
+          ],
+          "s9-6": [
+            561.38,
+            566.46
+          ],
+          "s9-7": [
+            566.43,
+            578.23
+          ]
+        }
+      }
+    }
+  }
+}

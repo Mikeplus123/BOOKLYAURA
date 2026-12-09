@@ -1,0 +1,2988 @@
+{
+  "slug": "the-total-money-makeover",
+  "title": "The Total Money Makeover",
+  "titleUz": "Moliyaviy hayotni tubdan yangilash",
+  "author": "Dave Ramsey",
+  "topic": "practical",
+  "durationMin": 9,
+  "level": "upper-intermediate",
+  "languages": [
+    "en",
+    "uz"
+  ],
+  "isFree": true,
+  "isPublished": true,
+  "coverColor": "#5A3A12",
+  "coverImage": "/covers/the-total-money-makeover.webp",
+  "tagline": "Yetti kichik qadam: zaxira, qarz qor yumalog‘i, pensiya va qarzsiz uy sari aniq reja.",
+  "intro": "Deyv Remsi yigirma olti yoshida millioner edi, uch yildan keyin esa bankrot bo‘ldi. Bu darsda uning moliyaviy muvaffaqiyat bilimdan ko‘ra xulq-atvorga bog‘liqligi haqidagi g‘oyasi va yetti kichik qadami — favqulodda zaxiradan qarzsiz uyga qadar — bilan tanishasiz.",
+  "learnPoints": [
+    "Nega xulq-atvor bilimdan muhimroq",
+    "Oylik to‘lov tuzog‘i va yozma budjet",
+    "Qarz qor yumalog‘i usuli qanday ishlaydi",
+    "Favqulodda zaxira, pensiya va ipotekani erta yopish"
+  ],
+  "attribution": "Independent Bookly summary and commentary on “The Total Money Makeover” by Dave Ramsey. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
+  "sortOrder": 12,
+  "content": {
+    "sections": [
+      {
+        "id": "s1",
+        "heading": {
+          "en": "A four-million-dollar collapse",
+          "uz": "To‘rt million dollarlik qulash"
+        },
+        "sentences": [
+          {
+            "id": "s1-1",
+            "en": "How much of your future have you already promised away to pay for your past?",
+            "uz": "Bugungi qarorlaringiz tufayli kelajakdagi daromadingizning qancha qismi allaqachon band qilib qo‘yilgan?",
+            "start": 0,
+            "end": 4.01,
+            "words": [
+              0,
+              0.21,
+              0.43,
+              0.53,
+              0.64,
+              1.12,
+              1.26,
+              1.41,
+              1.78,
+              2.27,
+              2.63,
+              2.74,
+              2.96,
+              3.1,
+              3.23
+            ]
+          },
+          {
+            "id": "s1-2",
+            "en": "Explore more about today’s book, The Total Money Makeover by Dave Ramsey, on the Bookly app.",
+            "uz": "Bugun Deyv Remsining «The Total Money Makeover», ya’ni «Moliyaviy hayotni tubdan yangilash» kitobi bilan tanishamiz. Asar haqida batafsil ma’lumotni Bookly ilovasidan olishingiz mumkin.",
+            "start": 4.33,
+            "end": 9.82,
+            "words": [
+              4.45,
+              4.89,
+              5.16,
+              5.38,
+              5.77,
+              6.31,
+              6.4,
+              6.79,
+              7.05,
+              7.61,
+              7.8,
+              8.12,
+              8.79,
+              8.89,
+              8.95,
+              9.33
+            ]
+          },
+          {
+            "id": "s1-3",
+            "en": "By the age of twenty-six, Dave Ramsey and his wife, Sharon, held real estate worth more than four million dollars.",
+            "uz": "Yigirma olti yoshida Deyv Remsi va uning rafiqasi Sheron to‘rt million dollardan ortiq qiymatga ega ko‘chmas mulklarga egalik qilardi.",
+            "start": 10.07,
+            "end": 16.67,
+            "words": [
+              10.19,
+              10.3,
+              10.45,
+              10.64,
+              10.72,
+              11.7,
+              12.01,
+              12.42,
+              12.51,
+              12.65,
+              12.88,
+              13.66,
+              13.87,
+              14.11,
+              14.46,
+              14.71,
+              14.9,
+              15.07,
+              15.48,
+              15.93
+            ]
+          },
+          {
+            "id": "s1-4",
+            "en": "From the outside, it looked like an extraordinary success.",
+            "uz": "Tashqaridan qaraganda bu g‘ayrioddiy muvaffaqiyat edi.",
+            "start": 16.78,
+            "end": 20.17,
+            "words": [
+              16.9,
+              17.05,
+              17.17,
+              17.91,
+              18,
+              18.2,
+              18.36,
+              18.43,
+              19.27
+            ]
+          },
+          {
+            "id": "s1-5",
+            "en": "But much of that empire depended on borrowed money.",
+            "uz": "Lekin mulklarning katta qismi qarz mablag‘lari hisobiga olingan.",
+            "start": 20.2,
+            "end": 23.19,
+            "words": [
+              20.32,
+              20.47,
+              20.75,
+              20.84,
+              21.02,
+              21.51,
+              21.99,
+              22.14,
+              22.56
+            ]
+          },
+          {
+            "id": "s1-6",
+            "en": "Over the following three years, lawsuits, foreclosures, and eventually bankruptcy brought it down.",
+            "uz": "Keyingi uch yil davomida sud ishlari, mulklarning undirib olinishi va nihoyat bankrotlik ularning moliyaviy hayotini izdan chiqardi.",
+            "start": 23.23,
+            "end": 29.14,
+            "words": [
+              23.35,
+              23.51,
+              23.59,
+              24.03,
+              24.29,
+              25,
+              25.78,
+              26.89,
+              26.99,
+              27.39,
+              28.11,
+              28.39,
+              28.5
+            ]
+          },
+          {
+            "id": "s1-7",
+            "en": "With two young children to support, the couple had to rebuild their financial lives.",
+            "uz": "Ikki nafar kichik farzandi bor oila hammasini boshidan boshlashga majbur bo‘ldi.",
+            "start": 29.2,
+            "end": 33.89,
+            "words": [
+              29.32,
+              29.47,
+              29.74,
+              29.99,
+              30.35,
+              30.43,
+              31.27,
+              31.35,
+              31.65,
+              31.8,
+              31.87,
+              32.49,
+              32.61,
+              33.13
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": {
+          "en": "Behavior over knowledge",
+          "uz": "Bilimdan ko‘ra xulq-atvor"
+        },
+        "sentences": [
+          {
+            "id": "s2-1",
+            "en": "Ramsey’s experience changed the way he thought about money.",
+            "uz": "Bu tajriba Remsining pul haqidagi fikrlarini o‘zgartirdi.",
+            "start": 33.96,
+            "end": 37.21,
+            "words": [
+              34.08,
+              34.51,
+              35.18,
+              35.69,
+              35.76,
+              35.95,
+              36.09,
+              36.34,
+              36.58
+            ]
+          },
+          {
+            "id": "s2-2",
+            "en": "He had understood the mechanics of finance, but that knowledge had not protected him from his own decisions.",
+            "uz": "U moliya qanday ishlashini bilardi, lekin bu bilim uni o‘z qarorlarining oqibatidan himoya qilolmadi.",
+            "start": 37.23,
+            "end": 42.84,
+            "words": [
+              37.35,
+              37.44,
+              37.54,
+              38.02,
+              38.08,
+              38.67,
+              38.74,
+              39.7,
+              39.82,
+              39.99,
+              40.42,
+              40.54,
+              40.76,
+              41.27,
+              41.45,
+              41.61,
+              41.76,
+              41.9
+            ]
+          },
+          {
+            "id": "s2-3",
+            "en": "His central argument is that financial success depends more on behavior than on technical knowledge. He describes the balance as eighty percent behavior and twenty percent knowledge.",
+            "uz": "Muallifning fikricha, moliyaviy muvaffaqiyatning sakson foizi xulq-atvor, yigirma foizi bilim bilan bog‘liq.",
+            "start": 42.88,
+            "end": 53.07,
+            "words": [
+              43,
+              43.12,
+              43.52,
+              44.11,
+              44.21,
+              44.37,
+              44.88,
+              45.44,
+              45.84,
+              46.12,
+              46.25,
+              47.08,
+              47.2,
+              47.34,
+              47.82,
+              48.71,
+              48.83,
+              49.32,
+              49.43,
+              49.88,
+              50.13,
+              50.4,
+              50.78,
+              51.5,
+              51.64,
+              51.97,
+              52.33
+            ]
+          },
+          {
+            "id": "s2-4",
+            "en": "It is his teaching philosophy, not a scientifically established measurement.",
+            "uz": "Bu ilmiy o‘lchangan nisbat emas, uning ta’lim berishdagi asosiy yondashuvidir. Nima qilish kerakligini bilish va uni muntazam bajarish ikki xil qobiliyatdir.",
+            "start": 53.16,
+            "end": 57.4,
+            "words": [
+              53.28,
+              53.35,
+              53.49,
+              53.65,
+              54.05,
+              55.04,
+              55.22,
+              55.26,
+              56.02,
+              56.63
+            ]
+          },
+          {
+            "id": "s2-5",
+            "en": "The Total Money Makeover is organized around seven Baby Steps.",
+            "uz": "Kitob yettita kichik qadamdan iborat.",
+            "start": 57.44,
+            "end": 61.37,
+            "words": [
+              57.56,
+              57.68,
+              58.04,
+              58.25,
+              58.82,
+              58.98,
+              59.52,
+              59.8,
+              60.32,
+              60.63
+            ]
+          },
+          {
+            "id": "s2-6",
+            "en": "Rather than attempting to save, invest, repay debt, and pursue every other financial goal at the same time, Ramsey concentrates resources on one priority after another.",
+            "uz": "Remsi bir vaqtda qarz to‘lash, investitsiya va jamg‘armaga urinish o‘rniga resurslarni navbatdagi ustuvor vazifaga yo‘naltiradi.",
+            "start": 61.44,
+            "end": 72.17,
+            "words": [
+              61.56,
+              61.83,
+              61.98,
+              62.41,
+              62.49,
+              63.22,
+              64.07,
+              64.49,
+              65.15,
+              65.27,
+              65.72,
+              66.08,
+              66.28,
+              66.81,
+              67.08,
+              67.16,
+              67.22,
+              67.52,
+              68.45,
+              68.8,
+              69.42,
+              70.06,
+              70.19,
+              70.58,
+              71.18,
+              71.53
+            ]
+          },
+          {
+            "id": "s2-7",
+            "en": "But before the steps begin, he identifies several beliefs that make financial change difficult.",
+            "uz": "Avval moliyaviy o‘zgarishga to‘sqinlik qiladigan qarashlarni o‘rganadi.",
+            "start": 72.15,
+            "end": 77.65,
+            "words": [
+              72.27,
+              72.4,
+              72.71,
+              72.81,
+              73.16,
+              73.98,
+              74.12,
+              74.67,
+              75.1,
+              75.59,
+              75.72,
+              75.92,
+              76.43,
+              76.88
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": {
+          "en": "Denial and payment traps",
+          "uz": "Inkor va oylik to‘lov tuzog‘i"
+        },
+        "sentences": [
+          {
+            "id": "s3-1",
+            "en": "The first is denial.",
+            "uz": "Ulardan birinchisi muammoni tan olmaslikdir.",
+            "start": 77.76,
+            "end": 79.55,
+            "words": [
+              77.88,
+              77.95,
+              78.52,
+              78.69
+            ]
+          },
+          {
+            "id": "s3-2",
+            "en": "A household can appear comfortable while being one missed paycheck away from a crisis.",
+            "uz": "Oila yaxshi uyda yashab, qulay avtomobil haydab yurgan bo‘lsa ham, bitta maosh kelmasa inqirozga duch kelishi mumkin.",
+            "start": 79.55,
+            "end": 84.24,
+            "words": [
+              79.67,
+              79.72,
+              80.21,
+              80.36,
+              80.61,
+              81.35,
+              81.48,
+              81.72,
+              82.1,
+              82.4,
+              82.86,
+              83.13,
+              83.3,
+              83.34
+            ]
+          },
+          {
+            "id": "s3-3",
+            "en": "Ramsey tells the story of Sara and John, who earned a combined seventy-five thousand dollars a year.",
+            "uz": "Kitobdagi Sara va Jon yiliga birgalikda yetmish besh ming dollar topgan.",
+            "start": 84.32,
+            "end": 89.83,
+            "words": [
+              84.44,
+              84.8,
+              85.06,
+              85.14,
+              85.53,
+              85.61,
+              86.06,
+              86.2,
+              86.91,
+              87.04,
+              87.22,
+              87.25,
+              87.73,
+              88.46,
+              88.85,
+              89.2,
+              89.23
+            ]
+          },
+          {
+            "id": "s3-4",
+            "en": "They had a new house, car payments, student debt, and credit card debt.",
+            "uz": "Yangi uy, avtomobil to‘lovlari, ta’lim krediti va kredit kartasi bo‘yicha qarzlari bor edi.",
+            "start": 89.91,
+            "end": 94.28,
+            "words": [
+              90.03,
+              90.1,
+              90.25,
+              90.28,
+              90.48,
+              91.22,
+              91.45,
+              92.14,
+              92.56,
+              93.06,
+              93.2,
+              93.49,
+              93.75
+            ]
+          },
+          {
+            "id": "s3-5",
+            "en": "Then Sara lost the job responsible for forty-five thousand dollars of their income. Suddenly, obligations that had seemed manageable became a threat to their home and transportation.",
+            "uz": "Sara yiliga qirq besh ming dollar beradigan ishini yo‘qotganda, avval bemalol to‘lanayotgandek ko‘ringan majburiyatlar uy va transportni saqlab qolishga tahdid sola boshladi.",
+            "start": 94.32,
+            "end": 104.93,
+            "words": [
+              94.44,
+              94.99,
+              95.32,
+              95.65,
+              95.75,
+              96.08,
+              96.65,
+              96.8,
+              97.5,
+              97.96,
+              98.34,
+              98.42,
+              98.58,
+              99.42,
+              100.23,
+              100.93,
+              101.03,
+              101.16,
+              101.5,
+              102.24,
+              102.55,
+              102.58,
+              103.02,
+              103.12,
+              103.27,
+              103.7,
+              103.84
+            ]
+          },
+          {
+            "id": "s3-6",
+            "en": "Contrast this with Chris, who had paid off even his mortgage and saved thirty-eight thousand dollars for emergencies.",
+            "uz": "Kris ismli inson esa ipotekasini yopib, o‘ttiz sakkiz ming dollar zaxira yaratgan edi.",
+            "start": 105.01,
+            "end": 111.26,
+            "words": [
+              105.13,
+              105.6,
+              105.8,
+              105.94,
+              106.72,
+              106.79,
+              106.9,
+              107.14,
+              107.34,
+              107.6,
+              107.77,
+              108.33,
+              108.48,
+              108.8,
+              109.38,
+              109.74,
+              110.14,
+              110.28
+            ]
+          },
+          {
+            "id": "s3-7",
+            "en": "When he was laid off, he could pursue a business instead of facing immediate financial disaster.",
+            "uz": "Ishidan bo‘shatilganida darhol inqirozga uchramadi, balki biznes boshlash imkoniga ega bo‘ldi.",
+            "start": 111.29,
+            "end": 116.56,
+            "words": [
+              111.41,
+              111.53,
+              111.61,
+              111.75,
+              111.99,
+              112.63,
+              112.72,
+              112.85,
+              113.18,
+              113.22,
+              113.8,
+              114.1,
+              114.18,
+              114.59,
+              115.17,
+              115.65
+            ]
+          },
+          {
+            "id": "s3-8",
+            "en": "His savings gave him room to absorb the unexpected.",
+            "uz": "Zaxira unga tanlov berdi.",
+            "start": 116.61,
+            "end": 119.7,
+            "words": [
+              116.73,
+              116.84,
+              117.37,
+              117.57,
+              117.72,
+              117.99,
+              118.13,
+              118.65,
+              118.79
+            ]
+          },
+          {
+            "id": "s3-9",
+            "en": "Ramsey also challenges the idea that a purchase is affordable simply because the monthly payment fits your budget.",
+            "uz": "Remsi xaridning arzonligini faqat oylik to‘lov bilan baholashga ham qarshi.",
+            "start": 119.78,
+            "end": 125.76,
+            "words": [
+              119.9,
+              120.28,
+              120.62,
+              121.14,
+              121.29,
+              121.65,
+              121.79,
+              121.83,
+              122.29,
+              122.41,
+              123.04,
+              123.47,
+              123.79,
+              123.86,
+              124.25,
+              124.7,
+              124.96,
+              125.07
+            ]
+          },
+          {
+            "id": "s3-10",
+            "en": "A car dealer can make an expensive vehicle appear affordable by extending the loan.",
+            "uz": "Avtomobil sotuvchisi qarz muddatini uzaytirib, qimmat mashinaning oylik to‘lovini kamaytirishi mumkin.",
+            "start": 125.8,
+            "end": 130.43,
+            "words": [
+              125.92,
+              125.98,
+              126.27,
+              126.57,
+              126.72,
+              126.9,
+              126.97,
+              127.6,
+              128.04,
+              128.33,
+              128.93,
+              129.11,
+              129.68,
+              129.74
+            ]
+          },
+          {
+            "id": "s3-11",
+            "en": "The payment falls, but the obligation lasts longer and may cost more in interest.",
+            "uz": "Ammo majburiyat uzoqroq davom etadi va jami foiz xarajati ko‘payishi mumkin.",
+            "start": 130.48,
+            "end": 135.46,
+            "words": [
+              130.6,
+              130.68,
+              131.05,
+              131.77,
+              131.92,
+              132.04,
+              132.63,
+              132.98,
+              133.63,
+              133.77,
+              133.91,
+              134.27,
+              134.6,
+              134.68
+            ]
+          },
+          {
+            "id": "s3-12",
+            "en": "Ramsey would rather purchase a reliable vehicle with cash and save gradually for a replacement.",
+            "uz": "Muallif ishonchli mashinani naqd pulga sotib olib, keyingisi uchun asta-sekin jamg‘arishni afzal ko‘radi.",
+            "start": 135.51,
+            "end": 140.89,
+            "words": [
+              135.63,
+              135.98,
+              136.14,
+              136.4,
+              136.82,
+              136.85,
+              137.48,
+              137.85,
+              137.99,
+              138.79,
+              138.91,
+              139.2,
+              139.81,
+              140.02,
+              140.05
+            ]
+          },
+          {
+            "id": "s3-13",
+            "en": "His broader principle is to evaluate the total cost, not just the payment.",
+            "uz": "Uning tamoyili xaridning haqiqiy umumiy narxiga qarashdir.",
+            "start": 140.82,
+            "end": 145.47,
+            "words": [
+              140.94,
+              141.11,
+              141.46,
+              142.02,
+              142.16,
+              142.34,
+              142.89,
+              142.96,
+              143.42,
+              144.17,
+              144.48,
+              144.69,
+              144.76
+            ]
+          },
+          {
+            "id": "s3-14",
+            "en": "Ramsey takes a strict position against borrowing, including credit cards and car loans. His strategy prioritizes simplicity and freedom from payments over the potential benefits of borrowing.",
+            "uz": "U kredit kartalari, avtomobil kreditlari va boshqa qarzlarga nisbatan qat’iy pozitsiyada turadi, chunki to‘lovlardan xalos bo‘lishni qarzdan foydalanishning ehtimoliy foydasidan ustun qo‘yadi.",
+            "start": 145.4,
+            "end": 156.07,
+            "words": [
+              145.52,
+              145.89,
+              146.15,
+              146.19,
+              146.65,
+              147.1,
+              147.46,
+              148.15,
+              148.56,
+              148.86,
+              149.32,
+              149.45,
+              149.68,
+              150.37,
+              150.5,
+              151.01,
+              151.81,
+              152.61,
+              152.75,
+              153.25,
+              153.43,
+              153.99,
+              154.2,
+              154.28,
+              154.79,
+              155.3,
+              155.38
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "heading": {
+          "en": "The written budget",
+          "uz": "Yozma budjet"
+        },
+        "sentences": [
+          {
+            "id": "s4-1",
+            "en": "Before applying the Baby Steps, he asks households to create a written monthly budget.",
+            "uz": "Yetti qadamdan oldin yozma oylik budjet tuziladi.",
+            "start": 156,
+            "end": 160.86,
+            "words": [
+              156.12,
+              156.46,
+              156.85,
+              156.93,
+              157.2,
+              157.82,
+              157.96,
+              158.28,
+              158.86,
+              158.96,
+              159.3,
+              159.34,
+              159.8,
+              160.22
+            ]
+          },
+          {
+            "id": "s4-2",
+            "en": "Give each part of your income a purpose before spending it.",
+            "uz": "Daromadning har bir qismiga pul sarflanishidan oldin vazifa bering.",
+            "start": 160.79,
+            "end": 163.91,
+            "words": [
+              160.91,
+              161.08,
+              161.39,
+              161.63,
+              161.71,
+              161.83,
+              162.2,
+              162.26,
+              162.8,
+              163.11,
+              163.53
+            ]
+          },
+          {
+            "id": "s4-3",
+            "en": "Rent, food, utilities, essential transportation, minimum debt payments, savings, and discretionary purchases all need to be accounted for.",
+            "uz": "Uy ijarasi, oziq-ovqat, kommunal to‘lovlar, zarur transport, qarzlarning eng kam majburiy to‘lovlari, jamg‘arma va ixtiyoriy xarajatlar.",
+            "start": 163.84,
+            "end": 172.92,
+            "words": [
+              163.96,
+              164.57,
+              165.27,
+              166.17,
+              166.59,
+              167.66,
+              168.06,
+              168.27,
+              168.95,
+              169.75,
+              169.88,
+              170.56,
+              171.33,
+              171.63,
+              171.81,
+              171.88,
+              172.01,
+              172.42
+            ]
+          },
+          {
+            "id": "s4-4",
+            "en": "A zero-based budget doesn’t mean spending every dollar.",
+            "uz": "Nolga tenglashtirilgan budjet hamma pulni sarflash degani emas.",
+            "start": 172.85,
+            "end": 176.01,
+            "words": [
+              172.97,
+              173.03,
+              173.75,
+              174.16,
+              174.44,
+              174.65,
+              175.11,
+              175.44
+            ]
+          },
+          {
+            "id": "s4-5",
+            "en": "It means assigning every dollar, including the ones you intend to save.",
+            "uz": "Jamg‘ariladigan pulga ham alohida maqsad berish kerak. Daromaddan rejalashtirilgan barcha yo‘nalishlar ayirilganda hisobda taqsimlanmagan pul qolmaydi.",
+            "start": 175.94,
+            "end": 180.02,
+            "words": [
+              176.06,
+              176.16,
+              176.39,
+              177,
+              177.38,
+              178,
+              178.47,
+              178.56,
+              178.85,
+              178.96,
+              179.3,
+              179.36
+            ]
+          },
+          {
+            "id": "s4-6",
+            "en": "If you share finances with a partner, make the plan together. A budget is less useful when one person treats it as a restriction imposed by the other.",
+            "uz": "Oilaviy budjetni birgalikda tuzish muhim.",
+            "start": 179.95,
+            "end": 188.28,
+            "words": [
+              180.07,
+              180.2,
+              180.3,
+              180.55,
+              181.16,
+              181.27,
+              181.31,
+              182.01,
+              182.24,
+              182.31,
+              182.65,
+              183.34,
+              183.4,
+              183.81,
+              183.97,
+              184.33,
+              184.82,
+              184.97,
+              185.27,
+              185.66,
+              185.99,
+              186.11,
+              186.24,
+              186.27,
+              186.98,
+              187.51,
+              187.65,
+              187.81
+            ]
+          },
+          {
+            "id": "s4-7",
+            "en": "Ramsey also recommends cash envelopes for categories where people tend to overspend.",
+            "uz": "Remsi ortiqcha xarajat qilinadigan toifalarda naqd pul konvertlaridan foydalanishni tavsiya qiladi.",
+            "start": 188.21,
+            "end": 193.05,
+            "words": [
+              188.33,
+              188.72,
+              189.04,
+              189.56,
+              189.97,
+              190.52,
+              190.63,
+              191.31,
+              191.42,
+              191.75,
+              192.03,
+              192.1
+            ]
+          },
+          {
+            "id": "s4-8",
+            "en": "Once the amount allocated to a category is gone, the purchases stop until the next budget period.",
+            "uz": "Ajratilgan pul tugasa, navbatdagi budjet davrigacha ixtiyoriy xarid to‘xtatiladi.",
+            "start": 192.98,
+            "end": 198.42,
+            "words": [
+              193.1,
+              193.36,
+              193.48,
+              193.77,
+              194.29,
+              194.42,
+              194.47,
+              195.02,
+              195.15,
+              195.76,
+              195.82,
+              196.34,
+              196.87,
+              197.1,
+              197.17,
+              197.52,
+              197.82
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "heading": {
+          "en": "Step 1: A starter emergency fund",
+          "uz": "1-qadam: dastlabki zaxira"
+        },
+        "sentences": [
+          {
+            "id": "s5-1",
+            "en": "Baby Step One is to build a small emergency fund.",
+            "uz": "Birinchi kichik qadam favqulodda holatlar uchun dastlabki zaxira yaratish.",
+            "start": 198.35,
+            "end": 201.68,
+            "words": [
+              198.47,
+              198.74,
+              199.02,
+              199.39,
+              199.57,
+              199.67,
+              199.93,
+              199.97,
+              200.56,
+              201.11
+            ]
+          },
+          {
+            "id": "s5-2",
+            "en": "In the edition of the book published in 2009, Ramsey sets the initial target at one thousand dollars, or five hundred for households earning less than twenty thousand dollars annually.",
+            "uz": "Kitobning 2009-yilgi nashrida Remsi ming dollarni, yillik daromadi yigirma ming dollardan kam oilalar uchun esa besh yuz dollarni dastlabki maqsad sifatida belgilagan.",
+            "start": 201.61,
+            "end": 211.82,
+            "words": [
+              201.73,
+              201.83,
+              201.94,
+              202.29,
+              202.39,
+              202.46,
+              202.76,
+              203.18,
+              203.28,
+              204.41,
+              204.82,
+              205.12,
+              205.24,
+              205.61,
+              206.08,
+              206.22,
+              206.57,
+              206.96,
+              207.65,
+              207.77,
+              208.13,
+              208.48,
+              208.63,
+              209.21,
+              209.48,
+              209.78,
+              209.94,
+              210.3,
+              210.68,
+              211.07
+            ]
+          },
+          {
+            "id": "s5-3",
+            "en": "These are the book’s historical dollar amounts, not a guarantee that such a reserve is sufficient for every household today.",
+            "uz": "Bu o‘sha davrdagi raqamlar, bugun har bir oilaga yetarli bo‘lishi kafolatlanmagan.",
+            "start": 211.75,
+            "end": 218.31,
+            "words": [
+              211.87,
+              212.1,
+              212.13,
+              212.24,
+              212.56,
+              213.22,
+              213.58,
+              214.24,
+              214.48,
+              214.51,
+              215.18,
+              215.33,
+              215.58,
+              215.61,
+              216.06,
+              216.16,
+              216.71,
+              216.92,
+              217.22,
+              217.71
+            ]
+          },
+          {
+            "id": "s5-4",
+            "en": "The purpose is to keep a minor emergency from becoming another loan.",
+            "uz": "Maqsad kichik favqulodda xarajatni yangi qarzga aylantirmaslikdir.",
+            "start": 218.24,
+            "end": 222.19,
+            "words": [
+              218.36,
+              218.44,
+              218.93,
+              219.07,
+              219.16,
+              219.39,
+              219.43,
+              219.94,
+              220.58,
+              220.76,
+              221.21,
+              221.58
+            ]
+          },
+          {
+            "id": "s5-5",
+            "en": "Without even a small buffer, a broken appliance or an urgent car repair can erase the progress made on debt.",
+            "uz": "Masalan, uy jihozi buzilishi yoki mashinani shoshilinch ta’mirlash zarurati paydo bo‘lganda, qarzni kamaytirish uchun qilgan mehnatingiz bekor ketmasin.",
+            "start": 222.12,
+            "end": 228.6,
+            "words": [
+              222.24,
+              222.52,
+              222.72,
+              222.75,
+              223.27,
+              223.89,
+              223.96,
+              224.35,
+              225.06,
+              225.22,
+              225.4,
+              225.71,
+              225.99,
+              226.44,
+              226.61,
+              227.09,
+              227.17,
+              227.73,
+              227.95,
+              228.12
+            ]
+          },
+          {
+            "id": "s5-6",
+            "en": "Keep the money accessible and separate from everyday spending.",
+            "uz": "Zaxira tez foydalanish mumkin bo‘lgan, kundalik xarajatlardan alohida joyda saqlanadi.",
+            "start": 228.53,
+            "end": 231.99,
+            "words": [
+              228.65,
+              228.91,
+              228.98,
+              229.26,
+              230,
+              230.14,
+              230.63,
+              230.81,
+              231.3
+            ]
+          },
+          {
+            "id": "s5-7",
+            "en": "It is not a vacation fund or an excuse to buy something that happens to be on sale.",
+            "uz": "U chegirmadagi buyumni olish yoki sayohatga chiqish uchun emas.",
+            "start": 231.92,
+            "end": 236.61,
+            "words": [
+              232.04,
+              232.11,
+              232.24,
+              232.53,
+              232.58,
+              233.14,
+              233.62,
+              233.81,
+              233.87,
+              234.39,
+              234.48,
+              234.74,
+              235.13,
+              235.23,
+              235.65,
+              235.73,
+              235.86,
+              236
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "heading": {
+          "en": "Step 2: The Debt Snowball",
+          "uz": "2-qadam: qarz qor yumalog‘i"
+        },
+        "sentences": [
+          {
+            "id": "s6-1",
+            "en": "Baby Step Two is the Debt Snowball.",
+            "uz": "Ikkinchi qadam qarzlarni qor yumalog‘i usuli bilan to‘lash.",
+            "start": 236.54,
+            "end": 239.06,
+            "words": [
+              236.66,
+              236.91,
+              237.21,
+              237.61,
+              237.78,
+              237.88,
+              238.23
+            ]
+          },
+          {
+            "id": "s6-2",
+            "en": "List your debts from the smallest outstanding balance to the largest, excluding the mortgage on your home.",
+            "uz": "Uy ipotekasidan tashqari qarzlarni qolgan summasi bo‘yicha eng kichigidan eng kattasiga qarab yozing.",
+            "start": 238.99,
+            "end": 244.6,
+            "words": [
+              239.11,
+              239.36,
+              239.47,
+              239.83,
+              239.99,
+              240.06,
+              240.72,
+              241.3,
+              241.74,
+              241.85,
+              241.93,
+              242.76,
+              243.34,
+              243.4,
+              243.83,
+              243.92,
+              244.03
+            ]
+          },
+          {
+            "id": "s6-3",
+            "en": "Make the required minimum payments on all of them, then direct the extra money available toward the smallest balance.",
+            "uz": "Har bir qarzning majburiy eng kam to‘lovini amalga oshiring, qolgan qo‘shimcha mablag‘ni eng kichik qarzga yo‘naltiring.",
+            "start": 244.53,
+            "end": 250.81,
+            "words": [
+              244.65,
+              244.87,
+              244.95,
+              245.51,
+              245.88,
+              246.31,
+              246.45,
+              246.79,
+              246.89,
+              247.32,
+              247.52,
+              247.9,
+              248.04,
+              248.4,
+              248.66,
+              249.17,
+              249.44,
+              249.51,
+              250.1
+            ]
+          },
+          {
+            "id": "s6-4",
+            "en": "Once it disappears, add the payment you were making on that debt to the amount directed toward the next one.",
+            "uz": "U yopilgach, ilgari shu qarzga ketayotgan pulni keyingi qarzning to‘loviga qo‘shing. Qor yumalog‘i kattalashgandek, qarz to‘lash uchun mavjud summa har safar ko‘payadi.",
+            "start": 250.74,
+            "end": 256.07,
+            "words": [
+              250.86,
+              251.09,
+              251.17,
+              252.05,
+              252.28,
+              252.35,
+              252.73,
+              252.82,
+              252.91,
+              253.26,
+              253.41,
+              253.65,
+              253.97,
+              254.1,
+              254.23,
+              254.55,
+              255.03,
+              255.27,
+              255.34,
+              255.66
+            ]
+          },
+          {
+            "id": "s6-5",
+            "en": "Suppose you have three debts: five hundred dollars on one card, two thousand on another, and six thousand on a car loan.",
+            "uz": "Masalan, uchta qarzingiz bor. Birinchi kartada besh yuz dollar, ikkinchisida ikki ming dollar, mashina krediti bo‘yicha olti ming dollar.",
+            "start": 256,
+            "end": 262.6,
+            "words": [
+              256.12,
+              256.49,
+              256.58,
+              256.71,
+              257.08,
+              257.75,
+              258.01,
+              258.24,
+              258.59,
+              258.68,
+              258.95,
+              259.5,
+              259.68,
+              260.09,
+              260.2,
+              260.68,
+              260.92,
+              261.26,
+              261.68,
+              261.78,
+              261.82,
+              262.1
+            ]
+          },
+          {
+            "id": "s6-6",
+            "en": "If you have two hundred dollars extra each month, you apply it to the five-hundred-dollar balance first.",
+            "uz": "Majburiy to‘lovlardan tashqari oyiga yana ikki yuz dollar ajrata olsangiz, uni avval besh yuz dollarlik qarzga yo‘naltirasiz.",
+            "start": 262.53,
+            "end": 267.79,
+            "words": [
+              262.65,
+              262.76,
+              262.88,
+              263.03,
+              263.3,
+              263.54,
+              263.9,
+              264.27,
+              264.53,
+              265.05,
+              265.17,
+              265.51,
+              265.61,
+              265.71,
+              265.79,
+              266.7,
+              267.12
+            ]
+          },
+          {
+            "id": "s6-7",
+            "en": "Once that debt is gone, the money previously assigned to it joins the payment on the two-thousand-dollar debt.",
+            "uz": "Birinchi qarz to‘liq yopilganda, uning oldingi oylik to‘lovi ham ikkinchi qarzni tezroq yopishga xizmat qiladi.",
+            "start": 267.72,
+            "end": 273.54,
+            "words": [
+              267.84,
+              268.1,
+              268.29,
+              268.48,
+              268.62,
+              269.22,
+              269.28,
+              269.56,
+              270.19,
+              270.58,
+              270.75,
+              270.92,
+              271.28,
+              271.36,
+              271.81,
+              271.93,
+              272.01,
+              273
+            ]
+          },
+          {
+            "id": "s6-8",
+            "en": "The amount available to attack each remaining balance grows as you proceed.",
+            "uz": "Keyin ikkala qarzdan bo‘shagan mablag‘ uchinchi qarzga o‘tadi.",
+            "start": 273.47,
+            "end": 277.79,
+            "words": [
+              273.59,
+              273.7,
+              274,
+              274.47,
+              274.62,
+              275.03,
+              275.39,
+              275.8,
+              276.24,
+              276.84,
+              276.97,
+              277.06
+            ]
+          },
+          {
+            "id": "s6-9",
+            "en": "Why not begin with the debt charging the highest interest?",
+            "uz": "Nega eng yuqori foizli qarzdan boshlamaslik kerak?",
+            "start": 277.72,
+            "end": 280.77,
+            "words": [
+              277.84,
+              277.96,
+              278.14,
+              278.45,
+              278.59,
+              278.69,
+              279.07,
+              279.48,
+              279.54,
+              280.05
+            ]
+          },
+          {
+            "id": "s6-10",
+            "en": "Mathematically, the highest-interest-first method can cost less when the same payments are made.",
+            "uz": "Bir xil mablag‘ va boshqa shartlar saqlansa, yuqori foizli qarzni avval to‘lash matematik jihatdan kamroq foiz xarajatiga olib kelishi mumkin.",
+            "start": 280.7,
+            "end": 286.06,
+            "words": [
+              280.82,
+              281.77,
+              281.84,
+              283.05,
+              283.44,
+              283.61,
+              283.98,
+              284.45,
+              284.6,
+              284.67,
+              285.02,
+              285.43,
+              285.5
+            ]
+          },
+          {
+            "id": "s6-11",
+            "en": "Ramsey chooses the smallest balance first because eliminating an entire debt can create a quick psychological victory. He believes that visible progress increases the likelihood that people will stay with the plan.",
+            "uz": "Remsi esa eng kichik qarzni birinchi bo‘lib yopishni tanlaydi, chunki tez ko‘rinadigan g‘alaba insonni ruhlantirishi mumkin.",
+            "start": 286.04,
+            "end": 297.96,
+            "words": [
+              286.16,
+              286.54,
+              286.96,
+              287.05,
+              287.67,
+              288.05,
+              288.65,
+              288.91,
+              289.53,
+              289.61,
+              290.16,
+              290.53,
+              290.72,
+              291.01,
+              291.05,
+              291.48,
+              292.27,
+              293.03,
+              293.15,
+              293.57,
+              293.74,
+              294.18,
+              294.8,
+              295.46,
+              295.55,
+              296.17,
+              296.31,
+              296.61,
+              296.73,
+              297.06,
+              297.23,
+              297.29
+            ]
+          },
+          {
+            "id": "s6-12",
+            "en": "The trade-off is potentially paying more interest in exchange for motivation.",
+            "uz": "Usulning ustunligi hissiy rag‘bat, kamchiligi esa ayrim holatlarda ortiqcha foiz to‘lashdir. Qaysi usul tanlanmasin, qarzlar kamayishi uchun rejani uzoq davom ettirish zarur.",
+            "start": 297.89,
+            "end": 302.08,
+            "words": [
+              298.01,
+              298.08,
+              298.63,
+              298.77,
+              299.31,
+              299.63,
+              299.92,
+              300.49,
+              300.59,
+              301.08,
+              301.18
+            ]
+          },
+          {
+            "id": "s6-13",
+            "en": "Ramsey calls the focused effort during these early steps gazelle intensity, using the image of an animal escaping a predator.",
+            "uz": "Dastlabki bosqichlarda muallif yirtqichdan qochayotgan kiyikning tezligi kabi qat’iyat bilan harakat qilishni taklif etadi.",
+            "start": 302.01,
+            "end": 309.28,
+            "words": [
+              302.13,
+              302.49,
+              302.81,
+              302.9,
+              303.44,
+              303.8,
+              304.05,
+              304.25,
+              304.52,
+              305.2,
+              305.72,
+              306.64,
+              306.92,
+              307.07,
+              307.36,
+              307.43,
+              307.53,
+              308.05,
+              308.51,
+              308.56
+            ]
+          },
+          {
+            "id": "s6-14",
+            "en": "He encourages cutting optional spending, selling things you no longer need, and temporarily increasing income where possible.",
+            "uz": "Vaqtincha ixtiyoriy xarajatlarni kamaytirish, ishlatilmayotgan buyumlarni sotish va imkon bo‘lsa daromadni oshirish orqali qarzlarni tezroq tugatish mumkin.",
+            "start": 309.21,
+            "end": 316.12,
+            "words": [
+              309.33,
+              309.45,
+              310.01,
+              310.35,
+              310.83,
+              311.59,
+              311.96,
+              312.23,
+              312.32,
+              312.47,
+              312.79,
+              313.37,
+              313.51,
+              314.26,
+              314.79,
+              315.24,
+              315.36
+            ]
+          },
+          {
+            "id": "s6-15",
+            "en": "The sacrifices are meant to be temporary, not an identity you must maintain forever.",
+            "uz": "Bu cheklovlar bir umr davom etishi uchun emas.",
+            "start": 316.05,
+            "end": 320.85,
+            "words": [
+              316.17,
+              316.23,
+              316.99,
+              317.06,
+              317.28,
+              317.36,
+              317.48,
+              318.39,
+              318.58,
+              318.69,
+              319.26,
+              319.38,
+              319.62,
+              320.11
+            ]
+          },
+          {
+            "id": "s6-16",
+            "en": "For someone whose income cannot cover basic necessities, however, the first challenge is creating stability, not squeezing money out of an already inadequate budget.",
+            "uz": "Lekin asosiy ehtiyojlarga ham daromadi yetmaydigan oila uchun birinchi vazifa qo‘shimcha mablag‘ siqib chiqarish emas, moliyaviy barqarorlikni yaratishdir.",
+            "start": 320.78,
+            "end": 329.79,
+            "words": [
+              320.9,
+              321,
+              321.3,
+              321.5,
+              321.93,
+              322.33,
+              322.63,
+              323.04,
+              323.67,
+              324.28,
+              324.35,
+              324.71,
+              325.17,
+              325.31,
+              325.73,
+              326.62,
+              326.86,
+              327.41,
+              327.8,
+              327.93,
+              328.01,
+              328.08,
+              328.62,
+              329.15
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "heading": {
+          "en": "Step 3: The full emergency fund",
+          "uz": "3-qadam: to‘liq zaxira"
+        },
+        "sentences": [
+          {
+            "id": "s7-1",
+            "en": "Once nonmortgage consumer debt is gone, Baby Step Three is to complete the emergency fund.",
+            "uz": "Uy ipotekasidan tashqari iste’mol qarzlari yopilgach, uchinchi qadamga o‘tiladi. Endi favqulodda zaxira to‘liq shakllantiriladi.",
+            "start": 329.72,
+            "end": 335.05,
+            "words": [
+              329.84,
+              330.14,
+              330.8,
+              331.25,
+              331.47,
+              331.6,
+              332.16,
+              332.44,
+              332.68,
+              333.16,
+              333.26,
+              333.36,
+              333.83,
+              333.92,
+              334.45
+            ]
+          },
+          {
+            "id": "s7-2",
+            "en": "This time, Ramsey recommends enough to cover three to six months of household expenses.",
+            "uz": "Remsi uch oydan olti oygacha bo‘lgan oilaviy xarajatlarni qoplaydigan mablag‘ni taklif qiladi.",
+            "start": 334.98,
+            "end": 339.9,
+            "words": [
+              335.1,
+              335.29,
+              335.82,
+              336.17,
+              336.64,
+              336.91,
+              337.01,
+              337.3,
+              337.7,
+              337.77,
+              338.13,
+              338.47,
+              338.56,
+              339.01
+            ]
+          },
+          {
+            "id": "s7-3",
+            "en": "Notice that he uses expenses, not salary.",
+            "uz": "E’tibor bering, gap maosh emas, xarajat miqdori haqida ketmoqda.",
+            "start": 339.83,
+            "end": 342.87,
+            "words": [
+              339.95,
+              340.28,
+              340.42,
+              340.49,
+              340.88,
+              341.86,
+              342.1
+            ]
+          },
+          {
+            "id": "s7-4",
+            "en": "A family needing three thousand dollars a month would therefore aim for nine to eighteen thousand dollars.",
+            "uz": "Oyiga uch ming dollar zarur bo‘lgan oila to‘qqiz mingdan o‘n sakkiz ming dollargacha zaxirani maqsad qilishi mumkin.",
+            "start": 342.8,
+            "end": 348.26,
+            "words": [
+              342.92,
+              342.97,
+              343.37,
+              343.68,
+              343.96,
+              344.32,
+              344.64,
+              344.68,
+              345.1,
+              345.32,
+              345.72,
+              345.98,
+              346.13,
+              346.57,
+              346.73,
+              347.2,
+              347.56
+            ]
+          },
+          {
+            "id": "s7-5",
+            "en": "A household with irregular earnings or a higher risk of income interruption may need more protection than one with predictable income.",
+            "uz": "Daromadi beqaror yoki ishini yo‘qotish xavfi yuqoriroq oilaga ko‘proq himoya kerak bo‘lishi mumkin.",
+            "start": 348.19,
+            "end": 355.14,
+            "words": [
+              348.31,
+              348.36,
+              348.86,
+              349,
+              349.55,
+              350.1,
+              350.26,
+              350.29,
+              350.64,
+              350.93,
+              351.03,
+              351.44,
+              352.22,
+              352.38,
+              352.59,
+              352.79,
+              353.4,
+              353.52,
+              353.72,
+              353.89,
+              354.47
+            ]
+          },
+          {
+            "id": "s7-6",
+            "en": "Ramsey makes room for exceptions to his normal sequence.",
+            "uz": "Muallif qadamlarning odatiy tartibidan istisnolarni ham ko‘rsatadi.",
+            "start": 355.07,
+            "end": 358.31,
+            "words": [
+              355.19,
+              355.53,
+              355.8,
+              356.06,
+              356.21,
+              356.88,
+              356.99,
+              357.13,
+              357.48
+            ]
+          },
+          {
+            "id": "s7-7",
+            "en": "If a job loss is already approaching, or a household is expecting a major event such as childbirth, he advises temporarily building cash reserves instead of aggressively repaying debt.",
+            "uz": "Masalan, ish joyi yaqin orada yopilishi yoki farzand tug‘ilishi kutilayotgan bo‘lsa, agressiv qarz to‘lovlarini vaqtincha kamaytirib, ko‘proq naqd mablag‘ yig‘ish mantiqli bo‘lishi mumkin.",
+            "start": 358.24,
+            "end": 368.47,
+            "words": [
+              358.36,
+              358.48,
+              358.52,
+              358.87,
+              359.16,
+              359.29,
+              359.62,
+              360.39,
+              360.52,
+              360.55,
+              361.05,
+              361.17,
+              361.65,
+              361.69,
+              362.11,
+              362.48,
+              362.69,
+              362.81,
+              363.66,
+              363.79,
+              364.31,
+              365,
+              365.39,
+              365.74,
+              366.31,
+              366.64,
+              366.73,
+              367.39,
+              367.9
+            ]
+          },
+          {
+            "id": "s7-8",
+            "en": "When the uncertainty has passed, the household can return to the plan.",
+            "uz": "Noaniqlik o‘tgach, reja davom ettiriladi.",
+            "start": 368.4,
+            "end": 372.1,
+            "words": [
+              368.52,
+              368.64,
+              368.75,
+              369.3,
+              369.43,
+              370.13,
+              370.2,
+              370.68,
+              370.84,
+              371.26,
+              371.34,
+              371.43
+            ]
+          },
+          {
+            "id": "s7-9",
+            "en": "A useful financial system must account for real life rather than blindly follow an order of operations.",
+            "uz": "Tizim insonning real sharoitiga xizmat qilishi kerak, inson esa tizim uchun yashamasligi lozim.",
+            "start": 372.03,
+            "end": 378.23,
+            "words": [
+              372.15,
+              372.21,
+              372.64,
+              373.12,
+              373.56,
+              373.86,
+              374.19,
+              374.34,
+              374.72,
+              375.3,
+              375.53,
+              375.75,
+              376.27,
+              376.7,
+              376.79,
+              377.13,
+              377.21
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "heading": {
+          "en": "Steps 4 and 5: Retirement and college",
+          "uz": "4–5-qadamlar: pensiya va ta’lim"
+        },
+        "sentences": [
+          {
+            "id": "s8-1",
+            "en": "Baby Step Four is to invest fifteen percent of gross household income for retirement.",
+            "uz": "To‘rtinchi qadam pensiya uchun investitsiya qilish. Remsi soliqlardan oldingi oilaviy daromadning o‘n besh foizini kelajakdagi pensiya maqsadlariga ajratishni tavsiya qiladi.",
+            "start": 378.16,
+            "end": 383.25,
+            "words": [
+              378.28,
+              378.54,
+              378.78,
+              379.26,
+              379.41,
+              379.54,
+              379.94,
+              380.48,
+              380.93,
+              381.02,
+              381.4,
+              381.88,
+              382.26,
+              382.4
+            ]
+          },
+          {
+            "id": "s8-2",
+            "en": "Ramsey discusses American retirement accounts, including employer-sponsored plans and Roth IRAs.",
+            "uz": "U Amerika pensiya hisoblari, jumladan ish beruvchi orqali ochiladigan rejalar va Roth IRA hisoblarini muhokama qiladi.",
+            "start": 383.18,
+            "end": 389,
+            "words": [
+              383.3,
+              383.64,
+              384.17,
+              384.62,
+              385.13,
+              385.77,
+              386.17,
+              387.1,
+              387.64,
+              387.77,
+              388.12
+            ]
+          },
+          {
+            "id": "s8-3",
+            "en": "He favors diversified growth-oriented mutual funds, dividing his own recommended allocation among growth and income, growth, international, and aggressive growth funds.",
+            "uz": "Muallif turli yo‘nalishlarda ishlaydigan aksiyaviy fondlar orqali sarmoyani taqsimlash tarafdori. Bunday hisob va imtiyozlar har bir mamlakatda bir xil emas.",
+            "start": 388.93,
+            "end": 398.94,
+            "words": [
+              389.05,
+              389.17,
+              389.6,
+              390.42,
+              391.33,
+              391.71,
+              392.32,
+              392.71,
+              392.91,
+              393.17,
+              393.7,
+              394.34,
+              394.61,
+              395.02,
+              395.13,
+              395.83,
+              396.46,
+              397.29,
+              397.48,
+              397.97,
+              398.27
+            ]
+          },
+          {
+            "id": "s8-4",
+            "en": "The book makes optimistic assumptions about long-term investment returns, often using twelve percent in its illustrations.",
+            "uz": "Kitobdagi hisoblarda ko‘pincha yillik o‘n ikki foizlik uzoq muddatli investitsiya daromadi nazarda tutiladi.",
+            "start": 398.87,
+            "end": 405.57,
+            "words": [
+              398.99,
+              399.07,
+              399.31,
+              399.57,
+              400.25,
+              400.83,
+              401.06,
+              401.63,
+              402.09,
+              402.8,
+              403.12,
+              403.42,
+              403.8,
+              404.33,
+              404.43,
+              404.56
+            ]
+          },
+          {
+            "id": "s8-5",
+            "en": "Those assumptions are not promises.",
+            "uz": "Bu optimistik taxmin, va’da emas.",
+            "start": 405.5,
+            "end": 407.75,
+            "words": [
+              405.62,
+              405.83,
+              406.39,
+              406.51,
+              406.88
+            ]
+          },
+          {
+            "id": "s8-6",
+            "en": "Actual returns fluctuate, and fees, inflation, taxes, and the timing of withdrawals can substantially affect the result.",
+            "uz": "Bozor natijalari o‘zgaradi, komissiyalar, inflyatsiya, soliqlar va pulni yechib olish vaqti yakuniy natijaga ta’sir qiladi.",
+            "start": 407.68,
+            "end": 415.44,
+            "words": [
+              407.8,
+              408.2,
+              408.67,
+              409.49,
+              409.63,
+              410.37,
+              411.26,
+              411.93,
+              412.15,
+              412.22,
+              412.67,
+              412.77,
+              413.42,
+              413.58,
+              414.39,
+              414.73,
+              414.82
+            ]
+          },
+          {
+            "id": "s8-7",
+            "en": "The enduring idea is that retirement requires consistent preparation over many years, not that a particular return is certain.",
+            "uz": "Asosiy fikr ma’lum foizga ishonish emas, pensiya uchun ko‘p yil davomida muntazam tayyorgarlik ko‘rish zarurligidir.",
+            "start": 415.37,
+            "end": 422.96,
+            "words": [
+              415.49,
+              415.62,
+              416.07,
+              416.64,
+              416.78,
+              416.92,
+              417.52,
+              418.03,
+              418.71,
+              419.39,
+              419.61,
+              420.02,
+              420.72,
+              420.97,
+              421.08,
+              421.13,
+              421.68,
+              422.18,
+              422.27
+            ]
+          },
+          {
+            "id": "s8-8",
+            "en": "Baby Step Five is preparing for children’s college expenses.",
+            "uz": "Beshinchi qadam farzandlarning oliy ta’limi uchun mablag‘ tayyorlash.",
+            "start": 422.92,
+            "end": 426.49,
+            "words": [
+              423.04,
+              423.3,
+              423.54,
+              423.99,
+              424.13,
+              424.6,
+              424.73,
+              425.2,
+              425.59
+            ]
+          },
+          {
+            "id": "s8-9",
+            "en": "Ramsey discusses American education savings accounts, affordable schools, scholarships, grants, and student employment.",
+            "uz": "Muallif maxsus ta’lim jamg‘armalari, narxi maqbul o‘quv muassasalari, stipendiya, grant va talabalarning ishlash imkoniyatlarini ko‘rib chiqadi.",
+            "start": 426.45,
+            "end": 433.93,
+            "words": [
+              426.57,
+              426.92,
+              427.45,
+              427.9,
+              428.46,
+              428.89,
+              429.63,
+              430.07,
+              430.89,
+              431.92,
+              432.62,
+              432.75,
+              433.12
+            ]
+          },
+          {
+            "id": "s8-10",
+            "en": "The goal is to plan for education without sacrificing the parents’ financial security.",
+            "uz": "Maqsad farzandning ta’limiga yordam berish bilan birga ota-onaning kelajakdagi moliyaviy xavfsizligini ham saqlashdir.",
+            "start": 433.86,
+            "end": 438.65,
+            "words": [
+              433.98,
+              434.07,
+              434.42,
+              434.51,
+              434.61,
+              434.97,
+              435.11,
+              435.72,
+              436.13,
+              436.89,
+              436.96,
+              437.37,
+              437.81
+            ]
+          },
+          {
+            "id": "s8-11",
+            "en": "Account rules and tax benefits depend on the country and time period.",
+            "uz": "Qoidalar va soliq imtiyozlari yashayotgan mamlakat hamda davrga qarab farq qiladi.",
+            "start": 438.58,
+            "end": 442.53,
+            "words": [
+              438.7,
+              439.08,
+              439.42,
+              439.54,
+              439.86,
+              440.36,
+              440.72,
+              440.81,
+              440.88,
+              441.44,
+              441.6,
+              441.89
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "heading": {
+          "en": "Steps 6 and 7: The house and wealth",
+          "uz": "6–7-qadamlar: uy va boylik"
+        },
+        "sentences": [
+          {
+            "id": "s9-1",
+            "en": "Unlike the first three steps, the fourth, fifth, and sixth can proceed together.",
+            "uz": "Birinchi uch qadam ketma-ket bajariladi. Keyingi uch qadam esa bir vaqtda davom etishi mumkin.",
+            "start": 442.51,
+            "end": 447.37,
+            "words": [
+              442.63,
+              442.94,
+              443.01,
+              443.35,
+              443.52,
+              444.21,
+              444.29,
+              444.91,
+              445.4,
+              445.58,
+              446.11,
+              446.29,
+              446.69
+            ]
+          },
+          {
+            "id": "s9-2",
+            "en": "Once the household is investing for retirement and saving for education where relevant, extra resources can go toward Baby Step Six: paying off the mortgage early.",
+            "uz": "Pensiya va zarur bo‘lsa farzandlar ta’limiga mablag‘ ajratgandan so‘ng, ortiqcha resurslar oltinchi qadamga, uy ipotekasini muddatidan oldin yopishga yo‘naltiriladi.",
+            "start": 447.36,
+            "end": 456.49,
+            "words": [
+              447.48,
+              447.7,
+              447.79,
+              448.26,
+              448.36,
+              448.85,
+              448.98,
+              449.7,
+              449.81,
+              450.19,
+              450.34,
+              450.92,
+              451.13,
+              451.87,
+              452.19,
+              452.81,
+              452.96,
+              453.15,
+              453.43,
+              453.73,
+              454,
+              454.72,
+              455.08,
+              455.26,
+              455.34,
+              455.89
+            ]
+          },
+          {
+            "id": "s9-3",
+            "en": "Ramsey favors a fifteen-year fixed-rate mortgage for people who do need to borrow for a home. He suggests keeping the payment within twenty-five percent of take-home income. These guidelines reflect his conservative approach to housing costs.",
+            "uz": "Uy sotib olishda qarz zarur bo‘lsa, Remsi o‘n besh yillik, foizi o‘zgarmaydigan kreditni afzal ko‘radi va to‘lov soliqlardan keyingi daromadning yigirma besh foizidan oshmasligini taklif qiladi.",
+            "start": 456.43,
+            "end": 469.3,
+            "words": [
+              456.55,
+              456.91,
+              457.32,
+              457.37,
+              458.19,
+              458.8,
+              459.26,
+              459.4,
+              459.71,
+              459.84,
+              460.14,
+              460.33,
+              460.4,
+              460.72,
+              460.92,
+              460.95,
+              461.6,
+              461.7,
+              462.17,
+              462.49,
+              462.56,
+              462.95,
+              463.24,
+              463.87,
+              464.35,
+              464.43,
+              464.92,
+              465.66,
+              465.86,
+              466.41,
+              466.8,
+              466.94,
+              467.6,
+              468.06,
+              468.14,
+              468.54
+            ]
+          },
+          {
+            "id": "s9-4",
+            "en": "Paying extra principal can shorten a loan and reduce interest, although people following different strategies may prioritize other investments or retaining liquidity.",
+            "uz": "Asosiy qarzni qo‘shimcha to‘lash kredit muddatini va foiz xarajatini qisqartirishi mumkin. Boshqa moliyaviy strategiyalarda investitsiyalar yoki tez foydalaniladigan zaxira ustun qo‘yilishi mumkin.",
+            "start": 469.23,
+            "end": 478.15,
+            "words": [
+              469.35,
+              469.65,
+              469.98,
+              470.49,
+              470.66,
+              471.09,
+              471.12,
+              471.57,
+              471.7,
+              472.07,
+              472.83,
+              473.07,
+              473.38,
+              473.84,
+              474.15,
+              474.84,
+              474.98,
+              475.73,
+              476,
+              476.68,
+              476.86,
+              477.33
+            ]
+          },
+          {
+            "id": "s9-5",
+            "en": "Ramsey’s goal is the security of owning a home without owing money to a lender.",
+            "uz": "Remsining maqsadi esa qarzsiz uyga egalik qilish xavfsizligidir.",
+            "start": 478.08,
+            "end": 482.66,
+            "words": [
+              478.2,
+              478.64,
+              479.02,
+              479.17,
+              479.24,
+              479.88,
+              479.97,
+              480.31,
+              480.36,
+              480.75,
+              481.24,
+              481.49,
+              481.8,
+              481.95,
+              481.98
+            ]
+          },
+          {
+            "id": "s9-6",
+            "en": "Baby Step Seven is to continue building wealth.",
+            "uz": "Yettinchi qadam boylikni yaratishda davom etishdan iborat.",
+            "start": 482.62,
+            "end": 485.61,
+            "words": [
+              482.74,
+              483.02,
+              483.25,
+              483.74,
+              483.89,
+              483.98,
+              484.59,
+              484.94
+            ]
+          },
+          {
+            "id": "s9-7",
+            "en": "Ramsey describes three purposes for money: enjoyment, investment, and giving.",
+            "uz": "Muallif pulning uch vazifasini ajratadi: hayotdan zavqlanish, investitsiya va boshqalarga yordam berish.",
+            "start": 485.54,
+            "end": 490.7,
+            "words": [
+              485.66,
+              486,
+              486.54,
+              486.87,
+              487.42,
+              487.53,
+              488.17,
+              489.04,
+              489.92,
+              490.03
+            ]
+          },
+          {
+            "id": "s9-8",
+            "en": "He approaches this partly through his Christian beliefs about generosity and stewardship.",
+            "uz": "Xayriya haqidagi qarashlarini qisman nasroniy e’tiqodi bilan bog‘laydi.",
+            "start": 490.63,
+            "end": 495.29,
+            "words": [
+              490.75,
+              490.87,
+              491.34,
+              491.55,
+              491.99,
+              492.18,
+              492.33,
+              492.78,
+              493.21,
+              493.45,
+              494.27,
+              494.4
+            ]
+          },
+          {
+            "id": "s9-9",
+            "en": "Wealth, in his view, is not a cure for every problem.",
+            "uz": "Uning fikricha, boylik barcha muammoni hal qiladigan sehrli vosita emas.",
+            "start": 495.26,
+            "end": 498.81,
+            "words": [
+              495.38,
+              495.92,
+              496.02,
+              496.27,
+              496.78,
+              496.93,
+              497.15,
+              497.2,
+              497.6,
+              497.8,
+              498.07
+            ]
+          },
+          {
+            "id": "s9-10",
+            "en": "It is a resource that carries responsibility and creates opportunities to help others.",
+            "uz": "U mas’uliyat hamda boshqa insonlarga foyda keltirish imkonini beradi.",
+            "start": 498.74,
+            "end": 503.65,
+            "words": [
+              498.86,
+              498.95,
+              499.07,
+              499.11,
+              499.74,
+              499.86,
+              500.23,
+              501.25,
+              501.43,
+              501.8,
+              502.61,
+              502.71,
+              502.96
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s10",
+        "heading": {
+          "en": "Your next step",
+          "uz": "Keyingi qadam"
+        },
+        "sentences": [
+          {
+            "id": "s10-1",
+            "en": "Tonight, write down the money coming into your household, your essential expenses, your available savings, and every outstanding debt.",
+            "uz": "Bugun oilangizning daromadi, zarur xarajatlari, zaxiralari va barcha qarzlarini yozib chiqing.",
+            "start": 503.58,
+            "end": 511.17,
+            "words": [
+              503.7,
+              504.32,
+              504.56,
+              504.77,
+              504.83,
+              505.12,
+              505.43,
+              505.6,
+              505.71,
+              506.51,
+              506.64,
+              507.08,
+              507.97,
+              508.1,
+              508.55,
+              509.34,
+              509.55,
+              509.99,
+              510.62
+            ]
+          },
+          {
+            "id": "s10-2",
+            "en": "Identify which stage of Ramsey’s plan describes your situation.",
+            "uz": "Rejaning qaysi bosqichida ekaningizni aniqlang.",
+            "start": 511.1,
+            "end": 514.94,
+            "words": [
+              511.22,
+              511.77,
+              512.08,
+              512.48,
+              512.6,
+              513,
+              513.37,
+              513.9,
+              514
+            ]
+          },
+          {
+            "id": "s10-3",
+            "en": "You do not need to solve every problem tonight.",
+            "uz": "Barcha muammoni birdaniga hal qilish shart emas.",
+            "start": 514.87,
+            "end": 517.52,
+            "words": [
+              514.99,
+              515.08,
+              515.19,
+              515.42,
+              515.6,
+              515.67,
+              516.15,
+              516.44,
+              516.88
+            ]
+          },
+          {
+            "id": "s10-4",
+            "en": "The point is to replace an overwhelming collection of worries with a clear next priority.",
+            "uz": "Aniq bitta keyingi vazifani ko‘rish ko‘plab chalkash tashvishlar o‘rniga harakat qilish uchun yo‘nalish beradi.",
+            "start": 517.45,
+            "end": 522.75,
+            "words": [
+              517.57,
+              517.65,
+              518.01,
+              518.13,
+              518.24,
+              518.68,
+              518.89,
+              519.58,
+              520.03,
+              520.14,
+              520.75,
+              520.93,
+              520.97,
+              521.48,
+              521.9
+            ]
+          },
+          {
+            "id": "s10-5",
+            "en": "A total money makeover is not really about becoming the person with the biggest income or the most impressive possessions.",
+            "uz": "Moliyaviy hayotni yangilash eng katta daromad yoki eng qimmat buyumlarga ega inson bo‘lish degani emas.",
+            "start": 522.68,
+            "end": 529.12,
+            "words": [
+              522.8,
+              522.87,
+              523.27,
+              523.52,
+              524.07,
+              524.24,
+              524.49,
+              524.82,
+              525.06,
+              525.46,
+              525.52,
+              525.92,
+              526.06,
+              526.13,
+              526.61,
+              527.16,
+              527.3,
+              527.38,
+              527.66,
+              528.2
+            ]
+          },
+          {
+            "id": "s10-6",
+            "en": "It is about gradually reducing the number of decisions that money has already made for you, until the money you earn can support the life you actually want to live.",
+            "uz": "Bu kelajagingiz uchun allaqachon qabul qilingan moliyaviy majburiyatlarni asta-sekin kamaytirib, ishlab topgan pulingizni o‘zingiz yashashni istagan hayotga xizmat qildirishdir.",
+            "start": 529.05,
+            "end": 537.5,
+            "words": [
+              529.17,
+              529.26,
+              529.37,
+              529.61,
+              530.25,
+              530.82,
+              530.88,
+              531.23,
+              531.3,
+              531.9,
+              532.04,
+              532.33,
+              532.56,
+              532.9,
+              533.16,
+              533.31,
+              533.77,
+              534.01,
+              534.07,
+              534.39,
+              534.58,
+              534.89,
+              535.04,
+              535.49,
+              535.56,
+              535.91,
+              536.12,
+              536.61,
+              536.87,
+              536.95
+            ]
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "term": "bankruptcy",
+        "uz": "bankrotlik",
+        "definition": "when a person or company legally cannot pay their debts",
+        "example": "Too much borrowed money led to bankruptcy.",
+        "exampleUz": "Haddan tashqari qarz bankrotlikka olib keldi."
+      },
+      {
+        "term": "Baby Steps",
+        "uz": "kichik qadamlar",
+        "definition": "Ramsey’s seven money steps, done one after another",
+        "example": "The Baby Steps give you one clear priority.",
+        "exampleUz": "Kichik qadamlar sizga bitta aniq ustuvor vazifa beradi."
+      },
+      {
+        "term": "emergency fund",
+        "uz": "favqulodda zaxira",
+        "definition": "money saved only for unexpected problems",
+        "example": "An emergency fund keeps a small problem from becoming a loan.",
+        "exampleUz": "Favqulodda zaxira kichik muammoning qarzga aylanishiga yo‘l qo‘ymaydi."
+      },
+      {
+        "term": "zero-based budget",
+        "uz": "nolga tenglashtirilgan budjet",
+        "definition": "a plan where every dollar of income gets a job",
+        "example": "A zero-based budget gives every dollar a purpose.",
+        "exampleUz": "Nolga tenglashtirilgan budjet har bir dollarga vazifa beradi."
+      },
+      {
+        "term": "Debt Snowball",
+        "uz": "qarz qor yumalog‘i",
+        "definition": "paying the smallest debt first, then rolling its payment into the next",
+        "example": "The Debt Snowball grows with every debt you close.",
+        "exampleUz": "Qarz qor yumalog‘i har bir yopilgan qarz bilan kattalashadi."
+      },
+      {
+        "term": "balance",
+        "forms": [
+          "balances"
+        ],
+        "uz": "qoldiq (qarz summasi)",
+        "definition": "the amount of money you still owe",
+        "example": "Start with the smallest balance.",
+        "exampleUz": "Eng kichik qoldiqdan boshlang."
+      },
+      {
+        "term": "mortgage",
+        "uz": "ipoteka",
+        "definition": "a loan used to buy a house",
+        "example": "Step Six is paying off the mortgage early.",
+        "exampleUz": "Oltinchi qadam — ipotekani muddatidan oldin yopish."
+      },
+      {
+        "term": "envelopes",
+        "uz": "konvertlar",
+        "definition": "paper envelopes holding cash for one spending category",
+        "example": "Cash envelopes stop overspending.",
+        "exampleUz": "Naqd pul konvertlari ortiqcha xarajatni to‘xtatadi."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "Why does Ramsey pay the smallest debt first?",
+        "promptUz": "Nega Remsi eng kichik qarzni birinchi to‘laydi?",
+        "options": [
+          "It always costs less interest",
+          "A quick win keeps people motivated to stay with the plan",
+          "Banks require it"
+        ],
+        "optionsUz": [
+          "Bu doim kamroq foizga tushadi",
+          "Tez g‘alaba insonni rejada davom etishga ruhlantiradi",
+          "Banklar shuni talab qiladi"
+        ],
+        "answer": 1,
+        "explanationUz": "Matematik jihatdan yuqori foizli qarzdan boshlash arzonroq bo‘lishi mumkin, ammo Remsi hissiy rag‘batni tanlaydi."
+      },
+      {
+        "id": "q2",
+        "prompt": "A family needs $3,000 a month. What full emergency fund does Step Three suggest?",
+        "promptUz": "Oilaga oyiga 3000 dollar kerak. Uchinchi qadam qanday to‘liq zaxirani taklif qiladi?",
+        "options": [
+          "$1,000",
+          "$9,000 to $18,000",
+          "$36,000 to $72,000"
+        ],
+        "optionsUz": [
+          "1000 dollar",
+          "9 mingdan 18 ming dollargacha",
+          "36 mingdan 72 ming dollargacha"
+        ],
+        "answer": 1,
+        "explanationUz": "Zaxira uch oydan olti oygacha bo‘lgan xarajatni qoplashi kerak: 3 × 3000 dan 6 × 3000 gacha."
+      },
+      {
+        "id": "q3",
+        "prompt": "What is wrong with judging a car only by its monthly payment?",
+        "promptUz": "Mashinani faqat oylik to‘lovi bo‘yicha baholashning nima yomon tomoni bor?",
+        "options": [
+          "A longer loan can hide a higher total cost",
+          "Monthly payments are illegal",
+          "Cars never lose value"
+        ],
+        "optionsUz": [
+          "Uzoqroq kredit yuqori umumiy narxni yashirishi mumkin",
+          "Oylik to‘lovlar taqiqlangan",
+          "Mashinalar hech qachon qadrsizlanmaydi"
+        ],
+        "answer": 0,
+        "explanationUz": "To‘lov kamayadi, ammo majburiyat uzoqroq davom etadi va jami foiz ko‘payishi mumkin."
+      }
+    ],
+    "takeaway": {
+      "en": "Tonight, list your income, essential expenses, savings and every debt, and name the one Baby Step you are on.",
+      "uz": "Bugun kechqurun daromadingiz, zarur xarajatlaringiz, jamg‘armangiz va barcha qarzlaringizni yozing hamda qaysi qadamda ekaningizni aniqlang."
+    },
+    "audio": {
+      "url": "/audio/the-total-money-makeover.mp3",
+      "voice": "AI narrator",
+      "durationSec": 537.55
+    },
+    "audioAlt": {
+      "uz": {
+        "url": "/audio/the-total-money-makeover.uz.mp3",
+        "voice": "AI narrator",
+        "durationSec": 572.53,
+        "timings": {
+          "s1-1": [
+            0,
+            5.73
+          ],
+          "s1-2": [
+            5.92,
+            17.09
+          ],
+          "s1-3": [
+            17.21,
+            24.85
+          ],
+          "s1-4": [
+            24.83,
+            28.03
+          ],
+          "s1-5": [
+            28,
+            31.62
+          ],
+          "s1-6": [
+            31.65,
+            39.62
+          ],
+          "s1-7": [
+            39.61,
+            44.22
+          ],
+          "s2-1": [
+            44.2,
+            47.71
+          ],
+          "s2-2": [
+            47.68,
+            53.93
+          ],
+          "s2-3": [
+            53.92,
+            60.56
+          ],
+          "s2-4": [
+            60.47,
+            69.86
+          ],
+          "s2-5": [
+            69.92,
+            72.2
+          ],
+          "s2-6": [
+            72.24,
+            80.51
+          ],
+          "s2-7": [
+            80.48,
+            84.44
+          ],
+          "s3-1": [
+            84.4,
+            87.3
+          ],
+          "s3-2": [
+            87.3,
+            94.03
+          ],
+          "s3-3": [
+            94.03,
+            98.51
+          ],
+          "s3-4": [
+            98.44,
+            104.15
+          ],
+          "s3-5": [
+            104.1,
+            113.82
+          ],
+          "s3-6": [
+            113.82,
+            118.8
+          ],
+          "s3-7": [
+            118.79,
+            124.33
+          ],
+          "s3-8": [
+            124.3,
+            126.27
+          ],
+          "s3-9": [
+            126.31,
+            130.81
+          ],
+          "s3-10": [
+            130.82,
+            136.44
+          ],
+          "s3-11": [
+            136.45,
+            141.14
+          ],
+          "s3-12": [
+            141.14,
+            147.13
+          ],
+          "s3-13": [
+            147.17,
+            150.75
+          ],
+          "s3-14": [
+            150.77,
+            161.84
+          ],
+          "s4-1": [
+            162.06,
+            165.25
+          ],
+          "s4-2": [
+            165.27,
+            169
+          ],
+          "s4-3": [
+            169.05,
+            178.3
+          ],
+          "s4-4": [
+            178.35,
+            181.99
+          ],
+          "s4-5": [
+            181.94,
+            190.39
+          ],
+          "s4-6": [
+            190.42,
+            192.92
+          ],
+          "s4-7": [
+            192.94,
+            198.52
+          ],
+          "s4-8": [
+            198.45,
+            203.2
+          ],
+          "s5-1": [
+            203.37,
+            207.88
+          ],
+          "s5-2": [
+            207.92,
+            218.09
+          ],
+          "s5-3": [
+            218.09,
+            222.85
+          ],
+          "s5-4": [
+            222.84,
+            226.86
+          ],
+          "s5-5": [
+            226.84,
+            235.36
+          ],
+          "s5-6": [
+            235.31,
+            240.38
+          ],
+          "s5-7": [
+            240.32,
+            244.12
+          ],
+          "s6-1": [
+            244.31,
+            247.98
+          ],
+          "s6-2": [
+            247.97,
+            253.86
+          ],
+          "s6-3": [
+            253.79,
+            260.22
+          ],
+          "s6-4": [
+            260.13,
+            269.5
+          ],
+          "s6-5": [
+            269.47,
+            277.04
+          ],
+          "s6-6": [
+            277.06,
+            284.05
+          ],
+          "s6-7": [
+            284.02,
+            290.15
+          ],
+          "s6-8": [
+            290.12,
+            293.67
+          ],
+          "s6-9": [
+            293.77,
+            296.83
+          ],
+          "s6-10": [
+            296.93,
+            305.28
+          ],
+          "s6-11": [
+            305.29,
+            312.25
+          ],
+          "s6-12": [
+            312.25,
+            322.65
+          ],
+          "s6-13": [
+            322.63,
+            329.35
+          ],
+          "s6-14": [
+            329.32,
+            338.69
+          ],
+          "s6-15": [
+            338.65,
+            341.37
+          ],
+          "s6-16": [
+            341.3,
+            350.43
+          ],
+          "s7-1": [
+            350.49,
+            358.02
+          ],
+          "s7-2": [
+            357.98,
+            363.34
+          ],
+          "s7-3": [
+            363.31,
+            367.44
+          ],
+          "s7-4": [
+            367.42,
+            373.82
+          ],
+          "s7-5": [
+            373.76,
+            379.63
+          ],
+          "s7-6": [
+            379.59,
+            384.14
+          ],
+          "s7-7": [
+            384.14,
+            394.24
+          ],
+          "s7-8": [
+            394.23,
+            396.95
+          ],
+          "s7-9": [
+            396.91,
+            402.69
+          ],
+          "s8-1": [
+            402.81,
+            413.02
+          ],
+          "s8-2": [
+            412.99,
+            420.95
+          ],
+          "s8-3": [
+            420.92,
+            429.96
+          ],
+          "s8-4": [
+            429.88,
+            435.9
+          ],
+          "s8-5": [
+            435.92,
+            438.39
+          ],
+          "s8-6": [
+            438.37,
+            445.8
+          ],
+          "s8-7": [
+            445.8,
+            452.35
+          ],
+          "s8-8": [
+            452.57,
+            456.53
+          ],
+          "s8-9": [
+            456.65,
+            465.13
+          ],
+          "s8-10": [
+            465.1,
+            471.52
+          ],
+          "s8-11": [
+            471.53,
+            476.41
+          ],
+          "s9-1": [
+            476.43,
+            481.47
+          ],
+          "s9-2": [
+            481.45,
+            490.82
+          ],
+          "s9-3": [
+            490.82,
+            501.78
+          ],
+          "s9-4": [
+            501.75,
+            512.58
+          ],
+          "s9-5": [
+            512.52,
+            516.51
+          ],
+          "s9-6": [
+            516.75,
+            520.14
+          ],
+          "s9-7": [
+            520.23,
+            526.67
+          ],
+          "s9-8": [
+            526.61,
+            530.53
+          ],
+          "s9-9": [
+            530.51,
+            535.01
+          ],
+          "s9-10": [
+            534.98,
+            539.16
+          ],
+          "s10-1": [
+            539.16,
+            545.14
+          ],
+          "s10-2": [
+            545.09,
+            547.8
+          ],
+          "s10-3": [
+            547.78,
+            550.63
+          ],
+          "s10-4": [
+            550.58,
+            556.45
+          ],
+          "s10-5": [
+            556.45,
+            562.78
+          ],
+          "s10-6": [
+            562.74,
+            572.43
+          ]
+        }
+      }
+    }
+  }
+}

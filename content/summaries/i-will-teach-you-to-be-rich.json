@@ -1,0 +1,3117 @@
+{
+  "slug": "i-will-teach-you-to-be-rich",
+  "title": "I Will Teach You to Be Rich",
+  "titleUz": "Sizga boy bo‘lishni o‘rgataman",
+  "author": "Ramit Sethi",
+  "topic": "practical",
+  "durationMin": 10,
+  "level": "upper-intermediate",
+  "languages": [
+    "en",
+    "uz"
+  ],
+  "isFree": true,
+  "isPublished": true,
+  "coverColor": "#2C3E5A",
+  "coverImage": "/covers/i-will-teach-you-to-be-rich.webp",
+  "tagline": "Olti haftalik oddiy tizim: qarz, bank, ongli xarajat, avtomatlashtirish va investitsiya.",
+  "intro": "Boy hayot — bu faqat katta bank hisobi emas, balki pulni o‘zingiz xohlagan hayotga yo‘naltirish. Bu darsda Ramit Setining olti haftalik dasturi bilan tanishasiz: kredit kartalari, qulay bank hisoblari, ongli xarajat rejasi va o‘zi ishlaydigan avtomatik tizim.",
+  "learnPoints": [
+    "«85 foizlik yechim»: mukammal reja o‘rniga harakat",
+    "Qarzni yopish va bank hisoblarini tartibga solish",
+    "Ongli xarajat rejasi: muhim narsaga bemalol, qolganiga kam",
+    "Pulni avtomatik tizim va arzon indeks fondlariga yo‘naltirish"
+  ],
+  "attribution": "Independent Bookly summary and commentary on “I Will Teach You to Be Rich” by Ramit Sethi. AI-narrated. Not endorsed by the author or publisher. Muallif yoki nashriyot tomonidan tasdiqlanmagan mustaqil Bookly sharhi; kitobning tanlangan g‘oyalarini tanishtiradi va to‘liq kitob o‘rnini bosmaydi.",
+  "sortOrder": 8,
+  "content": {
+    "sections": [
+      {
+        "id": "s1",
+        "heading": {
+          "en": "Defining a rich life",
+          "uz": "Boy hayotni o‘zingiz belgilang"
+        },
+        "sentences": [
+          {
+            "id": "s1-1",
+            "en": "If you woke up tomorrow without having to worry about money, what would you do differently with your day?",
+            "uz": "Ertaga pul haqida xavotirlanmasdan uyg‘onsangiz, kuningizni qanday boshqacha o‘tkazgan bo‘lardingiz?",
+            "start": 0,
+            "end": 5.41,
+            "words": [
+              0,
+              0.19,
+              0.33,
+              0.56,
+              0.7,
+              1.22,
+              1.62,
+              1.92,
+              2.02,
+              2.32,
+              2.59,
+              3.36,
+              3.5,
+              3.65,
+              3.77,
+              3.93,
+              4.49,
+              4.69,
+              4.79
+            ]
+          },
+          {
+            "id": "s1-2",
+            "en": "Explore more about today’s book, I Will Teach You to Be Rich by Ramit Sethi, on the Bookly app.",
+            "uz": "Bugun Ramit Setining «Sizga boy bo‘lishni o‘rgataman», ya’ni I Will Teach You to Be Rich kitobini o‘rganamiz. Asar haqida ko‘proq ma’lumotni Bookly ilovasidan topishingiz mumkin.",
+            "start": 5.91,
+            "end": 11.63,
+            "words": [
+              6.03,
+              6.5,
+              6.8,
+              7.06,
+              7.43,
+              7.97,
+              8.09,
+              8.26,
+              8.56,
+              8.67,
+              8.79,
+              8.93,
+              9.35,
+              9.51,
+              9.88,
+              10.44,
+              10.66,
+              10.72,
+              11.12
+            ]
+          },
+          {
+            "id": "s1-3",
+            "en": "Ramit Sethi believes a rich life is not simply about having a large bank balance.",
+            "uz": "Setining fikricha, boy hayot shunchaki bank hisobida katta summa bo‘lishi emas.",
+            "start": 11.98,
+            "end": 16.98,
+            "words": [
+              12.1,
+              12.42,
+              12.84,
+              13.32,
+              13.37,
+              13.78,
+              14.1,
+              14.3,
+              14.56,
+              14.97,
+              15.23,
+              15.56,
+              15.59,
+              16,
+              16.27
+            ]
+          },
+          {
+            "id": "s1-4",
+            "en": "It’s about using money to create the life you actually want.",
+            "uz": "Pul yordamida o‘zingiz istagan hayotni yaratishdir.",
+            "start": 16.97,
+            "end": 20.63,
+            "words": [
+              17.09,
+              17.24,
+              17.48,
+              17.93,
+              18.23,
+              18.36,
+              18.81,
+              18.89,
+              19.21,
+              19.43,
+              19.95
+            ]
+          },
+          {
+            "id": "s1-5",
+            "en": "For one person, that might mean traveling comfortably.",
+            "uz": "Kimdir qulay sayohat qilishni orzu qiladi.",
+            "start": 20.83,
+            "end": 23.91,
+            "words": [
+              20.95,
+              21.11,
+              21.28,
+              21.96,
+              22.11,
+              22.33,
+              22.6,
+              23.09
+            ]
+          },
+          {
+            "id": "s1-6",
+            "en": "For another, it might mean being able to help their parents, work fewer hours, or order food without studying the price of every item on the menu.",
+            "uz": "Boshqa inson ota-onasiga yordam berishni, kamroq ishlashni yoki restoranda har bir taomning narxini sinchiklab tekshirmasdan buyurtma berishni xohlaydi.",
+            "start": 23.99,
+            "end": 32.47,
+            "words": [
+              24.11,
+              24.27,
+              24.94,
+              25.05,
+              25.27,
+              25.53,
+              25.8,
+              26.02,
+              26.12,
+              26.36,
+              26.5,
+              27.32,
+              27.56,
+              27.89,
+              28.58,
+              28.93,
+              29.19,
+              29.56,
+              29.88,
+              30.33,
+              30.41,
+              30.77,
+              31,
+              31.35,
+              31.63,
+              31.74,
+              31.81
+            ]
+          },
+          {
+            "id": "s1-7",
+            "en": "The important thing is that you define it yourself, instead of borrowing somebody else’s definition of success.",
+            "uz": "Muhimi, muvaffaqiyat nima ekanini atrofdagilardan ko‘chirib olmasdan, o‘zingiz belgilashingizdir.",
+            "start": 32.57,
+            "end": 38.9,
+            "words": [
+              32.69,
+              32.77,
+              33.25,
+              33.57,
+              33.73,
+              33.88,
+              34.21,
+              34.62,
+              34.73,
+              35.65,
+              35.99,
+              36.09,
+              36.59,
+              37.04,
+              37.44,
+              37.99,
+              38.07
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s2",
+        "heading": {
+          "en": "The 85 Percent Solution",
+          "uz": "Sakson besh foizlik yechim"
+        },
+        "sentences": [
+          {
+            "id": "s2-1",
+            "en": "Sethi’s approach begins with what he calls the 85 Percent Solution. People often spend months comparing accounts, researching investments, and waiting until they understand everything. Meanwhile, nothing changes.",
+            "uz": "Setining sakson besh foizlik yechim tamoyiliga ko‘ra, barcha bank hisobi va investitsiyani mukammal o‘rganishni kutib o‘tirmaslik kerak.",
+            "start": 39.4,
+            "end": 53,
+            "words": [
+              39.52,
+              39.95,
+              40.37,
+              40.82,
+              40.95,
+              41.1,
+              41.26,
+              41.68,
+              41.95,
+              42.54,
+              42.99,
+              44.09,
+              44.43,
+              44.76,
+              45.07,
+              45.55,
+              46.05,
+              46.83,
+              47.33,
+              48.22,
+              48.34,
+              48.76,
+              49.03,
+              49.17,
+              49.99,
+              51.04,
+              51.86,
+              52.23
+            ]
+          },
+          {
+            "id": "s2-2",
+            "en": "Getting most of the important decisions right and actually implementing them is more useful than designing a perfect financial plan that never leaves your notebook.",
+            "uz": "Muhim qarorlarning aksariyatini to‘g‘ri amalga oshirish daftarda qolgan mukammal rejadan foydaliroq.",
+            "start": 53.15,
+            "end": 62.02,
+            "words": [
+              53.27,
+              53.57,
+              53.89,
+              53.99,
+              54.09,
+              54.56,
+              55.05,
+              55.53,
+              55.69,
+              56.31,
+              56.94,
+              57.29,
+              57.44,
+              57.74,
+              58.25,
+              58.38,
+              58.84,
+              58.92,
+              59.49,
+              59.98,
+              60.37,
+              60.52,
+              60.92,
+              61.2,
+              61.3
+            ]
+          },
+          {
+            "id": "s2-3",
+            "en": "His book organizes those decisions into a six-week program.",
+            "uz": "Kitob shu qarorlarni olti haftalik dasturga birlashtiradi.",
+            "start": 62.25,
+            "end": 66.04,
+            "words": [
+              62.37,
+              62.55,
+              62.82,
+              63.49,
+              63.7,
+              64.3,
+              64.56,
+              64.6,
+              65.25
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s3",
+        "heading": {
+          "en": "Week 1: Credit cards and debt",
+          "uz": "1-hafta: kredit kartalari va qarz"
+        },
+        "sentences": [
+          {
+            "id": "s3-1",
+            "en": "In the first week, Sethi tackles credit cards.",
+            "uz": "Birinchi hafta kredit kartalari haqida.",
+            "start": 66.57,
+            "end": 69.48,
+            "words": [
+              66.69,
+              66.79,
+              66.85,
+              67.18,
+              67.64,
+              68.01,
+              68.46,
+              68.8
+            ]
+          },
+          {
+            "id": "s3-2",
+            "en": "He doesn’t regard the card itself as the enemy.",
+            "uz": "Muallif kartaning o‘zini dushman deb hisoblamaydi.",
+            "start": 69.59,
+            "end": 72.29,
+            "words": [
+              69.71,
+              69.83,
+              70.07,
+              70.47,
+              70.53,
+              70.83,
+              71.37,
+              71.5,
+              71.63
+            ]
+          },
+          {
+            "id": "s3-3",
+            "en": "Used responsibly, a credit card can offer convenience, consumer protections, and rewards.",
+            "uz": "Mas’uliyat bilan ishlatilsa, u to‘lov qulayligi, xaridor huquqlarini himoya qilish va ayrim imtiyozlarni berishi mumkin.",
+            "start": 72.38,
+            "end": 77.94,
+            "words": [
+              72.5,
+              72.75,
+              73.65,
+              73.73,
+              74.03,
+              74.31,
+              74.45,
+              74.74,
+              75.53,
+              76.06,
+              76.84,
+              77.09
+            ]
+          },
+          {
+            "id": "s3-4",
+            "en": "Used to finance a lifestyle you cannot afford, it becomes an expensive source of debt.",
+            "uz": "Lekin imkoniyatingiz yetmaydigan turmush tarzini moliyalashtirish uchun ishlatilsa, qimmat qarz manbasiga aylanadi.",
+            "start": 78.03,
+            "end": 83.14,
+            "words": [
+              78.15,
+              78.44,
+              78.52,
+              78.98,
+              79.02,
+              79.54,
+              79.69,
+              80.06,
+              80.85,
+              80.95,
+              81.37,
+              81.45,
+              82.13,
+              82.46,
+              82.56
+            ]
+          },
+          {
+            "id": "s3-5",
+            "en": "The difference is whether you can pay the full statement balance on time, rather than allowing interest to accumulate.",
+            "uz": "Muhim farq har oy hisoblangan qarzni to‘liq va o‘z vaqtida yopish yoki foizlar to‘planishiga yo‘l qo‘yish o‘rtasidadir.",
+            "start": 83.38,
+            "end": 89.58,
+            "words": [
+              83.5,
+              83.59,
+              84.1,
+              84.29,
+              84.52,
+              84.69,
+              84.86,
+              85.09,
+              85.18,
+              85.53,
+              86.01,
+              86.37,
+              86.54,
+              87.23,
+              87.55,
+              87.68,
+              88.12,
+              88.56,
+              88.68
+            ]
+          },
+          {
+            "id": "s3-6",
+            "en": "List every balance, interest rate, and required payment.",
+            "uz": "Har bir qarzingizning qolgan summasi, foiz stavkasi va majburiy to‘lovini yozib chiqing.",
+            "start": 89.73,
+            "end": 93.44,
+            "words": [
+              89.85,
+              90.2,
+              90.53,
+              91.29,
+              91.71,
+              92.1,
+              92.23,
+              92.74
+            ]
+          },
+          {
+            "id": "s3-7",
+            "en": "Sethi encourages calling the lender to request a lower rate or fee waiver.",
+            "uz": "Seti kreditor bilan bog‘lanib, foizni pasaytirish yoki ayrim komissiyalarni bekor qilishni so‘rash mumkinligini aytadi.",
+            "start": 93.65,
+            "end": 98.13,
+            "words": [
+              93.77,
+              94.18,
+              94.78,
+              95.16,
+              95.23,
+              95.61,
+              95.75,
+              96.22,
+              96.25,
+              96.67,
+              97.04,
+              97.17,
+              97.45
+            ]
+          },
+          {
+            "id": "s3-8",
+            "en": "The answer may be no, but a short conversation can sometimes save more than weeks of small sacrifices.",
+            "uz": "Javob rad bo‘lishi ham mumkin, ammo qisqa suhbat ba’zan bir necha haftalik kichik tejamkorlikdan ko‘proq foyda beradi.",
+            "start": 98.18,
+            "end": 104.44,
+            "words": [
+              98.3,
+              98.48,
+              98.75,
+              98.99,
+              99.14,
+              99.76,
+              99.92,
+              99.95,
+              100.26,
+              100.99,
+              101.15,
+              101.67,
+              101.95,
+              102.25,
+              102.42,
+              102.92,
+              103.01,
+              103.35
+            ]
+          },
+          {
+            "id": "s3-9",
+            "en": "His preferred mathematical approach to debt is to direct extra payments toward the highest-interest balance while maintaining the required payments on the others.",
+            "uz": "Seti qolgan qarzlarning majburiy to‘lovlarini saqlagan holda qo‘shimcha mablag‘ni eng yuqori foizli qarzga yo‘naltirishni afzal ko‘radi.",
+            "start": 104.73,
+            "end": 113.08,
+            "words": [
+              104.85,
+              104.99,
+              105.43,
+              106.14,
+              106.52,
+              106.63,
+              107,
+              107.15,
+              107.27,
+              107.77,
+              108.13,
+              108.6,
+              108.85,
+              108.92,
+              109.8,
+              110.29,
+              110.55,
+              111.13,
+              111.2,
+              111.75,
+              112.15,
+              112.26,
+              112.39
+            ]
+          },
+          {
+            "id": "s3-10",
+            "en": "He also recognizes that paying off a small balance first can be motivating.",
+            "uz": "Eng kichik qarzni avval yopish ham ruhiy rag‘bat berishi mumkin.",
+            "start": 113.14,
+            "end": 117.59,
+            "words": [
+              113.26,
+              113.42,
+              113.69,
+              114.44,
+              114.6,
+              114.93,
+              115.12,
+              115.16,
+              115.59,
+              115.97,
+              116.45,
+              116.61,
+              116.71
+            ]
+          },
+          {
+            "id": "s3-11",
+            "en": "Whatever the method, the goal is to stop adding to the debt and create a repayment schedule you can sustain.",
+            "uz": "Maqsad yangi qarzlarni ko‘paytirmaslik va barqaror to‘lov rejasini yaratishdir.",
+            "start": 117.72,
+            "end": 123.74,
+            "words": [
+              117.84,
+              118.16,
+              118.25,
+              118.87,
+              118.94,
+              119.31,
+              119.44,
+              119.55,
+              120.01,
+              120.37,
+              120.48,
+              120.59,
+              120.98,
+              121.12,
+              121.51,
+              121.54,
+              122.18,
+              122.59,
+              122.74,
+              122.89
+            ]
+          },
+          {
+            "id": "s3-12",
+            "en": "A credit score is useful, particularly when borrowing for a major purchase, but collecting rewards or improving a score is pointless if doing so encourages expensive borrowing.",
+            "uz": "Kredit reytingi yoki mukofot ballari qimmat qarzga kirishga arzimaydi.",
+            "start": 123.85,
+            "end": 134.09,
+            "words": [
+              123.97,
+              124.02,
+              124.36,
+              124.64,
+              124.78,
+              125.46,
+              126.15,
+              126.35,
+              126.78,
+              126.97,
+              127,
+              127.34,
+              128.12,
+              128.28,
+              128.78,
+              129.33,
+              129.47,
+              129.94,
+              129.97,
+              130.39,
+              130.56,
+              131.3,
+              131.48,
+              131.8,
+              132.04,
+              132.65,
+              133.28
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s4",
+        "heading": {
+          "en": "Week 2: Banks that work for you",
+          "uz": "2-hafta: qulay bank hisoblari"
+        },
+        "sentences": [
+          {
+            "id": "s4-1",
+            "en": "The second week focuses on banks.",
+            "uz": "Ikkinchi hafta bank hisoblarini tartibga keltirishga bag‘ishlanadi.",
+            "start": 134.63,
+            "end": 137.03,
+            "words": [
+              134.75,
+              134.82,
+              135.19,
+              135.47,
+              136.06,
+              136.29
+            ]
+          },
+          {
+            "id": "s4-2",
+            "en": "Many people remain with the bank they chose years ago, despite paying unnecessary fees or receiving little interest.",
+            "uz": "Ko‘pchilik yillar avval tanlagan bankidan, xizmat haqi yuqori yoki jamg‘arma foizi past bo‘lsa ham, foydalanishda davom etadi.",
+            "start": 137.19,
+            "end": 143.78,
+            "words": [
+              137.31,
+              137.56,
+              137.87,
+              138.26,
+              138.4,
+              138.48,
+              138.78,
+              138.93,
+              139.3,
+              139.7,
+              140.19,
+              140.64,
+              140.96,
+              141.7,
+              142.26,
+              142.37,
+              142.85,
+              143.13
+            ]
+          },
+          {
+            "id": "s4-3",
+            "en": "Sethi prefers straightforward checking accounts for everyday transactions and separate savings accounts with competitive interest and minimal fees.",
+            "uz": "Seti kundalik to‘lovlar uchun oddiy hisob, jamg‘armalar uchun esa foizi maqbul va komissiyalari kam bo‘lgan alohida hisobni afzal ko‘radi.",
+            "start": 143.71,
+            "end": 151.74,
+            "words": [
+              143.83,
+              144.21,
+              144.7,
+              145.48,
+              145.84,
+              146.26,
+              146.45,
+              146.86,
+              147.83,
+              147.97,
+              148.39,
+              148.82,
+              149.22,
+              149.37,
+              149.96,
+              150.46,
+              150.64,
+              151.01
+            ]
+          },
+          {
+            "id": "s4-4",
+            "en": "A good account should make your money easier to manage, not demand constant attention to avoid penalties.",
+            "uz": "Yaxshi bank xizmati pulni boshqarishni osonlashtirishi kerak, doimiy ravishda jarimadan qochish uchun e’tibor talab qilmasligi kerak.",
+            "start": 151.72,
+            "end": 157.58,
+            "words": [
+              151.84,
+              151.91,
+              152.1,
+              152.5,
+              152.66,
+              152.86,
+              152.97,
+              153.32,
+              153.67,
+              153.74,
+              154.53,
+              154.77,
+              155.18,
+              155.75,
+              156.27,
+              156.4,
+              156.72
+            ]
+          },
+          {
+            "id": "s4-5",
+            "en": "That separation is psychological as well as practical.",
+            "uz": "Hisoblarni ajratishning ruhiy foydasi ham bor.",
+            "start": 157.55,
+            "end": 160.98,
+            "words": [
+              157.67,
+              157.86,
+              158.49,
+              158.65,
+              159.63,
+              159.77,
+              160.07,
+              160.17
+            ]
+          },
+          {
+            "id": "s4-6",
+            "en": "If money for rent, a vacation, and an emergency all appears in one balance, it is hard to tell how much is genuinely available.",
+            "uz": "Uy ijarasi, sayohat va favqulodda holatlar uchun pul bitta joyda tursa, haqiqatda qancha pul sarflash mumkinligini aniqlash qiyin.",
+            "start": 160.91,
+            "end": 168.79,
+            "words": [
+              161.03,
+              161.18,
+              161.43,
+              161.59,
+              162.23,
+              162.28,
+              163.03,
+              163.28,
+              163.37,
+              164.01,
+              164.31,
+              164.72,
+              164.82,
+              165.13,
+              165.89,
+              165.99,
+              166.11,
+              166.38,
+              166.46,
+              166.74,
+              166.96,
+              167.25,
+              167.41,
+              167.98
+            ]
+          },
+          {
+            "id": "s4-7",
+            "en": "Sethi describes using savings subaccounts for specific goals. Give each a purpose.",
+            "uz": "Muallif har bir jamg‘arma hisobiga aniq vazifa berishni taklif qiladi.",
+            "start": 168.76,
+            "end": 174.19,
+            "words": [
+              168.88,
+              169.2,
+              169.77,
+              170.04,
+              170.56,
+              171.18,
+              171.33,
+              171.93,
+              172.72,
+              172.92,
+              173.29,
+              173.39
+            ]
+          },
+          {
+            "id": "s4-8",
+            "en": "A vacation costing twelve hundred dollars in a year becomes a hundred-dollar monthly transfer.",
+            "uz": "Bir yildan so‘ng ming ikki yuz dollarlik sayohat rejalashtirilgan bo‘lsa, har oy yuz dollar ajratish mumkin.",
+            "start": 174.18,
+            "end": 179.27,
+            "words": [
+              174.3,
+              174.36,
+              174.96,
+              175.37,
+              175.68,
+              175.95,
+              176.31,
+              176.39,
+              176.45,
+              176.94,
+              177.29,
+              177.34,
+              178.06,
+              178.44
+            ]
+          },
+          {
+            "id": "s4-9",
+            "en": "Instead of feeling guilty when you finally book the trip, you know the money was put aside precisely for that reason.",
+            "uz": "Sayohat vaqti kelganda pul sarflashdan aybdorlik his qilish shart emas, chunki mablag‘ aynan shu maqsad uchun tayyorlangan.",
+            "start": 179.22,
+            "end": 185.41,
+            "words": [
+              179.34,
+              179.67,
+              179.76,
+              180.12,
+              180.52,
+              180.66,
+              180.76,
+              181.18,
+              181.42,
+              181.5,
+              182.09,
+              182.22,
+              182.53,
+              182.63,
+              182.88,
+              183.06,
+              183.24,
+              183.64,
+              184.41,
+              184.56,
+              184.77
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s5",
+        "heading": {
+          "en": "Week 3: Getting ready to invest",
+          "uz": "3-hafta: investitsiyaga tayyorlanish"
+        },
+        "sentences": [
+          {
+            "id": "s5-1",
+            "en": "Week three is about preparing to invest.",
+            "uz": "Uchinchi hafta investitsiyaga tayyorgarlik ko‘rish haqida.",
+            "start": 185.51,
+            "end": 188.29,
+            "words": [
+              185.63,
+              185.85,
+              186.34,
+              186.47,
+              186.71,
+              187.3,
+              187.48
+            ]
+          },
+          {
+            "id": "s5-2",
+            "en": "Sethi introduces a ladder of personal finance.",
+            "uz": "Seti shaxsiy moliya zinapoyasini tushuntiradi.",
+            "start": 188.25,
+            "end": 191.42,
+            "words": [
+              188.37,
+              188.76,
+              189.41,
+              189.45,
+              190.06,
+              190.15,
+              190.59
+            ]
+          },
+          {
+            "id": "s5-3",
+            "en": "In the American system described in the book, he begins with contributing enough to an employer retirement plan to receive its full matching contribution, when available.",
+            "uz": "Kitob tasvirlagan Amerika tizimida avval ish beruvchining qo‘shimcha pensiya badalidan to‘liq foydalanish uchun zarur mablag‘ ajratiladi.",
+            "start": 191.39,
+            "end": 200.23,
+            "words": [
+              191.51,
+              191.59,
+              191.7,
+              192.15,
+              192.53,
+              192.98,
+              193.08,
+              193.14,
+              193.72,
+              193.84,
+              194.24,
+              194.34,
+              194.95,
+              195.26,
+              195.42,
+              195.49,
+              195.98,
+              196.57,
+              196.93,
+              197.05,
+              197.47,
+              197.62,
+              197.98,
+              198.37,
+              199.28,
+              199.45
+            ]
+          },
+          {
+            "id": "s5-4",
+            "en": "Next comes eliminating debt, then funding a Roth IRA if eligible, increasing workplace retirement contributions, considering an eligible health savings account, and eventually investing additional money through a regular brokerage account.",
+            "uz": "Keyin qarzlarni yopish, shartlarga mos bo‘lsa Roth IRA hisobini moliyalashtirish, ish joyidagi pensiya badallarini oshirish, maxsus tibbiy jamg‘arma imkoniyatlarini ko‘rib chiqish va oxirida oddiy brokerlik hisobi orqali qo‘shimcha investitsiya qilish keladi.",
+            "start": 200.18,
+            "end": 213.89,
+            "words": [
+              200.3,
+              200.71,
+              200.98,
+              201.61,
+              202.14,
+              202.56,
+              202.94,
+              202.98,
+              203.35,
+              204.02,
+              204.16,
+              204.93,
+              205.47,
+              205.94,
+              206.48,
+              207.32,
+              208,
+              208.09,
+              208.57,
+              208.82,
+              209.25,
+              209.85,
+              209.98,
+              210.68,
+              211.2,
+              211.68,
+              212,
+              212.23,
+              212.26,
+              212.72,
+              213.24
+            ]
+          },
+          {
+            "id": "s5-5",
+            "en": "The exact accounts and tax rules vary by country and change over time.",
+            "uz": "Bu hisoblarning nomi va soliq qoidalari boshqa mamlakatlarda farq qiladi.",
+            "start": 213.85,
+            "end": 218.22,
+            "words": [
+              213.97,
+              214.09,
+              214.54,
+              215,
+              215.12,
+              215.45,
+              215.79,
+              216.11,
+              216.27,
+              216.81,
+              216.96,
+              217.36,
+              217.54
+            ]
+          },
+          {
+            "id": "s5-6",
+            "en": "The principle is to understand the benefits and costs of each destination before directing money there.",
+            "uz": "Asosiy tamoyil har bir yo‘nalishning foydasi va xarajatlarini tushunib, mablag‘ni oqilona taqsimlashdir.",
+            "start": 218.18,
+            "end": 224.04,
+            "words": [
+              218.3,
+              218.38,
+              218.98,
+              219.09,
+              219.17,
+              219.8,
+              219.86,
+              220.45,
+              220.61,
+              221.15,
+              221.26,
+              221.57,
+              222.34,
+              222.81,
+              223.27,
+              223.53
+            ]
+          },
+          {
+            "id": "s5-7",
+            "en": "Opening an investment account is not the same as investing.",
+            "uz": "Investitsiya hisobini ochish investitsiya qilganingizni anglatmaydi.",
+            "start": 224.08,
+            "end": 227.58,
+            "words": [
+              224.2,
+              224.6,
+              224.68,
+              225.17,
+              225.57,
+              225.74,
+              226.09,
+              226.18,
+              226.55,
+              226.69
+            ]
+          },
+          {
+            "id": "s5-8",
+            "en": "Money transferred into an account can sit uninvested until you choose what to buy.",
+            "uz": "Hisobga o‘tkazilgan pul tegishli moliyaviy aktiv tanlanmaguncha shunchaki naqd mablag‘ sifatida qolishi mumkin.",
+            "start": 227.55,
+            "end": 232.28,
+            "words": [
+              227.67,
+              227.92,
+              228.45,
+              228.68,
+              228.75,
+              229.19,
+              229.37,
+              229.72,
+              230.53,
+              230.78,
+              230.96,
+              231.39,
+              231.54,
+              231.63
+            ]
+          },
+          {
+            "id": "s5-9",
+            "en": "This is one of those small administrative details that can have enormous consequences over decades. Sethi wants readers to complete the entire process, not merely create the account and assume the work is done.",
+            "uz": "Bu kichik ma’muriy tafsilot o‘nlab yillar davomida katta farq hosil qiladi.",
+            "start": 232.24,
+            "end": 244.3,
+            "words": [
+              232.36,
+              232.52,
+              232.65,
+              232.79,
+              232.89,
+              233.08,
+              233.61,
+              234.28,
+              234.88,
+              235,
+              235.11,
+              235.33,
+              236,
+              236.81,
+              237.02,
+              238.07,
+              238.4,
+              238.69,
+              239.04,
+              239.15,
+              239.63,
+              239.74,
+              240.28,
+              241.15,
+              241.34,
+              241.67,
+              242.1,
+              242.23,
+              242.72,
+              242.85,
+              243.26,
+              243.32,
+              243.58,
+              243.72
+            ]
+          },
+          {
+            "id": "s5-10",
+            "en": "Consider investing a hundred dollars a month for thirty years. At an illustrative six percent annual return, compounded monthly, you could accumulate about a hundred thousand dollars before taxes and fees.",
+            "uz": "Oyiga yuz dollardan o‘ttiz yil sarmoya kiritib, yillik olti foizlik taxminiy murakkab daromad olinsa, soliqlar va komissiyalardan oldin qariyb yuz ming dollar yig‘ilishi mumkin.",
+            "start": 244.3,
+            "end": 256.01,
+            "words": [
+              244.42,
+              244.87,
+              245.39,
+              245.48,
+              245.87,
+              246.21,
+              246.25,
+              246.57,
+              246.74,
+              247.13,
+              247.99,
+              248.11,
+              248.23,
+              248.85,
+              249.2,
+              249.62,
+              249.99,
+              250.61,
+              251.2,
+              251.88,
+              252,
+              252.15,
+              252.77,
+              253.01,
+              253.04,
+              253.53,
+              253.89,
+              254.3,
+              254.7,
+              255.19,
+              255.32
+            ]
+          },
+          {
+            "id": "s5-11",
+            "en": "Only thirty-six thousand would come from deposits.",
+            "uz": "Shundan atigi o‘ttiz olti ming dollar bevosita kiritilgan mablag‘dir.",
+            "start": 255.95,
+            "end": 258.86,
+            "words": [
+              256.07,
+              256.33,
+              257.04,
+              257.45,
+              257.57,
+              257.79,
+              257.94
+            ]
+          },
+          {
+            "id": "s5-12",
+            "en": "Actual returns vary, but this illustrates the power of time.",
+            "uz": "Haqiqiy natija o‘zgaradi, lekin misol vaqtning ahamiyatini ko‘rsatadi.",
+            "start": 258.83,
+            "end": 262.85,
+            "words": [
+              258.95,
+              259.31,
+              259.81,
+              260.4,
+              260.6,
+              260.82,
+              261.41,
+              261.5,
+              262.02,
+              262.13
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s6",
+        "heading": {
+          "en": "Week 4: Conscious spending",
+          "uz": "4-hafta: ongli xarajat"
+        },
+        "sentences": [
+          {
+            "id": "s6-1",
+            "en": "Then comes the fourth week, and perhaps the most distinctive idea in the book: conscious spending.",
+            "uz": "To‘rtinchi hafta kitobning o‘ziga xos g‘oyalaridan biri, ongli xarajat qilishga bag‘ishlangan.",
+            "start": 262.91,
+            "end": 268.5,
+            "words": [
+              263.03,
+              263.27,
+              263.55,
+              263.63,
+              264.01,
+              264.57,
+              264.67,
+              265.07,
+              265.15,
+              265.37,
+              266,
+              266.38,
+              266.47,
+              266.54,
+              267.16,
+              267.74
+            ]
+          },
+          {
+            "id": "s6-2",
+            "en": "Traditional budgets often treat every enjoyable expense as a problem.",
+            "uz": "An’anaviy budjetda ko‘pincha inson zavq oladigan har qanday xarajat muammo sifatida ko‘riladi.",
+            "start": 268.5,
+            "end": 272.67,
+            "words": [
+              268.62,
+              269.13,
+              269.52,
+              269.89,
+              270.27,
+              270.6,
+              271.12,
+              271.65,
+              271.82,
+              271.86
+            ]
+          },
+          {
+            "id": "s6-3",
+            "en": "Sethi takes a different approach.",
+            "uz": "Seti esa boshqacha fikrda.",
+            "start": 272.67,
+            "end": 274.52,
+            "words": [
+              272.79,
+              273.18,
+              273.45,
+              273.48,
+              273.85
+            ]
+          },
+          {
+            "id": "s6-4",
+            "en": "Decide what you care deeply about and spend generously on it when you can afford to.",
+            "uz": "Siz uchun juda muhim bo‘lgan narsalarni aniqlang va imkoningiz doirasida ularga bemalol pul ajrating.",
+            "start": 274.45,
+            "end": 279.16,
+            "words": [
+              274.57,
+              275.02,
+              275.16,
+              275.29,
+              275.56,
+              276.06,
+              276.58,
+              276.7,
+              277.04,
+              277.68,
+              277.84,
+              277.93,
+              278.08,
+              278.18,
+              278.32,
+              278.7
+            ]
+          },
+          {
+            "id": "s6-5",
+            "en": "Reduce spending aggressively on things that add little to your life.",
+            "uz": "Hayotingizga deyarli qiymat qo‘shmaydigan xarajatlarni esa qat’iy kamaytiring.",
+            "start": 279.09,
+            "end": 282.81,
+            "words": [
+              279.21,
+              279.62,
+              280.05,
+              280.81,
+              280.96,
+              281.26,
+              281.39,
+              281.62,
+              282.01,
+              282.14,
+              282.27
+            ]
+          },
+          {
+            "id": "s6-6",
+            "en": "He describes a friend who spent around twenty-one thousand dollars a year going out.",
+            "uz": "Muallif yiliga yigirma bir ming dollar atrofida ko‘ngilochar tadbirlarga sarflagan do‘sti haqida hikoya qiladi.",
+            "start": 282.74,
+            "end": 287.44,
+            "words": [
+              282.86,
+              282.98,
+              283.44,
+              283.49,
+              283.96,
+              284.07,
+              284.38,
+              284.64,
+              285.25,
+              285.74,
+              286.13,
+              286.2,
+              286.59,
+              286.93
+            ]
+          },
+          {
+            "id": "s6-7",
+            "en": "At first, that sounds extravagant.",
+            "uz": "Bir qarashda bu isrofgarchilikdek tuyuladi.",
+            "start": 287.5,
+            "end": 289.84,
+            "words": [
+              287.62,
+              287.76,
+              288.4,
+              288.58,
+              288.83
+            ]
+          },
+          {
+            "id": "s6-8",
+            "en": "But the friend earned enough, saved and invested deliberately, and kept other expenses low.",
+            "uz": "Lekin do‘stining daromadi yetarli, jamg‘arma va investitsiyalari rejalashtirilgan, boshqa xarajatlari esa past edi.",
+            "start": 289.81,
+            "end": 295.36,
+            "words": [
+              289.93,
+              290.07,
+              290.15,
+              290.59,
+              290.83,
+              291.46,
+              291.94,
+              292.1,
+              292.61,
+              293.54,
+              293.66,
+              293.97,
+              294.22,
+              294.76
+            ]
+          },
+          {
+            "id": "s6-9",
+            "en": "Sethi’s point is not that everyone should spend that much on entertainment.",
+            "uz": "Setining fikri hamma ko‘ngilochar tadbirga shuncha pul sarflashi kerak degani emas.",
+            "start": 295.37,
+            "end": 299.47,
+            "words": [
+              295.49,
+              295.88,
+              296.22,
+              296.38,
+              296.65,
+              296.88,
+              297.4,
+              297.58,
+              297.95,
+              298.16,
+              298.42,
+              298.56
+            ]
+          },
+          {
+            "id": "s6-10",
+            "en": "It is that an expense cannot be judged intelligently without understanding the rest of the person’s finances and priorities.",
+            "uz": "Bir xarajatni insonning umumiy moliyaviy holati va qadriyatlarini bilmasdan to‘g‘ri baholash qiyin.",
+            "start": 299.4,
+            "end": 306.38,
+            "words": [
+              299.52,
+              299.63,
+              299.75,
+              299.94,
+              300.03,
+              300.56,
+              301.01,
+              301.13,
+              301.53,
+              302.36,
+              302.81,
+              303.46,
+              303.54,
+              303.95,
+              304.04,
+              304.11,
+              304.57,
+              305.29,
+              305.45
+            ]
+          },
+          {
+            "id": "s6-11",
+            "en": "His Conscious Spending Plan divides take-home pay into four broad categories.",
+            "uz": "Ongli xarajat rejasida soliqlardan keyingi daromad to‘rtta katta qismga ajratiladi.",
+            "start": 306.44,
+            "end": 311.16,
+            "words": [
+              306.56,
+              306.72,
+              307.17,
+              307.6,
+              307.95,
+              308.4,
+              308.89,
+              309.22,
+              309.43,
+              309.89,
+              310.2
+            ]
+          },
+          {
+            "id": "s6-12",
+            "en": "Fixed costs, such as housing, utilities and required debt payments, generally take fifty to sixty percent.",
+            "uz": "Uy-joy, kommunal xizmatlar va majburiy to‘lovlar kabi doimiy xarajatlar odatda ellikdan oltmish foizgacha bo‘ladi.",
+            "start": 311.16,
+            "end": 317.9,
+            "words": [
+              311.28,
+              311.65,
+              312.31,
+              312.52,
+              312.63,
+              313.24,
+              314.01,
+              314.12,
+              314.58,
+              314.77,
+              315.42,
+              315.86,
+              316.15,
+              316.63,
+              316.77,
+              317.2
+            ]
+          },
+          {
+            "id": "s6-13",
+            "en": "Investments receive around ten percent. Savings goals take five to ten percent.",
+            "uz": "Investitsiyaga o‘n foiz atrofida, jamg‘arma maqsadlariga beshdan o‘n foizgacha ajratiladi.",
+            "start": 317.93,
+            "end": 323.01,
+            "words": [
+              318.05,
+              318.74,
+              319.13,
+              319.44,
+              319.67,
+              320.47,
+              320.96,
+              321.33,
+              321.56,
+              321.95,
+              322.07,
+              322.35
+            ]
+          },
+          {
+            "id": "s6-14",
+            "en": "The remaining twenty to thirty-five percent is available for guilt-free spending, with the proportions adjusted so the total fits the actual income.",
+            "uz": "Qolgan yigirmadan o‘ttiz besh foizgacha bo‘lgan pulni xotirjam sarflash mumkin. Bu oraliqlarni birga qo‘llaganda jami yuz foizga moslashtirish zarur.",
+            "start": 322.94,
+            "end": 331.32,
+            "words": [
+              323.06,
+              323.22,
+              323.73,
+              324.13,
+              324.27,
+              324.91,
+              325.41,
+              325.58,
+              326.06,
+              326.23,
+              326.83,
+              327.55,
+              327.67,
+              327.75,
+              328.36,
+              328.96,
+              329.11,
+              329.22,
+              329.7,
+              330,
+              330.16,
+              330.65
+            ]
+          },
+          {
+            "id": "s6-15",
+            "en": "These are starting ranges, not rules that every household can afford.",
+            "uz": "Ular boshlang‘ich yo‘nalish, har bir oilaga majburiy talab emas.",
+            "start": 331.35,
+            "end": 335.58,
+            "words": [
+              331.47,
+              331.77,
+              331.88,
+              332.38,
+              333.05,
+              333.26,
+              333.71,
+              333.91,
+              334.21,
+              334.7,
+              334.86
+            ]
+          },
+          {
+            "id": "s6-16",
+            "en": "If your essential costs are already too high, the answer may not be another lecture about coffee. Look first at the largest recurring expenses.",
+            "uz": "Zarur xarajatlar yuqori bo‘lsa, avval eng katta muntazam xarajatlarga qarang.",
+            "start": 335.57,
+            "end": 343.96,
+            "words": [
+              335.69,
+              335.82,
+              335.96,
+              336.35,
+              336.83,
+              336.95,
+              337.35,
+              337.58,
+              338.18,
+              338.33,
+              338.63,
+              338.9,
+              339.14,
+              339.32,
+              339.6,
+              340.02,
+              340.26,
+              341.12,
+              341.32,
+              341.76,
+              341.87,
+              341.94,
+              342.57,
+              343.03
+            ]
+          },
+          {
+            "id": "s6-17",
+            "en": "A cheaper housing arrangement, a better phone contract, or a salary increase can have a much bigger effect than tracking every tiny purchase.",
+            "uz": "Arzonroq uy-joy, maqbul aloqa tarifi yoki maosh oshishi mayda xaridlarni kuzatishdan kattaroq natija berishi mumkin.",
+            "start": 343.94,
+            "end": 352.05,
+            "words": [
+              344.06,
+              344.12,
+              344.47,
+              344.86,
+              345.6,
+              345.67,
+              345.91,
+              346.24,
+              346.96,
+              347.14,
+              347.18,
+              347.69,
+              348.17,
+              348.31,
+              348.47,
+              348.52,
+              348.94,
+              349.3,
+              349.81,
+              349.95,
+              350.41,
+              350.87,
+              351.24
+            ]
+          },
+          {
+            "id": "s6-18",
+            "en": "Sethi calls attention to big wins.",
+            "uz": "Seti bularni katta yutuqlar deb ataydi.",
+            "start": 352.04,
+            "end": 354.6,
+            "words": [
+              352.16,
+              352.51,
+              352.79,
+              353.3,
+              353.43,
+              353.84
+            ]
+          },
+          {
+            "id": "s6-19",
+            "en": "He also suggests trying an envelope system or temporary spending limits when particular categories are difficult to control. The aim is awareness without turning every day into an accounting exercise.",
+            "uz": "Nazorat qilish qiyin xarajatlar uchun vaqtincha limit qo‘yish mumkin.",
+            "start": 354.53,
+            "end": 366.28,
+            "words": [
+              354.65,
+              354.81,
+              355.12,
+              355.73,
+              356.06,
+              356.17,
+              356.68,
+              357.18,
+              357.42,
+              357.97,
+              358.43,
+              358.79,
+              358.98,
+              359.52,
+              360.22,
+              360.3,
+              360.85,
+              360.94,
+              361.79,
+              361.97,
+              362.23,
+              362.41,
+              363.12,
+              363.5,
+              363.88,
+              364.21,
+              364.57,
+              364.82,
+              364.89,
+              365.37
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s7",
+        "heading": {
+          "en": "Week 5: Automate it",
+          "uz": "5-hafta: avtomatlashtirish"
+        },
+        "sentences": [
+          {
+            "id": "s7-1",
+            "en": "In the fifth week, these pieces become an automatic system.",
+            "uz": "Beshinchi haftada barcha qismlar avtomatik tizimga birlashtiriladi.",
+            "start": 366.28,
+            "end": 370.01,
+            "words": [
+              366.4,
+              366.51,
+              366.58,
+              366.92,
+              367.42,
+              367.66,
+              368.06,
+              368.49,
+              368.61,
+              369.3
+            ]
+          },
+          {
+            "id": "s7-2",
+            "en": "Imagine a paycheck arriving in your checking account.",
+            "uz": "Maosh asosiy bank hisobiga tushadi.",
+            "start": 370.02,
+            "end": 372.84,
+            "words": [
+              370.14,
+              370.56,
+              370.61,
+              371.18,
+              371.69,
+              371.76,
+              371.87,
+              372.26
+            ]
+          },
+          {
+            "id": "s7-3",
+            "en": "Scheduled transfers move money toward savings and investments, while bills and credit card payments are handled automatically.",
+            "uz": "Oldindan belgilangan o‘tkazmalar jamg‘arma va investitsiyaga pul ajratadi, hisoblar va kredit karta to‘lovlari avtomatik bajariladi.",
+            "start": 372.82,
+            "end": 379.54,
+            "words": [
+              372.94,
+              373.42,
+              374.03,
+              374.32,
+              374.6,
+              374.88,
+              375.44,
+              375.55,
+              376.38,
+              376.55,
+              377,
+              377.12,
+              377.38,
+              377.62,
+              378.02,
+              378.12,
+              378.49
+            ]
+          },
+          {
+            "id": "s7-4",
+            "en": "What’s left is the amount you’ve deliberately made available to spend.",
+            "uz": "Qolgan pul siz ongli ravishda kundalik hayotingiz uchun belgilagan mablag‘dir.",
+            "start": 379.47,
+            "end": 383.34,
+            "words": [
+              379.59,
+              379.82,
+              380.32,
+              380.47,
+              380.62,
+              380.95,
+              381.1,
+              381.75,
+              381.98,
+              382.48,
+              382.6
+            ]
+          },
+          {
+            "id": "s7-5",
+            "en": "You no longer have to decide, every month, whether your future deserves some of your income.",
+            "uz": "Endi har oy kelajagingizga pul ajratish yoki ajratmaslik haqida boshidan qaror qabul qilishingiz shart emas.",
+            "start": 383.31,
+            "end": 388.32,
+            "words": [
+              383.43,
+              383.55,
+              383.71,
+              384.03,
+              384.24,
+              384.35,
+              385.11,
+              385.4,
+              385.95,
+              386.16,
+              386.31,
+              386.75,
+              387.2,
+              387.4,
+              387.51,
+              387.65
+            ]
+          },
+          {
+            "id": "s7-6",
+            "en": "Automation changes the default. If saving depends on whatever remains at the end of the month, other expenses often win.",
+            "uz": "Jamg‘arma oy oxirida pul ortib qolishiga bog‘liq bo‘lsa, xarajatlar ko‘pincha ustun keladi.",
+            "start": 388.29,
+            "end": 395.43,
+            "words": [
+              388.41,
+              389.08,
+              389.62,
+              389.72,
+              390.59,
+              390.7,
+              391.13,
+              391.61,
+              391.72,
+              392.09,
+              392.54,
+              392.63,
+              392.76,
+              392.88,
+              392.98,
+              393.05,
+              393.68,
+              393.92,
+              394.5,
+              394.8
+            ]
+          },
+          {
+            "id": "s7-7",
+            "en": "Sethi suggests aligning payment dates with paydays and keeping enough cash for transfers.",
+            "uz": "O‘tkazma va to‘lov sanalarini maoshga moslashtiring.",
+            "start": 395.39,
+            "end": 400.59,
+            "words": [
+              395.51,
+              395.87,
+              396.43,
+              396.95,
+              397.35,
+              397.61,
+              397.78,
+              398.48,
+              398.61,
+              398.92,
+              399.15,
+              399.56,
+              399.69
+            ]
+          },
+          {
+            "id": "s7-8",
+            "en": "Irregular incomes may require a larger buffer.",
+            "uz": "Daromadi o‘zgaruvchan kishilarga kattaroq zaxira kerak bo‘lishi mumkin.",
+            "start": 400.54,
+            "end": 403.69,
+            "words": [
+              400.66,
+              401.22,
+              401.79,
+              401.95,
+              402.48,
+              402.52,
+              402.98
+            ]
+          },
+          {
+            "id": "s7-9",
+            "en": "Automatic does not mean unattended; check that the system works.",
+            "uz": "Avtomatik tizimni ham muntazam tekshirish zarur.",
+            "start": 403.65,
+            "end": 407.83,
+            "words": [
+              403.77,
+              404.41,
+              404.62,
+              404.9,
+              405.19,
+              406.14,
+              406.48,
+              406.65,
+              406.72,
+              407.19
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s8",
+        "heading": {
+          "en": "Week 6: Choosing investments",
+          "uz": "6-hafta: investitsiya tanlash"
+        },
+        "sentences": [
+          {
+            "id": "s8-1",
+            "en": "The final week turns to choosing investments.",
+            "uz": "Oltinchi hafta investitsiyalarni tanlashga qaratilgan.",
+            "start": 407.86,
+            "end": 410.69,
+            "words": [
+              407.98,
+              408.06,
+              408.5,
+              408.77,
+              409.16,
+              409.28,
+              409.73
+            ]
+          },
+          {
+            "id": "s8-2",
+            "en": "Sethi challenges the idea that ordinary people must discover the next winning stock or pay someone to predict the market.",
+            "uz": "Seti oddiy investor albatta ertangi g‘olib aksiyani topishi yoki bozorni bashorat qiladigan mutaxassisga katta haq to‘lashi kerak degan fikrga qarshi.",
+            "start": 410.68,
+            "end": 417.53,
+            "words": [
+              410.8,
+              411.14,
+              411.7,
+              411.86,
+              412.25,
+              412.47,
+              412.98,
+              413.37,
+              413.7,
+              414.18,
+              414.3,
+              414.7,
+              415.02,
+              415.62,
+              415.75,
+              416.02,
+              416.39,
+              416.49,
+              416.82,
+              416.89
+            ]
+          },
+          {
+            "id": "s8-3",
+            "en": "A professional manager can sound convincing and still fail to beat a simple market benchmark after fees.",
+            "uz": "Professional boshqaruvchi juda ishonchli gapirishi mumkin, biroq komissiyalardan keyin oddiy bozor indeksidan past natija ko‘rsatishi ehtimoli bor.",
+            "start": 417.56,
+            "end": 423.51,
+            "words": [
+              417.68,
+              417.72,
+              418.28,
+              418.74,
+              418.92,
+              419.21,
+              420.06,
+              420.17,
+              420.56,
+              420.94,
+              421.05,
+              421.24,
+              421.29,
+              421.74,
+              422.09,
+              422.63,
+              422.91
+            ]
+          },
+          {
+            "id": "s8-4",
+            "en": "A fund charging a seemingly small annual percentage takes that percentage out of your wealth repeatedly, including during years when its investments lose money.",
+            "uz": "Kichikdek tuyulgan yillik komissiya ham yillar davomida kapitaldan qayta-qayta ushlab qolinadi, hatto investitsiya zarar ko‘rgan paytda ham.",
+            "start": 423.44,
+            "end": 432.65,
+            "words": [
+              423.56,
+              423.63,
+              424.09,
+              424.52,
+              424.56,
+              425.13,
+              425.68,
+              426.05,
+              426.89,
+              427.17,
+              427.34,
+              427.91,
+              428.13,
+              428.23,
+              428.33,
+              428.68,
+              429.63,
+              430.19,
+              430.49,
+              430.81,
+              430.94,
+              431.09,
+              431.71,
+              432.04
+            ]
+          },
+          {
+            "id": "s8-5",
+            "en": "This is why the book emphasizes asset allocation and low-cost diversified funds.",
+            "uz": "Shuning uchun kitob aktivlarni taqsimlash va xarajatlari kam, diversifikatsiyalangan fondlarga urg‘u beradi.",
+            "start": 432.59,
+            "end": 438.06,
+            "words": [
+              432.71,
+              432.88,
+              433.02,
+              433.2,
+              433.3,
+              433.58,
+              434.38,
+              434.81,
+              435.74,
+              435.85,
+              436.62,
+              437.33
+            ]
+          },
+          {
+            "id": "s8-6",
+            "en": "Asset allocation means deciding how your money is divided among categories such as stocks and bonds.",
+            "uz": "Aktivlarni taqsimlash pulning qancha qismi aksiyalar, obligatsiyalar va boshqa vositalarga ajratilishini anglatadi.",
+            "start": 438.07,
+            "end": 444.23,
+            "words": [
+              438.19,
+              438.56,
+              439.28,
+              439.52,
+              440.01,
+              440.3,
+              440.45,
+              440.74,
+              440.88,
+              441.4,
+              441.65,
+              442.45,
+              442.72,
+              442.81,
+              443.33,
+              443.52
+            ]
+          },
+          {
+            "id": "s8-7",
+            "en": "Stocks offer ownership in businesses and the possibility of long-term growth, with substantial fluctuations.",
+            "uz": "Aksiya biznesdagi ulush va uzoq muddatli o‘sish imkoniyatini beradi, biroq uning narxi keskin o‘zgarishi mumkin.",
+            "start": 444.26,
+            "end": 450.84,
+            "words": [
+              444.38,
+              444.84,
+              445.2,
+              445.71,
+              445.84,
+              446.64,
+              446.75,
+              446.81,
+              447.56,
+              447.68,
+              448.29,
+              448.93,
+              449.08,
+              449.73
+            ]
+          },
+          {
+            "id": "s8-8",
+            "en": "Bonds can add stability and income, though they carry risks of their own.",
+            "uz": "Obligatsiyalar daromad va barqarorlik manbasi bo‘la oladi, lekin ularning ham xavflari bor.",
+            "start": 450.82,
+            "end": 454.98,
+            "words": [
+              450.94,
+              451.37,
+              451.53,
+              451.72,
+              452.39,
+              452.55,
+              453.24,
+              453.36,
+              453.47,
+              453.79,
+              454.18,
+              454.28,
+              454.56
+            ]
+          },
+          {
+            "id": "s8-9",
+            "en": "An index fund holds a collection of securities designed to follow a market index rather than constantly trying to identify individual winners.",
+            "uz": "Indeks fondi esa muayyan bozor ko‘rsatkichini kuzatadigan ko‘plab qimmatli qog‘ozlarni birlashtiradi.",
+            "start": 454.99,
+            "end": 463.22,
+            "words": [
+              455.11,
+              455.23,
+              455.72,
+              456.01,
+              456.33,
+              456.37,
+              456.92,
+              457,
+              457.69,
+              458.13,
+              458.22,
+              458.62,
+              458.65,
+              459.05,
+              459.68,
+              459.97,
+              460.14,
+              460.77,
+              461.09,
+              461.24,
+              461.82,
+              462.49
+            ]
+          },
+          {
+            "id": "s8-10",
+            "en": "For readers who want simplicity, Sethi discusses target-date funds, which combine investments and generally adjust their mix as a selected retirement year approaches.",
+            "uz": "Soddalikni istagan o‘quvchilar uchun Seti maqsadli sana fondlarini muhokama qiladi. Bunday fondlar bir nechta aktivni jamlaydi va tanlangan pensiya sanasi yaqinlashgan sari ularning nisbatini odatda o‘zgartirib boradi.",
+            "start": 463.22,
+            "end": 472.63,
+            "words": [
+              463.34,
+              463.51,
+              463.88,
+              463.97,
+              464.2,
+              465.1,
+              465.44,
+              466.05,
+              466.72,
+              467.33,
+              467.48,
+              467.92,
+              468.62,
+              468.83,
+              469.31,
+              469.72,
+              469.87,
+              470.24,
+              470.41,
+              470.45,
+              471.01,
+              471.57,
+              471.77
+            ]
+          },
+          {
+            "id": "s8-11",
+            "en": "For readers who want more control, he explains how to assemble a portfolio and periodically rebalance it.",
+            "uz": "Boshqa usul mustaqil portfel tuzib, uning nisbatlarini vaqti-vaqti bilan tiklashdir.",
+            "start": 472.65,
+            "end": 478.63,
+            "words": [
+              472.77,
+              472.9,
+              473.27,
+              473.37,
+              473.6,
+              473.78,
+              474.61,
+              474.69,
+              475.23,
+              475.37,
+              475.49,
+              475.92,
+              475.96,
+              476.83,
+              477.02,
+              477.74,
+              478.36
+            ]
+          },
+          {
+            "id": "s8-12",
+            "en": "Neither approach eliminates losses. Both can reduce the need to react to every financial headline.",
+            "uz": "Ikkala usul ham zarar xavfini yo‘qotmaydi, lekin har bir yangilikka shoshilinch munosabat bildirish zaruratini kamaytirishi mumkin.",
+            "start": 478.71,
+            "end": 484.97,
+            "words": [
+              478.83,
+              479.25,
+              479.71,
+              480.35,
+              481.26,
+              481.58,
+              481.75,
+              482.16,
+              482.26,
+              482.52,
+              482.63,
+              483.13,
+              483.39,
+              483.7,
+              484.23
+            ]
+          },
+          {
+            "id": "s8-13",
+            "en": "He warns against chasing last year’s best performer, since a strong recent record is not proof of a strong future.",
+            "uz": "O‘tgan yilning eng yuqori daromadli fondi kelasi yilda ham g‘olib bo‘lishi shart emas.",
+            "start": 484.95,
+            "end": 491.76,
+            "words": [
+              485.07,
+              485.17,
+              485.53,
+              485.9,
+              486.33,
+              486.73,
+              487,
+              487.3,
+              488.07,
+              488.28,
+              488.32,
+              488.79,
+              489.1,
+              489.57,
+              489.74,
+              490.09,
+              490.45,
+              490.59,
+              490.62,
+              491.02
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s9",
+        "heading": {
+          "en": "Earning more and big purchases",
+          "uz": "Ko‘proq topish va katta xaridlar"
+        },
+        "sentences": [
+          {
+            "id": "s9-1",
+            "en": "Once the system is running, Sethi turns to the question of earning more.",
+            "uz": "Tizim yo‘lga qo‘yilgach, muallif daromadni oshirishga e’tibor qaratadi.",
+            "start": 491.77,
+            "end": 495.98,
+            "words": [
+              491.89,
+              492.12,
+              492.23,
+              492.6,
+              492.71,
+              493.32,
+              493.65,
+              494.02,
+              494.12,
+              494.22,
+              494.73,
+              495.05,
+              495.36
+            ]
+          },
+          {
+            "id": "s9-2",
+            "en": "Rather than only asking how to spend less, he encourages readers to build valuable skills, negotiate compensation, or explore additional income.",
+            "uz": "Qimmatli ko‘nikmalarni rivojlantirish, qo‘shimcha daromad imkoniyatlarini o‘rganish yoki maoshni muhokama qilish foyda berishi mumkin.",
+            "start": 495.92,
+            "end": 504.65,
+            "words": [
+              496.04,
+              496.31,
+              496.48,
+              496.79,
+              497.19,
+              497.42,
+              497.49,
+              497.85,
+              498.5,
+              498.63,
+              499.22,
+              499.61,
+              499.72,
+              500,
+              500.52,
+              501.24,
+              501.81,
+              502.82,
+              502.95,
+              503.44,
+              503.95
+            ]
+          },
+          {
+            "id": "s9-3",
+            "en": "A salary negotiation starts well before the meeting: document results, understand the market for your work, and practice explaining the value you create.",
+            "uz": "Maosh bo‘yicha muzokara uchrashuvdan ancha oldin boshlanadi. Erishgan natijalaringizni qayd eting, mehnatingizning bozordagi qiymatini o‘rganing va qanday foyda yaratayotganingizni tushuntirishga tayyorlaning.",
+            "start": 504.64,
+            "end": 513.38,
+            "words": [
+              504.76,
+              504.82,
+              505.26,
+              506.02,
+              506.36,
+              506.74,
+              507.07,
+              507.16,
+              507.82,
+              508.28,
+              509.05,
+              509.56,
+              509.62,
+              509.99,
+              510.13,
+              510.26,
+              510.83,
+              510.95,
+              511.41,
+              511.96,
+              512.03,
+              512.5,
+              512.66
+            ]
+          },
+          {
+            "id": "s9-4",
+            "en": "When income increases, deliberately decide how much goes toward future goals and how much improves life now.",
+            "uz": "Daromad oshganda uning qancha qismi kelajak maqsadlariga, qanchasi bugungi hayot sifatiga xizmat qilishini ongli belgilang.",
+            "start": 513.35,
+            "end": 519.99,
+            "words": [
+              513.47,
+              513.62,
+              514.03,
+              514.87,
+              515.5,
+              515.97,
+              516.21,
+              516.51,
+              516.8,
+              517.06,
+              517.43,
+              518.05,
+              518.16,
+              518.34,
+              518.61,
+              519.08,
+              519.38
+            ]
+          },
+          {
+            "id": "s9-5",
+            "en": "Money also shapes relationships.",
+            "uz": "Pul munosabatlarga ham ta’sir qiladi.",
+            "start": 519.98,
+            "end": 522.37,
+            "words": [
+              520.1,
+              520.42,
+              520.87,
+              521.22
+            ]
+          },
+          {
+            "id": "s9-6",
+            "en": "Sethi encourages couples to discuss what each person values, fears, and wants to accomplish, rather than beginning with accusations about who spends too much.",
+            "uz": "Juftliklar kim ortiqcha sarflayotgani haqida ayblovdan boshlash o‘rniga, nimani qadrlashi, nimadan xavotirlanishi va nimalarga erishmoqchi ekanini muhokama qilishi mumkin.",
+            "start": 522.42,
+            "end": 531.72,
+            "words": [
+              522.54,
+              522.9,
+              523.48,
+              523.9,
+              524.02,
+              524.5,
+              524.73,
+              524.98,
+              525.4,
+              526.19,
+              526.91,
+              527.02,
+              527.33,
+              527.47,
+              528.27,
+              528.57,
+              528.73,
+              529.16,
+              529.29,
+              530.11,
+              530.37,
+              530.55,
+              530.98,
+              531.16
+            ]
+          },
+          {
+            "id": "s9-7",
+            "en": "He applies the same reasoning to major purchases.",
+            "uz": "Katta xaridlar ham shunday tahlilni talab qiladi.",
+            "start": 531.75,
+            "end": 534.76,
+            "words": [
+              531.87,
+              531.96,
+              532.38,
+              532.47,
+              532.85,
+              533.32,
+              533.43,
+              533.83
+            ]
+          },
+          {
+            "id": "s9-8",
+            "en": "A car’s monthly payment hides its total price, financing and running costs.",
+            "uz": "Mashinaning oylik to‘lovi uning to‘liq narxini ko‘rsatmaydi.",
+            "start": 534.76,
+            "end": 539.68,
+            "words": [
+              534.88,
+              534.93,
+              535.32,
+              535.68,
+              536.12,
+              536.56,
+              536.74,
+              537.09,
+              537.75,
+              538.44,
+              538.58,
+              538.89
+            ]
+          },
+          {
+            "id": "s9-9",
+            "en": "A home involves maintenance, taxes, transaction costs and the loss of flexibility.",
+            "uz": "Uy sotib olish ta’mirlash, soliq, kredit va ko‘chish erkinligining kamayishi kabi xarajatlarni keltirishi mumkin.",
+            "start": 539.61,
+            "end": 545.14,
+            "words": [
+              539.73,
+              539.81,
+              540.2,
+              540.63,
+              541.43,
+              542.08,
+              542.8,
+              543.48,
+              543.59,
+              543.65,
+              544.05,
+              544.14
+            ]
+          },
+          {
+            "id": "s9-10",
+            "en": "Renting is not automatically throwing money away, just as owning is not automatically a good investment.",
+            "uz": "Ijaraga yashash har doim pulni havoga sovurish, uyga egalik qilish esa har doim yaxshi investitsiya emas.",
+            "start": 545.13,
+            "end": 551.16,
+            "words": [
+              545.25,
+              545.7,
+              545.87,
+              546.16,
+              546.81,
+              547.16,
+              547.43,
+              548.02,
+              548.25,
+              548.42,
+              548.83,
+              549.01,
+              549.3,
+              549.98,
+              550.05,
+              550.28
+            ]
+          },
+          {
+            "id": "s9-11",
+            "en": "The better choice depends on the full costs and the life you intend to lead.",
+            "uz": "Tanlov umumiy xarajat va istagan hayotingizga bog‘liq.",
+            "start": 551.14,
+            "end": 555.42,
+            "words": [
+              551.26,
+              551.32,
+              551.63,
+              552.01,
+              552.42,
+              552.54,
+              552.6,
+              552.95,
+              553.58,
+              553.75,
+              553.82,
+              554.2,
+              554.36,
+              554.73,
+              554.83
+            ]
+          }
+        ]
+      },
+      {
+        "id": "s10",
+        "heading": {
+          "en": "Your next step",
+          "uz": "Keyingi qadam"
+        },
+        "sentences": [
+          {
+            "id": "s10-1",
+            "en": "Today, define one thing that would make your life richer and estimate its cost.",
+            "uz": "Bugun hayotingizni boyitadigan bir narsani aniqlang va uning taxminiy narxini hisoblang.",
+            "start": 555.47,
+            "end": 560.45,
+            "words": [
+              555.59,
+              556.23,
+              556.65,
+              557.07,
+              557.42,
+              557.53,
+              557.68,
+              557.92,
+              558.02,
+              558.33,
+              558.91,
+              559.09,
+              559.58,
+              559.73
+            ]
+          },
+          {
+            "id": "s10-2",
+            "en": "Identify a recurring expense you value less, or a way to increase your income.",
+            "uz": "Siz uchun kamroq muhim bo‘lgan xarajat yoki daromadni oshirish usulini toping.",
+            "start": 560.44,
+            "end": 565.24,
+            "words": [
+              560.56,
+              561.15,
+              561.22,
+              561.76,
+              562.27,
+              562.41,
+              562.77,
+              563.43,
+              563.58,
+              563.61,
+              563.81,
+              563.94,
+              564.43,
+              564.55
+            ]
+          },
+          {
+            "id": "s10-3",
+            "en": "Connect the difference to a specific savings goal.",
+            "uz": "Hosil bo‘lgan farqni aniq jamg‘arma maqsadiga bog‘lang.",
+            "start": 565.2,
+            "end": 568.18,
+            "words": [
+              565.32,
+              565.67,
+              565.76,
+              566.24,
+              566.4,
+              566.43,
+              567.11,
+              567.59
+            ]
+          },
+          {
+            "id": "s10-4",
+            "en": "You don’t need to become obsessed with money to live a rich life.",
+            "uz": "Setining fikricha, boy hayot kechirish uchun butun e’tiboringizni pulga qaratishingiz shart emas.",
+            "start": 568.13,
+            "end": 571.63,
+            "words": [
+              568.25,
+              568.34,
+              568.64,
+              568.81,
+              568.87,
+              569.2,
+              569.75,
+              569.92,
+              570.24,
+              570.37,
+              570.61,
+              570.64,
+              571.03
+            ]
+          },
+          {
+            "id": "s10-5",
+            "en": "In Sethi’s view, you need to make a handful of thoughtful decisions, set up a system that supports them, and then get on with the much more interesting business of living.",
+            "uz": "Bir nechta muhim qarorni qabul qiling, ularni qo‘llab-quvvatlaydigan tizim yarating va qolgan vaqtingizni haqiqatan yashashga sarflang.",
+            "start": 571.56,
+            "end": 580.94,
+            "words": [
+              571.68,
+              571.8,
+              572.28,
+              572.82,
+              572.98,
+              573.15,
+              573.24,
+              573.43,
+              573.48,
+              574.05,
+              574.19,
+              574.65,
+              575.57,
+              575.79,
+              575.91,
+              575.97,
+              576.37,
+              576.51,
+              577,
+              577.48,
+              577.65,
+              577.97,
+              578.15,
+              578.31,
+              578.46,
+              578.55,
+              578.93,
+              579.13,
+              579.75,
+              580.18,
+              580.36
+            ]
+          }
+        ]
+      }
+    ],
+    "vocab": [
+      {
+        "term": "credit card",
+        "forms": [
+          "credit cards"
+        ],
+        "uz": "kredit karta",
+        "definition": "a card that lets you buy now and pay the bank later",
+        "example": "Pay your credit card in full every month.",
+        "exampleUz": "Kredit kartangizni har oy to‘liq to‘lang."
+      },
+      {
+        "term": "interest rate",
+        "uz": "foiz stavkasi",
+        "definition": "the percentage you pay for borrowing money",
+        "example": "Ask the bank for a lower interest rate.",
+        "exampleUz": "Bankdan pastroq foiz stavkasini so‘rang."
+      },
+      {
+        "term": "fee",
+        "forms": [
+          "fees"
+        ],
+        "uz": "komissiya, xizmat haqi",
+        "definition": "money you pay for a service",
+        "example": "Small fees grow into big costs over the years.",
+        "exampleUz": "Kichik komissiyalar yillar davomida katta xarajatga aylanadi."
+      },
+      {
+        "term": "conscious spending",
+        "uz": "ongli xarajat",
+        "definition": "spending a lot on what you love and little on what you don’t",
+        "example": "Conscious spending is not about guilt.",
+        "exampleUz": "Ongli xarajat aybdorlik hissi haqida emas."
+      },
+      {
+        "term": "automatic",
+        "uz": "avtomatik",
+        "definition": "working by itself, without you doing it each time",
+        "example": "An automatic transfer saves money every payday.",
+        "exampleUz": "Avtomatik o‘tkazma har maosh kuni pul jamg‘aradi."
+      },
+      {
+        "term": "asset allocation",
+        "uz": "aktivlarni taqsimlash",
+        "definition": "how you divide your money between stocks, bonds and other types",
+        "example": "Asset allocation matters more than picking one stock.",
+        "exampleUz": "Aktivlarni taqsimlash bitta aksiya tanlashdan muhimroq."
+      },
+      {
+        "term": "index fund",
+        "uz": "indeks fondi",
+        "definition": "a fund that follows a whole market index",
+        "example": "An index fund usually has low fees.",
+        "exampleUz": "Indeks fondining komissiyasi odatda past bo‘ladi."
+      },
+      {
+        "term": "negotiate",
+        "uz": "muzokara qilmoq",
+        "definition": "to discuss something to reach an agreement",
+        "example": "Prepare well before you negotiate your salary.",
+        "exampleUz": "Maosh bo‘yicha muzokaradan oldin yaxshi tayyorlaning."
+      }
+    ],
+    "questions": [
+      {
+        "id": "q1",
+        "prompt": "What does Sethi mean by conscious spending?",
+        "promptUz": "Seti «ongli xarajat» deganda nimani nazarda tutadi?",
+        "options": [
+          "Never spending money on fun",
+          "Spending generously on what you love and cutting what adds little",
+          "Tracking every coffee you buy"
+        ],
+        "optionsUz": [
+          "Ko‘ngilochar narsalarga hech qachon pul sarflamaslik",
+          "Sevgan narsangizga bemalol sarflab, foydasi kam xarajatlarni qisqartirish",
+          "Har bir sotib olingan qahvani hisoblab borish"
+        ],
+        "answer": 1,
+        "explanationUz": "Seti har qanday zavqni muammo deb bilmaydi: muhim narsalarga bemalol, qolganlariga kam sarflash kerak."
+      },
+      {
+        "id": "q2",
+        "prompt": "Why is opening an investment account not enough?",
+        "promptUz": "Nega investitsiya hisobini ochishning o‘zi yetarli emas?",
+        "options": [
+          "Because the money can sit there uninvested until you choose what to buy",
+          "Because accounts close after one year",
+          "Because banks take all the money"
+        ],
+        "optionsUz": [
+          "Chunki nima sotib olishni tanlamaguningizcha pul investitsiyasiz turib qolishi mumkin",
+          "Chunki hisoblar bir yildan keyin yopiladi",
+          "Chunki bank barcha pulni olib qo‘yadi"
+        ],
+        "answer": 0,
+        "explanationUz": "Hisobga o‘tkazilgan pul aktiv tanlanmaguncha oddiy naqd pul bo‘lib qoladi — jarayonni oxirigacha yetkazish kerak."
+      },
+      {
+        "id": "q3",
+        "prompt": "What is the main benefit of automation?",
+        "promptUz": "Avtomatlashtirishning asosiy foydasi nima?",
+        "options": [
+          "It guarantees high returns",
+          "It removes all bills",
+          "Saving happens first, so it doesn’t depend on what is left at the end of the month"
+        ],
+        "optionsUz": [
+          "Yuqori daromadni kafolatlaydi",
+          "Barcha to‘lovlarni yo‘q qiladi",
+          "Jamg‘arma birinchi bo‘lib amalga oshadi va oy oxirida qolgan pulga bog‘liq bo‘lmaydi"
+        ],
+        "answer": 2,
+        "explanationUz": "Avtomatik o‘tkazmalar standartni o‘zgartiradi: kelajak uchun pul har oy qayta qaror qilmasdan ajratiladi."
+      }
+    ],
+    "takeaway": {
+      "en": "Define one thing that would make your life richer, find its cost, and set up an automatic monthly transfer for it.",
+      "uz": "Hayotingizni boyitadigan bitta narsani belgilang, narxini hisoblang va unga har oy avtomatik o‘tkazma o‘rnating."
+    },
+    "audio": {
+      "url": "/audio/i-will-teach-you-to-be-rich.mp3",
+      "voice": "AI narrator",
+      "durationSec": 580.99
+    },
+    "audioAlt": {
+      "uz": {
+        "url": "/audio/i-will-teach-you-to-be-rich.uz.mp3",
+        "voice": "AI narrator",
+        "durationSec": 574.43,
+        "timings": {
+          "s1-1": [
+            0,
+            5.64
+          ],
+          "s1-2": [
+            5.8,
+            16.71
+          ],
+          "s1-3": [
+            16.95,
+            21.77
+          ],
+          "s1-4": [
+            21.79,
+            24.92
+          ],
+          "s1-5": [
+            24.99,
+            27.29
+          ],
+          "s1-6": [
+            27.27,
+            36.42
+          ],
+          "s1-7": [
+            36.42,
+            42.28
+          ],
+          "s2-1": [
+            42.47,
+            50.31
+          ],
+          "s2-2": [
+            50.39,
+            56.32
+          ],
+          "s2-3": [
+            56.44,
+            59.91
+          ],
+          "s3-1": [
+            60.03,
+            62.56
+          ],
+          "s3-2": [
+            62.71,
+            65.67
+          ],
+          "s3-3": [
+            65.68,
+            72.7
+          ],
+          "s3-4": [
+            72.69,
+            79.34
+          ],
+          "s3-5": [
+            79.42,
+            87.03
+          ],
+          "s3-6": [
+            87.08,
+            92.61
+          ],
+          "s3-7": [
+            92.64,
+            99.43
+          ],
+          "s3-8": [
+            99.39,
+            106.31
+          ],
+          "s3-9": [
+            106.39,
+            114.35
+          ],
+          "s3-10": [
+            114.36,
+            118.03
+          ],
+          "s3-11": [
+            118.03,
+            122.91
+          ],
+          "s3-12": [
+            122.91,
+            127.54
+          ],
+          "s4-1": [
+            127.76,
+            131.7
+          ],
+          "s4-2": [
+            131.75,
+            139.44
+          ],
+          "s4-3": [
+            139.42,
+            148.1
+          ],
+          "s4-4": [
+            148.11,
+            155.4
+          ],
+          "s4-5": [
+            155.44,
+            158.08
+          ],
+          "s4-6": [
+            158.09,
+            166.12
+          ],
+          "s4-7": [
+            166.13,
+            170.18
+          ],
+          "s4-8": [
+            170.15,
+            176.06
+          ],
+          "s4-9": [
+            176.04,
+            182.94
+          ],
+          "s5-1": [
+            183.28,
+            186.8
+          ],
+          "s5-2": [
+            186.92,
+            189.65
+          ],
+          "s5-3": [
+            189.62,
+            197.07
+          ],
+          "s5-4": [
+            197.04,
+            212.22
+          ],
+          "s5-5": [
+            212.2,
+            216.51
+          ],
+          "s5-6": [
+            216.47,
+            222.73
+          ],
+          "s5-7": [
+            222.86,
+            226.52
+          ],
+          "s5-8": [
+            226.5,
+            232.74
+          ],
+          "s5-9": [
+            232.67,
+            237.26
+          ],
+          "s5-10": [
+            237.25,
+            247.38
+          ],
+          "s5-11": [
+            247.32,
+            251.35
+          ],
+          "s5-12": [
+            251.34,
+            255.55
+          ],
+          "s6-1": [
+            255.84,
+            261.04
+          ],
+          "s6-2": [
+            261.01,
+            266.58
+          ],
+          "s6-3": [
+            266.54,
+            268.35
+          ],
+          "s6-4": [
+            268.29,
+            274.29
+          ],
+          "s6-5": [
+            274.23,
+            278.74
+          ],
+          "s6-6": [
+            278.68,
+            284.56
+          ],
+          "s6-7": [
+            284.51,
+            287.04
+          ],
+          "s6-8": [
+            286.98,
+            293.94
+          ],
+          "s6-9": [
+            293.94,
+            298.69
+          ],
+          "s6-10": [
+            298.58,
+            304.48
+          ],
+          "s6-11": [
+            304.48,
+            309.53
+          ],
+          "s6-12": [
+            309.52,
+            316.88
+          ],
+          "s6-13": [
+            316.88,
+            322.49
+          ],
+          "s6-14": [
+            322.46,
+            331.02
+          ],
+          "s6-15": [
+            331.04,
+            335.07
+          ],
+          "s6-16": [
+            334.99,
+            339.62
+          ],
+          "s6-17": [
+            339.58,
+            347.11
+          ],
+          "s6-18": [
+            347.06,
+            349.75
+          ],
+          "s6-19": [
+            349.74,
+            353.62
+          ],
+          "s7-1": [
+            353.58,
+            357.27
+          ],
+          "s7-2": [
+            357.23,
+            359.55
+          ],
+          "s7-3": [
+            359.52,
+            367.51
+          ],
+          "s7-4": [
+            367.47,
+            372.08
+          ],
+          "s7-5": [
+            372.05,
+            378.52
+          ],
+          "s7-6": [
+            378.43,
+            383.63
+          ],
+          "s7-7": [
+            383.57,
+            386.59
+          ],
+          "s7-8": [
+            386.52,
+            390.48
+          ],
+          "s7-9": [
+            390.44,
+            393.2
+          ],
+          "s8-1": [
+            393.17,
+            396.46
+          ],
+          "s8-2": [
+            396.41,
+            405.58
+          ],
+          "s8-3": [
+            405.53,
+            413.75
+          ],
+          "s8-4": [
+            413.71,
+            421.8
+          ],
+          "s8-5": [
+            421.75,
+            428.26
+          ],
+          "s8-6": [
+            428.21,
+            435.02
+          ],
+          "s8-7": [
+            435.01,
+            441.95
+          ],
+          "s8-8": [
+            441.96,
+            447.3
+          ],
+          "s8-9": [
+            447.32,
+            453.04
+          ],
+          "s8-10": [
+            453.14,
+            465.57
+          ],
+          "s8-11": [
+            465.56,
+            470.41
+          ],
+          "s8-12": [
+            470.44,
+            477.58
+          ],
+          "s8-13": [
+            477.59,
+            482.53
+          ],
+          "s9-1": [
+            482.52,
+            486.38
+          ],
+          "s9-2": [
+            486.35,
+            493.69
+          ],
+          "s9-3": [
+            493.65,
+            505.23
+          ],
+          "s9-4": [
+            505.17,
+            512.35
+          ],
+          "s9-5": [
+            512.33,
+            514.53
+          ],
+          "s9-6": [
+            514.48,
+            524.57
+          ],
+          "s9-7": [
+            524.58,
+            527.34
+          ],
+          "s9-8": [
+            527.33,
+            530.82
+          ],
+          "s9-9": [
+            530.82,
+            537.57
+          ],
+          "s9-10": [
+            537.58,
+            544.11
+          ],
+          "s9-11": [
+            544.08,
+            547.58
+          ],
+          "s10-1": [
+            547.57,
+            552.71
+          ],
+          "s10-2": [
+            552.7,
+            557.38
+          ],
+          "s10-3": [
+            557.34,
+            560.52
+          ],
+          "s10-4": [
+            560.5,
+            566.22
+          ],
+          "s10-5": [
+            566.18,
+            574.38
+          ]
+        }
+      }
+    }
+  }
+}
