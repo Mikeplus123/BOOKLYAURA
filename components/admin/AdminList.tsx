@@ -6,7 +6,7 @@ import { getSupabaseBrowser } from "@/lib/supabase/client";
 import type { SummaryMeta } from "@/lib/types";
 import { levelEn, topicLabel } from "@/lib/types";
 
-interface Row extends Pick<SummaryMeta, "slug" | "title" | "titleUz" | "author" | "topic" | "level" | "isFree" | "isPublished" | "durationMin"> {
+interface Row extends Pick<SummaryMeta, "slug" | "title" | "titleUz" | "author" | "topic" | "level" | "isFree" | "isExclusive" | "isPublished" | "durationMin"> {
   updatedAt?: string;
 }
 
@@ -25,7 +25,7 @@ export function AdminList({ local }: { local: Row[] }) {
   useEffect(() => {
     if (!supabase) return;
     (async () => {
-      const { data } = await supabase.from("summaries").select("slug,title,title_uz,author,topic,level,is_free,is_published,duration_min,updated_at").order("sort_order");
+      const { data } = await supabase.from("summaries").select("*").order("sort_order");
       setRows(
         (data ?? []).map((r) => ({
           slug: r.slug,
@@ -35,6 +35,7 @@ export function AdminList({ local }: { local: Row[] }) {
           topic: r.topic,
           level: r.level,
           isFree: r.is_free,
+          isExclusive: !!r.is_exclusive,
           isPublished: r.is_published,
           durationMin: r.duration_min,
           updatedAt: r.updated_at,
@@ -148,7 +149,10 @@ export function AdminList({ local }: { local: Row[] }) {
                   </td>
                   <td>{topicLabel(r.topic)}</td>
                   <td>{levelEn(r.level)}</td>
-                  <td>{r.isFree ? <span className="badge badge-free">Bepul</span> : <span className="badge badge-premium">Premium</span>}</td>
+                  <td>
+                    {r.isFree ? <span className="badge badge-free">Bepul</span> : <span className="badge badge-premium">Premium</span>}{" "}
+                    {r.isExclusive && <span className="badge badge-exclusive">Eksklyuziv</span>}
+                  </td>
                   <td>{r.isPublished ? <span className="status status-on">Nashrda</span> : <span className="status">Qoralama</span>}</td>
                   <td>
                     <Link href={`/admin/edit/${r.slug}`} className="btn btn-soft btn-sm">

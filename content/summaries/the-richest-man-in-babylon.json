@@ -10,7 +10,8 @@
     "en",
     "uz"
   ],
-  "isFree": true,
+  "isFree": false,
+  "isExclusive": false,
   "isPublished": true,
   "coverColor": "#1E4A7A",
   "coverImage": "/covers/the-richest-man-in-babylon.webp",

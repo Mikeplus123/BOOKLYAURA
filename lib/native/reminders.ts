@@ -61,11 +61,11 @@ function knownTitles(): Record<string, string> {
 }
 
 const GENERIC = [
-  { title: "7 daqiqa — bitta katta g‘oya 📚", body: "Bugungi darsingiz tayyor. Tinglang yoki o‘qing — atigi 7 daqiqa." },
+  { title: "10 daqiqa — bitta katta g‘oya 📚", body: "Bugungi darsingiz tayyor. Tinglang yoki o‘qing — atigi 10 daqiqa." },
   { title: "Choy damlang, dars tinglang ☕", body: "Bir kitobning eng muhim g‘oyalari va yangi inglizcha so‘zlar sizni kutmoqda." },
-  { title: "Ingliz tilingiz uchun 7 daqiqa 🎧", body: "Ikki tilli rejimda tinglang — jumlalar o‘zbekcha tarjimasi bilan." },
+  { title: "Ingliz tilingiz uchun 10 daqiqa 🎧", body: "Inglizcha tinglang — tushunmagan jumlani bosib, tarjimasini ko‘ring." },
   { title: "Bugun nimani o‘rganamiz? 💡", body: "Kutubxonada yangi g‘oyalar bor. Bitta darsni boshlang." },
-  { title: "Kichik qadam, katta natija 🌱", body: "Har kuni 7 daqiqa — bir oyda 6 ta kitob g‘oyasi." },
+  { title: "Kichik qadam, katta natija 🌱", body: "Har kuni 10 daqiqa — bir oyda 6 ta kitob g‘oyasi." },
 ];
 
 interface Continue {
@@ -93,7 +93,7 @@ function message(dayOffset: number, titles: Record<string, string>) {
     };
   }
   if (streak.days >= 2 && dayOffset <= 1) {
-    return { title: `🔥 ${streak.days} kunlik seriya!`, body: "Bugun ham 7 daqiqa ajrating — seriyani uzmang.", url: cont ? `/s/${cont.slug}/learn` : "/library" };
+    return { title: `🔥 ${streak.days} kunlik seriya!`, body: "Bugun ham 10 daqiqa ajrating — seriyani uzmang.", url: cont ? `/s/${cont.slug}/learn` : "/library" };
   }
   const g = GENERIC[(new Date().getDate() + dayOffset) % GENERIC.length];
   return { ...g, url: "/library" };

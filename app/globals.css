@@ -1594,6 +1594,10 @@ code {
   top: 12px;
   left: 12px;
 }
+.card-cover .badge-exclusive {
+  left: auto;
+  right: 12px;
+}
 .card-body {
   padding: 14px 18px 16px;
   display: flex;
@@ -6158,6 +6162,16 @@ main.page,
   margin-top: 6px;
 }
 
+/* Exclusive marker: the original Bookly titles */
+.badge-exclusive {
+  background: linear-gradient(135deg, #3b2a6b, #6b3fa0 55%, #b8862b);
+  color: #fff7e0;
+  box-shadow: 0 2px 8px rgba(59, 42, 107, 0.28);
+}
+.badge-exclusive .icon {
+  fill: currentColor;
+}
+
 /* Premium markers */
 .badge-star .icon {
   fill: currentColor;
@@ -8987,4 +9001,192 @@ body {
 }
 .welcome-done .welcome-bukla {
   margin-top: 0;
+}
+
+/* ─── book of the week / month ─── */
+.featured {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 32px;
+  align-items: center;
+  padding: 28px 32px;
+  border-radius: 24px;
+  border: 1px solid var(--line);
+  background:
+    radial-gradient(120% 140% at 0% 0%, color-mix(in srgb, var(--aura, #6b3fa0) 22%, transparent), transparent 60%),
+    var(--surface, var(--bg));
+  overflow: hidden;
+}
+.featured-cover {
+  display: block;
+  width: 170px;
+}
+.featured-compact .featured-cover {
+  width: 120px;
+}
+@media (max-width: 640px) {
+  .featured-cover {
+    width: 140px;
+  }
+}
+.featured-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+.featured-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #6b3fa0;
+}
+[data-theme="dark"] .featured-eyebrow {
+  color: #c9a8ff;
+}
+.featured-title {
+  margin: 0;
+  font-size: clamp(1.4rem, 2.6vw, 2rem);
+  line-height: 1.15;
+}
+.featured-title a {
+  color: inherit;
+  text-decoration: none;
+}
+.featured-title a:hover {
+  text-decoration: underline;
+}
+.featured-author {
+  margin: 0;
+  color: var(--muted);
+  font-size: 0.9rem;
+}
+.featured-note {
+  margin: 4px 0 0;
+  max-width: 56ch;
+}
+.featured-badges {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin: 4px 0 8px;
+}
+.featured-compact {
+  padding: 20px 24px;
+  gap: 24px;
+  margin-bottom: 28px;
+}
+@media (max-width: 640px) {
+  .featured {
+    grid-template-columns: 1fr;
+    justify-items: center;
+    text-align: center;
+    padding: 24px 20px;
+  }
+  .featured-copy {
+    align-items: center;
+  }
+}
+
+/* ─── admin: catalog merchandising ─── */
+.catalog-admin {
+  display: grid;
+  gap: 14px;
+  margin-bottom: 40px;
+}
+.ca-grid {
+  display: grid;
+  grid-template-columns: minmax(260px, 360px) 1fr;
+  gap: 16px;
+  align-items: start;
+}
+.ca-settings {
+  display: grid;
+  gap: 14px;
+}
+.ca-featured {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.ca-featured .field-wide {
+  grid-column: 1 / -1;
+}
+.ca-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  overflow: hidden;
+  background: var(--surface);
+}
+.ca-list li {
+  display: grid;
+  grid-template-columns: 28px 1fr auto auto auto;
+  gap: 10px;
+  align-items: center;
+  padding: 8px 12px;
+  border-top: 1px solid var(--line);
+}
+.ca-list li:first-child {
+  border-top: 0;
+}
+.ca-list li.is-draft {
+  opacity: 0.55;
+}
+.ca-pos {
+  font-weight: 800;
+  color: var(--muted);
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.ca-title {
+  display: grid;
+  min-width: 0;
+}
+.ca-title strong,
+.ca-title small {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.ca-title small {
+  color: var(--muted);
+}
+.ca-move {
+  display: inline-flex;
+  gap: 2px;
+}
+@media (max-width: 860px) {
+  .ca-grid {
+    grid-template-columns: 1fr;
+  }
+}
+@media (max-width: 560px) {
+  .ca-list li {
+    grid-template-columns: 22px 1fr auto;
+  }
+  .ca-list li .chip-btn {
+    grid-column: 2;
+    justify-self: start;
+  }
+  .ca-move {
+    grid-row: 1;
+    grid-column: 3;
+  }
+}
+.ca-list .chip-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 30px;
+  font-size: 0.8rem;
 }

@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function manifest(): MetadataRoute.Manifest {
   return {
-    name: "Bookly — 7 daqiqada katta g‘oyalar",
+    name: "Bookly — 10 daqiqada katta g‘oyalar",
     short_name: "Bookly",
     description: "Kitoblarning asosiy g‘oyalarini o‘qing, tinglang va ingliz tilini mashq qiling.",
     start_url: "/",

@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { AdminGate } from "@/components/admin/AdminGate";
 import { AdminList } from "@/components/admin/AdminList";
+import { CatalogAdmin } from "@/components/admin/CatalogAdmin";
 import { ReportsQueue } from "@/components/admin/ReportsQueue";
 import { VoucherAdmin } from "@/components/admin/VoucherAdmin";
 import { LOCAL_SUMMARIES } from "@/content/summaries";
@@ -16,6 +17,7 @@ export default async function AdminPage() {
   return (
     <main id="main" className="container page">
       <VoucherAdmin />
+      <CatalogAdmin local={local} />
       <AdminList local={local} />
       <ReportsQueue />
     </main>

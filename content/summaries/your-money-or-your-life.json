@@ -10,7 +10,8 @@
     "en",
     "uz"
   ],
-  "isFree": true,
+  "isFree": false,
+  "isExclusive": false,
   "isPublished": true,
   "coverColor": "#1E4A5A",
   "coverImage": "/covers/your-money-or-your-life.webp",

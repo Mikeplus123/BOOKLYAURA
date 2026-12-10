@@ -86,8 +86,8 @@ export function Welcome({ catalog, next, variant = "page", onClose }: { catalog:
       haptic("error");
       return setError("Saqlab bo‘lmadi. Internetni tekshirib, qayta urinib ko‘ring.");
     }
-    // Stronger English → start in English-only mode; otherwise keep the translation under each sentence.
-    if (!modal) setPrefs({ mode: level === "advanced" ? "english" : "bilingual" });
+    // One text language at a time: A1–A2 start with the Uzbek text, B1+ with English (tap a sentence for its translation).
+    if (!modal) setPrefs({ mode: level === "beginner" || level === "elementary" ? "uzbek" : "english" });
     haptic("success");
     await refreshEntitlements();
     if (modal) onClose?.();

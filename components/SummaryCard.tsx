@@ -27,6 +27,11 @@ export function SummaryCard({ meta }: { meta: SummaryMeta }) {
         ) : (
           !isPremium && <span className="badge badge-free">Bepul</span>
         )}
+        {meta.isExclusive && (
+          <span className="badge badge-exclusive" title="Faqat Bookly’da">
+            <Icon name="sparkle" size={12} /> Eksklyuziv
+          </span>
+        )}
       </div>
       <div className="card-body">
         <p className="card-topic">

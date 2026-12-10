@@ -2,6 +2,7 @@ import "server-only";
 import { cache } from "react";
 import { LOCAL_SUMMARIES } from "@/content/summaries";
 import { getSupabaseServer, getViewer, type Viewer } from "@/lib/supabase/server";
+import { DEFAULT_CATALOG_SETTINGS, orderCatalog, parseCatalogSettings, type CatalogSettings } from "@/lib/catalog";
 import type { RatingStats, Summary, SummaryContent, SummaryDocument, SummaryMeta } from "@/lib/types";
 
 /* eslint-disable @typescript-eslint/no-explicit-any */
@@ -17,6 +18,7 @@ export function rowToMeta(row: any): SummaryMeta {
     level: row.level,
     languages: row.languages ?? ["en", "uz"],
     isFree: !!row.is_free,
+    isExclusive: !!row.is_exclusive,
     isPublished: !!row.is_published,
     coverColor: row.cover_color ?? "#0B5D4B",
     coverImage: row.cover_image ?? null,
@@ -25,6 +27,7 @@ export function rowToMeta(row: any): SummaryMeta {
     learnPoints: Array.isArray(row.learn_points) ? row.learn_points : [],
     attribution: row.attribution ?? "",
     sortOrder: row.sort_order ?? 100,
+    createdAt: row.created_at,
     updatedAt: row.updated_at,
   };
 }
@@ -40,6 +43,7 @@ export function metaToRow(meta: Omit<SummaryMeta, "id" | "updatedAt">) {
     level: meta.level,
     languages: meta.languages,
     is_free: meta.isFree,
+    is_exclusive: meta.isExclusive ?? false,
     is_published: meta.isPublished,
     cover_color: meta.coverColor,
     cover_image: meta.coverImage || null,
@@ -90,22 +94,42 @@ const withRating = (meta: SummaryMeta, ratings: Map<string, RatingStats>): Summa
   return r && r.count > 0 ? { ...meta, rating: { avg: r.avg, count: r.count } } : meta;
 };
 
-const bySort = (a: SummaryMeta, b: SummaryMeta) => a.sortOrder - b.sortOrder || a.title.localeCompare(b.title);
+/** Library order + book of the week/month (site_settings "catalog"). Defaults without Supabase or migration 0008. */
+export const getCatalogSettings = cache(async (): Promise<CatalogSettings> => {
+  const supabase = await getSupabaseServer();
+  if (!supabase) return DEFAULT_CATALOG_SETTINGS;
+  const { data, error } = await supabase.from("site_settings").select("value").eq("key", "catalog").maybeSingle();
+  if (error) {
+    console.warn("[bookly] Catalogue settings unavailable (run supabase/migrations/0008_catalog_merchandising.sql):", error.message);
+    return DEFAULT_CATALOG_SETTINGS;
+  }
+  return parseCatalogSettings(data?.value);
+});
 
-/** Published catalogue (metadata only). Cached per request. */
+/** Published catalogue (metadata only), in the order the admin chose. Cached per request. */
 export const getCatalog = cache(async (): Promise<SummaryMeta[]> => {
   const supabase = await getSupabaseServer();
+  const settingsP = getCatalogSettings();
   if (supabase) {
-    // Lessons and ratings in parallel: one round trip instead of two.
-    const [{ data, error }, ratings] = await Promise.all([
+    // Lessons, ratings and settings in parallel: one round trip instead of three.
+    const [{ data, error }, ratings, settings] = await Promise.all([
       supabase.from("summaries").select("*").eq("is_published", true).order("sort_order", { ascending: true }),
       getRatings(),
+      settingsP,
     ]);
-    if (!error && data) return data.map((row) => withRating(rowToMeta(row), ratings));
+    if (!error && data) return orderCatalog(data.map((row) => withRating(rowToMeta(row), ratings)), settings.order);
     console.warn("[bookly] Could not load catalogue from Supabase, using local demo content:", error?.message);
   }
-  return LOCAL_SUMMARIES.filter((d) => d.isPublished).map(docToMeta).sort(bySort);
+  const settings = await settingsP;
+  return orderCatalog(LOCAL_SUMMARIES.filter((d) => d.isPublished).map(docToMeta), settings.order);
 });
+
+/** The admin's "book of the week / month", if one is set and published. */
+export async function getFeatured(): Promise<{ book: SummaryMeta; settings: CatalogSettings } | null> {
+  const [settings, catalog] = await Promise.all([getCatalogSettings(), getCatalog()]);
+  const book = settings.featured.slug ? catalog.find((s) => s.slug === settings.featured.slug) : undefined;
+  return book ? { book, settings } : null;
+}
 
 /**
  * One summary, with its lesson content only if the viewer may access it.

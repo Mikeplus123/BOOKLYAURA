@@ -10,7 +10,8 @@
     "en",
     "uz"
   ],
-  "isFree": true,
+  "isFree": false,
+  "isExclusive": false,
   "isPublished": true,
   "coverColor": "#5A3A12",
   "coverImage": "/covers/the-total-money-makeover.webp",

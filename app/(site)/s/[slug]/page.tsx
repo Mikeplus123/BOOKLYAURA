@@ -48,6 +48,11 @@ export default async function SummaryPage({ params }: Params) {
                 <Icon name="star" size={12} /> Premium
               </span>
             )}
+            {summary.isExclusive && (
+              <span className="badge badge-exclusive" title="Faqat Bookly’da">
+                <Icon name="sparkle" size={12} /> Eksklyuziv
+              </span>
+            )}
             {summary.languages.map((l) => (
               <span key={l} className="lang">
                 {LANG_LABEL[l]}
