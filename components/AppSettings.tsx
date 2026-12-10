@@ -78,7 +78,7 @@ export function AppSettings() {
           </span>
           <div className="setting-text">
             <strong>Kunlik eslatma</strong>
-            <small>{native ? "Har kuni 7 daqiqalik dars uchun eslatma" : "Bookly Android ilovasida mavjud"}</small>
+            <small>{native ? "Har kuni 10 daqiqalik dars uchun eslatma" : "Bookly Android ilovasida mavjud"}</small>
           </div>
           {native ? (
             <label className="toggle">

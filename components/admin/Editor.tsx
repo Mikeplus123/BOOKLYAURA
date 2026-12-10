@@ -58,6 +58,7 @@ function rowsToDocument(row: any, content: SummaryContent | null): SummaryDocume
     level: row.level,
     languages: row.languages,
     isFree: row.is_free,
+    isExclusive: !!row.is_exclusive,
     isPublished: row.is_published,
     coverColor: row.cover_color,
     coverImage: row.cover_image ?? null,
@@ -169,6 +170,7 @@ export function Editor({ slug, localDocs }: { slug: string; localDocs: SummaryDo
       level: doc.level,
       languages: doc.languages,
       is_free: doc.isFree,
+      is_exclusive: !!doc.isExclusive,
       is_published: doc.isPublished,
       cover_color: doc.coverColor,
       cover_image: doc.coverImage || null,
@@ -180,10 +182,17 @@ export function Editor({ slug, localDocs }: { slug: string; localDocs: SummaryDo
     };
     const write = (r: Partial<typeof row>) =>
       doc.id ? supabase.from("summaries").update(r).eq("id", doc.id).select("id").single() : supabase.from("summaries").insert(r).select("id").single();
-    let res = await write(row);
+    let attempt: Partial<typeof row> = row;
+    let res = await write(attempt);
+    // Database without migration 0008 yet: save without the exclusive flag rather than failing.
+    if (res.error && /is_exclusive/.test(res.error.message)) {
+      const { is_exclusive: _x, ...rest } = attempt;
+      attempt = rest;
+      res = await write(attempt);
+    }
     // Database without migration 0003 yet: save without the cover image rather than failing.
     if (res.error && /cover_image/.test(res.error.message)) {
-      const { cover_image: _skip, ...rest } = row;
+      const { cover_image: _skip, ...rest } = attempt;
       res = await write(rest);
     }
     if (res.error || !res.data) {
@@ -310,6 +319,10 @@ export function Editor({ slug, localDocs }: { slug: string; localDocs: SummaryDo
           <label className="toggle">
             <input type="checkbox" checked={doc.isFree} onChange={(e) => update({ isFree: e.target.checked })} />
             <span className="toggle-ui" aria-hidden /> Bepul dars (aks holda — Premium)
+          </label>
+          <label className="toggle">
+            <input type="checkbox" checked={!!doc.isExclusive} onChange={(e) => update({ isExclusive: e.target.checked })} />
+            <span className="toggle-ui" aria-hidden /> Eksklyuziv belgisi (faqat Bookly’da)
           </label>
           <div className="row">
             {supabase && (

@@ -10,7 +10,8 @@
     "en",
     "uz"
   ],
-  "isFree": true,
+  "isFree": false,
+  "isExclusive": false,
   "isPublished": true,
   "coverColor": "#1F4A3A",
   "coverImage": "/covers/the-intelligent-investor.webp",

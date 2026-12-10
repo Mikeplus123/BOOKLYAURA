@@ -8,6 +8,8 @@
 //  • A repo lesson is written to Supabase when it is new, or when its JSON file changed since the last sync.
 //  • If the JSON did NOT change, edits made in /admin are kept (they are never overwritten silently).
 //  • Slugs in content/summaries/retired.json are deleted from Supabase.
+//  • Free/Premium, the exclusive badge and the library order belong to /admin: they are taken from the
+//    JSON only when a lesson is first added, and never overwritten afterwards.
 //  • Without NEXT_PUBLIC_SUPABASE_URL + SUPABASE_SERVICE_ROLE_KEY it does nothing (demo mode / local builds).
 import { createHash } from "node:crypto";
 import { existsSync, readdirSync, readFileSync } from "node:fs";
@@ -55,7 +57,10 @@ for (const file of files) {
     }
   }
 
-  const row = {
+  // Admin-owned merchandising fields: only for a brand-new lesson.
+  const merch = existing ? {} : { is_free: doc.isFree, is_exclusive: doc.isExclusive ?? false, sort_order: doc.sortOrder ?? 100 };
+  const row: Record<string, unknown> = {
+    ...merch,
     slug: doc.slug,
     title: doc.title,
     title_uz: doc.titleUz ?? "",
@@ -64,7 +69,6 @@ for (const file of files) {
     duration_min: doc.durationMin,
     level: doc.level,
     languages: doc.languages,
-    is_free: doc.isFree,
     is_published: doc.isPublished,
     cover_color: doc.coverColor,
     cover_image: doc.coverImage ?? null,
@@ -72,9 +76,14 @@ for (const file of files) {
     intro: doc.intro ?? "",
     learn_points: doc.learnPoints ?? [],
     attribution: doc.attribution ?? "",
-    sort_order: doc.sortOrder ?? 100,
   };
   let { data, error } = await supabase.from("summaries").upsert(row, { onConflict: "slug" }).select("id").single();
+  // Database without migration 0008 yet: add the lesson without the exclusive flag instead of failing the build.
+  if (error && /is_exclusive/.test(error.message)) {
+    console.warn(`[sync-content] ! ${doc.slug}: no is_exclusive column yet — run supabase/migrations/0008_catalog_merchandising.sql.`);
+    delete row.is_exclusive;
+    ({ data, error } = await supabase.from("summaries").upsert(row, { onConflict: "slug" }).select("id").single());
+  }
   // Database without migration 0003 yet: sync everything except the cover image instead of failing the build.
   if (error && /cover_image/.test(error.message)) {
     console.warn(`[sync-content] ! ${doc.slug}: no cover_image column yet — run supabase/migrations/0003_reviews_and_covers.sql. Syncing without the cover.`);

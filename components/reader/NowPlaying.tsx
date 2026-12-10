@@ -49,7 +49,6 @@ interface Props {
 }
 
 const CAPTION_MODES: { id: ReadingMode; label: string }[] = [
-  { id: "bilingual", label: "EN + UZ" },
   { id: "english", label: "EN" },
   { id: "uzbek", label: "UZ" },
 ];

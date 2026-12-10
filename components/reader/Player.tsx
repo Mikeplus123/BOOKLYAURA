@@ -8,7 +8,7 @@ import { flattenSentences, formatTime, retimeSentences } from "@/lib/text";
 import { getState, saveProgress, setPrefs, setSaved, useBookly, type Theme } from "@/lib/store";
 import { track } from "@/lib/track";
 import type { AudioLang, ReadingMode, StudyFormat, Summary, SummaryContent, SummaryMeta } from "@/lib/types";
-import { levelEn, topicLabel } from "@/lib/types";
+import { levelEn, normalizeMode, topicLabel } from "@/lib/types";
 import { haptic } from "@/lib/native/haptics";
 import { rememberTitle } from "@/lib/native/reminders";
 import { useSwipe } from "@/lib/useSwipe";
@@ -19,9 +19,8 @@ import { useMediaSession } from "./useMediaSession";
 import { RATES, usePlayback, type Playback } from "./usePlayback";
 
 const MODES: { id: ReadingMode; label: string; hint: string }[] = [
-  { id: "bilingual", label: "Ikki tilda", hint: "Inglizcha matn + o‘zbekcha tarjima" },
-  { id: "english", label: "Inglizcha", hint: "Faqat inglizcha; tarjimani bosib oching" },
-  { id: "uzbek", label: "O‘zbekcha", hint: "Inglizcha audio + o‘zbekcha matn" },
+  { id: "english", label: "English", hint: "Inglizcha matn; jumlani bosib tarjimasini oching" },
+  { id: "uzbek", label: "O‘zbekcha", hint: "O‘zbekcha matn" },
 ];
 
 const AUDIO_LANGS: { id: AudioLang; label: string; hint: string }[] = [
@@ -32,9 +31,8 @@ const AUDIO_LANGS: { id: AudioLang; label: string; hint: string }[] = [
 
 /** Reading-mode labels when the translation line is Russian (Russian narration). */
 const MODES_RU: typeof MODES = [
-  { id: "bilingual", label: "Ikki tilda", hint: "Inglizcha matn + ruscha tarjima" },
-  { id: "english", label: "Inglizcha", hint: "Faqat inglizcha; tarjimani bosib oching" },
-  { id: "uzbek", label: "Ruscha", hint: "Faqat ruscha matn" },
+  { id: "english", label: "English", hint: "Inglizcha matn; jumlani bosib tarjimasini oching" },
+  { id: "uzbek", label: "Русский", hint: "Ruscha matn" },
 ];
 
 const audioLangKey = (slug: string) => `bookly:audio-lang:${slug}`;
@@ -97,7 +95,7 @@ export default function Player({ summary, initialFormat, nextUp, offline = false
     return { index: resumable ? p.sentenceIndex : 0, resumed: Boolean(resumable), format: p?.format };
   });
 
-  const [mode, setMode] = useState<ReadingMode>(() => getState().prefs.mode);
+  const [mode, setMode] = useState<ReadingMode>(() => normalizeMode(getState().prefs.mode));
   const [format, setFormat] = useState<StudyFormat>(() => {
     const f = initialFormat ?? initial.format ?? "both";
     return f === "read" ? "both" : f;

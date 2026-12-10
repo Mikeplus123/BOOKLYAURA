@@ -10,7 +10,8 @@
     "en",
     "uz"
   ],
-  "isFree": true,
+  "isFree": false,
+  "isExclusive": false,
   "isPublished": true,
   "coverColor": "#6B3A12",
   "coverImage": "/covers/die-with-zero.webp",

@@ -214,7 +214,7 @@ async function renderImage(o: { books: number; minutes: number; words: number; d
 
   g.fillStyle = "#d9b45c";
   g.font = "700 34px Manrope Variable, Manrope, sans-serif";
-  g.fillText(o.watermark ? "bookly · Dunyo bestsellerlari 7 daqiqada" : `${o.days} kun faol · Bookly Premium`, W / 2, 1260);
+  g.fillText(o.watermark ? "bookly · Dunyo bestsellerlari 10 daqiqada" : `${o.days} kun faol · Bookly Premium`, W / 2, 1260);
 
   return new Promise((resolve, reject) => c.toBlob((b) => (b ? resolve(b) : reject(new Error("canvas"))), "image/png"));
 }

@@ -12,6 +12,7 @@
     "ru"
   ],
   "isFree": true,
+  "isExclusive": true,
   "isPublished": true,
   "coverColor": "#0B5D4B",
   "coverImage": "/covers/atomic-habits.webp",

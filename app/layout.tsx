@@ -16,7 +16,7 @@ export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: { default: "Bookly — dunyo bestsellerlari qisqa darslarda", template: "%s · Bookly" },
   description:
-    "Mashhur kitoblarning asosiy g‘oyalari qisqa darslarda: inglizcha audio, har jumla ostida o‘zbekcha tarjima va mashqlar.",
+    "Mashhur kitoblarning asosiy g‘oyalari qisqa darslarda: inglizcha yoki o‘zbekcha audio va matn, jumlalar tarjimasi va mashqlar.",
   applicationName: "Bookly",
   openGraph: {
     title: "Bookly — dunyo bestsellerlari qisqa darslarda",

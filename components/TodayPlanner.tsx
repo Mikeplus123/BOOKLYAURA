@@ -148,7 +148,7 @@ export function TodayPlanner({ catalog }: { catalog: SummaryMeta[] }) {
         <div className="rings-row">
           <Rings rings={rings} />
           <ul className="ring-legend">
-            <RingItem cls="r-listen" icon="headphones" label="Tinglash" value={rings.listen} hint="7 daqiqalik dars" />
+            <RingItem cls="r-listen" icon="headphones" label="Tinglash" value={rings.listen} hint="10 daqiqalik dars" />
             <RingItem cls="r-practice" icon="target" label="Mashq" value={rings.practice} hint="3 ta savol" />
             <RingItem cls="r-words" icon="sparkle" label="So‘zlar" value={rings.words} hint={`${Math.min(WORDS_GOAL, prefs.words?.[today] ?? 0)} / ${WORDS_GOAL} ta so‘z`} />
           </ul>

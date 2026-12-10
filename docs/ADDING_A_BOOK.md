@@ -106,3 +106,15 @@ It writes start/end times into the JSON. If a name is unknown, it tells you whic
 - Keep a rights record for each title (licence or legal opinion).
 - Have a native speaker review the Uzbek translation.
 - Listen to the full audio track once and check names, missing words and clipped endings.
+
+## Order, Free / Premium, Eksklyuziv and the book of the week
+
+These are marketing choices, so they live in the database and are changed in **/admin → Katalog**, not in the JSON files:
+
+- **Kutubxona tartibi**: Qo‘lda (the list order), Yangidan eskiga, Avval bepul or Avval Premium. Inside each group the manual order is kept.
+- **Tanlangan kitob**: the book shown as *Hafta kitobi* or *Oy kitobi* on the home page and at the top of the library, with an optional note.
+- **Per book**: Bepul / Premium, the *Eksklyuziv* badge, and ↑ / ↓ to move it.
+
+The repository sync (`npm run sync`, run on every build) writes `isFree`, `isExclusive` and `sortOrder` from the JSON only when a lesson is first inserted. After that, the admin settings win and a redeploy never resets them.
+
+Needs migration `supabase/migrations/0008_catalog_merchandising.sql` (run once in the Supabase SQL editor). It adds the `is_exclusive` column and the `site_settings` table, and applies the launch lineup once: 5 free books (Atomic Habits, 7 Habits, How to Win Friends, Rich Dad Poor Dad, The Psychology of Money), with the first three marked Eksklyuziv.

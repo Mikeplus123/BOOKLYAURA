@@ -24,7 +24,8 @@ interface Props {
 /** One sentence pair. Memoised so playback ticks only re-render the sentences that change. */
 export const SentenceBlock = memo(function SentenceBlock({ sentence, vocab, mode, trLang = "uz", active, karaoke, audio, selected, revealed, onSelect, onVocab }: Props) {
   const showEn = mode !== "uzbek";
-  const showTr = mode === "bilingual" || mode === "uzbek" || revealed;
+  // One language at a time; in English mode a tap reveals the translation of that sentence only.
+  const showTr = mode === "uzbek" || revealed;
   const translation = (trLang === "ru" && sentence.ru) || sentence.uz;
   const translationLang = trLang === "ru" && sentence.ru ? "ru" : "uz";
 

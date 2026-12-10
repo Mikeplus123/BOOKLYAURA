@@ -2,17 +2,18 @@ import Link from "next/link";
 import { Icon } from "@/components/Icon";
 import { SummaryCard } from "@/components/SummaryCard";
 import { CoverFan } from "@/components/landing/CoverFan";
-import { getCatalog } from "@/lib/content";
+import { FeaturedBook } from "@/components/FeaturedBook";
+import { getCatalog, getFeatured } from "@/lib/content";
 import { PAYMENTS_ENABLED, PREMIUM_PRICE_UZS, formatUzs } from "@/lib/pricing";
 
 const STEPS = [
   { icon: "library", title: "Kitob tanlang", text: "Odatlar, pul, muloqot, biznes — dunyo bo‘ylab o‘qilgan kitoblar." },
-  { icon: "headphones", title: "Tinglang va o‘qing", text: "Inglizcha audio, har jumla ostida o‘zbekcha tarjima. Notanish so‘zni bosing — ma’nosi chiqadi." },
+  { icon: "headphones", title: "Tinglang va o‘qing", text: "Inglizcha yoki o‘zbekcha — tilni o‘zingiz tanlaysiz. Jumlani bosing — tarjimasi chiqadi." },
   { icon: "target", title: "Qo‘llang", text: "3 ta savol, yangi so‘zlar va bugun bajarsa bo‘ladigan bitta topshiriq." },
 ];
 
 export default async function HomePage() {
-  const catalog = await getCatalog();
+  const [catalog, featured] = await Promise.all([getCatalog(), getFeatured()]);
   const free = catalog.filter((s) => s.isFree);
   const firstFree = free[0];
   // Hero: covers with artwork first, free ones before premium.
@@ -22,7 +23,7 @@ export default async function HomePage() {
 
   const FAQ = [
     { q: "Bu kitobni o‘qish o‘rnini bosadimi?", a: "Yo‘q. Bookly kitobning asosiy g‘oyalarini tushuntiradi va amalda qo‘llashga yordam beradi. Yoqqan kitobni keyin to‘liq o‘qing." },
-    { q: "Ingliz tilim kuchsiz. Mos keladimi?", a: "Ha. Har jumla ostida o‘zbekcha tarjima bor. Audioni sekinlashtirish, jumlani qayta tinglash va faqat o‘zbekcha o‘qish mumkin." },
+    { q: "Ingliz tilim kuchsiz. Mos keladimi?", a: "Ha. Darsni to‘liq o‘zbekcha o‘qish va tinglash mumkin. Inglizcha rejimda jumlani bossangiz, tarjimasi chiqadi; audioni sekinlashtirish va qayta tinglash ham bor." },
     {
       q: "Nima bepul?",
       a: `${free.length} ta kitob to‘liq bepul — Google bilan bir bosishda kirasiz va boshlaysiz. Premium butun kutubxonani ochadi.`,
@@ -41,9 +42,9 @@ export default async function HomePage() {
         <div className="container hero-inner">
           <div className="hero-copy">
             <h1 className="hero-title">
-              Dunyo bestsellerlari. <span className="hl">7&nbsp;daqiqada.</span>
+              Dunyo bestsellerlari. <span className="hl">10&nbsp;daqiqada.</span>
             </h1>
-            <p className="hero-sub">Mashhur kitoblarning asosiy g‘oyalarini inglizcha tinglang — har jumla ostida o‘zbekcha tarjima. Bilim ham, ingliz tili ham bir vaqtda o‘sadi.</p>
+            <p className="hero-sub">Mashhur kitoblarning asosiy g‘oyalarini inglizcha yoki o‘zbekcha tinglang va o‘qing. Tushunmagan jumlani bosing — tarjimasi chiqadi.</p>
             <div className="hero-ctas">
               <Link href={startHref} className="btn btn-primary btn-lg">
                 <Icon name="play" /> Bepul boshlash
@@ -69,6 +70,14 @@ export default async function HomePage() {
           </div>
         </div>
       </section>
+
+      {featured && (
+        <section className="section section-tight">
+          <div className="container">
+            <FeaturedBook book={featured.book} settings={featured.settings} />
+          </div>
+        </section>
+      )}
 
       {catalog.length > 0 && (
         <section className="section" aria-labelledby="books-title">
@@ -152,7 +161,7 @@ export default async function HomePage() {
       <section className="final-cta">
         <div className="container">
           <h2>Birinchi kitobni bugun tugating</h2>
-          <p>7 daqiqa. Bepul. Google bilan bir bosishda kirasiz.</p>
+          <p>10 daqiqa. Bepul. Google bilan bir bosishda kirasiz.</p>
           <Link href={startHref} className="btn btn-primary btn-lg">
             <Icon name="play" /> Bepul boshlash
           </Link>

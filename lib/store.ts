@@ -7,6 +7,7 @@
 import { useSyncExternalStore } from "react";
 import type { SupabaseClient } from "@supabase/supabase-js";
 import type { ReadingMode, StudyFormat } from "./types";
+import { normalizeMode } from "./types";
 
 export type Theme = "system" | "light" | "warm" | "dark";
 
@@ -64,7 +65,12 @@ export type SyncStatus = "local" | "syncing" | "synced" | "error";
 const STORAGE_KEY = "bookly:v1";
 const EPOCH = new Date(0).toISOString();
 
-export const DEFAULT_PREFS: Prefs = { theme: "system", textSize: 1, rate: 1, mode: "bilingual", haptics: true, updatedAt: EPOCH };
+export const DEFAULT_PREFS: Prefs = { theme: "system", textSize: 1, rate: 1, mode: "english", haptics: true, updatedAt: EPOCH };
+
+/** Older saves may hold the retired "bilingual" reading mode; map it to a single language. */
+function normalizePrefs(p: Prefs): Prefs {
+  return { ...p, mode: normalizeMode(p.mode) };
+}
 
 function emptyState(anonId = ""): BooklyState {
   return { progress: {}, library: {}, practice: {}, prefs: { ...DEFAULT_PREFS }, anonId };
@@ -87,7 +93,7 @@ function load(): BooklyState {
         progress: parsed.progress ?? {},
         library: parsed.library ?? {},
         practice: parsed.practice ?? {},
-        prefs: { ...DEFAULT_PREFS, ...(parsed.prefs ?? {}) },
+        prefs: normalizePrefs({ ...DEFAULT_PREFS, ...(parsed.prefs ?? {}) }),
         anonId: parsed.anonId || randomId(),
       };
     }
@@ -472,7 +478,7 @@ export async function attachSync(supabase: SupabaseClient, userId: string): Prom
 
   const profile = profileRes.data as { preferences: Partial<Prefs> | null; preferences_updated_at: string } | null;
   if (profile?.preferences && Object.keys(profile.preferences).length && newer(profile.preferences_updated_at, state.prefs.updatedAt)) {
-    next.prefs = { ...DEFAULT_PREFS, ...profile.preferences, updatedAt: profile.preferences_updated_at };
+    next.prefs = normalizePrefs({ ...DEFAULT_PREFS, ...profile.preferences, updatedAt: profile.preferences_updated_at });
   } else if (state.prefs.updatedAt !== EPOCH) {
     pending.prefs.add("prefs");
   }

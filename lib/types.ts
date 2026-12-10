@@ -36,6 +36,8 @@ export interface SummaryMeta {
   level: Level;
   languages: Lang[];
   isFree: boolean;
+  /** Bookly exclusive (marketing badge on the card and book page). Set in /admin. */
+  isExclusive?: boolean;
   isPublished: boolean;
   coverColor: string;
   /** Optional cover artwork (e.g. "/covers/<slug>.webp"). Falls back to the CSS-drawn cover. */
@@ -49,6 +51,8 @@ export interface SummaryMeta {
   /** Attribution / permission note shown on the summary page. */
   attribution: string;
   sortOrder: number;
+  /** When the lesson was first added (used by the "newest first" library order). */
+  createdAt?: string;
   updatedAt?: string;
   /** Learner ratings (from the summary_rating_stats view). Absent when there are none yet. */
   rating?: RatingSummary;
@@ -167,7 +171,13 @@ export interface SummaryDocument extends Omit<SummaryMeta, "id"> {
   content: SummaryContent;
 }
 
-export type ReadingMode = "bilingual" | "english" | "uzbek";
+/** Text language in the reader: one language at a time (tap a sentence to peek at its translation). */
+export type ReadingMode = "english" | "uzbek";
+
+/** Saved preferences from before single-language reading may still say "bilingual": read it as English. */
+export function normalizeMode(mode: unknown): ReadingMode {
+  return mode === "uzbek" ? "uzbek" : "english";
+}
 export type StudyFormat = "both" | "read" | "listen";
 
 export function topicLabel(id: string): string {
