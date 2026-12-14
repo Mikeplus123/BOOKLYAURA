@@ -82,6 +82,17 @@ Google holds the real signing key, but you need this upload key for every update
 
 ## 2. Build
 
+### Easiest: GitHub Actions (no Android Studio needed)
+1. Add the upload key as repository secrets (Settings → Secrets and variables → Actions):
+   `ANDROID_KEYSTORE_BASE64` (the `.jks` file in base64), `ANDROID_KEYSTORE_PASSWORD`, `ANDROID_KEY_ALIAS` (`upload`),
+   `ANDROID_KEY_PASSWORD`.
+2. Actions → **Android release** → Run workflow → enter the version (e.g. `1.0.0`) and a version code higher
+   than the last upload (empty = the run number).
+3. Download the artifact: `.aab` for Play Console, `.apk` to install on a phone. The log prints the upload
+   key's SHA-1/SHA-256.
+
+### Locally
+
 Requirements on the build machine: Node 22, JDK 21, Android Studio (SDK 36).
 
 ```bash

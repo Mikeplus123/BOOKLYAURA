@@ -24,20 +24,20 @@ Graphics are in `store/` (regenerate with `node scripts/store-assets.cjs`).
 **App name** (max 30 characters): `Bookly: kitob g‘oyalari`
 
 **Short description** (80):
-- uz: `Kitoblarning asosiy g‘oyalari 7 daqiqada: o‘qing, tinglang, ingliz tilini o‘rganing`
-- en: `Big book ideas in 7 minutes. Read, listen and practise English in Uzbek.`
-- ru: `Главные идеи книг за 5 минут: читайте, слушайте и учите английский`
+- uz: `Kitoblarning asosiy g‘oyalari 10 daqiqada: o‘qing, tinglang, ingliz tilini o‘rganing`
+- en: `Big book ideas in 10 minutes. Read and listen in English or Uzbek.`
+- ru: `Главные идеи книг за 10 минут: читайте, слушайте и учите английский`
 
 **Full description** (uz):
 ```
-Bookly — mashhur nonfiction kitoblarning eng muhim g‘oyalarini 7 daqiqada o‘rganing.
+Bookly — mashhur nonfiction kitoblarning eng muhim g‘oyalarini 10 daqiqada o‘rganing.
 
 📚 Qisqa darslar — har bir dars asosiy g‘oyalar, hayotiy misol va bitta amaliy qadam.
 🎧 Tinglang — diktor ovozi, matn jumlama-jumla belgilanadi. Ekran o‘chiq bo‘lsa ham ijro davom etadi.
-🇺🇿🇬🇧 Ikki tilda — inglizcha matn va o‘zbekcha (yoki ruscha) tarjima yonma-yon.
+🇺🇿🇬🇧 Inglizcha yoki o‘zbekcha — tilni o‘zingiz tanlaysiz; tushunmagan jumlani bosing, tarjimasi chiqadi.
 🃏 Mashqlar — savollar va suriladigan so‘z kartalari bilan yangi so‘zlarni yodlang.
 📥 Oflayn — darslarni yuklab oling va internetsiz tinglang.
-🔔 Eslatmalar — har kuni tanlagan vaqtingizda 5 daqiqalik dars.
+🔔 Eslatmalar — har kuni tanlagan vaqtingizda 10 daqiqalik dars.
 🔥 Seriya — har kungi o‘rganish odatingizni kuzating.
 
 Bepul darslar doim bepul.
@@ -47,14 +47,14 @@ Supernova’s jamoasi loyihasi.
 ```
 **Full description** (en):
 ```
-Learn the most important ideas of popular nonfiction books in 7 minutes — made for Uzbek speakers.
+Learn the most important ideas of popular nonfiction books in 10 minutes — made for Uzbek speakers.
 
 📚 Short lessons — key ideas, a real-life example and one practical step.
 🎧 Listen — narrated audio with sentence-by-sentence highlighting. Keeps playing with the screen off.
-🇺🇿🇬🇧 Bilingual — English text side by side with Uzbek (or Russian) translation.
+🇺🇿🇬🇧 English or Uzbek — pick your language; tap any sentence to see its translation.
 🃏 Practice — quiz questions and swipeable vocabulary cards.
 📥 Offline — download lessons and listen without internet.
-🔔 Reminders — a daily 5-minute lesson at the time you choose.
+🔔 Reminders — a daily 10-minute lesson at the time you choose.
 🔥 Streaks — track your daily learning habit.
 
 Free lessons stay free.
