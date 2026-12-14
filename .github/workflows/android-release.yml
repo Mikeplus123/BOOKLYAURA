@@ -13,8 +13,6 @@
 name: Android release
 
 on:
-  push:
-    branches: [claude/festive-hawking-r5dvr3]
   workflow_dispatch:
     inputs:
       version_name:
