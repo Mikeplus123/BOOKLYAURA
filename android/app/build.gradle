@@ -8,8 +8,9 @@ android {
         minSdkVersion rootProject.ext.minSdkVersion
         targetSdkVersion rootProject.ext.targetSdkVersion
         // Bump versionCode for every upload to Play (it must always increase).
-        versionCode 1
-        versionName "1.0.0"
+        // CI passes BOOKLY_VERSION_CODE / BOOKLY_VERSION_NAME (.github/workflows/android-release.yml).
+        versionCode((System.getenv("BOOKLY_VERSION_CODE") ?: "1") as Integer)
+        versionName(System.getenv("BOOKLY_VERSION_NAME") ?: "1.0.0")
         // Host for verified App Links, e.g. BOOKLY_APP_HOST=bookly.uz ./gradlew bundleRelease
         manifestPlaceholders = [appLinkHost: (System.getenv("BOOKLY_APP_HOST") ?: project.findProperty("booklyAppHost") ?: "bookly.example")]
         testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
